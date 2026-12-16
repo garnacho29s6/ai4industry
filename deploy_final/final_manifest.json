@@ -1,9 +1,9 @@
 {
   "overlay/compat51.py": "e23e15f6da7723e6a2e3769e5fa393027e4e6e3a687dff21dc6d5dcd2bac2c25",
   "image_app/dev51_service.py": "c0abb4e83012b013c4ea9cca6cb0885fbbefaf93ef1d1d9950034b48095ed54e",
-  "image_app/web/app.js": "15f9931e615a25eefbf0e10ae7f71f20519dbcd96d3c87d57c79d74b86fd4438",
-  "image_app/web/index.html": "b3db923125ada2b22bc577def2b81d106704a62cf192fa695fe93c7e836b31ba",
-  "image_app/web/style.css": "0cda535a82b0a4377dd6a9a0419737abefe841d3ab6110bff4559454c4fcb719",
+  "image_app/web/app.js": "366f5401eecab67f94464c7a1fb312b860dbc1283d7daf3731be6ee1767ef60c",
+  "image_app/web/index.html": "e93eb0807d2e83509e602302716ac9739dc67a530e18dbcff806f49bf02a6e75",
+  "image_app/web/style.css": "9417e2a0ed7b1d846cebc1a797ac71dbdbb80dfe1e1869e9f6b2f8351a71070d",
   "deploy_final/Dockerfile": "5f6a4a9605d049ebaaa6fbc3d670fe694bd8d5d2cec56dd1241411f542606927",
   "deploy_final/compose.yml": "a7cd753e6f6f356d10d1a95ea6e9f401fdfa31374fbcf1e5ed8eba4ed4801c0f",
   "deploy_final/install_overlay.py": "2f7f19f4c33c8906d4bbf769ca677f479ff8393df23af52a9e002fd43a581549",

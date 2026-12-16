@@ -43,3 +43,12 @@ body{background:radial-gradient(ellipse at 80% 35%,#38251b66 0%,transparent 47%)
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.spell .astral-crown{animation:none!important}}
 
 .energy-sweep{transform-origin:300px 300px;opacity:0;pointer-events:none}.spell[data-phase=loading] .energy-sweep{opacity:1;animation:arcane-orbit 2.8s linear infinite}.spell[data-phase=success] .energy-sweep{animation:astral-sweep-end 400ms ease-out both}@keyframes astral-sweep-end{from{opacity:.65;transform:rotate(0)}to{opacity:0;transform:rotate(55deg)}}
+
+/* BTC6 FX1: cached ring textures, compositor-only movement, no answer entrance delay. */
+.spell .sigil{filter:none;pointer-events:none}
+.spell .sigil-layer{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform-origin:50% 50%;pointer-events:none;user-select:none}
+.spell[data-phase=loading] .sigil-layer,.spell[data-phase=loading] .astral-crown,.spell[data-phase=loading] .sigil{will-change:transform,opacity}
+.spell[data-phase=success] .spell-answer,.result[data-phase=success] #answer{animation:none!important;transform:none;opacity:1}
+body:has(.spell[open]) .mini-seal{animation:none!important}
+#spellParticles{contain:strict}
+@media(prefers-reduced-motion:reduce){.spell .sigil-layer{animation:none!important;will-change:auto!important}}

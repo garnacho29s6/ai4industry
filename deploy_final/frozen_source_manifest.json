@@ -64,7 +64,7 @@
     "deploy_final/Dockerfile.btc": "6b21dbb62bd3c3a67bade06564290e7f1e05ce7304d776556ae63049f30db2de",
     "deploy_final/compose.yml": "a7cd753e6f6f356d10d1a95ea6e9f401fdfa31374fbcf1e5ed8eba4ed4801c0f",
     "deploy_final/export_image.sh": "3156b233d218a6fee1bdeb23ffd3870162350225518df985302f9501a1a35afe",
-    "deploy_final/final_manifest.json": "a318ee561b785a234827c8484817df181f980da40d88f3df44dd4b6f96a8a846",
+    "deploy_final/final_manifest.json": "4eba067379b65289c795a2679be5b6c312a6c916cb329aede84293a4dcce905a",
     "deploy_final/install_overlay.py": "2f7f19f4c33c8906d4bbf769ca677f479ff8393df23af52a9e002fd43a581549",
     "deploy_final/packaging_audit.json": "ddc1676abc6be95a9d114ff296d4cfa99c64fa6aa6caa516550ceaf090e02e98",
     "deploy_final/profile.rollback.env": "3b44fd0e7545706fae34d539f01ef7b5ce7dc5d153a3c743ceb7cb57e978b139",
@@ -115,12 +115,12 @@
     "image_app/test_text.py": "38d760bfd1022a7f2119495587a22329ecdc442c1105fd6a647b56c6cdb3ff87",
     "image_app/web/MATH_INPUT_RULES.md": "8bfbdd402bffcc0ca6318fc6b96eddc4bad1dd04b533faa2e581a1b6004514fb",
     "image_app/web/README.md": "b09ee667d9d59e5b19a69123bf4f130d4ce438b85b1731601b476f9fa156246b",
-    "image_app/web/app.js": "15f9931e615a25eefbf0e10ae7f71f20519dbcd96d3c87d57c79d74b86fd4438",
-    "image_app/web/index.html": "b3db923125ada2b22bc577def2b81d106704a62cf192fa695fe93c7e836b31ba",
+    "image_app/web/app.js": "366f5401eecab67f94464c7a1fb312b860dbc1283d7daf3731be6ee1767ef60c",
+    "image_app/web/index.html": "e93eb0807d2e83509e602302716ac9739dc67a530e18dbcff806f49bf02a6e75",
     "image_app/web/math_rules.json": "3f66d292abcd99ed8359dad4d0e4f41a98ff6d0c607b68f8aeb382fb70607425",
     "image_app/web/prepare_offline.sh": "c06eb5d5a04d58cab921871ea8be95eaee95cf292c07c6dabc31aa4b0c67dfd0",
     "image_app/web/run.sh": "d7a0a3f0da2b05e9922931b4443c912ec0e94e81242b68d946d5b6a1bccf6be2",
-    "image_app/web/style.css": "0cda535a82b0a4377dd6a9a0419737abefe841d3ab6110bff4559454c4fcb719",
+    "image_app/web/style.css": "9417e2a0ed7b1d846cebc1a797ac71dbdbb80dfe1e1869e9f6b2f8351a71070d",
     "image_app/web/vendor/LICENSE.txt": "2a183ae6c3fb1f9daccdb68f802afef1a54fdfcf684f727f158adf3ed6938d97",
     "image_app/web/vendor/codemirror.css": "d30aa41229dacba5a631fd45ea0544bfdb07c78992820b67900b109b57095fb2",
     "image_app/web/vendor/codemirror.js": "6bb54e40daf6a348791102d7a8e5a13bcc0f85a6afce2c21a6a3fc29ed20c9c0",
@@ -541,5 +541,5 @@
     "tools/run_dev40_gpu.py": "7918f6e45c168b6353ad6c152fe7d8261a272dd29733c9da8efcbcc57e317f30",
     "tools/verify_source.py": "52295920851f835eda5e7b25e6b68e4ff49abf2b959ab573dd526f5b34ef1e35"
   },
-  "candidate": "v2.26-final-btc6-robust-clipboard-full-source"
+  "candidate": "v2.26-final-btc6-fx1-low-latency-astral"
 }
