@@ -35,7 +35,7 @@
   "deploy_final/Dockerfile.btc": "6b21dbb62bd3c3a67bade06564290e7f1e05ce7304d776556ae63049f30db2de",
   ".github/workflows/build_btc_candidate.yml": "4d7f5b9d8c4f42bf138abd656a5f10626c1105a63b8b64d1ac5bec7330b79345",
   ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
-  "deploy_final/render_btc_compose.py": "8eb705c1389b79c325e4cc9fa347d4bbc898450eff0f874014edb9ccd410c678",
+  "deploy_final/render_btc_compose.py": "d261a3956e16ecba0708afc9fb2c5535cd8f15ddf23ae3ad3a64db764a7b708a",
   "docs/archive/docker-compose_final_parent.yml": "aab581ce9e2f61dbeae96e1a79fdffd327388dee9bb3f44865fd7f65a694c82e",
   "docs/archive/README_FINAL_PARENT.md": "1840c505a308678a203837cda84662c79254e17329e1407d5abc4d8fc50e0323",
   "tests/test_btc6_formats.py": "e6de5b8b8b67fab964270274d40e9a814487bc321edb428af74cbd2665cfb110"
