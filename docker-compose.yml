@@ -1,33 +1,24 @@
 services:
   ai4industry:
-    image: "garnacho29s6/ai4industry@sha256:4fa19d22205372c265f5ed8db6abd6293ff7a7ec25049306c6b7f0979d78eb66"
+    image: garnacho29s6/ai4industry:v226-final-btc6
+    build:
+      context: .
+      dockerfile: deploy_final/Dockerfile.btc
     platform: linux/amd64
     restart: unless-stopped
-
-    networks:
-      default: {}
-      tunnel-net:
-        aliases:
-          - my3mien-ai4i-9010
-
     ports:
-      - "0.0.0.0:9010:8000"
-
+      - "${AI4I_BIND_ADDRESS:-127.0.0.1}:9010:8000"
     environment:
-      HF_HUB_OFFLINE: "1"
-      TRANSFORMERS_OFFLINE: "1"
-      HF_DATASETS_OFFLINE: "1"
-      AI4I_DEV34_MODE: "trial"
-      AI4I_DEV40_MODE: "trial"
-      AI4I_DEV51_COMPAT: "trial"
-      AI4I_DEV52_MODE: "trial"
+      AI4I_DEV34_MODE: "${TEXT_MODE:-trial}"
+      AI4I_DEV40_MODE: "${VISUAL_MODE:-trial}"
+      AI4I_DEV51_COMPAT: "${COMPAT_MODE:-trial}"
+      AI4I_DEV52_MODE: "${CALC_MODE:-trial}"
       AI4I_DEV30_QA: "off"
       AI4I_DEV34_QA: "off"
       AI4I_DEV40_QA: "off"
       AI4I_DEV51_QA: "off"
       AI4I_DEV40_GC_QA: "off"
       AI4I_DEV40_GC_FREEZE: "off"
-
     deploy:
       resources:
         reservations:
@@ -35,10 +26,4 @@ services:
             - driver: nvidia
               count: 1
               capabilities: [gpu]
-
     shm_size: "2gb"
-
-networks:
-  tunnel-net:
-    external: true
-    name: tunnel-net
