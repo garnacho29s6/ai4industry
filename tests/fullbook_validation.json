@@ -1,0 +1,18 @@
+{
+  "unit_test_methods": 16,
+  "unit_test_fail": 0,
+  "unit_test_skip": 0,
+  "valid_formula_subcases": 86,
+  "invalid_formula_subcases": 35,
+  "formula_registry_ids_covered": 82,
+  "stuff_destuff_roundtrips": 2044,
+  "cell_ledger_checks": 1660,
+  "independent_cell_comparisons": 650,
+  "independent_cell_matches": 650,
+  "source_blocks_byte_identical": true,
+  "test_log": "test_every_reference_has_case (test_coverage.Tests.test_every_reference_has_case) ... ok\ntest_formula_cases (test_coverage.Tests.test_formula_cases) ... ok\ntest_frame_boundary_and_collision_strict (test_coverage.Tests.test_frame_boundary_and_collision_strict) ... ok\ntest_inventory (test_coverage.Tests.test_inventory) ... ok\ntest_reject_invalid (test_coverage.Tests.test_reject_invalid) ... ok\ntest_units_and_bit_preservation (test_coverage.Tests.test_units_and_bit_preservation) ... ok\ntest_cell_coordinates_and_conditions (test_api.Tests.test_cell_coordinates_and_conditions) ... ok\ntest_fact_and_asset (test_api.Tests.test_fact_and_asset) ... ok\ntest_invalid_lookup (test_api.Tests.test_invalid_lookup) ... ok\ntest_repeated_headers (test_api.Tests.test_repeated_headers) ... ok\ntest_all_cell_audit_records (test_reviewed.ReviewTests.test_all_cell_audit_records) ... ok\ntest_bit_stuff_round_trip (test_reviewed.ReviewTests.test_bit_stuff_round_trip) ... ok\ntest_explicit_source_conflicts (test_reviewed.ReviewTests.test_explicit_source_conflicts) ... ok\ntest_independent_numeric_matrix (test_reviewed.ReviewTests.test_independent_numeric_matrix) ... ok\ntest_math_ledger (test_reviewed.ReviewTests.test_math_ledger) ... ok\ntest_original_block_bytes (test_reviewed.ReviewTests.test_original_block_bytes) ... ok\n\n----------------------------------------------------------------------\nRan 16 tests in 2.177s\n\nOK\n",
+  "gpu_run": false,
+  "benchmark_read": false,
+  "holdout_read": false,
+  "scope": "reference code and source audit, not production integration"
+}

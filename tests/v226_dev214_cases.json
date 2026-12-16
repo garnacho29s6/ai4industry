@@ -1,0 +1,289 @@
+[
+  {
+    "id": "cf-source-01",
+    "kind": "multi_answer",
+    "group": "source_development",
+    "raw": "Câu 1. (Chọn nhiều đáp án)\nTheo mô tả lớp vật lý của mô hình OSI, những nội dung nào thuộc các quy định của lớp này?\nA. Kỹ thuật truyền dẫn\nB. Quản lý phiên hội thoại ứng dụng\nC. Phương pháp mã hóa bit\nD. Giao diện cơ học",
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "source_blocks": [
+      "b00285",
+      "b00286",
+      "b00257"
+    ]
+  },
+  {
+    "id": "cf-source-02",
+    "kind": "multi_answer",
+    "group": "source_development",
+    "raw": "Câu 2. (Chọn nhiều đáp án)\nTheo giáo trình, những nhận định nào SAI về RS-422?\nA. Dùng điện áp chênh lệch đối xứng\nB. Điện áp chênh lệch dương tương ứng logic 1\nC. Có thể truyền đến 1200 m không cần bộ lặp\nD. Điện áp chênh lệch ở đầu thu tối thiểu 200 V",
+    "answer": [
+      "B",
+      "D"
+    ],
+    "source_blocks": [
+      "b00575"
+    ]
+  },
+  {
+    "id": "cf-source-03",
+    "kind": "multi_answer",
+    "group": "source_development",
+    "raw": "Câu 3. (Chọn nhiều đáp án)\nNhững nhận định nào đúng về các đặc điểm của mã Manchester được giáo trình nêu?\nA. Xung có thể dùng để đồng bộ giữa bên gửi và bên nhận\nB. Mã sử dụng sườn xung để biểu diễn thông tin\nC. Nhiễu xạ của tín hiệu tương đối nhỏ do tần số thấp\nD. Dùng tín hiệu lưỡng cực có thể triệt tiêu thành phần một chiều",
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "source_blocks": [
+      "b00501",
+      "b00502"
+    ]
+  },
+  {
+    "id": "cf-source-04",
+    "kind": "multi_answer",
+    "group": "source_development",
+    "raw": "Câu 4. (Chọn nhiều đáp án)\nKhi truyền bit nối tiếp đồng bộ, các cách nào được giáo trình nêu để cung cấp thông tin đồng bộ?\nA. Đường dây riêng mang nhịp đồng bộ\nB. Tái tạo nhịp từ tín hiệu dữ liệu bằng mã hóa thích hợp\nC. Bổ sung dãy bit đồng bộ vào đầu gói dữ liệu\nD. Dùng địa chỉ IP thay cho nhịp đồng bộ",
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "source_blocks": [
+      "b00139",
+      "b00140"
+    ]
+  },
+  {
+    "id": "cf-source-05",
+    "kind": "multi_answer",
+    "group": "source_development",
+    "raw": "Câu 5. (Chọn nhiều đáp án)\nNhững nhận định nào đúng về việc phối hợp các phương pháp bảo toàn dữ liệu theo giáo trình?\nA. CRC và nhồi bit có thể phối hợp\nB. Có thể tính bit chẵn lẻ cho thông tin bổ sung R sau CRC\nC. Các phương pháp bit chẵn lẻ và CRC loại trừ nhau\nD. Có thể kiểm tra chẵn lẻ từng ký tự UART trước khi mã hóa bit",
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "source_blocks": [
+      "b00475"
+    ]
+  },
+  {
+    "id": "cf-source-06",
+    "kind": "multi_answer",
+    "group": "source_development",
+    "raw": "Câu 6. (Chọn nhiều đáp án)\nTheo bảng các lớp OSI trong giáo trình, những ánh xạ nào đúng?\nA. Lớp 2 — Data Link\nB. Lớp 4 — Transport\nC. Lớp 5 — Session\nD. Lớp 7 — Application\nE. Lớp 3 — Physical\nF. Lớp 6 — Network",
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "source_blocks": [
+      "b00257"
+    ]
+  },
+  {
+    "id": "cf-source-07",
+    "kind": "multi_answer",
+    "group": "source_development",
+    "raw": "Câu 7. (Chọn nhiều đáp án)\nCác nhận định nào đúng về mạng xí nghiệp theo giáo trình?\nA. Trao đổi dữ liệu thường không định kỳ\nB. Có thể trao đổi dữ liệu lượng lớn tới hàng Mbyte\nC. Ethernet và Token-Ring là hai loại mạng được dùng phổ biến\nD. Yêu cầu thời gian thực luôn nghiêm ngặt hơn bus cấp dưới",
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "source_blocks": [
+      "b00037"
+    ]
+  },
+  {
+    "id": "cf-source-08",
+    "kind": "multi_answer",
+    "group": "source_development",
+    "raw": "Câu 8. (Chọn nhiều đáp án)\nCác cách phân loại chế độ truyền dữ liệu nào được giáo trình liệt kê?\nA. Song song hoặc nối tiếp\nB. Đồng bộ hoặc không đồng bộ\nC. Một chiều, hai chiều toàn phần hoặc hai chiều gián đoạn\nD. Dải cơ sở, dải mang hoặc dải rộng",
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "source_blocks": [
+      "b00127"
+    ]
+  },
+  {
+    "id": "cf-perm-dev2-text-02-1",
+    "group": "permutation_development",
+    "kind": "multi_answer",
+    "raw": "Câu 1. (Chọn nhiều đáp án)\nTrong mạng Modbus chuẩn, các nhận định nào về hai chế độ truyền ASCII và RTU là đúng?\nA. RTU biểu diễn một byte bằng một ký tự 8 bit dữ liệu\nB. Các thiết bị trong cùng mạng bắt buộc xen kẽ ASCII và RTU\nC. Các thiết bị trong cùng mạng phải dùng chế độ truyền thống nhất\nD. ASCII biểu diễn một byte thông báo thành hai ký tự hex",
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "parent_id": "dev2-text-02",
+    "new_to_old": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "id": "cf-perm-dev2-text-02-2",
+    "group": "permutation_development",
+    "kind": "multi_answer",
+    "raw": "Câu 1. (Chọn nhiều đáp án)\nTrong mạng Modbus chuẩn, các nhận định nào về hai chế độ truyền ASCII và RTU là đúng?\nA. Các thiết bị trong cùng mạng phải dùng chế độ truyền thống nhất\nB. Các thiết bị trong cùng mạng bắt buộc xen kẽ ASCII và RTU\nC. RTU biểu diễn một byte bằng một ký tự 8 bit dữ liệu\nD. ASCII biểu diễn một byte thông báo thành hai ký tự hex",
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "parent_id": "dev2-text-02",
+    "new_to_old": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "id": "cf-perm-dev2-text-06-1",
+    "group": "permutation_development",
+    "kind": "multi_answer",
+    "raw": "Câu 1. (Chọn nhiều đáp án)\nTheo mô tả phương pháp TDMA, các nhận định nào đúng?\nA. Các trạm có thể trao đổi thông tin trực tiếp trong khe được phép\nB. Mọi trạm phải đợi va chạm rồi mới phát\nC. Bắt buộc mọi thông báo đều được truyền qua một master\nD. Mỗi trạm được phân khe thời gian truy nhập nhất định",
+    "answer": [
+      "A",
+      "D"
+    ],
+    "parent_id": "dev2-text-06",
+    "new_to_old": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "id": "cf-perm-dev2-text-06-2",
+    "group": "permutation_development",
+    "kind": "multi_answer",
+    "raw": "Câu 1. (Chọn nhiều đáp án)\nTheo mô tả phương pháp TDMA, các nhận định nào đúng?\nA. Bắt buộc mọi thông báo đều được truyền qua một master\nB. Mọi trạm phải đợi va chạm rồi mới phát\nC. Các trạm có thể trao đổi thông tin trực tiếp trong khe được phép\nD. Mỗi trạm được phân khe thời gian truy nhập nhất định",
+    "answer": [
+      "C",
+      "D"
+    ],
+    "parent_id": "dev2-text-06",
+    "new_to_old": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "id": "cf-perm-dev2-text-12-1",
+    "group": "permutation_development",
+    "kind": "multi_answer",
+    "raw": "Câu 1. (Chọn nhiều đáp án)\nVới phương pháp bit chẵn lẻ một chiều, nhận định nào đúng khi xét các bit bị đảo?\nA. Ba bit lỗi chắc chắn được phát hiện\nB. Hai bit lỗi chắc chắn được phát hiện\nC. Có thể có lỗi số bit chẵn không bị phát hiện\nD. Một bit lỗi chắc chắn được phát hiện",
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "parent_id": "dev2-text-12",
+    "new_to_old": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "id": "cf-perm-dev2-text-12-2",
+    "group": "permutation_development",
+    "kind": "multi_answer",
+    "raw": "Câu 1. (Chọn nhiều đáp án)\nVới phương pháp bit chẵn lẻ một chiều, nhận định nào đúng khi xét các bit bị đảo?\nA. Có thể có lỗi số bit chẵn không bị phát hiện\nB. Hai bit lỗi chắc chắn được phát hiện\nC. Ba bit lỗi chắc chắn được phát hiện\nD. Một bit lỗi chắc chắn được phát hiện",
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "parent_id": "dev2-text-12",
+    "new_to_old": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "id": "cf-perm-ma-text-1",
+    "group": "permutation_development",
+    "kind": "multi_answer",
+    "raw": "Câu 1. (Chọn nhiều đáp án)\nNhững cơ chế nào được CAN cổ điển sử dụng để phát hiện lỗi?\nA. Kiểm tra bit\nB. Định tuyến IP\nC. Mã hóa TLS\nD. CRC",
+    "answer": [
+      "A",
+      "D"
+    ],
+    "parent_id": "ma-text",
+    "new_to_old": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "id": "cf-perm-ma-text-2",
+    "group": "permutation_development",
+    "kind": "multi_answer",
+    "raw": "Câu 1. (Chọn nhiều đáp án)\nNhững cơ chế nào được CAN cổ điển sử dụng để phát hiện lỗi?\nA. Mã hóa TLS\nB. Định tuyến IP\nC. Kiểm tra bit\nD. CRC",
+    "answer": [
+      "C",
+      "D"
+    ],
+    "parent_id": "ma-text",
+    "new_to_old": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "id": "cf-repeat-1",
+    "group": "target_repeat",
+    "kind": "multi_answer",
+    "raw": "Câu 12. (Chọn nhiều đáp án)\nVới phương pháp bit chẵn lẻ một chiều, nhận định nào đúng khi xét các bit bị đảo?\nA. Một bit lỗi chắc chắn được phát hiện\nB. Ba bit lỗi chắc chắn được phát hiện\nC. Hai bit lỗi chắc chắn được phát hiện\nD. Có thể có lỗi số bit chẵn không bị phát hiện",
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "source_blocks": [
+      "b00441"
+    ],
+    "parent_id": "dev2-text-12"
+  },
+  {
+    "id": "cf-repeat-2",
+    "group": "target_repeat",
+    "kind": "multi_answer",
+    "raw": "Câu 12. (Chọn nhiều đáp án)\nVới phương pháp bit chẵn lẻ một chiều, nhận định nào đúng khi xét các bit bị đảo?\nA. Một bit lỗi chắc chắn được phát hiện\nB. Ba bit lỗi chắc chắn được phát hiện\nC. Hai bit lỗi chắc chắn được phát hiện\nD. Có thể có lỗi số bit chẵn không bị phát hiện",
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "source_blocks": [
+      "b00441"
+    ],
+    "parent_id": "dev2-text-12"
+  }
+]

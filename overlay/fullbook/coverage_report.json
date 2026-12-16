@@ -1,0 +1,207 @@
+{
+  "source_pdf": "Data-AI4I-Hackathon(2).pdf",
+  "source_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+  "reference_zip": "AI4Industry_v2_6_2_TII2_OWCFix.zip",
+  "reference_zip_sha256": "02295ee8e789b2a2cbffcf48954c55283ec620403e22727999b889378599d306",
+  "counts": {
+    "pages_rendered": 271,
+    "main_pages_with_blocks": 254,
+    "kb_manifest_files_verified": 410,
+    "all_source_blocks": 1630,
+    "formula_display_blocks": 25,
+    "formula_candidate_blocks": 239,
+    "explicit_formula_blocks_mapped_to_registry": 25,
+    "registry_records": 82,
+    "reference_implemented": 82,
+    "blocked_or_evidence_only": 0,
+    "table_blocks": 54,
+    "numbered_tables": 23,
+    "table_cells": 1660,
+    "visual_assets": 187,
+    "named_figures": 125,
+    "supplementary_visual_assets": 62,
+    "structured_fact_records": 161,
+    "protocol_section_indexes": 18,
+    "fact_candidate_records": 842,
+    "rule_candidate_records": 610,
+    "structured_rule_records": 37,
+    "formula_graph_plans": 8,
+    "visual_checked_fact_records": 143,
+    "numbered_tables_reviewed": 23,
+    "table_records_reviewed": 54,
+    "table_cell_audit_records": 1660,
+    "table_cell_edits": 59,
+    "evidence_page_images": 140,
+    "independently_compared_table_cells": 650,
+    "independent_cell_matches": 650,
+    "inline_math_spans": 261,
+    "all_blocks_math_ledger": 1630,
+    "valid_formula_test_cases": 86,
+    "invalid_formula_test_cases": 35,
+    "unit_tests": 16,
+    "table_cells_without_second_transcription": 1010
+  },
+  "limitations": [
+    "650 normalized numerical/symbolic cells independently retranscribed and compared; other cells reviewed in source-page/structured representation, not independently re-transcribed. All 1660 are in the per-cell ledger. Source conflicts and unreadable glyphs are flagged.",
+    "All 1630 KB blocks inventoried for explicit math spans and prior candidates; not proof every unmarked expression in the raster PDF was recognized.",
+    "Every former blocked entry has an explicit reference operation, including polynomial lookup and printed-only angle with acknowledgement; this does not resolve source contradictions or approve automatic use.",
+    "No runtime integration, no GPU, no benchmark/holdout read, no training; historical textbook only."
+  ],
+  "review_issues": [
+    {
+      "id": "optical",
+      "pdf_pages": [
+        123,
+        124
+      ],
+      "issue": "Printed critical-angle equation uses arctan(n1/n2), not the usual Snell-law asin(n2/n1). Preserve original and flag; no automatic substitution."
+    },
+    {
+      "id": "fiber",
+      "pdf_pages": [
+        125
+      ],
+      "issue": "Table 3.2 blank/merged cells; do not fill missing inner diameter or conflate core and cladding. Read figure/table directly."
+    },
+    {
+      "id": "mbp",
+      "pdf_pages": [
+        113,
+        114,
+        115
+      ],
+      "issue": "Repeated type IV columns differ in total current. Match both current and cable cross-section. Reserve FDE 9 mA. Do not derive station count using power alone."
+    },
+    {
+      "id": "csma",
+      "pdf_pages": [
+        79,
+        81,
+        244
+      ],
+      "issue": "Strict inequalities; book 0.66/0.67 approximations; use exact given propagation speed and account for repeater delay; do not infer universal 100000000 coefficient."
+    },
+    {
+      "id": "crc",
+      "pdf_pages": [
+        88,
+        89,
+        90,
+        181,
+        205,
+        244
+      ],
+      "issue": "Generic polynomial division vs protocol-specific CRC parameterization. Require init/reflection/xorout and covered fields; Modbus LRC is two’s complement byte sum, not polynomial division."
+    },
+    {
+      "id": "parity",
+      "pdf_pages": [
+        86,
+        87
+      ],
+      "issue": "Matrix and corner parity; printed examples may have inconsistent OCR bits. Do not promise multi-error correction."
+    },
+    {
+      "id": "asi",
+      "pdf_pages": [
+        222,
+        223,
+        225,
+        226
+      ],
+      "issue": "14+7 bits plus variable gap; 25-bit exchange in worked example, not universal. Count two parameter messages and explicit retries when appropriate."
+    },
+    {
+      "id": "ethernet",
+      "pdf_pages": [
+        240,
+        243,
+        244,
+        245,
+        246,
+        248
+      ],
+      "issue": "MAC frame vs wire time/preamble/SFD/IFG; shared half-duplex vs switched/full-duplex; ideal efficiency vs measured; no graph interpolation without axes/conditions."
+    },
+    {
+      "id": "formula_context",
+      "pdf_pages": [
+        33,
+        34,
+        83,
+        84,
+        117,
+        118
+      ],
+      "issue": "Keep payload/overhead, bit vs baud, BER vs residual error, noiseless vs noisy channels; do not combine incompatible data from distractor channels."
+    },
+    {
+      "id": "ff_physical",
+      "pdf_pages": [
+        232,
+        233
+      ],
+      "issue": "Physical frame label/length transcription needs original Fig 4.36 review; DLL formula only, no automatic physical frame length."
+    },
+    {
+      "id": "supply_power",
+      "pdf_pages": [
+        114,
+        115
+      ],
+      "issue": "Table 2.6 printed power values are not simply U times max I; preserve table values and conditions, not recompute silently."
+    },
+    {
+      "id": "devicenet_range",
+      "pdf_pages": [
+        193
+      ],
+      "issue": "Printed group 4 range 70C–7EF conflicts with prefix; keep both text and flag, never silently correct."
+    },
+    {
+      "id": "parity_printed_example",
+      "pdf_pages": [
+        87
+      ],
+      "issue": "The two matrices appear identical (four changes vs original), prose describes three in first example; flag."
+    },
+    {
+      "id": "modbus_984",
+      "pdf_pages": [
+        204
+      ],
+      "issue": "(1) means only 984-785 supports these three functions."
+    },
+    {
+      "id": "ff_physical_length_conflict",
+      "pdf_pages": [
+        233
+      ],
+      "issue": "Fig 4.36 physical field marked FAS PDU 8..273; upper-layer DLL composition gives 12..263. Use explicit DLL length only."
+    },
+    {
+      "id": "ie_product_scope",
+      "pdf_pages": [
+        252
+      ],
+      "issue": "Table compares Synergetic products, not mandatory industrial Ethernet properties."
+    },
+    {
+      "id": "hdlc_address_printed",
+      "pdf_pages": [
+        51
+      ],
+      "issue": "Prose says 4 or 8 bit addresses correspond to 32 or 256 addresses; 2^4=16. Keep wording as printed; do not derive address count from contradictory 32."
+    },
+    {
+      "id": "bit_units_conventions",
+      "pdf_pages": [
+        27,
+        28,
+        33
+      ],
+      "issue": "Book states 1024 multiples for information amount, not a universal SI line rate; separate book_information_bits from rate units."
+    }
+  ],
+  "revision": "2.0_source_review"
+}

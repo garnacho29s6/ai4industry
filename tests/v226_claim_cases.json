@@ -1,0 +1,74 @@
+[
+  {
+    "id": "dev24-table-01",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo Bảng 3.1, Đường kính dây (mm) của 24 là bao nhiêu?\nA. 0,51 mm\nB. 0,64 mm\nC. 0,40 mm\nD. 0,32 mm",
+    "kind": "single_choice",
+    "answer": "A",
+    "group": "source_led_table_diagnostic",
+    "source_table": "3.1"
+  },
+  {
+    "id": "dev24-table-02",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo Bảng 4.1, Chiều dài tối đa (mét) của 500 là bao nhiêu?\nA. 200 m\nB. 400 m\nC. 1000 m\nD. 1200 m",
+    "kind": "single_choice",
+    "answer": "B",
+    "group": "source_led_table_diagnostic",
+    "source_table": "4.1"
+  },
+  {
+    "id": "dev24-table-03",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo Bảng 2.2, Điện áp đầu ra hở mạch của Tối đa là bao nhiêu?\nA. 5 V\nB. 15 V\nC. 25 V\nD. 35 V",
+    "kind": "single_choice",
+    "answer": "C",
+    "group": "source_led_table_diagnostic",
+    "source_table": "2.2"
+  },
+  {
+    "id": "dev24-table-04",
+    "raw": "Câu 1. (Chọn nhiều đáp án)\nTheo Bảng 3.1, Chọn các nhận định đúng.\nA. Đường kính dây (mm) của 28 bằng 0,32 mm\nB. Đường kính dây (mm) của 20 lớn hơn 0,64 mm\nC. Đường kính dây (mm) của 22 nhỏ hơn 0,40 mm\nD. Đường kính dây (mm) của 26 bằng 0,40 mm; và Đường kính dây (mm) của 24 bằng 0,51 mm",
+    "kind": "multi_answer",
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "group": "source_led_table_diagnostic",
+    "source_table": "3.1"
+  },
+  {
+    "id": "dev24-table-05",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo Bảng 4.1, Nhận định nào sai?\nA. Chiều dài tối đa (mét) của 500 bằng 400 m\nB. Chiều dài tối đa (mét) của 1500 bằng 200 m\nC. Chiều dài tối đa (mét) của 3000 / 6000 / 12000 bằng 100 m\nD. Chiều dài tối đa (mét) của 187.5 nhỏ hơn 400 m",
+    "kind": "single_choice",
+    "answer": "D",
+    "group": "source_led_table_diagnostic",
+    "source_table": "4.1"
+  },
+  {
+    "id": "dev24-table-06",
+    "raw": "Câu 1. (Chọn nhiều đáp án)\nTheo Bảng 4.9, Chọn các nhận định đúng.\nA. A của Chiều dài tối đa bằng 1900 m\nB. B của Chiều dài tối đa bằng 1200 m\nC. C của Chiều dài tối đa bằng 200 m\nD. D của Chiều dài tối đa bằng 200 m",
+    "kind": "multi_answer",
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "group": "source_led_table_diagnostic",
+    "source_table": "4.9"
+  },
+  {
+    "id": "dev24-table-07",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo Bảng 2.3, Trở kháng đầu ra của Tối đa là bao nhiêu?\nA. 50 Ω\nB. 75 Ω\nC. 100 Ω\nD. 120 Ω",
+    "kind": "single_choice",
+    "answer": "C",
+    "group": "source_led_table_diagnostic",
+    "source_table": "2.3"
+  },
+  {
+    "id": "dev24-table-08",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo Bảng 3.1, Tiết diện dây (mm²) của 22 là bao nhiêu?\nA. 0,08 mm²\nB. 0,13 mm²\nC. 0,20 mm²\nD. 0,32 mm²",
+    "kind": "single_choice",
+    "answer": "D",
+    "group": "source_led_table_diagnostic",
+    "source_table": "3.1"
+  }
+]

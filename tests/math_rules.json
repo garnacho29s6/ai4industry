@@ -1,0 +1,1529 @@
+{
+  "symbols": [
+    {
+      "cat": "Hy Lạp thường",
+      "key": "alpha",
+      "value": "α",
+      "desc": "Chữ alpha",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Alpha",
+      "value": "Α",
+      "desc": "Chữ alpha hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "beta",
+      "value": "β",
+      "desc": "Chữ beta",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Beta",
+      "value": "Β",
+      "desc": "Chữ beta hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "gamma",
+      "value": "γ",
+      "desc": "Chữ gamma",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Gamma",
+      "value": "Γ",
+      "desc": "Chữ gamma hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "delta",
+      "value": "δ",
+      "desc": "Chữ delta",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Delta",
+      "value": "Δ",
+      "desc": "Chữ delta hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "epsilon",
+      "value": "ε",
+      "desc": "Chữ epsilon",
+      "aliases": [
+        "eps"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Epsilon",
+      "value": "Ε",
+      "desc": "Chữ epsilon hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "zeta",
+      "value": "ζ",
+      "desc": "Chữ zeta",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Zeta",
+      "value": "Ζ",
+      "desc": "Chữ zeta hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "eta",
+      "value": "η",
+      "desc": "Chữ eta",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Eta",
+      "value": "Η",
+      "desc": "Chữ eta hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "theta",
+      "value": "θ",
+      "desc": "Chữ theta",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Theta",
+      "value": "Θ",
+      "desc": "Chữ theta hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "iota",
+      "value": "ι",
+      "desc": "Chữ iota",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Iota",
+      "value": "Ι",
+      "desc": "Chữ iota hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "kappa",
+      "value": "κ",
+      "desc": "Chữ kappa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Kappa",
+      "value": "Κ",
+      "desc": "Chữ kappa hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "lambda",
+      "value": "λ",
+      "desc": "Chữ lambda",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Lambda",
+      "value": "Λ",
+      "desc": "Chữ lambda hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "mu",
+      "value": "μ",
+      "desc": "Chữ mu",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Mu",
+      "value": "Μ",
+      "desc": "Chữ mu hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "nu",
+      "value": "ν",
+      "desc": "Chữ nu",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Nu",
+      "value": "Ν",
+      "desc": "Chữ nu hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "xi",
+      "value": "ξ",
+      "desc": "Chữ xi",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Xi",
+      "value": "Ξ",
+      "desc": "Chữ xi hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "omicron",
+      "value": "ο",
+      "desc": "Chữ omicron",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Omicron",
+      "value": "Ο",
+      "desc": "Chữ omicron hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "pi",
+      "value": "π",
+      "desc": "Chữ pi",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Pi",
+      "value": "Π",
+      "desc": "Chữ pi hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "rho",
+      "value": "ρ",
+      "desc": "Chữ rho",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Rho",
+      "value": "Ρ",
+      "desc": "Chữ rho hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "sigma",
+      "value": "σ",
+      "desc": "Chữ sigma",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Sigma",
+      "value": "Σ",
+      "desc": "Chữ sigma hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "tau",
+      "value": "τ",
+      "desc": "Chữ tau",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Tau",
+      "value": "Τ",
+      "desc": "Chữ tau hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "upsilon",
+      "value": "υ",
+      "desc": "Chữ upsilon",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Upsilon",
+      "value": "Υ",
+      "desc": "Chữ upsilon hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "phi",
+      "value": "φ",
+      "desc": "Chữ phi",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Phi",
+      "value": "Φ",
+      "desc": "Chữ phi hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "chi",
+      "value": "χ",
+      "desc": "Chữ chi",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Chi",
+      "value": "Χ",
+      "desc": "Chữ chi hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "psi",
+      "value": "ψ",
+      "desc": "Chữ psi",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Psi",
+      "value": "Ψ",
+      "desc": "Chữ psi hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp thường",
+      "key": "omega",
+      "value": "ω",
+      "desc": "Chữ omega",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp hoa",
+      "key": "Omega",
+      "value": "Ω",
+      "desc": "Chữ omega hoa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp biến thể",
+      "key": "varepsilon",
+      "value": "ϵ",
+      "desc": "Biến thể varepsilon",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp biến thể",
+      "key": "vartheta",
+      "value": "ϑ",
+      "desc": "Biến thể vartheta",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp biến thể",
+      "key": "varphi",
+      "value": "ϕ",
+      "desc": "Biến thể varphi",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp biến thể",
+      "key": "varrho",
+      "value": "ϱ",
+      "desc": "Biến thể varrho",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp biến thể",
+      "key": "varsigma",
+      "value": "ς",
+      "desc": "Biến thể varsigma",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp biến thể",
+      "key": "varpi",
+      "value": "ϖ",
+      "desc": "Biến thể varpi",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hy Lạp biến thể",
+      "key": "varkappa",
+      "value": "ϰ",
+      "desc": "Biến thể varkappa",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "times",
+      "value": "×",
+      "desc": "Nhân",
+      "aliases": [
+        "*"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "cdot",
+      "value": "·",
+      "desc": "Nhân dạng chấm",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "div",
+      "value": "÷",
+      "desc": "Chia",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "pm",
+      "value": "±",
+      "desc": "Cộng trừ",
+      "aliases": [
+        "+/-"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "mp",
+      "value": "∓",
+      "desc": "Trừ cộng",
+      "aliases": [
+        "-/+"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "minus",
+      "value": "−",
+      "desc": "Dấu trừ toán học",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "neq",
+      "value": "≠",
+      "desc": "Không bằng",
+      "aliases": [
+        "!="
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "le",
+      "value": "≤",
+      "desc": "Nhỏ hơn hoặc bằng",
+      "aliases": [
+        "<=",
+        "leq"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "ge",
+      "value": "≥",
+      "desc": "Lớn hơn hoặc bằng",
+      "aliases": [
+        ">=",
+        "geq"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "approx",
+      "value": "≈",
+      "desc": "Xấp xỉ",
+      "aliases": [
+        "~="
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "equiv",
+      "value": "≡",
+      "desc": "Đồng nhất",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "sim",
+      "value": "∼",
+      "desc": "Tương tự",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "propto",
+      "value": "∝",
+      "desc": "Tỉ lệ thuận",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "infty",
+      "value": "∞",
+      "desc": "Vô cực",
+      "aliases": [
+        "inf"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "degree",
+      "value": "°",
+      "desc": "Độ",
+      "aliases": [
+        "deg"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "angle",
+      "value": "∠",
+      "desc": "Góc",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "perp",
+      "value": "⊥",
+      "desc": "Vuông góc",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "parallel",
+      "value": "∥",
+      "desc": "Song song",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "percent",
+      "value": "%",
+      "desc": "Phần trăm",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "permille",
+      "value": "‰",
+      "desc": "Phần nghìn",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "prime",
+      "value": "′",
+      "desc": "Dấu phẩy trên",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Toán tử và quan hệ",
+      "key": "dprime",
+      "value": "″",
+      "desc": "Dấu phẩy kép",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "rightarrow",
+      "value": "→",
+      "desc": "Mũi tên phải",
+      "aliases": [
+        "->",
+        "to"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "leftarrow",
+      "value": "←",
+      "desc": "Mũi tên trái",
+      "aliases": [
+        "<-"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "leftrightarrow",
+      "value": "↔",
+      "desc": "Hai chiều",
+      "aliases": [
+        "<->"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "Rightarrow",
+      "value": "⇒",
+      "desc": "Suy ra",
+      "aliases": [
+        "=>"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "Leftarrow",
+      "value": "⇐",
+      "desc": "Suy ngược",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "Leftrightarrow",
+      "value": "⇔",
+      "desc": "Tương đương",
+      "aliases": [
+        "<=>"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "uparrow",
+      "value": "↑",
+      "desc": "Mũi tên lên",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "downarrow",
+      "value": "↓",
+      "desc": "Mũi tên xuống",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "forall",
+      "value": "∀",
+      "desc": "Mọi",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "exists",
+      "value": "∃",
+      "desc": "Tồn tại",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "neg",
+      "value": "¬",
+      "desc": "Phủ định",
+      "aliases": [
+        "not"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "land",
+      "value": "∧",
+      "desc": "Và logic",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "lor",
+      "value": "∨",
+      "desc": "Hoặc logic",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "xor",
+      "value": "⊕",
+      "desc": "XOR",
+      "aliases": [
+        "oplus"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "otimes",
+      "value": "⊗",
+      "desc": "Tích tensor",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "in",
+      "value": "∈",
+      "desc": "Thuộc",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "notin",
+      "value": "∉",
+      "desc": "Không thuộc",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "subset",
+      "value": "⊂",
+      "desc": "Tập con",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "subseteq",
+      "value": "⊆",
+      "desc": "Tập con hoặc bằng",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "supset",
+      "value": "⊃",
+      "desc": "Tập cha",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "supseteq",
+      "value": "⊇",
+      "desc": "Tập cha hoặc bằng",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "cup",
+      "value": "∪",
+      "desc": "Hợp",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "cap",
+      "value": "∩",
+      "desc": "Giao",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "emptyset",
+      "value": "∅",
+      "desc": "Tập rỗng",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "therefore",
+      "value": "∴",
+      "desc": "Do đó",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Logic và mũi tên",
+      "key": "because",
+      "value": "∵",
+      "desc": "Bởi vì",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "sum",
+      "value": "∑",
+      "desc": "Tổng",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "prod",
+      "value": "∏",
+      "desc": "Tích",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "int",
+      "value": "∫",
+      "desc": "Tích phân",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "partial",
+      "value": "∂",
+      "desc": "Đạo hàm riêng",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "nabla",
+      "value": "∇",
+      "desc": "Nabla",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "sqrt",
+      "value": "sqrt()",
+      "desc": "Căn bậc hai; gõ biểu thức trong ngoặc",
+      "aliases": [
+        "root"
+      ],
+      "cursor": 5
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "cbrt",
+      "value": "cbrt()",
+      "desc": "Căn bậc ba",
+      "aliases": [],
+      "cursor": 5
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "frac",
+      "value": "()/()",
+      "desc": "Phân số; tử và mẫu trong ngoặc",
+      "aliases": [],
+      "cursor": 1
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "abs",
+      "value": "abs()",
+      "desc": "Trị tuyệt đối",
+      "aliases": [],
+      "cursor": 4
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "log",
+      "value": "log()",
+      "desc": "Logarit",
+      "aliases": [],
+      "cursor": 4
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "log2",
+      "value": "log2()",
+      "desc": "Logarit cơ số 2",
+      "aliases": [],
+      "cursor": 5
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "log10",
+      "value": "log10()",
+      "desc": "Logarit cơ số 10",
+      "aliases": [],
+      "cursor": 6
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "ln",
+      "value": "ln()",
+      "desc": "Logarit tự nhiên",
+      "aliases": [],
+      "cursor": 3
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "sin",
+      "value": "sin()",
+      "desc": "Sin",
+      "aliases": [],
+      "cursor": 4
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "cos",
+      "value": "cos()",
+      "desc": "Cos",
+      "aliases": [],
+      "cursor": 4
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "tan",
+      "value": "tan()",
+      "desc": "Tan",
+      "aliases": [],
+      "cursor": 4
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "asin",
+      "value": "asin()",
+      "desc": "Arcsin",
+      "aliases": [],
+      "cursor": 5
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "acos",
+      "value": "acos()",
+      "desc": "Arccos",
+      "aliases": [],
+      "cursor": 5
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "atan",
+      "value": "atan()",
+      "desc": "Arctan",
+      "aliases": [],
+      "cursor": 5
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "exp",
+      "value": "exp()",
+      "desc": "Hàm mũ",
+      "aliases": [],
+      "cursor": 4
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "ceil",
+      "value": "ceil()",
+      "desc": "Làm tròn lên",
+      "aliases": [],
+      "cursor": 5
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "floor",
+      "value": "floor()",
+      "desc": "Làm tròn xuống",
+      "aliases": [],
+      "cursor": 6
+    },
+    {
+      "cat": "Hàm và công thức",
+      "key": "mod",
+      "value": "mod",
+      "desc": "Phần dư",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Đơn vị",
+      "key": "us",
+      "value": "μs",
+      "desc": "Micro giây",
+      "aliases": [
+        "microsecond"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Đơn vị",
+      "key": "um",
+      "value": "μm",
+      "desc": "Micro mét",
+      "aliases": [
+        "micrometer"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Đơn vị",
+      "key": "uA",
+      "value": "μA",
+      "desc": "Micro ampe",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Đơn vị",
+      "key": "uV",
+      "value": "μV",
+      "desc": "Micro vôn",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Đơn vị",
+      "key": "uF",
+      "value": "μF",
+      "desc": "Micro farad",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Đơn vị",
+      "key": "uH",
+      "value": "μH",
+      "desc": "Micro henry",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Đơn vị",
+      "key": "ohm",
+      "value": "Ω",
+      "desc": "Ohm",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Đơn vị",
+      "key": "kohm",
+      "value": "kΩ",
+      "desc": "Kilo ohm",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Đơn vị",
+      "key": "Mohm",
+      "value": "MΩ",
+      "desc": "Mega ohm",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Đơn vị",
+      "key": "mohm",
+      "value": "mΩ",
+      "desc": "Milli ohm",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Đơn vị",
+      "key": "degC",
+      "value": "°C",
+      "desc": "Độ C",
+      "aliases": [
+        "celsius"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Đơn vị",
+      "key": "degF",
+      "value": "°F",
+      "desc": "Độ F",
+      "aliases": [
+        "fahrenheit"
+      ],
+      "cursor": null
+    },
+    {
+      "cat": "Đơn vị",
+      "key": "micro",
+      "value": "μ",
+      "desc": "Tiền tố micro",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Đơn vị",
+      "key": "angstrom",
+      "value": "Å",
+      "desc": "Ångström",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sup0",
+      "value": "⁰",
+      "desc": "Số mũ 0",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sup1",
+      "value": "¹",
+      "desc": "Số mũ 1",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sup2",
+      "value": "²",
+      "desc": "Số mũ 2",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sup3",
+      "value": "³",
+      "desc": "Số mũ 3",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sup4",
+      "value": "⁴",
+      "desc": "Số mũ 4",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sup5",
+      "value": "⁵",
+      "desc": "Số mũ 5",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sup6",
+      "value": "⁶",
+      "desc": "Số mũ 6",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sup7",
+      "value": "⁷",
+      "desc": "Số mũ 7",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sup8",
+      "value": "⁸",
+      "desc": "Số mũ 8",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sup9",
+      "value": "⁹",
+      "desc": "Số mũ 9",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sub0",
+      "value": "₀",
+      "desc": "Chỉ số dưới 0",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sub1",
+      "value": "₁",
+      "desc": "Chỉ số dưới 1",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sub2",
+      "value": "₂",
+      "desc": "Chỉ số dưới 2",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sub3",
+      "value": "₃",
+      "desc": "Chỉ số dưới 3",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sub4",
+      "value": "₄",
+      "desc": "Chỉ số dưới 4",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sub5",
+      "value": "₅",
+      "desc": "Chỉ số dưới 5",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sub6",
+      "value": "₆",
+      "desc": "Chỉ số dưới 6",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sub7",
+      "value": "₇",
+      "desc": "Chỉ số dưới 7",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sub8",
+      "value": "₈",
+      "desc": "Chỉ số dưới 8",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "sub9",
+      "value": "₉",
+      "desc": "Chỉ số dưới 9",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "supminus",
+      "value": "⁻",
+      "desc": "Chỉ số supminus",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "supplus",
+      "value": "⁺",
+      "desc": "Chỉ số supplus",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "subminus",
+      "value": "₋",
+      "desc": "Chỉ số subminus",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "subplus",
+      "value": "₊",
+      "desc": "Chỉ số subplus",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "subn",
+      "value": "ₙ",
+      "desc": "Chỉ số subn",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "subi",
+      "value": "ᵢ",
+      "desc": "Chỉ số subi",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "subj",
+      "value": "ⱼ",
+      "desc": "Chỉ số subj",
+      "aliases": [],
+      "cursor": null
+    },
+    {
+      "cat": "Chỉ số Unicode",
+      "key": "subx",
+      "value": "ₓ",
+      "desc": "Chỉ số subx",
+      "aliases": [],
+      "cursor": null
+    }
+  ],
+  "patterns": [
+    [
+      "Phân số",
+      "(a+b)/(c+d)",
+      "(a+b)/(c+d)",
+      "Ngoặc rõ phạm vi tử và mẫu"
+    ],
+    [
+      "Lũy thừa",
+      "x^2",
+      "x^2",
+      "Số mũ dương"
+    ],
+    [
+      "Lũy thừa",
+      "10^-6",
+      "10^-6",
+      "Số mũ âm"
+    ],
+    [
+      "Lũy thừa",
+      "x^(n+1)",
+      "x^(n+1)",
+      "Số mũ nhiều thành phần"
+    ],
+    [
+      "Chỉ số",
+      "T_B, V_CM, n_1",
+      "T_B, V_CM, n_1",
+      "Dùng gạch dưới; có thể dùng T_{MTBF}"
+    ],
+    [
+      "Căn",
+      "sqrt(n1^2-n2^2)",
+      "sqrt(n1^2-n2^2)",
+      "Không bỏ ngoặc"
+    ],
+    [
+      "Căn bậc n",
+      "x^(1/n)",
+      "x^(1/n)",
+      "Căn bậc n"
+    ],
+    [
+      "Logarit",
+      "log2(1+S/N)",
+      "log2(1+S/N)",
+      "Giữ cơ số và ngoặc"
+    ],
+    [
+      "Khoa học",
+      "3*10^8",
+      "3*10^8",
+      "Dấu * là nhân"
+    ],
+    [
+      "Số thập phân",
+      "2,3 hoặc 2.3",
+      "Giữ dấu gốc",
+      "Không tự đổi khi OCR"
+    ],
+    [
+      "Bit và byte",
+      "bit, byte, kbit/s, Mbit/s",
+      "Giữ nguyên",
+      "Phân biệt b/B và k/M"
+    ],
+    [
+      "Tiền tố SI",
+      "n, u/μ, m, k, M, G, T",
+      "Giữ đúng hoa/thường",
+      "Không nhầm m với M"
+    ],
+    [
+      "Đơn vị",
+      "ns, ms, s, Hz, kHz, MHz, GHz",
+      "Giữ nguyên",
+      "Không tự đổi đơn vị"
+    ],
+    [
+      "Điện",
+      "V, mV, A, mA, F, pF, nF, W, dB",
+      "Giữ nguyên",
+      "Đọc theo ảnh"
+    ],
+    [
+      "Khoảng",
+      "[a,b], (a,b), a <= x <= b",
+      "Giữ nguyên",
+      "Ngoặc và bất đẳng thức"
+    ],
+    [
+      "Đa thức CRC",
+      "x^8+x^2+x+1",
+      "Giữ nguyên",
+      "Không đổi dấu hoặc hệ số"
+    ],
+    [
+      "Nhị phân / hex",
+      "0b1011, 0xFF",
+      "Giữ nguyên",
+      "Nếu đề không có tiền tố thì giữ nguyên cách viết gốc"
+    ],
+    [
+      "Trị tuyệt đối",
+      "abs(x)",
+      "abs(x)",
+      "Hoặc |x|"
+    ],
+    [
+      "Đạo hàm",
+      "dy/dx",
+      "dy/dx",
+      "Không bắt buộc LaTeX"
+    ],
+    [
+      "Tổng",
+      "sum(i=1..n, a_i)",
+      "sum(i=1..n, a_i)",
+      "Giới hạn và biểu thức"
+    ],
+    [
+      "Tích phân",
+      "int(a,b,f(x),dx)",
+      "int(a,b,f(x),dx)",
+      "Ghi rõ giới hạn; cách viết văn bản"
+    ],
+    [
+      "LaTeX",
+      "\\alpha, \\frac{a}{b}, x^{2}",
+      "Giữ nguyên nếu nhập đầy đủ",
+      "Không cần LaTeX bắt buộc"
+    ]
+  ]
+}

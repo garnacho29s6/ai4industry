@@ -1,0 +1,7802 @@
+[
+  {
+    "table_id": "table_b00559",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "25V",
+    "actual": "25 V",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "5V",
+    "actual": "5 V",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "15V",
+    "actual": "15 V",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "300Ω",
+    "actual": "300 Ω",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 4,
+    "column": 3,
+    "independent_reference": "500mA",
+    "actual": "500 mA",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 5,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 5,
+    "column": 3,
+    "independent_reference": "2500pF",
+    "actual": "2500 pF",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 6,
+    "column": 2,
+    "independent_reference": "3kΩ",
+    "actual": "3 kΩ",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 6,
+    "column": 3,
+    "independent_reference": "7kΩ",
+    "actual": "7 kΩ",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 7,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 7,
+    "column": 3,
+    "independent_reference": "3V",
+    "actual": "3 V",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 8,
+    "column": 2,
+    "independent_reference": "-3V",
+    "actual": "−3 V",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00559",
+    "row": 8,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      102
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "±10V",
+    "actual": "±10 V",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "±2V",
+    "actual": "±2 V",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "100Ω",
+    "actual": "100 Ω",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 4,
+    "column": 3,
+    "independent_reference": "±150mA",
+    "actual": "±150 mA",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 5,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 5,
+    "column": 3,
+    "independent_reference": "$10\\%\\, T_B^*$",
+    "actual": "$10\\%\\, T_B^*$",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 6,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 6,
+    "column": 3,
+    "independent_reference": "±3V",
+    "actual": "±3 V",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 7,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 7,
+    "column": 3,
+    "independent_reference": "±200mV",
+    "actual": "±200 mV",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 8,
+    "column": 2,
+    "independent_reference": "-7V",
+    "actual": "−7 V",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 8,
+    "column": 3,
+    "independent_reference": "7V",
+    "actual": "7 V",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 9,
+    "column": 2,
+    "independent_reference": "4kΩ",
+    "actual": "4 kΩ",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00577",
+    "row": 9,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      105
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "±1,5V",
+    "actual": "±1,5 V",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "±6V",
+    "actual": "±6 V",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "±1,5V",
+    "actual": "±1,5 V",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "±5V",
+    "actual": "±5 V",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "±250mA",
+    "actual": "±250 mA",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 4,
+    "column": 3,
+    "independent_reference": "$30\\%\\, T_B^*$",
+    "actual": "$30\\%\\, T_B^*$",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 5,
+    "column": 2,
+    "independent_reference": "-1V",
+    "actual": "−1 V",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 5,
+    "column": 3,
+    "independent_reference": "3V",
+    "actual": "3 V",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 6,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 6,
+    "column": 3,
+    "independent_reference": "±200mV",
+    "actual": "±200 mV",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 7,
+    "column": 2,
+    "independent_reference": "-7V",
+    "actual": "−7 V",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 7,
+    "column": 3,
+    "independent_reference": "12V",
+    "actual": "12 V",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 8,
+    "column": 2,
+    "independent_reference": "12kΩ",
+    "actual": "12 kΩ",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00586",
+    "row": 8,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      106
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "13,5V",
+    "actual": "13,5 V",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "110mA",
+    "actual": "110 mA",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 1,
+    "column": 4,
+    "independent_reference": "1,8W",
+    "actual": "1,8 W",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 1,
+    "column": 5,
+    "independent_reference": "9",
+    "actual": "9",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "13,5V",
+    "actual": "13,5 V",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "110mA",
+    "actual": "110 mA",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 2,
+    "column": 4,
+    "independent_reference": "1,8W",
+    "actual": "1,8 W",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 2,
+    "column": 5,
+    "independent_reference": "9",
+    "actual": "9",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "13,5V",
+    "actual": "13,5 V",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "250mA",
+    "actual": "250 mA",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 3,
+    "column": 4,
+    "independent_reference": "4,2W",
+    "actual": "4,2 W",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 3,
+    "column": 5,
+    "independent_reference": "22",
+    "actual": "22",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "24V",
+    "actual": "24 V",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 4,
+    "column": 3,
+    "independent_reference": "500mA",
+    "actual": "500 mA",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 4,
+    "column": 4,
+    "independent_reference": "12W",
+    "actual": "12 W",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00637",
+    "row": 4,
+    "column": 5,
+    "independent_reference": "32",
+    "actual": "32",
+    "match": true,
+    "pdf_pages": [
+      114
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 1,
+    "column": 1,
+    "independent_reference": "13,5",
+    "actual": "13,5",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "13,5",
+    "actual": "13,5",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "13,5",
+    "actual": "13,5",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 1,
+    "column": 4,
+    "independent_reference": "24",
+    "actual": "24",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 1,
+    "column": 5,
+    "independent_reference": "24",
+    "actual": "24",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 1,
+    "column": 6,
+    "independent_reference": "24",
+    "actual": "24",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 2,
+    "column": 1,
+    "independent_reference": "110",
+    "actual": "110",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "110",
+    "actual": "110",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "250",
+    "actual": "250",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 2,
+    "column": 4,
+    "independent_reference": "110",
+    "actual": "110",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 2,
+    "column": 5,
+    "independent_reference": "250",
+    "actual": "250",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 2,
+    "column": 6,
+    "independent_reference": "500",
+    "actual": "500",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 3,
+    "column": 1,
+    "independent_reference": "900",
+    "actual": "900",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "900",
+    "actual": "900",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "400",
+    "actual": "400",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 3,
+    "column": 4,
+    "independent_reference": "1900",
+    "actual": "1900",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 3,
+    "column": 5,
+    "independent_reference": "1300",
+    "actual": "1300",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 3,
+    "column": 6,
+    "independent_reference": "650",
+    "actual": "650",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 4,
+    "column": 1,
+    "independent_reference": "1000",
+    "actual": "1000",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "1500",
+    "actual": "1500",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 4,
+    "column": 3,
+    "independent_reference": "500",
+    "actual": "500",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 4,
+    "column": 4,
+    "independent_reference": "1900",
+    "actual": "1900",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 4,
+    "column": 5,
+    "independent_reference": "1900",
+    "actual": "1900",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00640",
+    "row": 4,
+    "column": 6,
+    "independent_reference": "1900",
+    "actual": "1900",
+    "match": true,
+    "pdf_pages": [
+      115
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 0,
+    "column": 1,
+    "independent_reference": "28",
+    "actual": "28",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 0,
+    "column": 2,
+    "independent_reference": "26",
+    "actual": "26",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 0,
+    "column": 3,
+    "independent_reference": "24",
+    "actual": "24",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 0,
+    "column": 4,
+    "independent_reference": "22",
+    "actual": "22",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 0,
+    "column": 5,
+    "independent_reference": "20",
+    "actual": "20",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 1,
+    "column": 1,
+    "independent_reference": "0.08",
+    "actual": "0.08",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "0.13",
+    "actual": "0.13",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "0.2",
+    "actual": "0.2",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 1,
+    "column": 4,
+    "independent_reference": "0.32",
+    "actual": "0.32",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 1,
+    "column": 5,
+    "independent_reference": "0.50",
+    "actual": "0.50",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 2,
+    "column": 1,
+    "independent_reference": "0.32",
+    "actual": "0.32",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "0.40",
+    "actual": "0.40",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "0.51",
+    "actual": "0.51",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 2,
+    "column": 4,
+    "independent_reference": "0.64",
+    "actual": "0.64",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 2,
+    "column": 5,
+    "independent_reference": "0.80",
+    "actual": "0.80",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 3,
+    "column": 1,
+    "independent_reference": "0.436",
+    "actual": "0.436",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "0.280",
+    "actual": "0.280",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "0.178",
+    "actual": "0.178",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 3,
+    "column": 4,
+    "independent_reference": "0.106",
+    "actual": "0.106",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00674",
+    "row": 3,
+    "column": 5,
+    "independent_reference": "0.070",
+    "actual": "0.070",
+    "match": true,
+    "pdf_pages": [
+      120
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00709",
+    "row": 3,
+    "column": 1,
+    "independent_reference": "50 µm",
+    "actual": "50 μm",
+    "match": true,
+    "pdf_pages": [
+      125
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00709",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      125
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00709",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "9 µm",
+    "actual": "9 μm",
+    "match": true,
+    "pdf_pages": [
+      125
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00709",
+    "row": 4,
+    "column": 1,
+    "independent_reference": "250 µm",
+    "actual": "250 μm",
+    "match": true,
+    "pdf_pages": [
+      125
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00709",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "125 µm",
+    "actual": "125 μm",
+    "match": true,
+    "pdf_pages": [
+      125
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00709",
+    "row": 4,
+    "column": 3,
+    "independent_reference": "125 µm",
+    "actual": "125 μm",
+    "match": true,
+    "pdf_pages": [
+      125
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00709",
+    "row": 5,
+    "column": 1,
+    "independent_reference": "100 MHz",
+    "actual": "100 MHz",
+    "match": true,
+    "pdf_pages": [
+      125
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00709",
+    "row": 5,
+    "column": 2,
+    "independent_reference": "1 GHz",
+    "actual": "1 GHz",
+    "match": true,
+    "pdf_pages": [
+      125
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00709",
+    "row": 5,
+    "column": 3,
+    "independent_reference": "100 GHz",
+    "actual": "100 GHz",
+    "match": true,
+    "pdf_pages": [
+      125
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00876",
+    "row": 0,
+    "column": 1,
+    "independent_reference": "9,6/19,2/45,45/93,75",
+    "actual": "9,6 / 19,2 / 45,45 / 93,75",
+    "match": true,
+    "pdf_pages": [
+      152
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00876",
+    "row": 0,
+    "column": 2,
+    "independent_reference": "187.5",
+    "actual": "187.5",
+    "match": true,
+    "pdf_pages": [
+      152
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00876",
+    "row": 0,
+    "column": 3,
+    "independent_reference": "500",
+    "actual": "500",
+    "match": true,
+    "pdf_pages": [
+      152
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00876",
+    "row": 0,
+    "column": 4,
+    "independent_reference": "1500",
+    "actual": "1500",
+    "match": true,
+    "pdf_pages": [
+      152
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00876",
+    "row": 0,
+    "column": 5,
+    "independent_reference": "3000/6000/12000",
+    "actual": "3000 / 6000 / 12000",
+    "match": true,
+    "pdf_pages": [
+      152
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00876",
+    "row": 1,
+    "column": 1,
+    "independent_reference": "1200",
+    "actual": "1200",
+    "match": true,
+    "pdf_pages": [
+      152
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00876",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "1000",
+    "actual": "1000",
+    "match": true,
+    "pdf_pages": [
+      152
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00876",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "400",
+    "actual": "400",
+    "match": true,
+    "pdf_pages": [
+      152
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00876",
+    "row": 1,
+    "column": 4,
+    "independent_reference": "200",
+    "actual": "200",
+    "match": true,
+    "pdf_pages": [
+      152
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00876",
+    "row": 1,
+    "column": 5,
+    "independent_reference": "100",
+    "actual": "100",
+    "match": true,
+    "pdf_pages": [
+      152
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 1,
+    "column": 0,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 2,
+    "column": 0,
+    "independent_reference": "2",
+    "actual": "2",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 3,
+    "column": 0,
+    "independent_reference": "3",
+    "actual": "3",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 4,
+    "column": 0,
+    "independent_reference": "4",
+    "actual": "4",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 5,
+    "column": 0,
+    "independent_reference": "5",
+    "actual": "5",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 6,
+    "column": 0,
+    "independent_reference": "6",
+    "actual": "6",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 7,
+    "column": 0,
+    "independent_reference": "7",
+    "actual": "7",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 8,
+    "column": 0,
+    "independent_reference": "8",
+    "actual": "8",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 9,
+    "column": 0,
+    "independent_reference": "9",
+    "actual": "9",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 10,
+    "column": 0,
+    "independent_reference": "10",
+    "actual": "10",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 11,
+    "column": 0,
+    "independent_reference": "11",
+    "actual": "11",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 12,
+    "column": 0,
+    "independent_reference": "12",
+    "actual": "12",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 13,
+    "column": 0,
+    "independent_reference": "13",
+    "actual": "13",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 14,
+    "column": 0,
+    "independent_reference": "14",
+    "actual": "14",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "2",
+    "actual": "2",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "4",
+    "actual": "4",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 5,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 6,
+    "column": 2,
+    "independent_reference": "2",
+    "actual": "2",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 7,
+    "column": 2,
+    "independent_reference": "4",
+    "actual": "4",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 8,
+    "column": 2,
+    "independent_reference": "4",
+    "actual": "4",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 9,
+    "column": 2,
+    "independent_reference": "N",
+    "actual": "N",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 10,
+    "column": 2,
+    "independent_reference": "N",
+    "actual": "N",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 11,
+    "column": 2,
+    "independent_reference": "7",
+    "actual": "7",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 12,
+    "column": 2,
+    "independent_reference": "4 hoặc 6",
+    "actual": "4 hoặc 6",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 13,
+    "column": 2,
+    "independent_reference": "4 hoặc 6",
+    "actual": "4 hoặc 6",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00947",
+    "row": 14,
+    "column": 2,
+    "independent_reference": "N",
+    "actual": "N",
+    "match": true,
+    "pdf_pages": [
+      162
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01139",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "000–3FF",
+    "actual": "`000–3FF`",
+    "match": true,
+    "pdf_pages": [
+      193
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01139",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "400–5FF",
+    "actual": "`400–5FF`",
+    "match": true,
+    "pdf_pages": [
+      193
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01139",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "600–7BF",
+    "actual": "`600–7BF`",
+    "match": true,
+    "pdf_pages": [
+      193
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01139",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "70C–7EF",
+    "actual": "`70C–7EF`",
+    "match": true,
+    "pdf_pages": [
+      193
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01139",
+    "row": 5,
+    "column": 2,
+    "independent_reference": "7F0–7FF",
+    "actual": "`7F0–7FF`",
+    "match": true,
+    "pdf_pages": [
+      193
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 1,
+    "column": 0,
+    "independent_reference": "01",
+    "actual": "01",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 1,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 1,
+    "column": 5,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 1,
+    "column": 6,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 1,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 2,
+    "column": 0,
+    "independent_reference": "02",
+    "actual": "02",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 2,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 2,
+    "column": 5,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 2,
+    "column": 6,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 2,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 3,
+    "column": 0,
+    "independent_reference": "03",
+    "actual": "03",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 3,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 3,
+    "column": 5,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 3,
+    "column": 6,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 3,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 4,
+    "column": 0,
+    "independent_reference": "04",
+    "actual": "04",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 4,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 4,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 4,
+    "column": 5,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 4,
+    "column": 6,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 4,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 5,
+    "column": 0,
+    "independent_reference": "05",
+    "actual": "05",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 5,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 5,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 5,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 5,
+    "column": 5,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 5,
+    "column": 6,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 5,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 6,
+    "column": 0,
+    "independent_reference": "06",
+    "actual": "06",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 6,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 6,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 6,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 6,
+    "column": 5,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 6,
+    "column": 6,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 6,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 7,
+    "column": 0,
+    "independent_reference": "07",
+    "actual": "07",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 7,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 7,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 7,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 7,
+    "column": 5,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 7,
+    "column": 6,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 7,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 8,
+    "column": 0,
+    "independent_reference": "08",
+    "actual": "08",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 8,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 8,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 8,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 8,
+    "column": 5,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 8,
+    "column": 6,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 8,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 9,
+    "column": 0,
+    "independent_reference": "09",
+    "actual": "09",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 9,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 9,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 9,
+    "column": 4,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 9,
+    "column": 5,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 9,
+    "column": 6,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 9,
+    "column": 7,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 10,
+    "column": 0,
+    "independent_reference": "10",
+    "actual": "10",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 10,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 10,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 10,
+    "column": 4,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 10,
+    "column": 5,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 10,
+    "column": 6,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 10,
+    "column": 7,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 11,
+    "column": 0,
+    "independent_reference": "11",
+    "actual": "11",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 11,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 11,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 11,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 11,
+    "column": 5,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 11,
+    "column": 6,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 11,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 12,
+    "column": 0,
+    "independent_reference": "12",
+    "actual": "12",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 12,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 12,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 12,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 12,
+    "column": 5,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 12,
+    "column": 6,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 12,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 13,
+    "column": 0,
+    "independent_reference": "13",
+    "actual": "13",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 13,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 13,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 13,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 13,
+    "column": 5,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 13,
+    "column": 6,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 13,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 14,
+    "column": 0,
+    "independent_reference": "14",
+    "actual": "14",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 14,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 14,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 14,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 14,
+    "column": 5,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 14,
+    "column": 6,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 14,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 15,
+    "column": 0,
+    "independent_reference": "15",
+    "actual": "15",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 15,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 15,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 15,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 15,
+    "column": 5,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 15,
+    "column": 6,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 15,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 16,
+    "column": 0,
+    "independent_reference": "16",
+    "actual": "16",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 16,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 16,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 16,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 16,
+    "column": 5,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 16,
+    "column": 6,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 16,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 17,
+    "column": 0,
+    "independent_reference": "17",
+    "actual": "17",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 17,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 17,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 17,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 17,
+    "column": 5,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 17,
+    "column": 6,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 17,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 18,
+    "column": 0,
+    "independent_reference": "18",
+    "actual": "18",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 18,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 18,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 18,
+    "column": 4,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 18,
+    "column": 5,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 18,
+    "column": 6,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 18,
+    "column": 7,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 19,
+    "column": 0,
+    "independent_reference": "19",
+    "actual": "19",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 19,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 19,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 19,
+    "column": 4,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 19,
+    "column": 5,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 19,
+    "column": 6,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 19,
+    "column": 7,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 20,
+    "column": 0,
+    "independent_reference": "20",
+    "actual": "20",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 20,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 20,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 20,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 20,
+    "column": 5,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 20,
+    "column": 6,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 20,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 21,
+    "column": 0,
+    "independent_reference": "21",
+    "actual": "21",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 21,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 21,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 21,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 21,
+    "column": 5,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 21,
+    "column": 6,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 21,
+    "column": 7,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 22,
+    "column": 0,
+    "independent_reference": "22",
+    "actual": "22",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 22,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 22,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 22,
+    "column": 4,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 22,
+    "column": 5,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 22,
+    "column": 6,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 22,
+    "column": 7,
+    "independent_reference": "(1)",
+    "actual": "(1)",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 23,
+    "column": 0,
+    "independent_reference": "23",
+    "actual": "23",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 23,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 23,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 23,
+    "column": 4,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 23,
+    "column": 5,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 23,
+    "column": 6,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 23,
+    "column": 7,
+    "independent_reference": "(1)",
+    "actual": "(1)",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 24,
+    "column": 0,
+    "independent_reference": "24",
+    "actual": "24",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 24,
+    "column": 2,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 24,
+    "column": 3,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 24,
+    "column": 4,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 24,
+    "column": 5,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 24,
+    "column": 6,
+    "independent_reference": "",
+    "actual": "",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01212",
+    "row": 24,
+    "column": 7,
+    "independent_reference": "(1)",
+    "actual": "(1)",
+    "match": true,
+    "pdf_pages": [
+      204
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01371",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "1900m",
+    "actual": "1900 m",
+    "match": true,
+    "pdf_pages": [
+      229
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01371",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "1200m",
+    "actual": "1200 m",
+    "match": true,
+    "pdf_pages": [
+      229
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01371",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "400m",
+    "actual": "400 m",
+    "match": true,
+    "pdf_pages": [
+      229
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01371",
+    "row": 4,
+    "column": 3,
+    "independent_reference": "200m",
+    "actual": "200 m",
+    "match": true,
+    "pdf_pages": [
+      229
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01441",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "500m",
+    "actual": "500 m",
+    "match": true,
+    "pdf_pages": [
+      240
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01441",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "100",
+    "actual": "100",
+    "match": true,
+    "pdf_pages": [
+      240
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01441",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "200m",
+    "actual": "200 m",
+    "match": true,
+    "pdf_pages": [
+      240
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01441",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "30",
+    "actual": "30",
+    "match": true,
+    "pdf_pages": [
+      240
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01441",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "100m",
+    "actual": "100 m",
+    "match": true,
+    "pdf_pages": [
+      240
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01441",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "1024",
+    "actual": "1024",
+    "match": true,
+    "pdf_pages": [
+      240
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01441",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "2000m",
+    "actual": "2000 m",
+    "match": true,
+    "pdf_pages": [
+      240
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01441",
+    "row": 4,
+    "column": 3,
+    "independent_reference": "1024",
+    "actual": "1024",
+    "match": true,
+    "pdf_pages": [
+      240
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01492",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "100m",
+    "actual": "100 m",
+    "match": true,
+    "pdf_pages": [
+      248
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01492",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "100m",
+    "actual": "100 m",
+    "match": true,
+    "pdf_pages": [
+      248
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01492",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "2000m",
+    "actual": "2000 m",
+    "match": true,
+    "pdf_pages": [
+      248
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01516",
+    "row": 2,
+    "column": 1,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      252
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01516",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      252
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01516",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      252
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01516",
+    "row": 2,
+    "column": 4,
+    "independent_reference": "Tùy theo sản phẩm",
+    "actual": "Tùy theo sản phẩm",
+    "match": true,
+    "pdf_pages": [
+      252
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01516",
+    "row": 7,
+    "column": 1,
+    "independent_reference": "24VDC",
+    "actual": "24 VDC",
+    "match": true,
+    "pdf_pages": [
+      252
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01516",
+    "row": 7,
+    "column": 2,
+    "independent_reference": "24VDC",
+    "actual": "24 VDC",
+    "match": true,
+    "pdf_pages": [
+      252
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01516",
+    "row": 7,
+    "column": 3,
+    "independent_reference": "—",
+    "actual": "—",
+    "match": true,
+    "pdf_pages": [
+      252
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01516",
+    "row": 7,
+    "column": 4,
+    "independent_reference": "110/220VAC",
+    "actual": "110/220 VAC",
+    "match": true,
+    "pdf_pages": [
+      252
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 1,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 2,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 3,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 4,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 4,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 5,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 5,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 5,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 6,
+    "column": 2,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 6,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 6,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 7,
+    "column": 2,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 7,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 7,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 8,
+    "column": 2,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 8,
+    "column": 3,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01582",
+    "row": 8,
+    "column": 4,
+    "independent_reference": "X",
+    "actual": "X",
+    "match": true,
+    "pdf_pages": [
+      262
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01584",
+    "row": 1,
+    "column": 0,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      263
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01584",
+    "row": 2,
+    "column": 0,
+    "independent_reference": "2",
+    "actual": "2",
+    "match": true,
+    "pdf_pages": [
+      263
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01584",
+    "row": 3,
+    "column": 0,
+    "independent_reference": "4",
+    "actual": "4",
+    "match": true,
+    "pdf_pages": [
+      263
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01584",
+    "row": 4,
+    "column": 0,
+    "independent_reference": "5",
+    "actual": "5",
+    "match": true,
+    "pdf_pages": [
+      263
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01584",
+    "row": 5,
+    "column": 0,
+    "independent_reference": "6",
+    "actual": "6",
+    "match": true,
+    "pdf_pages": [
+      263
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01584",
+    "row": 6,
+    "column": 0,
+    "independent_reference": "7",
+    "actual": "7",
+    "match": true,
+    "pdf_pages": [
+      263
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01584",
+    "row": 7,
+    "column": 0,
+    "independent_reference": "8",
+    "actual": "8",
+    "match": true,
+    "pdf_pages": [
+      263
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01584",
+    "row": 8,
+    "column": 0,
+    "independent_reference": "9",
+    "actual": "9",
+    "match": true,
+    "pdf_pages": [
+      263
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 1,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 1,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 1,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 1,
+    "column": 6,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 1,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 1,
+    "column": 8,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 2,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 2,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 2,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 2,
+    "column": 6,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 2,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 2,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 3,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 3,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 3,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 3,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 3,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 3,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 4,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 4,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 4,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 4,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 4,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 4,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 4,
+    "column": 8,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 5,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 5,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 5,
+    "column": 3,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 5,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 5,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 5,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 5,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 5,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 6,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 6,
+    "column": 2,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 6,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 6,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 6,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 6,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 6,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 6,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 7,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 7,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 7,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 7,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 7,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 7,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 7,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 7,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 8,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 8,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 8,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 8,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 8,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 8,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 8,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00446",
+    "row": 8,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 1,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 1,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 1,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 1,
+    "column": 6,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 1,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 1,
+    "column": 8,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 2,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 2,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 2,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 2,
+    "column": 6,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 2,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 2,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 3,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 3,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "**1**",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 3,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 3,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 3,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 3,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 4,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 4,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 4,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 4,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 4,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 4,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 4,
+    "column": 8,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 5,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 5,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 5,
+    "column": 3,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 5,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 5,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 5,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 5,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 5,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 6,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 6,
+    "column": 2,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 6,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 6,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 6,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 6,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 6,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 6,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 7,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 7,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 7,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 7,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 7,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 7,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 7,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 7,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 8,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 8,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 8,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 8,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 8,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 8,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 8,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00448",
+    "row": 8,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      86
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 1,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 1,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 1,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 1,
+    "column": 6,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 1,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 1,
+    "column": 8,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 2,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 2,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 2,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 2,
+    "column": 6,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 2,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 2,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 3,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 3,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "**1**",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 3,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "**0**",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 3,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 3,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 3,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 4,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 4,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 4,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 4,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 4,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 4,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 4,
+    "column": 8,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 5,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 5,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 5,
+    "column": 3,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 5,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "**0**",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 5,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 5,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 5,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 5,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 6,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 6,
+    "column": 2,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 6,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 6,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 6,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 6,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 6,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 6,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 7,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 7,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 7,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 7,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 7,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 7,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 7,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 7,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 8,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 8,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 8,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 8,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 8,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 8,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 8,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00451",
+    "row": 8,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 1,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 1,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 1,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 1,
+    "column": 6,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 1,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 1,
+    "column": 8,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 2,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 2,
+    "column": 2,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 2,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 2,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 2,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 2,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 2,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 3,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 3,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 3,
+    "column": 3,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 3,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "**1**",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 3,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "**0**",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 3,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 3,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 3,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 4,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 4,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 4,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 4,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 4,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 4,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 4,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 4,
+    "column": 8,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 5,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 5,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 5,
+    "column": 3,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 5,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "**0**",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 5,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "**1**",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 5,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 5,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 5,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 6,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 6,
+    "column": 2,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 6,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 6,
+    "column": 4,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 6,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 6,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 6,
+    "column": 7,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 6,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 7,
+    "column": 1,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 7,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 7,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 7,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 7,
+    "column": 5,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 7,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 7,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 7,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 8,
+    "column": 1,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 8,
+    "column": 2,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 8,
+    "column": 3,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 8,
+    "column": 4,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 8,
+    "column": 5,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 8,
+    "column": 6,
+    "independent_reference": "1",
+    "actual": "1",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 8,
+    "column": 7,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00453",
+    "row": 8,
+    "column": 8,
+    "independent_reference": "0",
+    "actual": "0",
+    "match": true,
+    "pdf_pages": [
+      87
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00226",
+    "row": 0,
+    "column": 0,
+    "independent_reference": "01111110",
+    "actual": "`01111110`",
+    "match": true,
+    "pdf_pages": [
+      51
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00226",
+    "row": 0,
+    "column": 1,
+    "independent_reference": "8/16bit",
+    "actual": "8/16 bit",
+    "match": true,
+    "pdf_pages": [
+      51
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00226",
+    "row": 0,
+    "column": 2,
+    "independent_reference": "8bit",
+    "actual": "8 bit",
+    "match": true,
+    "pdf_pages": [
+      51
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00226",
+    "row": 0,
+    "column": 3,
+    "independent_reference": "nbit",
+    "actual": "n bit",
+    "match": true,
+    "pdf_pages": [
+      51
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00226",
+    "row": 0,
+    "column": 4,
+    "independent_reference": "16/32bit",
+    "actual": "16/32 bit",
+    "match": true,
+    "pdf_pages": [
+      51
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b00226",
+    "row": 0,
+    "column": 5,
+    "independent_reference": "01111110",
+    "actual": "`01111110`",
+    "match": true,
+    "pdf_pages": [
+      51
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01277",
+    "row": 1,
+    "column": 0,
+    "independent_reference": "2Byte",
+    "actual": "2 Byte",
+    "match": true,
+    "pdf_pages": [
+      214
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01277",
+    "row": 1,
+    "column": 1,
+    "independent_reference": "0–512Byte",
+    "actual": "0–512 Byte",
+    "match": true,
+    "pdf_pages": [
+      214
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01277",
+    "row": 1,
+    "column": 2,
+    "independent_reference": "2Byte",
+    "actual": "2 Byte",
+    "match": true,
+    "pdf_pages": [
+      214
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  },
+  {
+    "table_id": "table_b01277",
+    "row": 1,
+    "column": 3,
+    "independent_reference": "2Byte",
+    "actual": "2 Byte",
+    "match": true,
+    "pdf_pages": [
+      214
+    ],
+    "comparison": "whitespace_minus_micro_markdown_normalized"
+  }
+]

@@ -1,0 +1,180 @@
+{
+  "schema_version": "3.1.0",
+  "release": "Knowledge Engine v3.1 v226 contract",
+  "base_v3_sha256": "660bc92bfb65964885b5fd4dea1280106d337961131b844fe38f2eabf1d22b68",
+  "reviewed_v2_sha256": "1d07c030257331fa39e4f2557d439806931b1a17de92a92572e6e37faaec88e5",
+  "legacy_formula_ids_match": 82,
+  "base_v3_files_changed_excluding_manifest": [],
+  "counts": {
+    "formulas": 82,
+    "retrieval": 82,
+    "constraints": 319,
+    "units": 55,
+    "graph_operations": 82,
+    "graph_adapters": 5,
+    "graph_plans": 8,
+    "relationships": 140,
+    "table_cells": 1660,
+    "facts": 213,
+    "diagram_assets": 187,
+    "id_map": 82
+  },
+  "formula_kinds": {
+    "algebraic": 35,
+    "discrete_expression": 26,
+    "bit_level_algorithm": 15,
+    "lookup_constant": 3,
+    "discrete_algorithm": 3
+  },
+  "expression_ast_count": 61,
+  "inverse_count": 30,
+  "graph_edges": 12,
+  "constraints_by_kind": {
+    "scoped_assertion": 138,
+    "typed_comparison": 52,
+    "canonical_domain": 129
+  },
+  "formula_review_gates": 10,
+  "table_activation_flags": 83,
+  "source_reaudit": {
+    "schema_version": "3.1.0",
+    "pdf_pages": 271,
+    "pdf_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+    "ledger_records_checked": 1660,
+    "prior_numeric_reference_count": 650,
+    "prior_second_review_count": 1010,
+    "status_counts": {
+      "v2_independent_normalized_match": 650,
+      "exact_normalized_match": 825,
+      "derived_header": 28,
+      "merged_or_derived_relation": 39,
+      "unreadable_glyph": 1,
+      "format_equivalent_reviewed": 104,
+      "diagram_description": 7,
+      "unspecified_in_diagram": 4,
+      "printed_typo_preserved": 1,
+      "printed_conflict": 1
+    },
+    "new_direct_visual_review": [
+      {
+        "pdf_page": 87,
+        "artifact": "p87_glyph_recheck.png",
+        "result": "table_b00453:2:6 remains uncertain; original scan visibly damaged; do not infer parity bit"
+      },
+      {
+        "pdf_page": 129,
+        "artifact": "p129_figure_recheck.png",
+        "result": "fig_3_11 directly verified figure boundary and relation region; no generalization beyond drawing"
+      }
+    ],
+    "limitations": [
+      "Programmatic ledger reconciliation is not a new independent 1660-cell transcription.",
+      "No change to original table values or source blocks."
+    ]
+  },
+  "unit_tests": {
+    "passed": 32,
+    "total": 32
+  },
+  "schema_files": 20,
+  "old_development_typed_stress": {
+    "passed": 2100,
+    "total": 2100
+  },
+  "new_independent_synthetic_typed_stress": {
+    "schema_version": "3.1.0",
+    "seed": 22631017,
+    "total": 2100,
+    "typed_reference_pass": 2100,
+    "by_group": {
+      "parameter": {
+        "total": 150,
+        "pass": 150
+      },
+      "shuffle": {
+        "total": 150,
+        "pass": 150
+      },
+      "paraphrase": {
+        "total": 150,
+        "pass": 150
+      },
+      "ocr_noise": {
+        "total": 150,
+        "pass": 150
+      },
+      "unit": {
+        "total": 150,
+        "pass": 150
+      },
+      "distractor": {
+        "total": 150,
+        "pass": 150
+      },
+      "multiple_objects": {
+        "total": 150,
+        "pass": 150
+      },
+      "inverse": {
+        "total": 150,
+        "pass": 150
+      },
+      "multi_step": {
+        "total": 150,
+        "pass": 150
+      },
+      "insufficient": {
+        "total": 150,
+        "pass": 150
+      },
+      "contradiction": {
+        "total": 150,
+        "pass": 150
+      },
+      "ambiguous_options": {
+        "total": 150,
+        "pass": 150
+      },
+      "no_matching_option": {
+        "total": 150,
+        "pass": 150
+      },
+      "wrong_unit": {
+        "total": 150,
+        "pass": 150
+      }
+    },
+    "expected_abstentions": 750,
+    "core_raw_inference_executed": false,
+    "answer_matching_executed": false,
+    "limitations": [
+      "New seed and new templates, no competition or old question content used. Synthetic template family correlation remains.",
+      "Contradiction cases exercise typed duplicate guard, not raw parsing.",
+      "Expected abstention for option ambiguity/no-match is annotation only; matching belongs to Core.",
+      "No source claims about independent human authorship."
+    ]
+  },
+  "core_end_to_end_run": false,
+  "benchmark_read": false,
+  "holdout_read": false,
+  "gpu_run": false,
+  "production_activation": false,
+  "dependencies_tested": {
+    "sympy": "1.14.0",
+    "networkx": "3.6.1",
+    "jsonschema": "4.26.0"
+  },
+  "dependencies_not_executed": [
+    "Pint",
+    "Z3",
+    "Pydantic",
+    "RapidFuzz",
+    "Hypothesis"
+  ],
+  "limitations": [
+    "Only 61 expressions have AST; all 82 have fixed reference dispatch; domains in AST are partial, final reference validation required.",
+    "No raw recognition, answer matching, OCR, Core graph execution or GPU regression.",
+    "No new blind 1660-cell transcription; all previous ledger records reconciled, two pages re-reviewed visually.",
+    "Synthetic independent fixtures use finite template families, not a human or competition holdout."
+  ]
+}

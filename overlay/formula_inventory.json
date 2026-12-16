@@ -1,0 +1,1495 @@
+{
+  "blocks_scanned": 1630,
+  "pdf_pages": 271,
+  "mapped_pages": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269
+  ],
+  "candidates": [
+    {
+      "id": "b00036",
+      "chapter": "Chương 1: Mở đầu",
+      "heading_path": [
+        "Chương 1: Mở đầu",
+        "1.3 Phân loại và đặc trưng các hệ thống MCN",
+        "Mạng xí nghiệp"
+      ],
+      "pdf_pages": [
+        23
+      ],
+      "text": "Mạng xí nghiệp thực ra là một mạng LAN bình thường, có chức năng kết nối các máy tính văn phòng thuộc cấp điều hành sản xuất với cấp điều khiển giám sát. Thông tin được đưa lên trên bao gồm trạng thái làm việc của các quá trình kỹ thuật, các giàn máy cũng như của hệ thống điều khiển tự động, các số liệu tính toán, thống kê về diễn biến quá trình sản xuất và chất lượng sản phẩm. Thông tin theo chiều ngược lại là các thông số thiết kế, công thức điều khiển và mệnh lệnh điều hành. Ngoài ra, thông tin cũng được trao đổi mạnh theo chiều ngang giữa các máy tính thuộc cấp điều hành sản xuất, ví dụ hỗ trợ kiểu làm việc theo nhóm, cộng tác trong dự án, sử dụng chung các tài nguyên nối mạng (máy in, máy chủ,...).",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00105",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.1 Các khái niệm cơ bản",
+        "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+        "Tốc độ truyền và tốc độ bit"
+      ],
+      "pdf_pages": [
+        33
+      ],
+      "text": "Tốc độ truyền hay tốc độ bit được tính bằng số bit dữ liệu được truyền đi trong một giây, tính bằng bit/s hoặc bps (*bit per second*). Nếu tần số nhịp được ký hiệu là $f$ và số bit truyền đi trong một nhịp là $n$, số bit được truyền đi trong một giây sẽ là $v = f \\times n$. Như vậy, có hai cách để tăng tốc độ truyền tải là tăng tần số nhịp hoặc tăng số bit truyền đi trong một nhịp. Nếu mỗi nhịp chỉ có một bit duy nhất được chuyển đi thì $v = f$. Như vậy, chỉ đối với các phương pháp mã hóa bit sử dụng hai trạng thái tín hiệu, và trạng thái tín hiệu thay đổi luân phiên sau mỗi nhịp thì tốc độ bit mới tương đương với tốc độ baud, hay 1 Baud tương đương với 1 bit/s.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00109",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.1 Các khái niệm cơ bản",
+        "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+        "Thời gian bit/Chu kỳ bit"
+      ],
+      "pdf_pages": [
+        33
+      ],
+      "text": "$$T_B = \\frac{1}{v}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00110",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.1 Các khái niệm cơ bản",
+        "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+        "Thời gian bit/Chu kỳ bit"
+      ],
+      "pdf_pages": [
+        33
+      ],
+      "text": "$$T_B = \\frac{1}{f} \\quad \\text{(trường hợp } n = 1\\text{)}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00113",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.1 Các khái niệm cơ bản",
+        "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+        "Thời gian lan truyền tín hiệu"
+      ],
+      "pdf_pages": [
+        34
+      ],
+      "text": "$$T_S = \\frac{l}{k \\times c}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00114",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.1 Các khái niệm cơ bản",
+        "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+        "Thời gian lan truyền tín hiệu"
+      ],
+      "pdf_pages": [
+        34
+      ],
+      "text": "với:\n- $T_S$ là thời gian lan truyền tín hiệu,\n- $l$ là chiều dài dây dẫn,\n- $c$ là tốc độ ánh sáng trong chân không (300.000.000 m/s) và\n- $k$ biểu thị hệ số giảm tốc độ truyền, được tính theo công thức:",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00115",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.1 Các khái niệm cơ bản",
+        "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+        "Thời gian lan truyền tín hiệu"
+      ],
+      "pdf_pages": [
+        34
+      ],
+      "text": "$$k = \\frac{1}{\\sqrt{\\varepsilon}}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00117",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.1 Các khái niệm cơ bản",
+        "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+        "Thời gian lan truyền tín hiệu"
+      ],
+      "pdf_pages": [
+        34
+      ],
+      "text": "Đối với các loại cáp có lớp bọc cách ly là Polyethylen với hằng số điện môi $\\varepsilon = 2{,}3$, ta có hệ số $k \\approx 0{,}67$. Hệ số này cũng đúng với môi trường truyền là cáp quang và thường được dùng một cách tổng quát để tính toán giá trị tương đối của thời gian lan truyền tín hiệu trong nhiều phép đánh giá. Như vậy $T_S$ sẽ chỉ còn phụ thuộc vào chiều dài dây dẫn:",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00118",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.1 Các khái niệm cơ bản",
+        "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+        "Thời gian lan truyền tín hiệu"
+      ],
+      "pdf_pages": [
+        34
+      ],
+      "text": "$$T_S \\text{ (giây)} = \\frac{l \\text{ (mét)}}{200.000.000}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00341",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.5 Truy nhập bus",
+        "2.5.1 Đặt vấn đề"
+      ],
+      "pdf_pages": [
+        70,
+        71
+      ],
+      "text": "Hiệu suất sử dụng đường truyền được tính bằng phần trăm thời gian đường truyền được sử dụng thực sự hiệu quả vào việc truyền tải dữ liệu. Đại lượng này phụ thuộc vào mật độ lưu thông và vào phương pháp truy nhập bus. Mật độ lưu thông thấp dẫn đến hiệu suất thấp, nhưng ngược lại mật độ lưu thông quá cao cũng dẫn đến vấn đề ùn tắc lưu thông và làm giảm hiệu suất. Để đạt được hiệu suất sử dụng đường truyền tối đa, cần phải tính toán hoặc thử nghiệm để tìm ra các thông số cho thiết kế cấu hình mạng, trên cơ sở phương pháp truy nhập bus được áp dụng.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00359",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.5 Truy nhập bus",
+        "2.5.3 TDMA"
+      ],
+      "pdf_pages": [
+        74
+      ],
+      "text": "Trong phương pháp kiểm soát truy nhập phân chia thời gian TDMA (*Time Division Multiple Access*), mỗi trạm được phân một thời gian truy nhập bus nhất định. Các trạm có thể lần lượt thay nhau gửi thông tin trong khoảng thời gian cho phép — gọi là khe thời gian hay lát thời gian (*time slot, time slice*) — theo một tuần tự quy định sẵn. Việc phân chia này được thực hiện trước khi hệ thống đi vào hoạt động (tiền định). Khác với phương pháp chủ/tớ, ở đây có thể có hoặc không có một trạm chủ. Trong trường hợp có một trạm chủ thì vai trò của nó chỉ hạn chế ở mức độ kiểm soát việc tuân thủ đảm bảo giữ đúng lát thời gian của các trạm khác. Mỗi trạm đều có khả năng đảm nhiệm vai trò chủ động trong giao tiếp trực tiếp với các trạm khác.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00388",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.5 Truy nhập bus",
+        "2.5.5 CSMA/CD",
+        "Điều kiện ràng buộc"
+      ],
+      "pdf_pages": [
+        79
+      ],
+      "text": "$$\\frac{\\text{Chiều dài bức điện } n}{\\text{Tốc độ truyền } v} > 2T_S \\iff \\frac{n}{v} > \\frac{2l}{0{,}66 \\times 300.000.000}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00389",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.5 Truy nhập bus",
+        "2.5.5 CSMA/CD",
+        "Điều kiện ràng buộc"
+      ],
+      "pdf_pages": [
+        79
+      ],
+      "text": "với $l$ là chiều dài dây dẫn và hệ số $k = 0{,}67$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00390",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.5 Truy nhập bus",
+        "2.5.5 CSMA/CD",
+        "Điều kiện ràng buộc"
+      ],
+      "pdf_pages": [
+        79
+      ],
+      "text": "$$\\iff lv < 100.000.000\\,n$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00400",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.5 Truy nhập bus",
+        "2.5.6 CSMA/CA",
+        "Điều kiện ràng buộc"
+      ],
+      "pdf_pages": [
+        81
+      ],
+      "text": "$$\\frac{1}{v} > 2T_S \\quad \\text{với } v \\text{ là tốc độ truyền}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00401",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.5 Truy nhập bus",
+        "2.5.6 CSMA/CA",
+        "Điều kiện ràng buộc"
+      ],
+      "pdf_pages": [
+        81
+      ],
+      "text": "$$\\iff \\frac{1}{v} > \\frac{2l}{0{,}67 \\times 300.000.000}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00402",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.5 Truy nhập bus",
+        "2.5.6 CSMA/CA",
+        "Điều kiện ràng buộc"
+      ],
+      "pdf_pages": [
+        81
+      ],
+      "text": "$$\\iff lv < 100.000.000$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00403",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.5 Truy nhập bus",
+        "2.5.6 CSMA/CA",
+        "Điều kiện ràng buộc"
+      ],
+      "pdf_pages": [
+        81
+      ],
+      "text": "với $l$ là chiều dài dây dẫn và hệ số $k = 0{,}67$. Ví dụ, với tốc độ truyền là 1 Mbit/s thì chiều dài dây dẫn phải nhỏ hơn 100m. Rõ ràng, điều kiện ràng buộc ở đây tuy ngặt nghèo hơn so với ở phương pháp CSMA/CD, nhưng không liên quan tới chiều dài tối thiểu của một bức điện.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00417",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.1 Đặt vấn đề",
+        "Tỉ lệ bit lỗi"
+      ],
+      "pdf_pages": [
+        82
+      ],
+      "text": "#### Tỉ lệ bit lỗi",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00418",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.1 Đặt vấn đề",
+        "Tỉ lệ bit lỗi"
+      ],
+      "pdf_pages": [
+        82,
+        83
+      ],
+      "text": "Tỉ lệ bit lỗi $p$ là thước đo đặc trưng cho độ nhiễu của kênh truyền dẫn, được tính bằng tỉ lệ giữa số bit bị lỗi trên tổng số bit được truyền đi. Nói một cách khác, tỉ lệ bit lỗi chính là xác suất một bit truyền đi bị lỗi. Lưu ý rằng, tỉ lệ bit lỗi xấu nhất không phải là 1, mà là 0,5. Trong trường hợp $p = 1$, tức là bất cứ bit nào truyền đi cũng bị sai lệch, ta chỉ việc đảo lại tất cả các bit để khôi phục lại dữ liệu. Khi $p = 0{,}5$ tức xác suất cứ hai bit truyền đi lại có một bit bị lỗi thì đường truyền này hoàn toàn không sử dụng được, bởi theo lý thuyết thông tin thì không thể có một phương pháp bảo toàn dữ liệu nào có thể áp dụng tin cậy, có hiệu quả. Trong kỹ thuật, $p = 10^{-4}$ là một giá trị thường chấp nhận được. Một đường truyền có tỉ lệ bit lỗi như vậy có thể thực hiện được tương đối dễ dàng.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00420",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.1 Đặt vấn đề",
+        "Tỉ lệ lỗi còn lại"
+      ],
+      "pdf_pages": [
+        83
+      ],
+      "text": "Tỉ lệ lỗi còn lại $R$ là thông số đặc trưng cho độ tin cậy dữ liệu của một hệ thống truyền thông, sau khi đã thực hiện các biện pháp bảo toàn (kể cả truyền lại trong trường hợp phát hiện ra lỗi). Tỉ lệ lỗi còn lại được tính bằng tỉ lệ giữa số bức điện còn bị lỗi không phát hiện được trên tổng số bức điện đã được truyền. Đương nhiên, giá trị này không những phụ thuộc vào tỉ lệ bit lỗi và phương pháp bảo toàn dữ liệu mà còn phụ thuộc vào chiều dài trung bình của các bức điện. Một bức điện càng dài thì xác suất lỗi càng lớn.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00423",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.1 Đặt vấn đề",
+        "Thời gian trung bình giữa hai lần lỗi"
+      ],
+      "pdf_pages": [
+        83
+      ],
+      "text": "$$T_{MTBF} = \\frac{n}{v \\times R}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00424",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.1 Đặt vấn đề",
+        "Thời gian trung bình giữa hai lần lỗi"
+      ],
+      "pdf_pages": [
+        83
+      ],
+      "text": "với $n$ là chiều dài bức điện tính bằng bit và $v$ là tốc độ truyền tính bằng bit/s. Giả sử một bức điện có chiều dài $n = 100$ bit được truyền liên tục với tốc độ 1200 bit/s, quan hệ giữa tỉ lệ lỗi còn lại và thời gian trung bình giữa hai lần lỗi sẽ được thể hiện như sau:",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00426",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.1 Đặt vấn đề",
+        "Khoảng cách Hamming (*Hamming Distance*, HD)"
+      ],
+      "pdf_pages": [
+        83
+      ],
+      "text": "#### Khoảng cách Hamming (*Hamming Distance*, HD)",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00427",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.1 Đặt vấn đề",
+        "Khoảng cách Hamming (*Hamming Distance*, HD)"
+      ],
+      "pdf_pages": [
+        83,
+        84
+      ],
+      "text": "Khoảng cách Hamming (gọi theo nhà khoa học Mỹ R.W. Hamming) là thông số đặc trưng cho độ bền vững của một mã dữ liệu, hay nói cách khác chính là khả năng phát hiện lỗi của một phương pháp bảo toàn dữ liệu. HD có giá trị bằng số lượng bit lỗi tối thiểu mà không đảm bảo chắc chắn phát hiện được trong một bức điện. Nếu trong một bức điện chỉ có thể phát hiện một cách chắc chắn $k$ bit bị lỗi, thì $\\text{HD} = k + 1$. Ví dụ, nếu một lỗi duy nhất có thể phát hiện được một cách chắc chắn (như trong phương pháp dùng parity bit 1 chiều), thì khoảng cách Hamming là 2. Đây là giá trị tối thiểu mà một phương pháp truyền đòi hỏi. Các hệ thống bus trường thông dụng thường có khoảng cách Hamming là 4, các hệ thống đạt độ tin cậy rất cao với $\\text{HD} = 6$.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00430",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.1 Đặt vấn đề",
+        "Hiệu suất truyền dữ liệu"
+      ],
+      "pdf_pages": [
+        84
+      ],
+      "text": "Hiệu suất truyền dữ liệu $E$ là một thông số đặc trưng cho việc sử dụng hiệu quả các bức điện phục vụ chức năng bảo toàn dữ liệu, được tính bằng tỉ lệ số bit mang thông tin nguồn (bit dữ liệu) không bị lỗi trên toàn bộ số bit được truyền. Ta có:",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00431",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.1 Đặt vấn đề",
+        "Hiệu suất truyền dữ liệu"
+      ],
+      "pdf_pages": [
+        84
+      ],
+      "text": "$$E = \\frac{m(1 - p)^n}{n}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00432",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.1 Đặt vấn đề",
+        "Hiệu suất truyền dữ liệu"
+      ],
+      "pdf_pages": [
+        84
+      ],
+      "text": "- $m$: Số lượng bit dữ liệu trong mỗi bức điện\n- $n$: Chiều dài bức điện\n- $p$: Tỉ lệ bit lỗi",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00433",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.1 Đặt vấn đề",
+        "Hiệu suất truyền dữ liệu"
+      ],
+      "pdf_pages": [
+        84
+      ],
+      "text": "**Ví dụ 1:**  \n$m = 8$ bit  \n$n = 11$ bit (1 bit đầu + 8 bit dữ liệu + 1 bit chẵn lẻ + 1 bit cuối)  \n$p = 10^{-3}$  \nHiệu suất truyền dữ liệu $E = 0{,}72$.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00434",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.1 Đặt vấn đề",
+        "Hiệu suất truyền dữ liệu"
+      ],
+      "pdf_pages": [
+        84
+      ],
+      "text": "**Ví dụ 2:**  \n$m = 8$ bit  \n$n = 24$ bit (4 bit đầu + 8 bit dữ liệu + 8 bit CRC + 4 bit cuối)  \n$p = 10^{-3}$  \nHiệu suất truyền dữ liệu $E = 0{,}325$.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00435",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.1 Đặt vấn đề",
+        "Hiệu suất truyền dữ liệu"
+      ],
+      "pdf_pages": [
+        84,
+        85
+      ],
+      "text": "**Ví dụ 3:**  \n$m = 8$ bit  \n$n = 19$ bit (4 start bit + 8 bit dữ liệu + 3 bit CRC + 4 stop bit)  \n$p = 10^{-3}$  \nHiệu suất truyền dữ liệu $E = 0{,}413$.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00436",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.1 Đặt vấn đề",
+        "Hiệu suất truyền dữ liệu"
+      ],
+      "pdf_pages": [
+        85
+      ],
+      "text": "Rõ ràng, việc tăng lượng thông tin phụ trợ ở một chừng mực nào đó có thể tăng độ tin cậy cho dữ liệu, song hiệu quả truyền dữ liệu vì thế cũng giảm đi. Như đã bàn, nếu tỉ lệ bit lỗi $p = 0{,}5$ thì bức điện nhận được hoàn toàn không có giá trị. Điều đó có nghĩa là, số lượng bit kiểm lỗi không bao giờ cần thiết phải bằng hoặc lớn hơn một nửa số bit dữ liệu. So sánh ví dụ 2 và ví dụ 3, ta sẽ thấy sự lựa chọn 3 bit thông tin kiểm lỗi ở ví dụ 3 đúng đắn hơn trên cả phương diện hiệu quả truyền dữ liệu và độ tin cậy dữ liệu.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00438",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.2 Bit chẵn lẻ (Parity bit)"
+      ],
+      "pdf_pages": [
+        85
+      ],
+      "text": "Bit chẵn lẻ là một phương pháp kiểm tra lỗi đơn giản, được áp dụng rất rộng rãi. Nguyên tắc làm việc được mô tả như sau. Tùy theo tổng số các bit 1 trong thông tin nguồn là chẵn hay lẻ mà ta thêm vào một bit thông tin phụ trợ $p = 0$ hoặc $p = 1$, gọi là *parity bit*, hay bit chẵn lẻ. Trong trường hợp này, ta cũng gọi là parity bit một chiều. Phương pháp này rất đơn giản và hiệu quả. Giá trị của bit chẵn lẻ $p$ phụ thuộc vào cách chọn:",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00441",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.2 Bit chẵn lẻ (Parity bit)"
+      ],
+      "pdf_pages": [
+        85
+      ],
+      "text": "Giả sử chỉ một hoặc ba bit trong bức điện gửi đi bị đảo, bên nhận sẽ so sánh và phát hiện được. Nhưng chỉ cần hai bit trong một bức điện bị lỗi, thì bên nhận sẽ không phát hiện được nhờ bit chẵn lẻ. Nói một cách khác, số bit lỗi chắc chắn phát hiện được ở đây là chỉ 1. Vì vậy, khoảng cách Hamming của phương pháp bit chẵn lẻ một chiều luôn là 2. Điều này nói lên khả năng phát hiện lỗi thấp, vì vậy bit chẵn lẻ ít khi được dùng độc lập mà thường phải kết hợp với các phương pháp khác.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00452",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.3 Bit chẵn lẻ 2 chiều"
+      ],
+      "pdf_pages": [
+        87
+      ],
+      "text": "Ta xét tiếp trường hợp 4 bit bị lỗi cùng nằm ở 2 hàng và 2 cột bất kỳ. Cách tính chẵn lẻ theo cả hai chiều đều không phát hiện được, tuy xác suất xảy ra tình huống này rất nhỏ. Vậy khoảng cách Hamming của mã dữ liệu thực hiện theo phương pháp này là 4.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00455",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.4 CRC"
+      ],
+      "pdf_pages": [
+        88
+      ],
+      "text": "CRC (*Cyclic Redundancy Check*) còn được gọi là phương pháp mã đa thức hoặc mã vòng. Phương pháp này được sử dụng trong hầu hết các hệ thống truyền thông. Tuy cái tên của nó không biểu hiện nhiều, nhưng ý tưởng ở đây là thông tin kiểm lỗi (ở đây được gọi là *checksum*) phải được tính bằng một thuật toán thích hợp, trong đó giá trị mỗi bit của thông tin nguồn đều được tham gia nhiều lần vào quá trình tính toán.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00457",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.4 CRC"
+      ],
+      "pdf_pages": [
+        88
+      ],
+      "text": "- Dạng đa thức: $G = x^7 + x^6 + x^5 + (0x^4 + 0x^3) + x^2 + (0x^1) + 1$\n- Dạng nhị phân: $G = \\{11100101\\}$\n- Dạng octal: $G = \\{345\\}$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00459",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.4 CRC",
+        "Nguyên tắc cơ bản của phương pháp CRC"
+      ],
+      "pdf_pages": [
+        88
+      ],
+      "text": "Giả sử đa thức $G$ có bậc $n$, ví dụ $x^3 + x + 1$ tương ứng với dãy bit `{1011}`. Dãy bit mang thông tin nguồn $I$ được thêm vào $n$ bit 0 và coi như một đa thức nhị phân $P$. Ví dụ thông tin nguồn là `{110101}` thì sau khi thêm 3 bit 0, ta có dãy bit `{110101000}` tương ứng với đa thức $P = x^8 + x^7 + x^5 + x^3$.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00461",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.4 CRC",
+        "Nguyên tắc cơ bản của phương pháp CRC"
+      ],
+      "pdf_pages": [
+        88
+      ],
+      "text": "$$1 - 1 = 0 \\qquad 0 - 0 = 0 \\qquad 1 - 0 = 1 \\qquad 0 - 1 = 1$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00462",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.4 CRC",
+        "Nguyên tắc cơ bản của phương pháp CRC"
+      ],
+      "pdf_pages": [
+        88,
+        89
+      ],
+      "text": "- Không cần quan tâm tới kết quả của phép chia, phần dư $R$ (lấy $n$ chữ số) của phép chia được thay thế vào chỗ của $n$ chữ 0 bổ sung trong $P$, tức là ta có $D = P + R$. Theo tính chất của phép chia đa thức nhị phân, nếu $D - R$ chia hết cho $G$ thì $D = P + R$ cũng vậy. $R$ được gọi là *checksum* và $D$ chính là dãy bit được gửi đi thay cho $I$.\n- Giả sử dãy bit nhận được là $D'$ không chia hết cho $G$ thì tức là $D$ khác $D'$, ta có thể khẳng định được rằng bức điện chắc chắn bị lỗi. Ngược lại, nếu $D'$ chia hết cho $G$, thì xác suất rất cao là bức điện nhận được không có lỗi. Ta nói “xác suất cao”, bởi mỗi bit trong thông tin nguồn tham gia nhiều vòng (*cyclic*) vào tính toán thông tin bổ trợ nên khả năng “dữ kiện sai mà kết quả đúng” là rất ít.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00464",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.4 CRC",
+        "Ví dụ minh họa"
+      ],
+      "pdf_pages": [
+        89
+      ],
+      "text": "- Thông tin cần truyền $I = 110101$\n- Đa thức quy ước $G = 1011$ (tức $x^3 + x + 1$)\n- Thêm 3 bit 0 vào thông tin nguồn $I$, ta có $P = 110101000$\n- Chia đa thức $P : G$ theo kiểu nhị phân:\n  `110101000 : 1011 = 111101`, phần dư $R = 0111$ (3 bit: `111`).\n- Dãy bit được chuyển đi: $D = P + R = 110101111$\n- Giả sử dữ liệu nhận được là $D' = 110101111$\n- Chia đa thức $D' : G$:\n  `110101111 : 1011 = 111101`, phần dư `0000` $\\rightarrow$ Xác suất rất cao là không có lỗi.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00466",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.4 CRC",
+        "Ví dụ minh họa"
+      ],
+      "pdf_pages": [
+        89
+      ],
+      "text": "Như ta thấy, khả năng phát hiện lỗi được đặc trưng qua khoảng cách Hamming phụ thuộc hoàn toàn vào cách chọn đa thức quy ước $G$. Tuy nhiên, để phương pháp này đạt được hiệu quả tối ưu, cần cân nhắc cả tới quan hệ giữa chiều dài của dãy bit mang thông tin nguồn và bậc của đa thức $G$. Một cách ký hiệu thường được dùng để chỉ quan hệ này được gọi là mã $(m, n)$, trong đó $m$ là tổng số bit và $n$ là số bit mang dữ liệu. Một cấu trúc bức điện theo tiêu chuẩn DIN 19 244:",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00467",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.4 CRC",
+        "Ví dụ minh họa"
+      ],
+      "pdf_pages": [
+        90
+      ],
+      "text": "- Tên gọi: Mã $(8i + 8, 8i)$, với $i = 1 \\dots 15$ là số byte (octet) của dữ liệu\n- Lớp cấu trúc (*format class*): FT2\n- Đa thức phát: $G = 11100101$, tức $x^7 + x^6 + x^5 + x^2 + 1$\n- Khoảng cách Hamming: $\\text{HD} = 4$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00468",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.4 CRC",
+        "Ví dụ minh họa"
+      ],
+      "pdf_pages": [
+        90
+      ],
+      "text": "Ví dụ với $i = 7$, ta sẽ có mã $(64, 56)$, tức bức điện dài 8 byte chứa 7 byte dữ liệu. Trong 8 bit kiểm lỗi có 7 bit là phần dư $R$ được tính theo phương pháp CRC, bit còn lại chính là parity bit chẵn của $R$, sau đó giá trị mỗi bit lại được đảo lại.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00473",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.5 Nhồi bit (Bit Stuffing)"
+      ],
+      "pdf_pages": [
+        90
+      ],
+      "text": "Ví dụ với $n = 5$ (như ở CAN-Bus):",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00474",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.5 Nhồi bit (Bit Stuffing)"
+      ],
+      "pdf_pages": [
+        90,
+        91
+      ],
+      "text": "- Thông tin nguồn $I = 0111111$\n- Thông tin gửi đi $D = 011111\\underline{0}1$\n- Nếu thông tin nhận được $D' = 011111\\underline{0}1$, bên nhận có thể coi xác suất cao không có lỗi, thông tin nguồn $I$ sẽ được hồi phục bằng cách bỏ đi bit 0 đứng sau năm bit 1 (gạch chân).\n- Nếu thông tin nhận được $D' = 111111\\underline{0}1$, qua mẫu bit đặc biệt bên nhận sẽ phát hiện ra lỗi.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00541",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.8 Kỹ thuật truyền dẫn",
+        "2.8.1 Phương thức truyền dẫn tín hiệu",
+        "Truyền dẫn chênh lệch đối xứng"
+      ],
+      "pdf_pages": [
+        99
+      ],
+      "text": "- **$V_{OD}$:** Điện áp chênh lệch đầu ra của bộ kích thích qua trở đầu cuối (giữa hai dây A và B), còn được gọi là điện áp đầu cuối (*termination voltage*) $V_T$. $V_{OD}$ không phụ thuộc vào điện áp của đất. Theo chuẩn quy định thì $V_{OD}$ tối thiểu phải đạt 1,5V tại đầu ra của bộ kích thích. Dọc theo đường dây dài, điện áp này sẽ bị suy giảm bởi điện trở DC hoặc bị sai lệch do nhiễu, tuy nhiên bộ thu chỉ cần mức 200mV để có thể xác định trạng thái logic của tín hiệu.\n- **$V_{OS}$:** Điện áp dịch của bộ kích thích (*driver's offset voltage*), còn được gọi là điện áp chế độ chung đầu ra $V_{OC}$ (*output common mode voltage*). Nó được xác định bằng chênh lệch từ điểm giữa của tải đầu ra so sánh với đất của bộ kích thích. $V_{OC}$ liên quan trực tiếp tới điện áp chế độ chung $V_{CM}$ (*common mode voltage*).\n- **$V_{CM}$:** Điện áp chế độ chung, được tính bằng giá trị trung bình của điện áp hai dây, tức là $V_A$ và $V_B$, có kể tới nhiễu và chênh lệch điện áp đất. $V_{CM}$ cũng được tính như sau:",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00542",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.8 Kỹ thuật truyền dẫn",
+        "2.8.1 Phương thức truyền dẫn tín hiệu",
+        "Truyền dẫn chênh lệch đối xứng"
+      ],
+      "pdf_pages": [
+        99
+      ],
+      "text": "$$V_{CM} = V_{OS} + V_{NOISE} + V_{GPD}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00577",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.8 Kỹ thuật truyền dẫn",
+        "2.8.3 RS-422"
+      ],
+      "pdf_pages": [
+        105
+      ],
+      "text": "| Thông số | Điều kiện | Tối thiểu | Tối đa |\n|---|---|---:|---:|\n| Điện áp đầu ra hở mạch | — | — | ±10 V |\n| Điện áp đầu ra khi có tải | $R_T = 100\\text{ }\\Omega$ | ±2 V | — |\n| Trở kháng đầu ra | — | — | 100 Ω |\n| Dòng ra ngắn mạch | — | — | ±150 mA |\n| Thời gian quá độ đầu ra | $R_T = 100\\text{ }\\Omega$ | — | $10\\%\\, T_B^*$ |\n| Điện áp chế độ chung đầu ra $V_{OC}$ | $R_T = 100\\text{ }\\Omega$ | — | ±3 V |\n| Độ nhạy cảm đầu vào | $-7\\text{ V} \\le V_{CM} \\le 7\\text{ V}$ | — | ±200 mV |\n| Điện áp chế độ chung $V_{CM}$ | — | −7 V | 7 V |\n| Trở kháng đầu vào | — | 4 kΩ | — |",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00586",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.8 Kỹ thuật truyền dẫn",
+        "2.8.4 RS-485",
+        "Đặc tính điện học"
+      ],
+      "pdf_pages": [
+        106
+      ],
+      "text": "| Thông số | Điều kiện | Tối thiểu | Tối đa |\n|---|---|---:|---:|\n| Điện áp đầu ra hở mạch | — | ±1,5 V | ±6 V |\n| Điện áp đầu ra khi có tải | $R_{LOAD} = 54\\text{ }\\Omega$ | ±1,5 V | ±5 V |\n| Dòng ra ngắn mạch | — | — | ±250 mA |\n| Thời gian quá độ đầu ra | $R_{LOAD} = 54\\text{ }\\Omega;\\ C_{LOAD} = 54\\text{ pF}$ | — | $30\\%\\, T_B^*$ |\n| Điện áp chế độ chung đầu ra $V_{OC}$ | $R_{LOAD} = 54\\text{ }\\Omega$ | −1 V | 3 V |\n| Độ nhạy cảm đầu vào | $-7\\text{ V} \\le V_{CM} \\le 12\\text{ V}$ | — | ±200 mV |\n| Điện áp chế độ chung $V_{CM}$ | — | −7 V | 12 V |\n| Trở kháng đầu vào | — | 12 kΩ | — |",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00638",
+      "chapter": "Chương 2: Cơ sở kỹ thuật",
+      "heading_path": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.8 Kỹ thuật truyền dẫn",
+        "2.8.5 MBP (IEC 1158-2)"
+      ],
+      "pdf_pages": [
+        114
+      ],
+      "text": "Chiều dài tối đa của một đoạn mạng một mặt phụ thuộc vào công suất nguồn nuôi, mặt khác phụ thuộc vào số trạm tham gia. Có thể tính toán chiều dài này một cách tương đối dựa vào Bảng 2.7. Tổng dòng tiêu hao ở cột thứ nhất được tính bằng tổng tiêu hao của các trạm, cộng với dòng dự trữ 9 mA mỗi đoạn mạng cho thiết bị ngắt lỗi FDE (*Fault Disconnection Equipment*). Trong điều khiển quá trình, một trạm có sự cố không được phép làm tê liệt cả đoạn mạng. Vì vậy, FDE được tích hợp trong mỗi trạm và có nhiệm vụ tách trạm liên quan ra khỏi đoạn bus, trong trường hợp trạm đó tiêu hao dòng quá lớn vì lý do sự cố bên trong.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00652",
+      "chapter": "Chương 3: Các thành phần hệ thống mạng",
+      "heading_path": [
+        "Chương 3: Các thành phần hệ thống mạng",
+        "3.1 Phương tiện truyền dẫn"
+      ],
+      "pdf_pages": [
+        117
+      ],
+      "text": "$$\\text{Tốc độ bit tối đa (bit/s)} = 2H \\log_2 X$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00653",
+      "chapter": "Chương 3: Các thành phần hệ thống mạng",
+      "heading_path": [
+        "Chương 3: Các thành phần hệ thống mạng",
+        "3.1 Phương tiện truyền dẫn"
+      ],
+      "pdf_pages": [
+        117
+      ],
+      "text": "trong đó $H$ là băng thông của kênh truyền và $X$ là số mức trạng thái tín hiệu được sử dụng trong mã hóa bit. Đối với các hệ thống mạng truyền thông công nghiệp sử dụng tín hiệu nhị phân, ta có $X = 2$ và tốc độ bit (tính bằng bit/s) sẽ không bao giờ vượt quá hai lần độ rộng băng thông.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00654",
+      "chapter": "Chương 3: Các thành phần hệ thống mạng",
+      "heading_path": [
+        "Chương 3: Các thành phần hệ thống mạng",
+        "3.1 Phương tiện truyền dẫn"
+      ],
+      "pdf_pages": [
+        117,
+        118
+      ],
+      "text": "Bên cạnh sự hạn chế bởi băng thông của kênh truyền dẫn, tốc độ truyền tối đa thực tế còn bị giảm đáng kể bởi tác động của nhiễu. Shannon đã chỉ ra rằng, tốc độ truyền bit tối đa của một kênh truyền dẫn có băng thông $H$ (Hz) và tỉ lệ tín hiệu-nhiễu $S/N$ (*signal-to-noise ratio*) được tính theo công thức:",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00655",
+      "chapter": "Chương 3: Các thành phần hệ thống mạng",
+      "heading_path": [
+        "Chương 3: Các thành phần hệ thống mạng",
+        "3.1 Phương tiện truyền dẫn"
+      ],
+      "pdf_pages": [
+        118
+      ],
+      "text": "$$\\text{Tốc độ bit tối đa (bit/s)} = H \\log_2(1 + S/N)$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00694",
+      "chapter": "Chương 3: Các thành phần hệ thống mạng",
+      "heading_path": [
+        "Chương 3: Các thành phần hệ thống mạng",
+        "3.1 Phương tiện truyền dẫn",
+        "3.1.3 Cáp quang"
+      ],
+      "pdf_pages": [
+        123
+      ],
+      "text": "$$\\alpha \\ge \\arctan\\left(\\frac{n_1}{n_2}\\right)$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00697",
+      "chapter": "Chương 3: Các thành phần hệ thống mạng",
+      "heading_path": [
+        "Chương 3: Các thành phần hệ thống mạng",
+        "3.1 Phương tiện truyền dẫn",
+        "3.1.3 Cáp quang"
+      ],
+      "pdf_pages": [
+        123
+      ],
+      "text": "*Hình 3.7: Nguyên tắc phản xạ toàn phần ($n_1 > n_2$)*",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00698",
+      "chapter": "Chương 3: Các thành phần hệ thống mạng",
+      "heading_path": [
+        "Chương 3: Các thành phần hệ thống mạng",
+        "3.1 Phương tiện truyền dẫn",
+        "3.1.3 Cáp quang"
+      ],
+      "pdf_pages": [
+        123
+      ],
+      "text": "Một sợi cáp quang bao gồm một sợi lõi, một lớp bọc và một lớp vỏ bảo vệ. Sợi lõi cũng như lớp bọc có thể được làm bằng thủy tinh hoặc chất dẻo trong suốt. Một tia ánh sáng với góc lệch $\\varphi$ so với chiều dọc cáp dẫn — tính theo công thức sau — sẽ được nắn đi theo một đường zích zắc đều đặn:",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00699",
+      "chapter": "Chương 3: Các thành phần hệ thống mạng",
+      "heading_path": [
+        "Chương 3: Các thành phần hệ thống mạng",
+        "3.1 Phương tiện truyền dẫn",
+        "3.1.3 Cáp quang"
+      ],
+      "pdf_pages": [
+        123
+      ],
+      "text": "$$\\sin\\varphi = \\sqrt{n_1^2 - n_2^2}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b00906",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.1 PROFIBUS",
+        "4.1.5 Cấu trúc bức điện"
+      ],
+      "pdf_pages": [
+        157
+      ],
+      "text": "Một bức điện (*telegram*) trong giao thức thuộc lớp 2 của PROFIBUS được gọi là khung (*frame*). Ba loại khung có khoảng cách Hamming là 4 và một loại khung đặc biệt đánh dấu một token được quy định như sau:",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01063",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.2 CAN",
+        "4.2.4 Cấu trúc bức điện",
+        "Khung dữ liệu / yêu cầu dữ liệu"
+      ],
+      "pdf_pages": [
+        181
+      ],
+      "text": "$$G = X^{15} + X^{14} + X^{10} + X^8 + X^7 + X^4 + X^3 + 1$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01122",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.3 DeviceNet",
+        "4.3.1 Cơ chế giao tiếp"
+      ],
+      "pdf_pages": [
+        189,
+        190
+      ],
+      "text": "Việc đặt cấu hình và tham số cho các thiết bị trong khi đưa vào hoạt động cũng như trong khi vận hành không gây ảnh hưởng đáng kể tới tính năng thời gian của ứng dụng điều khiển. Bên cạnh đó, có thể thực hiện chức năng thu thập dữ liệu một cách định kỳ hoặc theo nhu cầu, phục vụ các ứng dụng giao diện người máy, vẽ đồ thị và phân tích, quản lý công thức, bảo dưỡng và gỡ rối.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01219",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.4 Modbus",
+        "4.4.4 Bảo toàn dữ liệu",
+        "Kiểm soát LRC"
+      ],
+      "pdf_pages": [
+        205
+      ],
+      "text": "Trong chế độ ASCII, phần thông tin kiểm lỗi của khung thông báo dựa trên phương pháp LRC (*Longitudinal Redundancy Check*). Dãy bit nguồn được áp dụng để tính mã LRC bao gồm phần địa chỉ, mã hàm và phần dữ liệu. Các ô khởi đầu cũng như kết thúc khung không tham gia vào tính toán. Mã LRC ở đây dài 8 bit (truyền hai ký tự ASCII), được tính bằng cách cộng đại số toàn bộ các byte của dãy bit nguồn (không để ý tới tràn), sau đó lấy phần bù hai của kết quả.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01221",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.4 Modbus",
+        "4.4.4 Bảo toàn dữ liệu",
+        "Kiểm soát CRC"
+      ],
+      "pdf_pages": [
+        205
+      ],
+      "text": "Mã CRC được áp dụng trong chế độ RTU dài 16 bit. Đa thức phát được sử dụng $G = 1010\\,0000\\,0000\\,0001$. Khi đưa vào khung thông báo, byte thấp của mã CRC được gửi đi trước, tiếp sau là byte cao.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01261",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.5 INTERBUS",
+        "4.5.3 Cơ chế giao tiếp"
+      ],
+      "pdf_pages": [
+        212
+      ],
+      "text": "Trong một chu kỳ bus, trạm chủ sẽ đọc từ bộ nhớ đệm và gửi trong một khung tổng hợp các dữ liệu đầu ra của tất cả các trạm. Theo một chiều xoay vòng được quy định sẵn, khung tổng hợp hay thanh ghi dịch chuyển đó sẽ lần lượt tới từng trạm. Mỗi thiết bị được cấp phát một khe thời gian tương ứng với một “khoang” trong thanh ghi để thực hiện chức năng trao đổi dữ liệu. Khoảng thời gian đó cho phép một trạm đọc dữ liệu đầu vào hoặc/và ghi dữ liệu đầu ra trong khoang riêng. Thời gian tổng cộng mà tất cả các trạm cần sẽ tương đương với chiều dài của khung tổng hợp.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01267",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.5 INTERBUS",
+        "4.5.3 Cơ chế giao tiếp"
+      ],
+      "pdf_pages": [
+        213
+      ],
+      "text": "Bên cạnh dữ liệu quá trình mang tính chất tuần hoàn, một trạm cũng có thể gửi hoặc nhận kèm dữ liệu tham số khi cần thiết nội trong khe thời gian cho phép. Mỗi thành viên có nhu cầu trao đổi dữ liệu tham số sẽ được cấp một khe thời gian dài từ 2–16 Byte. Một khối dữ liệu lớn sẽ được cắt ra nhiều phần nhỏ để lần lượt gửi kèm theo dữ liệu quá trình, vì thế không ảnh hưởng đáng kể tới việc trao đổi dữ liệu tuần hoàn. Sau mỗi chu kỳ bus, một phần khối dữ liệu tham số được truyền xong. Việc chia nhỏ khối dữ liệu thành các phần nhỏ tại trạm gửi cũng như việc lắp ghép các phần nhỏ trở lại tại trạm nhận thuộc chức năng của lớp liên kết dữ liệu, người sử dụng không cần can thiệp tới. Nguyên tắc truyền kết hợp dữ liệu quá trình và dữ liệu tham số được minh họa trên Hình 4.23.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01346",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.6 AS-i",
+        "4.6.6 Bảo toàn dữ liệu"
+      ],
+      "pdf_pages": [
+        225
+      ],
+      "text": "Mặc dù theo lý thuyết thì khoảng cách Hamming của phương pháp bit chẵn/lẻ chỉ là 2, nhưng tỉ lệ lỗi còn lại (xác suất một bức điện bị lỗi không phát hiện được) được đánh giá là rất thấp. Ví dụ, ngay cả khi tỉ lệ bit lỗi là 0,0012 (tức khoảng 200 lỗi/s) thì khoảng cách trung bình giữa hai lần lỗi của các bức điện trạm chủ lớn hơn 10 năm.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01347",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.6 AS-i",
+        "4.6.6 Bảo toàn dữ liệu"
+      ],
+      "pdf_pages": [
+        225
+      ],
+      "text": "Mỗi bức điện bị lỗi sẽ phải gửi lại. Vì lý do các bức điện ngắn nên việc gửi lại các bức điện lỗi chỉ gây ảnh hưởng đáng kể tới thời gian chu kỳ bus khi tỉ lệ bit lỗi rất lớn. Ví dụ với 31 trạm tớ, trong trường hợp truyền không có lỗi thì trong một chu kỳ bus có 33 bức điện kể cả 2 bức điện thông báo tham số được trao đổi. Thời gian chu kỳ bus sẽ là:",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01348",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.6 AS-i",
+        "4.6.6 Bảo toàn dữ liệu"
+      ],
+      "pdf_pages": [
+        226
+      ],
+      "text": "$$33 \\times 25\\text{ bit} \\times 6\\text{ }\\mu\\text{s/bit} = 4{,}95\\text{ ms}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01350",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.6 AS-i",
+        "4.6.6 Bảo toàn dữ liệu"
+      ],
+      "pdf_pages": [
+        226
+      ],
+      "text": "$$34 \\times 25\\text{ bit} \\times 6\\text{ }\\mu\\text{s/bit} = 5{,}1\\text{ ms}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01352",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.6 AS-i",
+        "4.6.6 Bảo toàn dữ liệu"
+      ],
+      "pdf_pages": [
+        226
+      ],
+      "text": "$$43 \\times 25\\text{ bit} \\times 6\\text{ }\\mu\\text{s/bit} = 6{,}45\\text{ ms}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01388",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.7 Foundation Fieldbus",
+        "4.7.4 Cấu trúc bức điện"
+      ],
+      "pdf_pages": [
+        232
+      ],
+      "text": "Quá trình xây dựng bức điện qua từng lớp giao thức của Foundation Fieldbus được minh họa trên Hình 4.36. Độ dài mỗi ô trong bức điện được tính bằng byte. Dữ liệu sử dụng tối đa là 251 byte trong một bức điện. Qua mỗi lớp trong ngăn giao thức, bức điện lại được gắn thêm phần thông tin liên quan tới việc xử lý giao thức ở lớp đó. Ví dụ, phần FMS PCI mô tả kiểu đối tượng VFD và dịch vụ FMS được sử dụng, phần DLL PCI mang thông tin về cơ chế giao tiếp và kiểu liên kết. Ở lớp vật lý, khung tạo ra từ lớp liên kết dữ liệu còn được gắn thêm ô khởi đầu và các ô ngăn cách phục vụ mục đích đồng bộ hóa nhịp cũng như nhận biết đầu cuối của bức điện.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01464",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.8 Ethernet",
+        "4.8.4 Cấu trúc bức điện"
+      ],
+      "pdf_pages": [
+        244
+      ],
+      "text": "$$lv < 100.000.000\\,n,$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01467",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.8 Ethernet",
+        "4.8.4 Cấu trúc bức điện"
+      ],
+      "pdf_pages": [
+        244
+      ],
+      "text": "$$G(x) = x^{32} + x^{26} + x^{23} + x^{22} + x^{16} + x^{12} + x^{11} + x^{10} + x^8 + x^7 + x^5 + x^4 + x^2 + x + 1$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01471",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.8 Ethernet",
+        "4.8.5 Truy nhập bus"
+      ],
+      "pdf_pages": [
+        244,
+        245
+      ],
+      "text": "Thời gian lan truyền tín hiệu một lần qua lại đường truyền được gọi là khe thời gian. Giá trị này được tính cho tối đa 2,5 km đường truyền và bốn bộ lặp là 512 thời gian bit hay 51,2 μs. Sau lần xảy ra xung đột đầu tiên, mỗi trạm sẽ chọn ngẫu nhiên 0 hoặc 1 lần khe thời gian chờ trước khi thử gửi lại. Nếu hai trạm ngẫu nhiên cùng chọn một khoảng thời gian, hoặc có sự xung đột mới với một trạm thứ ba, thì số khe thời gian lựa chọn chờ sẽ là 0, 1, 2 hoặc 3. Sau lần xung đột thứ $i$, số khe thời gian chọn ngẫu nhiên nằm trong khoảng từ 0 tới $2^i - 1$. Tuy nhiên, sau mười lần xung đột, số khe thời gian chờ tối đa sẽ được giữ lại ở con số 1023. Sau 16 lần xung đột liên tiếp, các trạm sẽ coi là lỗi hệ thống và báo trở lại lớp giao thức phía trên. Thuật toán nổi tiếng này được gọi là *Binary Exponential Backoff* (BEB).",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01473",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.8 Ethernet",
+        "4.8.6 Hiệu suất đường truyền và tính năng thời gian thực"
+      ],
+      "pdf_pages": [
+        245
+      ],
+      "text": "Với giả thiết tải tương đối lớn và không thay đổi, hiệu suất đường truyền tối ưu trong mạng Ethernet được xác định theo công thức ([1])",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01474",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.8 Ethernet",
+        "4.8.6 Hiệu suất đường truyền và tính năng thời gian thực"
+      ],
+      "pdf_pages": [
+        245
+      ],
+      "text": "$$\\text{Hiệu suất tối ưu} = \\frac{1}{1 + 2evl/cn}$$",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01475",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.8 Ethernet",
+        "4.8.6 Hiệu suất đường truyền và tính năng thời gian thực"
+      ],
+      "pdf_pages": [
+        245
+      ],
+      "text": "với $e$ là giá trị tối ưu cho số khe thời gian tranh chấp trên một khung, $v$ là tốc độ truyền, $l$ là chiều dài dây dẫn, $c$ là tốc độ lan truyền tín hiệu và $n$ là chiều dài trung bình của một khung tính bằng bit. Hiệu suất tối ưu là một giá trị lý tưởng, chỉ đạt được khi đường truyền được sử dụng liên tục và hầu như không có xung đột trên đường truyền. Khi số lượng trạm tăng lên, nếu không có sự điều khiển ở lớp giao thức phía trên thì hiệu suất sẽ giảm đi đáng kể. Trên Hình 4.44 là đồ thị mô tả quan hệ giữa hiệu suất đường truyền và số lượng trung bình các trạm đồng thời chờ gửi thông tin. Lưu ý, số trạm ghi trên trục hoành không phải là số trạm trong mạng. Hiệu suất thực tế rất khó có thể xác định một cách chính xác cho một cấu hình mạng.",
+      "status": "candidate_ocr",
+      "executable": false
+    },
+    {
+      "id": "b01476",
+      "chapter": "Chương 4: Các hệ thống bus tiêu biểu",
+      "heading_path": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.8 Ethernet",
+        "4.8.6 Hiệu suất đường truyền và tính năng thời gian thực"
+      ],
+      "pdf_pages": [
+        245,
+        246
+      ],
+      "text": "Như vậy, việc tăng tốc độ hoặc khoảng cách truyền đều dẫn tới giảm giá trị hiệu suất tối ưu. Nhưng điều đó không có nghĩa là tăng tốc độ truyền sẽ ảnh hưởng xấu tới tính năng thời gian thực của hệ thống. Lưu ý sự khác nhau giữa hiệu suất sử dụng đường truyền (tối ưu) và tính năng thời gian thực của hệ thống. Mặc dù phương pháp truy nhập bus là ngẫu nhiên, tính năng thời gian thực có thể cải thiện rất nhiều nếu cơ chế giao tiếp của các lớp trên được thiết kế hợp lý. Cụ thể, thông qua cơ chế giao tiếp phía trên ta có thể bổ sung biện pháp kiểm soát truy nhập và tránh được xung đột. Ví dụ, trong một mạng cấp thấp có thể thực hiện cơ chế giao tiếp chủ/tớ và hỏi tuần tự. Nếu chỉ có một trạm chủ thì việc xảy ra xung đột sẽ không xảy ra, trừ trường hợp có các thông báo đột xuất. Nếu số lượng trạm chủ là 2, ta có thể tính xác suất trường hợp các trạm phải thử nhiều lần sau khi xảy ra xung đột. Theo thuật toán BEB, xác suất hai trạm xung đột tới lần thứ 2 là 0,5, lần thứ 3 là $0{,}5/4 = 0{,}125$, lần thứ 4 là $0{,}125/8 = 0{,}015625$,... Tổng quát, khi đã xảy ra xung đột thì xác suất hai trạm lại xung đột tới lần thứ $i$ ($i > 2$) là $p(i) = p(i-1)/2^{i-1}$. Có thể thấy, khi số lượng trạm có thể cùng xung đột nhiều hơn 2 thì việc tính toán sẽ trở nên phức tạp hơn rất nhiều.",
+      "status": "candidate_ocr",
+      "executable": false
+    }
+  ]
+}

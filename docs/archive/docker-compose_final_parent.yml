@@ -1,0 +1,29 @@
+services:
+  ai4industry:
+    image: ai4industry:final-rc52-hotfix1
+    build:
+      context: .
+      dockerfile: deploy_final/Dockerfile
+    platform: linux/amd64
+    restart: unless-stopped
+    ports:
+      - "${AI4I_BIND_ADDRESS:-127.0.0.1}:9010:8000"
+    environment:
+      AI4I_DEV34_MODE: "${TEXT_MODE:-shadow}"
+      AI4I_DEV40_MODE: "${VISUAL_MODE:-shadow}"
+      AI4I_DEV51_COMPAT: "${COMPAT_MODE:-shadow}"
+      AI4I_DEV52_MODE: "${CALC_MODE:-shadow}"
+      AI4I_DEV30_QA: "off"
+      AI4I_DEV34_QA: "off"
+      AI4I_DEV40_QA: "off"
+      AI4I_DEV51_QA: "off"
+      AI4I_DEV40_GC_QA: "off"
+      AI4I_DEV40_GC_FREEZE: "off"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    shm_size: "2gb"

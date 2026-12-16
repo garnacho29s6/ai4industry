@@ -1,0 +1,371 @@
+{
+  "ft2_total": {
+    "expression": "m=8(i+1)",
+    "domain": "1≤i≤15 octets",
+    "source": {
+      "block_id": "b00467",
+      "pdf_pages": [
+        90
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF page check"
+    },
+    "status": "verified",
+    "scope": "FT2",
+    "target": "total_bits",
+    "target_unit": "bit",
+    "fields": [
+      {
+        "symbol": "i",
+        "quantity": "payload_octets",
+        "unit": "byte"
+      }
+    ]
+  },
+  "ft2_payload": {
+    "expression": "i=m/8−1",
+    "domain": "m multiple of 8, 16≤m≤128 bits",
+    "source": {
+      "block_id": "b00467",
+      "pdf_pages": [
+        90
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF page check"
+    },
+    "status": "verified",
+    "scope": "FT2",
+    "target": "payload_octets",
+    "target_unit": "byte",
+    "fields": [
+      {
+        "symbol": "m",
+        "quantity": "total_bits",
+        "unit": "bit"
+      }
+    ]
+  },
+  "mbp_current": {
+    "expression": "I_total=N I_station+9 mA",
+    "domain": "one MBP segment; equal station current ≥10 mA; 1≤N≤32; not a feasibility guarantee",
+    "source": {
+      "block_id": "b00638",
+      "pdf_pages": [
+        114
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF page check"
+    },
+    "status": "verified",
+    "scope": "MBP",
+    "target": "total_current",
+    "target_unit": "mA",
+    "fields": [
+      {
+        "symbol": "N",
+        "quantity": "stations",
+        "unit": "count"
+      },
+      {
+        "symbol": "I_station",
+        "quantity": "station_current",
+        "unit": "mA"
+      },
+      {
+        "symbol": "I_FDE",
+        "quantity": "reserve_current",
+        "unit": "mA"
+      }
+    ]
+  },
+  "modbus_ascii": {
+    "expression": "L=9+2d characters",
+    "domain": "d counts data octets, not encoded characters",
+    "source": {
+      "block_id": "b01191",
+      "pdf_pages": [
+        201
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF page check"
+    },
+    "status": "verified",
+    "scope": "Modbus ASCII",
+    "target": "frame_characters",
+    "target_unit": "ký tự",
+    "fields": [
+      {
+        "symbol": "d",
+        "quantity": "payload_octets",
+        "unit": "byte"
+      }
+    ]
+  },
+  "modbus_rtu": {
+    "expression": "L=4+d bytes",
+    "domain": "exclude silent intervals; d counts data octets; for bits explicitly exclude UART framing bits",
+    "source": {
+      "block_id": "b01198",
+      "pdf_pages": [
+        202
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF page check"
+    },
+    "status": "verified",
+    "scope": "Modbus RTU",
+    "target": "frame_octets",
+    "target_unit": "byte or bit with explicit serial framing exclusion",
+    "fields": [
+      {
+        "symbol": "d",
+        "quantity": "payload_octets",
+        "unit": "byte"
+      }
+    ]
+  },
+  "modbus_gap": {
+    "expression": "T_gap≥3.5 T_char",
+    "domain": "RTU interframe silent interval; target minimum",
+    "source": {
+      "pdf_pages": [
+        202
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF page check",
+      "note": "Khung RTU paragraph before Hình 4.18"
+    },
+    "status": "verified",
+    "scope": "Modbus RTU",
+    "target": "minimum_silence",
+    "target_unit": "s",
+    "fields": [
+      {
+        "symbol": "T_char",
+        "quantity": "character_time",
+        "unit": "s"
+      }
+    ]
+  },
+  "rz_frequency": {
+    "expression": "f_max=f_clock",
+    "domain": "RZ according to textbook",
+    "source": {
+      "block_id": "b00499",
+      "pdf_pages": [
+        94
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF page check"
+    },
+    "status": "verified",
+    "scope": "RZ",
+    "target": "maximum_signal_frequency",
+    "target_unit": "Hz",
+    "fields": [
+      {
+        "symbol": "f_clock",
+        "quantity": "clock_frequency",
+        "unit": "Hz"
+      }
+    ]
+  },
+  "vcm_average": {
+    "expression": "V_CM=(V_A+V_B)/2",
+    "domain": "same reference potential; receiver-side voltages",
+    "source": {
+      "pdf_pages": [
+        99
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF page check",
+      "note": "VCM definition below Hình 2.33"
+    },
+    "status": "verified",
+    "scope": "differential transmission",
+    "target": "common_mode_voltage",
+    "target_unit": "V",
+    "fields": [
+      {
+        "symbol": "V_A",
+        "quantity": "wire_A_voltage",
+        "unit": "V"
+      },
+      {
+        "symbol": "V_B",
+        "quantity": "wire_B_voltage",
+        "unit": "V"
+      }
+    ]
+  },
+  "eth_preamble": {
+    "expression": "T=56/10^7 seconds",
+    "domain": "10 Mbit/s; preamble excludes SFD",
+    "source": {
+      "pdf_pages": [
+        243
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF page check",
+      "note": "Hình 4.43 and following paragraph"
+    },
+    "status": "verified",
+    "scope": "Ethernet 10 Mbit/s",
+    "target": "preamble_time",
+    "target_unit": "s",
+    "fields": []
+  },
+  "eth_addresses": {
+    "expression": "N=2^46",
+    "domain": "one address class, theoretical count",
+    "source": {
+      "block_id": "b01462",
+      "pdf_pages": [
+        243,
+        244
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF page check"
+    },
+    "status": "verified",
+    "scope": "Ethernet address class",
+    "target": "address_count",
+    "target_unit": "count",
+    "fields": []
+  },
+  "rs422_transition": {
+    "expression": "t_max=0.1 T_B",
+    "domain": "RS-422, R_T=100Ω",
+    "status": "verified",
+    "source": {
+      "pdf_pages": [
+        105
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check",
+      "block_id": "b00577"
+    },
+    "scope": "RS-422",
+    "target": "max_transition_time",
+    "target_unit": "s",
+    "fields": [
+      {
+        "symbol": "T_B",
+        "quantity": "bit_period",
+        "unit": "s"
+      },
+      {
+        "symbol": "R_T",
+        "quantity": "termination_resistance",
+        "unit": "Ω"
+      }
+    ]
+  },
+  "rs485_transition": {
+    "expression": "t_max=0.3 T_B",
+    "domain": "RS-485, R_LOAD=54Ω, C_LOAD=54pF",
+    "status": "verified",
+    "source": {
+      "pdf_pages": [
+        106
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check",
+      "block_id": "b00586"
+    },
+    "scope": "RS-485",
+    "target": "max_transition_time",
+    "target_unit": "s",
+    "fields": [
+      {
+        "symbol": "T_B",
+        "quantity": "bit_period",
+        "unit": "s"
+      },
+      {
+        "symbol": "R_LOAD",
+        "quantity": "load_resistance",
+        "unit": "Ω"
+      },
+      {
+        "symbol": "C_LOAD",
+        "quantity": "load_capacitance",
+        "unit": "pF"
+      }
+    ]
+  },
+  "can_frame": {
+    "expression": "L=44+8d or 64+8d bits",
+    "domain": "classic CAN standard/extended data frame, 0≤d≤8 bytes, no stuffing/interframe gap",
+    "status": "verified",
+    "source": {
+      "pdf_pages": [
+        180
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check",
+      "block_id": "b01062"
+    },
+    "scope": "classic CAN data frame",
+    "target": "frame_bits",
+    "target_unit": "bit",
+    "fields": [
+      {
+        "symbol": "d",
+        "quantity": "payload_octets",
+        "unit": "byte"
+      }
+    ]
+  },
+  "parity_2d": {
+    "expression": "L=(rows+1)(cols+1)",
+    "domain": "one parity row and column including corner bit",
+    "status": "verified",
+    "source": {
+      "pdf_pages": [
+        86
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check",
+      "block_id": "b00445"
+    },
+    "scope": "2D parity",
+    "target": "total_bits",
+    "target_unit": "bit",
+    "fields": [
+      {
+        "symbol": "rows",
+        "quantity": "data_rows",
+        "unit": "count"
+      },
+      {
+        "symbol": "cols",
+        "quantity": "data_columns",
+        "unit": "count"
+      }
+    ]
+  },
+  "beb_probability": {
+    "expression": "P(i)=product(2^-min(j,10),j=1..i-1)",
+    "domain": "two stations, conditional on first collision; independent uniform choices, 2≤i≤16; cap from p245",
+    "status": "verified",
+    "source": {
+      "pdf_pages": [
+        245,
+        246
+      ],
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check"
+    },
+    "scope": "Ethernet BEB two stations",
+    "target": "collision_probability",
+    "target_unit": "ratio",
+    "fields": [
+      {
+        "symbol": "i",
+        "quantity": "collision_index",
+        "unit": "count"
+      }
+    ]
+  }
+}

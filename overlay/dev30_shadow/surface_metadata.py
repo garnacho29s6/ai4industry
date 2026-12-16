@@ -1,0 +1,2 @@
+def surface(k,v):
+    return {'awg':f'AWG {v}','cable_type':f'cáp {v}','cable':f'cáp {v}','rate_kbit_s':f'tốc độ {v} kbit/s','supply_type':f'nguồn kiểu {v}','station_current_ma':f'dòng mỗi trạm {v} mA','total_current_ma':f'tổng dòng {v} mA','area_mm2':f'tiết diện {v} mm²','R_T_ohm':f'R_T = {v} Ω','R_LOAD_ohm':f'R_LOAD = {v} Ω','C_LOAD_pf':f'C_LOAD = {v} pF','VCM_range_v':f'VCM từ -7 đến {v.split("..")[-1]} V','repeater':'không bộ lặp','load_kind':'tải đơn vị','medium':'đôi dây xoắn RS-485','repeaters':'mỗi thiết bị là bộ lặp'}[k]

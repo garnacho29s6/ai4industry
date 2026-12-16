@@ -1,0 +1,210 @@
+[
+  {
+    "id": "dev29-p01",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng bên phát không vượt quá 100 Ω\nB. Trở kháng bên phát ít nhất 4 kΩ",
+    "answer": "A",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "Trở kháng đầu ra",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p02",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng ở phía gửi không vượt quá 100 Ω\nB. Trở kháng ở phía gửi ít nhất 4 kΩ",
+    "answer": "A",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "Trở kháng đầu ra",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p03",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng của mạch phát không vượt quá 100 Ω\nB. Trở kháng của mạch phát ít nhất 4 kΩ",
+    "answer": "A",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "Trở kháng đầu ra",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p04",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng bên nhận không vượt quá 100 Ω\nB. Trở kháng bên nhận ít nhất 4 kΩ",
+    "answer": "B",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "Trở kháng đầu vào",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p05",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng của mạch nhận không vượt quá 100 Ω\nB. Trở kháng của mạch nhận ít nhất 4 kΩ",
+    "answer": "B",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "Trở kháng đầu vào",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p06",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng ở phía tiếp nhận không vượt quá 100 Ω\nB. Trở kháng ở phía tiếp nhận ít nhất 4 kΩ",
+    "answer": "B",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "Trở kháng đầu vào",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p07",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (đầu thu)?\nA. Hiệu điện thế đồng pha không vượt quá 12 V\nB. Hiệu điện thế đồng pha ít nhất 15 V",
+    "answer": "A",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "common mode voltage",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p08",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (đầu thu)?\nA. Mức điện thế chế độ chung không vượt quá 12 V\nB. Mức điện thế chế độ chung ít nhất 15 V",
+    "answer": "A",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "common mode voltage",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p09",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (đầu thu)?\nA. Thế điện đồng pha không vượt quá 12 V\nB. Thế điện đồng pha ít nhất 15 V",
+    "answer": "A",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "common mode voltage",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p10",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về CAN (CAN cổ điển; khung chuẩn; chỉ xét trường định danh)?\nA. Bề rộng trường định danh là 11 bit\nB. Bề rộng trường định danh là 29 bit",
+    "answer": "A",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "identifier width",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p11",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về CAN (CAN cổ điển; khung chuẩn; chỉ xét trường định danh)?\nA. Số lượng bit của định danh là 11 bit\nB. Số lượng bit của định danh là 29 bit",
+    "answer": "A",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "identifier width",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p12",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về CAN (CAN cổ điển; khung chuẩn; chỉ xét trường định danh)?\nA. Chiều rộng định danh là 11 bit\nB. Chiều rộng định danh là 29 bit",
+    "answer": "A",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "identifier width",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p13",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Foundation Fieldbus (cáp B; theo bảng loại cáp; đúng loại cáp)?\nA. Độ dài đường cáp ít nhất 2 km\nB. Độ dài đường cáp không vượt quá 1200 m",
+    "answer": "B",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "cable length",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p14",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Foundation Fieldbus (cáp B; theo bảng loại cáp; đúng loại cáp)?\nA. Chiều dài tuyến cáp ít nhất 2 km\nB. Chiều dài tuyến cáp không vượt quá 1200 m",
+    "answer": "B",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "cable length",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p15",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về PROFIBUS RS-485 (tốc độ 500 kbit/s; theo bảng 4.1; cáp phù hợp)?\nA. Độ dài phân đoạn mạng không vượt quá 400 m\nB. Độ dài phân đoạn mạng ít nhất 1 km",
+    "answer": "A",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "segment length",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-p16",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về PROFIBUS RS-485 (tốc độ 500 kbit/s; theo bảng 4.1; cáp phù hợp)?\nA. Chiều dài của đoạn mạng không vượt quá 400 m\nB. Chiều dài của đoạn mạng ít nhất 1 km",
+    "answer": "A",
+    "kind": "single_choice",
+    "expected_selection": "encoder",
+    "expected_attribute": "segment length",
+    "origin": "source-led paraphrase of frozen source fixture; not independent"
+  },
+  {
+    "id": "dev29-r01",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng nối đất không vượt quá 100 Ω\nB. Trở kháng nối đất ít nhất 4 kΩ",
+    "answer": null,
+    "kind": "single_choice",
+    "expected_selection": "abstain",
+    "origin": "unsupported or ambiguous attribute; no proof authorized"
+  },
+  {
+    "id": "dev29-r02",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng của dây dẫn không vượt quá 100 Ω\nB. Trở kháng của dây dẫn ít nhất 4 kΩ",
+    "answer": null,
+    "kind": "single_choice",
+    "expected_selection": "abstain",
+    "origin": "unsupported or ambiguous attribute; no proof authorized"
+  },
+  {
+    "id": "dev29-r03",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng đầu vào đầu ra không vượt quá 100 Ω\nB. Trở kháng đầu vào đầu ra ít nhất 4 kΩ",
+    "answer": null,
+    "kind": "single_choice",
+    "expected_selection": "abstain",
+    "origin": "unsupported or ambiguous attribute; no proof authorized"
+  },
+  {
+    "id": "dev29-r04",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (đầu thu)?\nA. Mức điện áp vi sai không vượt quá 12 V\nB. Mức điện áp vi sai ít nhất 15 V",
+    "answer": null,
+    "kind": "single_choice",
+    "expected_selection": "abstain",
+    "origin": "unsupported or ambiguous attribute; no proof authorized"
+  },
+  {
+    "id": "dev29-r05",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (đầu thu)?\nA. Điện áp của nguồn cấp không vượt quá 12 V\nB. Điện áp của nguồn cấp ít nhất 15 V",
+    "answer": null,
+    "kind": "single_choice",
+    "expected_selection": "abstain",
+    "origin": "unsupported or ambiguous attribute; no proof authorized"
+  },
+  {
+    "id": "dev29-r06",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Foundation Fieldbus (cáp B; theo bảng loại cáp; đúng loại cáp)?\nA. Đường kính cáp ít nhất 2 km\nB. Đường kính cáp không vượt quá 1200 m",
+    "answer": null,
+    "kind": "single_choice",
+    "expected_selection": "abstain",
+    "origin": "unsupported or ambiguous attribute; no proof authorized"
+  },
+  {
+    "id": "dev29-r07",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Foundation Fieldbus (cáp B; theo bảng loại cáp; đúng loại cáp)?\nA. Chiều dài lớp vỏ cáp ít nhất 2 km\nB. Chiều dài lớp vỏ cáp không vượt quá 1200 m",
+    "answer": null,
+    "kind": "single_choice",
+    "expected_selection": "abstain",
+    "origin": "unsupported or ambiguous attribute; no proof authorized"
+  },
+  {
+    "id": "dev29-r08",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về CAN (CAN cổ điển; khung chuẩn; chỉ xét trường định danh)?\nA. Độ rộng vùng định danh và dữ liệu là 11 bit\nB. Độ rộng vùng định danh và dữ liệu là 29 bit",
+    "answer": null,
+    "kind": "single_choice",
+    "expected_selection": "abstain",
+    "origin": "unsupported or ambiguous attribute; no proof authorized"
+  }
+]

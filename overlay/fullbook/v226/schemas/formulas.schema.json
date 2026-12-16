@@ -1,0 +1,351 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai4industry.invalid/knowledge/v3.1/formulas.schema.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "records"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "3.1.0"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "legacy_id",
+          "kind",
+          "expression_ast",
+          "variables",
+          "inputs",
+          "output",
+          "applicability",
+          "constraint_ids",
+          "domain_predicates",
+          "inverse_operations",
+          "source",
+          "verification_status",
+          "automatic_answer_allowed"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "legacy_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "algebraic",
+              "discrete_expression",
+              "discrete_algorithm",
+              "lookup_constant",
+              "bit_level_algorithm"
+            ]
+          },
+          "expression_ast": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/ast"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "variables": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "inputs": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "required": [
+                "name",
+                "legacy_type",
+                "quantity_kind",
+                "physical_dimension",
+                "canonical_unit",
+                "datatype",
+                "accepted_units",
+                "required",
+                "aliases_vi",
+                "aliases_en",
+                "symbols"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "legacy_type": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "quantity_kind": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "physical_dimension": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "canonical_unit": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "datatype": {
+                  "enum": [
+                    "integer",
+                    "boolean",
+                    "bit_string",
+                    "byte_array",
+                    "bit_matrix",
+                    "quantity"
+                  ]
+                },
+                "accepted_units": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": {
+                  "type": "boolean"
+                },
+                "aliases_vi": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "aliases_en": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "symbols": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "output": {
+            "type": "object",
+            "required": [
+              "unit",
+              "quantity_kind",
+              "datatype",
+              "physical_dimension"
+            ],
+            "properties": {
+              "unit": {
+                "type": "string",
+                "minLength": 1
+              },
+              "quantity_kind": {
+                "type": "string",
+                "minLength": 1
+              },
+              "datatype": {
+                "type": "string",
+                "minLength": 1
+              },
+              "physical_dimension": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": true
+          },
+          "applicability": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "constraint_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "domain_predicates": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/ast"
+            }
+          },
+          "inverse_operations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "target",
+                "expression_ast",
+                "required",
+                "selection"
+              ],
+              "properties": {
+                "target": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "expression_ast": {
+                  "$ref": "#/$defs/ast"
+                },
+                "required": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "selection": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "source": {
+            "type": "object",
+            "required": [
+              "pdf_pages"
+            ],
+            "properties": {
+              "pdf_pages": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 271
+                }
+              },
+              "block_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "asset_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": true
+          },
+          "verification_status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "automatic_answer_allowed": {
+            "const": false
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "ast": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "const"
+          ],
+          "properties": {
+            "const": {
+              "type": "string",
+              "pattern": "^-?[0-9]+$"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "var"
+          ],
+          "properties": {
+            "var": {
+              "type": "string",
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]*$"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "op",
+            "args"
+          ],
+          "properties": {
+            "op": {
+              "enum": [
+                "add",
+                "sub",
+                "mul",
+                "div",
+                "pow",
+                "mod",
+                "gt",
+                "ge",
+                "lt",
+                "le",
+                "eq",
+                "ne",
+                "neg",
+                "sqrt",
+                "log2",
+                "asin",
+                "atan",
+                "floor",
+                "ceil",
+                "min",
+                "max"
+              ]
+            },
+            "args": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 2,
+              "items": {
+                "$ref": "#/$defs/ast"
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

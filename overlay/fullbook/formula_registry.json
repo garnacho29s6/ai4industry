@@ -1,0 +1,3145 @@
+[
+  {
+    "id": "bit_rate",
+    "expression": "v=f*n",
+    "inputs": {
+      "baud": "freq",
+      "bits_per_symbol": "int"
+    },
+    "output_unit": "bit/s",
+    "source": {
+      "block_ids": [
+        "b00105"
+      ],
+      "pdf_pages": [
+        33
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.1 Các khái niệm cơ bản",
+          "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+          "Tốc độ truyền và tốc độ bit"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_33.png"
+      ]
+    },
+    "conditions": [
+      "n integer bits per symbol; applies to specified constant encoding"
+    ],
+    "kind": "printed",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "bit_time",
+    "expression": "T_B=1/v",
+    "inputs": {
+      "rate": "rate"
+    },
+    "output_unit": "s",
+    "source": {
+      "block_ids": [
+        "b00109",
+        "b00110"
+      ],
+      "pdf_pages": [
+        33
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.1 Các khái niệm cơ bản",
+          "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+          "Thời gian bit/Chu kỳ bit"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_33.png"
+      ]
+    },
+    "conditions": [
+      "rate is bit rate, not baud unless n=1"
+    ],
+    "kind": "printed",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "frame_time",
+    "expression": "T=(payload_bits+overhead_bits)/v",
+    "inputs": {
+      "payload": "bits",
+      "overhead": "bits",
+      "rate": "rate"
+    },
+    "output_unit": "s",
+    "source": {
+      "block_ids": [
+        "b00105",
+        "b00106",
+        "b00108",
+        "b00109"
+      ],
+      "pdf_pages": [
+        33
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.1 Các khái niệm cơ bản",
+          "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+          "Tốc độ truyền và tốc độ bit"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.1 Các khái niệm cơ bản",
+          "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+          "Thời gian bit/Chu kỳ bit"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_33.png"
+      ]
+    },
+    "conditions": [
+      "complete frame; no gaps/retries unless included in explicit separate delay",
+      "do not use useful throughput as line rate"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "prop_delay",
+    "expression": "T_S=l/u",
+    "inputs": {
+      "length": "length",
+      "speed": "speed"
+    },
+    "output_unit": "s",
+    "source": {
+      "block_ids": [
+        "b00113"
+      ],
+      "pdf_pages": [
+        34
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.1 Các khái niệm cơ bản",
+          "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+          "Thời gian lan truyền tín hiệu"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_34.png"
+      ]
+    },
+    "conditions": [
+      "one-way signal speed supplied; not bit rate"
+    ],
+    "kind": "derived",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "velocity_factor",
+    "expression": "k=1/sqrt(epsilon)",
+    "inputs": {
+      "epsilon": "scalar"
+    },
+    "output_unit": "1",
+    "source": {
+      "block_ids": [
+        "b00115"
+      ],
+      "pdf_pages": [
+        34
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.1 Các khái niệm cơ bản",
+          "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+          "Thời gian lan truyền tín hiệu"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_34.png"
+      ]
+    },
+    "conditions": [
+      "relative permittivity model, epsilon>=1"
+    ],
+    "kind": "printed",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "prop_dielectric",
+    "expression": "T_S=l*sqrt(epsilon)/c",
+    "inputs": {
+      "length": "length",
+      "epsilon": "scalar"
+    },
+    "output_unit": "s",
+    "source": {
+      "block_ids": [
+        "b00113",
+        "b00115"
+      ],
+      "pdf_pages": [
+        34
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.1 Các khái niệm cơ bản",
+          "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+          "Thời gian lan truyền tín hiệu"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_34.png"
+      ]
+    },
+    "conditions": [
+      "one-way; c=3e8 m/s"
+    ],
+    "kind": "derived",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "prop_approx",
+    "expression": "T_S=l/2e8",
+    "inputs": {
+      "length": "length"
+    },
+    "output_unit": "s",
+    "source": {
+      "block_ids": [
+        "b00117",
+        "b00118"
+      ],
+      "pdf_pages": [
+        34
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.1 Các khái niệm cơ bản",
+          "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+          "Thời gian lan truyền tín hiệu"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_34.png"
+      ]
+    },
+    "conditions": [
+      "approximation only; explicit assumption for common PE cable or same stated speed"
+    ],
+    "kind": "printed",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "total_delay",
+    "expression": "T=T_frame+T_prop+T_other",
+    "inputs": {
+      "frame_time": "time",
+      "propagation": "time",
+      "other_delay": "time"
+    },
+    "output_unit": "s",
+    "source": {
+      "block_ids": [
+        "b00108",
+        "b00113"
+      ],
+      "pdf_pages": [
+        33,
+        34
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.1 Các khái niệm cơ bản",
+          "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+          "Thời gian bit/Chu kỳ bit"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.1 Các khái niệm cơ bản",
+          "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+          "Thời gian lan truyền tín hiệu"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_33.png",
+        "evidence_pages/pdf_34.png"
+      ]
+    },
+    "conditions": [
+      "sum only specified serial components; no overlapping delays; other=0 only when explicitly justified"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "nyquist",
+    "expression": "C=2H log2 X",
+    "inputs": {
+      "bandwidth": "freq",
+      "levels": "int"
+    },
+    "output_unit": "bit/s",
+    "source": {
+      "block_ids": [
+        "b00652",
+        "b00653"
+      ],
+      "pdf_pages": [
+        117
+      ],
+      "heading_paths": [
+        [
+          "Chương 3: Các thành phần hệ thống mạng",
+          "3.1 Phương tiện truyền dẫn"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_117.png"
+      ]
+    },
+    "conditions": [
+      "noiseless ideal channel; ignore unrelated noisy-channel data"
+    ],
+    "kind": "printed",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "shannon",
+    "expression": "C=H log2(1+S/N)",
+    "inputs": {
+      "bandwidth": "freq",
+      "snr_linear": "scalar"
+    },
+    "output_unit": "bit/s",
+    "source": {
+      "block_ids": [
+        "b00654",
+        "b00655"
+      ],
+      "pdf_pages": [
+        117,
+        118
+      ],
+      "heading_paths": [
+        [
+          "Chương 3: Các thành phần hệ thống mạng",
+          "3.1 Phương tiện truyền dẫn"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_117.png",
+        "evidence_pages/pdf_118.png"
+      ]
+    },
+    "conditions": [
+      "noisy channel; S/N linear power ratio, not dB"
+    ],
+    "kind": "printed",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "snr_db_to_linear",
+    "expression": "S/N=10^(dB/10)",
+    "inputs": {
+      "snr_db": "db"
+    },
+    "output_unit": "1",
+    "source": {
+      "block_ids": [
+        "b00655"
+      ],
+      "pdf_pages": [
+        118
+      ],
+      "heading_paths": [
+        [
+          "Chương 3: Các thành phần hệ thống mạng",
+          "3.1 Phương tiện truyền dẫn"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_118.png"
+      ]
+    },
+    "conditions": [
+      "derived unit conversion, not printed equation; power ratio only"
+    ],
+    "kind": "unit_conversion",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "csma_cd",
+    "expression": "n/v > 2l/u",
+    "inputs": {
+      "frame": "bits",
+      "rate": "rate",
+      "length": "length",
+      "speed": "speed"
+    },
+    "output_unit": "bool",
+    "source": {
+      "block_ids": [
+        "b00388",
+        "b00390",
+        "b01464"
+      ],
+      "pdf_pages": [
+        79,
+        244
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.5 Truy nhập bus",
+          "2.5.5 CSMA/CD",
+          "Điều kiện ràng buộc"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.8 Ethernet",
+          "4.8.4 Cấu trúc bức điện"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_79.png",
+        "evidence_pages/pdf_244.png"
+      ]
+    },
+    "conditions": [
+      "shared collision domain; strict inequality as printed; include repeater delays separately; no full-duplex switch assumption"
+    ],
+    "kind": "printed_generalized",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "csma_ca",
+    "expression": "1/v > 2l/u",
+    "inputs": {
+      "rate": "rate",
+      "length": "length",
+      "speed": "speed"
+    },
+    "output_unit": "bool",
+    "source": {
+      "block_ids": [
+        "b00400",
+        "b00401",
+        "b00402"
+      ],
+      "pdf_pages": [
+        81
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.5 Truy nhập bus",
+          "2.5.6 CSMA/CA",
+          "Điều kiện ràng buộc"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_81.png"
+      ]
+    },
+    "conditions": [
+      "book bitwise collision avoidance model; not generic Wi-Fi; strict inequality"
+    ],
+    "kind": "printed_generalized",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "ber",
+    "expression": "p=errors/total bits",
+    "inputs": {
+      "errors": "int",
+      "total_bits": "int"
+    },
+    "output_unit": "1",
+    "source": {
+      "block_ids": [
+        "b00418"
+      ],
+      "pdf_pages": [
+        82,
+        83
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.1 Đặt vấn đề",
+          "Tỉ lệ bit lỗi"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_82.png",
+        "evidence_pages/pdf_83.png"
+      ]
+    },
+    "conditions": [
+      "observed bit errors, not residual frame error"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "residual_error",
+    "expression": "R=undetected frames/total frames",
+    "inputs": {
+      "undetected_frames": "int",
+      "total_frames": "int"
+    },
+    "output_unit": "1",
+    "source": {
+      "block_ids": [
+        "b00423",
+        "b00424"
+      ],
+      "pdf_pages": [
+        83
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.1 Đặt vấn đề",
+          "Thời gian trung bình giữa hai lần lỗi"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_83.png"
+      ]
+    },
+    "conditions": [
+      "frame-level residual probability; not BER"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "mtbf",
+    "expression": "T_MTBF=n/(vR)",
+    "inputs": {
+      "frame": "bits",
+      "rate": "rate",
+      "residual": "scalar"
+    },
+    "output_unit": "s",
+    "source": {
+      "block_ids": [
+        "b00423",
+        "b00424"
+      ],
+      "pdf_pages": [
+        83
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.1 Đặt vấn đề",
+          "Thời gian trung bình giữa hai lần lỗi"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_83.png"
+      ]
+    },
+    "conditions": [
+      "continuous fixed frame length and residual error R>0; do not substitute BER"
+    ],
+    "kind": "printed",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "efficiency",
+    "expression": "E=m(1-p)^n/n",
+    "inputs": {
+      "payload_bits": "int",
+      "frame_bits": "int",
+      "ber": "scalar"
+    },
+    "output_unit": "1",
+    "source": {
+      "block_ids": [
+        "b00431"
+      ],
+      "pdf_pages": [
+        84
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.1 Đặt vấn đề",
+          "Hiệu suất truyền dữ liệu"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_84.png"
+      ]
+    },
+    "conditions": [
+      "independent bit errors model as printed; m<=n"
+    ],
+    "kind": "printed",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "hamming_distance",
+    "expression": "HD(a,b)=count unequal positions",
+    "inputs": {
+      "a": "bit_string",
+      "b": "bit_string"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b00427"
+      ],
+      "pdf_pages": [
+        83,
+        84
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.1 Đặt vấn đề",
+          "Khoảng cách Hamming (*Hamming Distance*, HD)"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_83.png",
+        "evidence_pages/pdf_84.png"
+      ]
+    },
+    "conditions": [
+      "equal-length words; pairwise distance not code minimum distance"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "detectable_errors",
+    "expression": "k=HD-1",
+    "inputs": {
+      "distance": "int"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b00427"
+      ],
+      "pdf_pages": [
+        83,
+        84
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.1 Đặt vấn đề",
+          "Khoảng cách Hamming (*Hamming Distance*, HD)"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_83.png",
+        "evidence_pages/pdf_84.png"
+      ]
+    },
+    "conditions": [
+      "HD is minimum distance of entire code; guaranteed detection only"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "parity_even",
+    "expression": "p=sum(data) mod 2",
+    "inputs": {
+      "data": "bit_string"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b00438"
+      ],
+      "pdf_pages": [
+        85
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.2 Bit chẵn lẻ (Parity bit)"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_85.png"
+      ]
+    },
+    "conditions": [
+      "even parity, leading zeros preserved"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "parity_odd",
+    "expression": "p=1-sum(data) mod 2",
+    "inputs": {
+      "data": "bit_string"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b00438"
+      ],
+      "pdf_pages": [
+        85
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.2 Bit chẵn lẻ (Parity bit)"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_85.png"
+      ]
+    },
+    "conditions": [
+      "odd parity"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "parity_2d",
+    "expression": "even parity per row/column including corner",
+    "inputs": {
+      "rows": "rows"
+    },
+    "output_unit": "bit_matrix",
+    "source": {
+      "block_ids": [
+        "b00445",
+        "b00446"
+      ],
+      "pdf_pages": [
+        86
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.3 Bit chẵn lẻ 2 chiều"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_86.png"
+      ]
+    },
+    "conditions": [
+      "rectangular binary matrix; even parity; do not infer multiple-error correction"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "parity_2d_size",
+    "expression": "N=(rows+1)*(cols+1)",
+    "inputs": {
+      "rows": "int",
+      "cols": "int"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b00445"
+      ],
+      "pdf_pages": [
+        86
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.3 Bit chẵn lẻ 2 chiều"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_86.png"
+      ]
+    },
+    "conditions": [
+      "one parity row and column plus corner"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "crc_gf2",
+    "expression": "R=(I<<degree(G)) mod G over GF(2)",
+    "inputs": {
+      "data": "bit_string",
+      "generator": "bit_string"
+    },
+    "output_unit": "bit_string",
+    "source": {
+      "block_ids": [
+        "b00459",
+        "b00461",
+        "b00462",
+        "b00464"
+      ],
+      "pdf_pages": [
+        88,
+        89
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.4 CRC",
+          "Nguyên tắc cơ bản của phương pháp CRC"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.4 CRC",
+          "Ví dụ minh họa"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_88.png",
+        "evidence_pages/pdf_89.png"
+      ]
+    },
+    "conditions": [
+      "generic textbook polynomial long division; no protocol-specific init/reflection/xorout"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "crc_check",
+    "expression": "received polynomial mod G == 0",
+    "inputs": {
+      "data": "bit_string",
+      "generator": "bit_string"
+    },
+    "output_unit": "bool",
+    "source": {
+      "block_ids": [
+        "b00462",
+        "b00464"
+      ],
+      "pdf_pages": [
+        88,
+        89
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.4 CRC",
+          "Nguyên tắc cơ bản của phương pháp CRC"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.4 CRC",
+          "Ví dụ minh họa"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_88.png",
+        "evidence_pages/pdf_89.png"
+      ]
+    },
+    "conditions": [
+      "zero remainder does not prove no errors"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "stuff_ones",
+    "expression": "insert 0 after n consecutive ones",
+    "inputs": {
+      "data": "bit_string",
+      "threshold": "int"
+    },
+    "output_unit": "bit_string",
+    "source": {
+      "block_ids": [
+        "b00473",
+        "b00474"
+      ],
+      "pdf_pages": [
+        90,
+        91
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.5 Nhồi bit (Bit Stuffing)"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_90.png",
+        "evidence_pages/pdf_91.png"
+      ]
+    },
+    "conditions": [
+      "generic flag-avoidance rule; not full CAN rule"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "stuff_can",
+    "expression": "insert complement after 5 consecutive equal bits",
+    "inputs": {
+      "data": "bit_string"
+    },
+    "output_unit": "bit_string",
+    "source": {
+      "block_ids": [
+        "b01086"
+      ],
+      "pdf_pages": [
+        184
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.2 CAN",
+          "4.2.6 Bảo toàn dữ liệu"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_184.png"
+      ]
+    },
+    "conditions": [
+      "only field region supplied that is subject to classical CAN stuffing; do not stuff delimiter or EOF"
+    ],
+    "kind": "derived_protocol",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "lrc_modbus",
+    "expression": "LRC=(-sum(bytes)) mod 256",
+    "inputs": {
+      "data": "bytes"
+    },
+    "output_unit": "hex_byte",
+    "source": {
+      "block_ids": [
+        "b01219"
+      ],
+      "pdf_pages": [
+        205
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.4 Bảo toàn dữ liệu",
+          "Kiểm soát LRC"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_205.png"
+      ]
+    },
+    "conditions": [
+      "bytes=address+function+data; exclude colon, CR/LF and existing LRC; not ASCII character codes"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "common_mode",
+    "expression": "V_CM=V_OS+V_NOISE+V_GPD",
+    "inputs": {
+      "offset": "voltage",
+      "noise": "voltage",
+      "ground_diff": "voltage"
+    },
+    "output_unit": "V",
+    "source": {
+      "block_ids": [
+        "b00542"
+      ],
+      "pdf_pages": [
+        99
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.8 Kỹ thuật truyền dẫn",
+          "2.8.1 Phương thức truyền dẫn tín hiệu",
+          "Truyền dẫn chênh lệch đối xứng"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_99.png"
+      ]
+    },
+    "conditions": [
+      "signed voltages and common reference"
+    ],
+    "kind": "printed",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "rs485_load",
+    "expression": "UL_total=N*UL_per_device",
+    "inputs": {
+      "devices": "int",
+      "per_device": "load"
+    },
+    "output_unit": "UL",
+    "source": {
+      "block_ids": [
+        "b00588",
+        "b00597",
+        "b00598"
+      ],
+      "pdf_pages": [
+        107,
+        108
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.8 Kỹ thuật truyền dẫn",
+          "2.8.4 RS-485",
+          "Đặc tính điện học"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.8 Kỹ thuật truyền dẫn",
+          "2.8.4 RS-485",
+          "Số trạm tham gia"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_107.png",
+        "evidence_pages/pdf_108.png"
+      ]
+    },
+    "conditions": [
+      "equal unit loads; does not imply speed/distance compliance"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "parallel_termination",
+    "expression": "R_eq=R/N",
+    "inputs": {
+      "resistance": "resistance",
+      "count": "int"
+    },
+    "output_unit": "Ω",
+    "source": {
+      "block_ids": [
+        "b00598"
+      ],
+      "pdf_pages": [
+        108
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.8 Kỹ thuật truyền dẫn",
+          "2.8.4 RS-485",
+          "Số trạm tham gia"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_108.png"
+      ]
+    },
+    "conditions": [
+      "equal parallel resistors; termination at physical ends only"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "mbp_current",
+    "expression": "I_total=N*I_station+I_reserve",
+    "inputs": {
+      "stations": "int",
+      "per_station": "current",
+      "reserve": "current"
+    },
+    "output_unit": "A",
+    "source": {
+      "block_ids": [
+        "b00638"
+      ],
+      "pdf_pages": [
+        114
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.8 Kỹ thuật truyền dẫn",
+          "2.8.5 MBP (IEC 1158-2)"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_114.png"
+      ]
+    },
+    "conditions": [
+      "reserve explicitly supplied; FDE 9 mA per segment as stated; check source type, safety, voltage and cable length independently"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "uart_length",
+    "expression": "bits=start+data+parity+stop",
+    "inputs": {
+      "start": "int",
+      "data": "int",
+      "parity": "int",
+      "stop": "int"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b00236",
+        "b01179",
+        "b01184"
+      ],
+      "pdf_pages": [
+        52,
+        200
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.4 Kiến trúc giao thức",
+          "2.4.2 Giao thức",
+          "Giao thức UART"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.2 Chế độ truyền",
+          "Chế độ ASCII"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.2 Chế độ truyền",
+          "Chế độ RTU"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_52.png",
+        "evidence_pages/pdf_200.png"
+      ]
+    },
+    "conditions": [
+      "explicit UART framing; no unstated parity or stop bits"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "modbus_ascii_chars",
+    "expression": "2*(data_bytes+3)+3",
+    "inputs": {
+      "data_bytes": "int"
+    },
+    "output_unit": "character",
+    "source": {
+      "block_ids": [
+        "b01191",
+        "b01219"
+      ],
+      "pdf_pages": [
+        201,
+        205
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.3 Cấu trúc bức điện",
+          "Khung ASCII"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.4 Bảo toàn dữ liệu",
+          "Kiểm soát LRC"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_201.png",
+        "evidence_pages/pdf_205.png"
+      ]
+    },
+    "conditions": [
+      "one address, one function, one LRC byte, colon and CR LF; no UART framing or gap"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "modbus_rtu_bytes",
+    "expression": "data_bytes+4",
+    "inputs": {
+      "data_bytes": "int"
+    },
+    "output_unit": "byte",
+    "source": {
+      "block_ids": [
+        "b01198",
+        "b01221"
+      ],
+      "pdf_pages": [
+        202,
+        205
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.3 Cấu trúc bức điện",
+          "Khung RTU"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.4 Bảo toàn dữ liệu",
+          "Kiểm soát CRC"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_202.png",
+        "evidence_pages/pdf_205.png"
+      ]
+    },
+    "conditions": [
+      "one address, one function, two CRC bytes; excludes idle intervals"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "modbus_silence",
+    "expression": "3.5*bits_per_char/v",
+    "inputs": {
+      "bits_per_char": "int",
+      "rate": "rate"
+    },
+    "output_unit": "s",
+    "source": {
+      "block_ids": [
+        "b01197",
+        "b01184"
+      ],
+      "pdf_pages": [
+        200,
+        202
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.3 Cấu trúc bức điện",
+          "Khung RTU"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.2 Chế độ truyền",
+          "Chế độ RTU"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_200.png",
+        "evidence_pages/pdf_202.png"
+      ]
+    },
+    "conditions": [
+      "minimum silence per textbook; continuous RTU; shared boundary gap counted once; not newer specification fixed high-speed timer"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "asi_cycle_example",
+    "expression": "N*bits_per_exchange*T_B",
+    "inputs": {
+      "exchanges": "int",
+      "bits_per_exchange": "int",
+      "bit_time": "time"
+    },
+    "output_unit": "s",
+    "source": {
+      "block_ids": [
+        "b01347",
+        "b01348",
+        "b01350",
+        "b01352"
+      ],
+      "pdf_pages": [
+        225,
+        226
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.6 AS-i",
+          "4.6.6 Bảo toàn dữ liệu"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_225.png",
+        "evidence_pages/pdf_226.png"
+      ]
+    },
+    "conditions": [
+      "count all exchanges including overhead/retries; 25 bit example and 6 us only when applicable; not universal 14+7+gap equality"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "poll_cycle",
+    "expression": "N*(T_request+T_response+T_other)+T_fixed",
+    "inputs": {
+      "stations": "int",
+      "request_time": "time",
+      "response_time": "time",
+      "other_per_station": "time",
+      "fixed_time": "time"
+    },
+    "output_unit": "s",
+    "source": {
+      "block_ids": [
+        "b00987"
+      ],
+      "pdf_pages": [
+        168,
+        169
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.1 PROFIBUS",
+          "4.1.7 PROFIBUS-DP",
+          "Trao đổi dữ liệu tuần hoàn"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_168.png",
+        "evidence_pages/pdf_169.png"
+      ]
+    },
+    "conditions": [
+      "equal per-station timing; include all turnaround/propagation/gap terms explicitly; worst-case deadline separately"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "ethernet_efficiency",
+    "expression": "1/(1+2e v l/(c n))",
+    "inputs": {
+      "contention": "scalar",
+      "rate": "rate",
+      "length": "length",
+      "speed": "speed",
+      "frame": "bits"
+    },
+    "output_unit": "1",
+    "source": {
+      "block_ids": [
+        "b01474",
+        "b01475"
+      ],
+      "pdf_pages": [
+        245
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.8 Ethernet",
+          "4.8.6 Hiệu suất đường truyền và tính năng thời gian thực"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_245.png"
+      ]
+    },
+    "conditions": [
+      "ideal shared Ethernet with relatively large stationary load; e supplied, not silently assumed; not measured utilization"
+    ],
+    "kind": "printed",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "ethernet_backoff_max",
+    "expression": "2^min(i,10)-1",
+    "inputs": {
+      "collisions": "int"
+    },
+    "output_unit": "slot",
+    "source": {
+      "block_ids": [
+        "b01471"
+      ],
+      "pdf_pages": [
+        244,
+        245
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.8 Ethernet",
+          "4.8.5 Truy nhập bus"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_244.png",
+        "evidence_pages/pdf_245.png"
+      ]
+    },
+    "conditions": [
+      "classic half-duplex BEB; abort at 16; not deterministic delay"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "ethernet_padding",
+    "expression": "max(0,46-L_payload)",
+    "inputs": {
+      "payload_bytes": "int"
+    },
+    "output_unit": "byte",
+    "source": {
+      "block_ids": [
+        "b01465"
+      ],
+      "pdf_pages": [
+        244
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.8 Ethernet",
+          "4.8.4 Cấu trúc bức điện"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_244.png"
+      ]
+    },
+    "conditions": [
+      "classic untagged 802.3 payload field; exclude preamble/SFD"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "ethernet_frame",
+    "expression": "18+max(L_payload,46)",
+    "inputs": {
+      "payload_bytes": "int"
+    },
+    "output_unit": "byte",
+    "source": {
+      "block_ids": [
+        "b01457",
+        "b01465"
+      ],
+      "pdf_pages": [
+        243,
+        244
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.8 Ethernet",
+          "4.8.4 Cấu trúc bức điện"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_243.png",
+        "evidence_pages/pdf_244.png"
+      ]
+    },
+    "conditions": [
+      "classic untagged 6-byte addresses, excludes preamble/SFD; payload <=1500"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "address_space",
+    "expression": "2^n",
+    "inputs": {
+      "bits": "int"
+    },
+    "output_unit": "count",
+    "source": {
+      "block_ids": [
+        "b01462"
+      ],
+      "pdf_pages": [
+        243,
+        244
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.8 Ethernet",
+          "4.8.4 Cấu trúc bức điện"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_243.png",
+        "evidence_pages/pdf_244.png"
+      ]
+    },
+    "conditions": [
+      "n free bits; does not equal permitted node count; reserve addresses separately"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "encoding_4b5b",
+    "expression": "5*n/4",
+    "inputs": {
+      "data_bits": "int"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b01494"
+      ],
+      "pdf_pages": [
+        248
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.8 Ethernet",
+          "4.8.8 Fast Ethernet"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_248.png"
+      ]
+    },
+    "conditions": [
+      "complete 4-bit groups only; no extra control groups"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "can_frame_unstuffed",
+    "expression": "1+A+6+8D+16+2+7",
+    "inputs": {
+      "payload_bytes": "int",
+      "arbitration_bits": "int"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b01058",
+        "b01062"
+      ],
+      "pdf_pages": [
+        180,
+        181
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.2 CAN",
+          "4.2.4 Cấu trúc bức điện",
+          "Khung dữ liệu / yêu cầu dữ liệu"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_180.png",
+        "evidence_pages/pdf_181.png"
+      ]
+    },
+    "conditions": [
+      "classical data frame; A=12 or 32; excludes stuffing, interframe space, errors; not CAN FD"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "interbus_l2_bytes",
+    "expression": "D+6",
+    "inputs": {
+      "payload_bytes": "int"
+    },
+    "output_unit": "byte",
+    "source": {
+      "block_ids": [
+        "b01277"
+      ],
+      "pdf_pages": [
+        214
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.5 INTERBUS",
+          "4.5.4 Cấu trúc bức điện"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_214.png"
+      ]
+    },
+    "conditions": [
+      "layer 2 frame; includes loopback, CRC and CNTR; payload<=512"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "interbus_l1_bits",
+    "expression": "13*L2_bytes",
+    "inputs": {
+      "l2_bytes": "int"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b01282"
+      ],
+      "pdf_pages": [
+        214
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.5 INTERBUS",
+          "4.5.4 Cấu trúc bức điện"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_214.png"
+      ]
+    },
+    "conditions": [
+      "8-bit character plus 5 overhead bits; only specified transmitted characters; no unstated gaps"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "ff_dll_bytes",
+    "expression": "user_bytes+4+1+5+2",
+    "inputs": {
+      "user_bytes": "int"
+    },
+    "output_unit": "byte",
+    "source": {
+      "block_ids": [
+        "b01388",
+        "b01390"
+      ],
+      "pdf_pages": [
+        232,
+        233
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.7 Foundation Fieldbus",
+          "4.7.4 Cấu trúc bức điện"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_232.png",
+        "evidence_pages/pdf_233.png"
+      ]
+    },
+    "conditions": [
+      "Foundation Fieldbus DLL frame, exclude physical preamble and delimiters; user<=251; do not use inconsistent physical figure as total"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "asi_exchange",
+    "expression": "(14+7+gap_bits)*T_B",
+    "inputs": {
+      "gap_bits": "int",
+      "bit_time": "time"
+    },
+    "output_unit": "s",
+    "source": {
+      "block_ids": [
+        "b01329",
+        "b01333"
+      ],
+      "pdf_pages": [
+        222,
+        223
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.6 AS-i",
+          "4.6.4 Cấu trúc bức điện"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_222.png",
+        "evidence_pages/pdf_223.png"
+      ]
+    },
+    "conditions": [
+      "call + call-to-reply gap + reply only; excludes other gaps/retries; gap 3..8"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "bus_utilization",
+    "expression": "useful_time/total_time",
+    "inputs": {
+      "useful_time": "time",
+      "total_time": "time"
+    },
+    "output_unit": "1",
+    "source": {
+      "block_ids": [
+        "b00341"
+      ],
+      "pdf_pages": [
+        70,
+        71
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.5 Truy nhập bus",
+          "2.5.1 Đặt vấn đề"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_70.png",
+        "evidence_pages/pdf_71.png"
+      ]
+    },
+    "conditions": [
+      "measured or specified times; distinct from BER-dependent frame efficiency"
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "optical_critical_printed",
+    "expression": "alpha_min_printed = arctan(n1/n2)",
+    "inputs": {
+      "n1": "scalar",
+      "n2": "scalar",
+      "acknowledge_printed_conflict": "bool"
+    },
+    "output_unit": "rad",
+    "source": {
+      "block_ids": [
+        "b00694",
+        "b00695"
+      ],
+      "pdf_pages": [
+        123
+      ],
+      "heading_paths": [
+        [
+          "Chương 3: Các thành phần hệ thống mạng",
+          "3.1 Phương tiện truyền dẫn",
+          "3.1.3 Cáp quang"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_123.png"
+      ]
+    },
+    "conditions": [
+      "PDF 123 printed threshold, not a valid Snell-law critical angle; acknowledgement required; compare according to book only when explicitly asked"
+    ],
+    "kind": "printed_disputed_reference",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "visual_page_checked"
+  },
+  {
+    "id": "optical_acceptance_printed",
+    "expression": "phi = asin(sqrt(n1^2-n2^2))",
+    "inputs": {
+      "n1": "scalar",
+      "n2": "scalar",
+      "external_index": "scalar"
+    },
+    "output_unit": "rad",
+    "source": {
+      "block_ids": [
+        "b00699"
+      ],
+      "pdf_pages": [
+        123
+      ],
+      "heading_paths": [
+        [
+          "Chương 3: Các thành phần hệ thống mạng",
+          "3.1 Phương tiện truyền dẫn",
+          "3.1.3 Cáp quang"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_123.png"
+      ]
+    },
+    "conditions": [
+      "Printed equation assumes external index=1; n1>n2>0, radicand<=1; air only; not incidence angle."
+    ],
+    "kind": "printed_reference",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "visual_page_checked"
+  },
+  {
+    "id": "can_crc_polynomial",
+    "expression": "G=X^15+X^14+X^10+X^8+X^7+X^4+X^3+1",
+    "inputs": {},
+    "output_unit": "bit_string",
+    "source": {
+      "block_ids": [
+        "b01063"
+      ],
+      "pdf_pages": [
+        181
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.2 CAN",
+          "4.2.4 Cấu trúc bức điện",
+          "Khung dữ liệu / yêu cầu dữ liệu"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_181.png"
+      ]
+    },
+    "conditions": [
+      "Return full generator, MSB-first; covered bits SOF/arbitration/control/data, before stuffing; not a protocol CRC calculation."
+    ],
+    "kind": "printed_reference",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "visual_page_checked"
+  },
+  {
+    "id": "modbus_crc_polynomial",
+    "expression": "G=1010 0000 0000 0001 (printed reflected mask)",
+    "inputs": {},
+    "output_unit": "bit_string",
+    "source": {
+      "block_ids": [
+        "b01221"
+      ],
+      "pdf_pages": [
+        205
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.4 Bảo toàn dữ liệu",
+          "Kiểm soát CRC"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_205.png"
+      ]
+    },
+    "conditions": [
+      "Returns printed 16-bit mask A001, not degree-16 full generator. Low byte sent first. CRC execution requires explicit init and final XOR."
+    ],
+    "kind": "printed_reference",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "visual_page_checked"
+  },
+  {
+    "id": "ethernet_crc_polynomial",
+    "expression": "G=x^32+x^26+x^23+x^22+x^16+x^12+x^11+x^10+x^8+x^7+x^5+x^4+x^2+x+1",
+    "inputs": {},
+    "output_unit": "bit_string",
+    "source": {
+      "block_ids": [
+        "b01467"
+      ],
+      "pdf_pages": [
+        244
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.8 Ethernet",
+          "4.8.4 Cấu trúc bức điện"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_244.png"
+      ]
+    },
+    "conditions": [
+      "Return full generator MSB-first; not CRC32 wire computation; coverage address, length/type and data incl PAD per frame definition."
+    ],
+    "kind": "printed_reference",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "visual_page_checked"
+  },
+  {
+    "id": "crc_code_8i",
+    "expression": "(8i+8,8i), 1<=i<=15",
+    "inputs": {
+      "data_bytes": "int"
+    },
+    "output_unit": "code_tuple",
+    "source": {
+      "block_ids": [
+        "b00467",
+        "b00468"
+      ],
+      "pdf_pages": [
+        90
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.4 CRC",
+          "Ví dụ minh họa"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_90.png"
+      ]
+    },
+    "conditions": [
+      "DIN 19244 FT2 example; seven CRC remainder bits plus even parity, invert all eight; not generic CRC-8."
+    ],
+    "kind": "printed_reference",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "visual_page_checked"
+  },
+  {
+    "id": "ethernet_collision_probability",
+    "expression": "p(2)=1/2; p(i)=p(i-1)/2^(i-1)",
+    "inputs": {
+      "collision_number": "int"
+    },
+    "output_unit": "1",
+    "source": {
+      "block_ids": [
+        "b01476"
+      ],
+      "pdf_pages": [
+        245,
+        246
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.8 Ethernet",
+          "4.8.6 Hiệu suất đường truyền và tính năng thời gian thực"
+        ]
+      ],
+      "page_mapping": "inherited from KB; check original for disputed spans",
+      "evidence_files": [
+        "evidence_pages/pdf_245.png",
+        "evidence_pages/pdf_246.png"
+      ]
+    },
+    "conditions": [
+      "Exactly two stations, conditional on first collision, independent uniform slot choice; book recurrence valid up to i=11; separate capped BEB function for later rounds."
+    ],
+    "kind": "printed_reference",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "visual_page_checked"
+  },
+  {
+    "id": "optical_critical_snell",
+    "expression": "alpha_c=asin(n2/n1)",
+    "inputs": {
+      "n1": "scalar",
+      "n2": "scalar"
+    },
+    "output_unit": "rad",
+    "source": {
+      "block_ids": [
+        "b00694",
+        "b00695"
+      ],
+      "pdf_pages": [
+        123
+      ],
+      "heading_paths": [
+        [
+          "Chương 3: Các thành phần hệ thống mạng",
+          "3.1 Phương tiện truyền dẫn",
+          "3.1.3 Cáp quang"
+        ],
+        [
+          "Chương 3: Các thành phần hệ thống mạng",
+          "3.1 Phương tiện truyền dẫn",
+          "3.1.3 Cáp quang"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_123.png"
+      ]
+    },
+    "conditions": [
+      "General physical-law alternative (not printed equation); incidence from normal, n1>n2>0; explicitly distinguish from book."
+    ],
+    "kind": "external_theory_not_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "optical_acceptance_general",
+    "expression": "phi=asin(sqrt(n1^2-n2^2)/n0)",
+    "inputs": {
+      "n1": "scalar",
+      "n2": "scalar",
+      "external_index": "scalar"
+    },
+    "output_unit": "rad",
+    "source": {
+      "block_ids": [
+        "b00699"
+      ],
+      "pdf_pages": [
+        123
+      ],
+      "heading_paths": [
+        [
+          "Chương 3: Các thành phần hệ thống mạng",
+          "3.1 Phương tiện truyền dẫn",
+          "3.1.3 Cáp quang"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_123.png"
+      ]
+    },
+    "conditions": [
+      "General physical-law alternative to book air assumption, step-index; n1>n2>0, n0>0, ratio<=1."
+    ],
+    "kind": "external_theory_not_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "can_crc15_remainder",
+    "expression": "CRC remainder for supplied destuffed covered bit sequence",
+    "inputs": {
+      "data": "bit_string"
+    },
+    "output_unit": "bit_string",
+    "source": {
+      "block_ids": [
+        "b01063",
+        "b00461"
+      ],
+      "pdf_pages": [
+        88,
+        181
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.2 CAN",
+          "4.2.4 Cấu trúc bức điện",
+          "Khung dữ liệu / yêu cầu dữ liệu"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.4 CRC",
+          "Nguyên tắc cơ bản của phương pháp CRC"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_88.png",
+        "evidence_pages/pdf_181.png"
+      ]
+    },
+    "conditions": [
+      "Textbook GF(2) division with initial zero, covered SOF through data explicitly supplied. Does not infer field contents or wire stuffing."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "crc_reflected_bytes",
+    "expression": "LSB-first register update with explicit mask/init/xorout",
+    "inputs": {
+      "data": "bytes",
+      "width": "int",
+      "mask": "int",
+      "initial": "int",
+      "xorout": "int"
+    },
+    "output_unit": "hex_string",
+    "source": {
+      "block_ids": [
+        "b01221",
+        "b01467"
+      ],
+      "pdf_pages": [
+        205,
+        244
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.4 Bảo toàn dữ liệu",
+          "Kiểm soát CRC"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.8 Ethernet",
+          "4.8.4 Cấu trúc bức điện"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_205.png",
+        "evidence_pages/pdf_244.png"
+      ]
+    },
+    "conditions": [
+      "Parameters provided by caller, not inferred from polynomial alone; reflected input/update convention. Return register in hex, not wire ordering."
+    ],
+    "kind": "parameterized_algorithm",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "crc_ft2_check_byte",
+    "expression": "invert CRC7 remainder and even parity (parity placement explicit)",
+    "inputs": {
+      "data": "bit_string",
+      "parity_last": "bool"
+    },
+    "output_unit": "bit_string",
+    "source": {
+      "block_ids": [
+        "b00467",
+        "b00468"
+      ],
+      "pdf_pages": [
+        90
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.4 CRC",
+          "Ví dụ minh họa"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.4 CRC",
+          "Ví dụ minh họa"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_90.png"
+      ]
+    },
+    "conditions": [
+      "1..15 whole bytes, CRC generator 11100101, parity placed by explicit caller selection; book does not specify parity position."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "ethernet_collision_beb_capped",
+    "expression": "p(i)=product_{j=1..i-1}(2^-min(j,10))",
+    "inputs": {
+      "collision_number": "int"
+    },
+    "output_unit": "1",
+    "source": {
+      "block_ids": [
+        "b01471",
+        "b01476"
+      ],
+      "pdf_pages": [
+        244,
+        245,
+        246
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.8 Ethernet",
+          "4.8.5 Truy nhập bus"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.8 Ethernet",
+          "4.8.6 Hiệu suất đường truyền và tính năng thời gian thực"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_244.png",
+        "evidence_pages/pdf_245.png",
+        "evidence_pages/pdf_246.png"
+      ]
+    },
+    "conditions": [
+      "Two stations with independent uniform backoff; conditional on first collision, 2..16, abort after 16."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "profibus_fdl_bytes",
+    "expression": "SD1=6; SD3=14; SD2=9+D; SD4=3",
+    "inputs": {
+      "sd": "int",
+      "payload_bytes": "int"
+    },
+    "output_unit": "byte",
+    "source": {
+      "block_ids": [
+        "b00908",
+        "b00910",
+        "b00912",
+        "b00914",
+        "b00917"
+      ],
+      "pdf_pages": [
+        157
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.1 PROFIBUS",
+          "4.1.5 Cấu trúc bức điện"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.1 PROFIBUS",
+          "4.1.5 Cấu trúc bức điện"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.1 PROFIBUS",
+          "4.1.5 Cấu trúc bức điện"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.1 PROFIBUS",
+          "4.1.5 Cấu trúc bức điện"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.1 PROFIBUS",
+          "4.1.5 Cấu trúc bức điện"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_157.png"
+      ]
+    },
+    "conditions": [
+      "SD type explicit; SD2 payload 1..246, SD3 exactly 8, SD1/SD4 zero."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "ff_physical_bytes",
+    "expression": "L_wire=L_DLL+L_preamble+2",
+    "inputs": {
+      "dll_bytes": "int",
+      "preamble_bytes": "int"
+    },
+    "output_unit": "byte",
+    "source": {
+      "block_ids": [
+        "b01388",
+        "b01390"
+      ],
+      "pdf_pages": [
+        232,
+        233
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.7 Foundation Fieldbus",
+          "4.7.4 Cấu trúc bức điện"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.7 Foundation Fieldbus",
+          "4.7.4 Cấu trúc bức điện"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_232.png",
+        "evidence_pages/pdf_233.png"
+      ]
+    },
+    "conditions": [
+      "Explicit confirmed DLL length, preamble >=1, one byte each delimiter; not inference from contradictory physical figure range."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "csma_cd_min_bits",
+    "expression": "floor(2*l*v/u)+1",
+    "inputs": {
+      "rate": "rate",
+      "length": "length",
+      "speed": "speed"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b00388",
+        "b00390"
+      ],
+      "pdf_pages": [
+        79
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.5 Truy nhập bus",
+          "2.5.5 CSMA/CD",
+          "Điều kiện ràng buộc"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.5 Truy nhập bus",
+          "2.5.5 CSMA/CD",
+          "Điều kiện ràng buộc"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_79.png"
+      ]
+    },
+    "conditions": [
+      "Strict inequality as printed; no additional repeater delay; minimum integral frame length, not Ethernet standard minimum."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "csma_cd_max_length_bound",
+    "expression": "l < n*u/(2*v)",
+    "inputs": {
+      "frame": "bits",
+      "rate": "rate",
+      "speed": "speed"
+    },
+    "output_unit": "m",
+    "source": {
+      "block_ids": [
+        "b00388",
+        "b00390"
+      ],
+      "pdf_pages": [
+        79
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.5 Truy nhập bus",
+          "2.5.5 CSMA/CD",
+          "Điều kiện ràng buộc"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.5 Truy nhập bus",
+          "2.5.5 CSMA/CD",
+          "Điều kiện ràng buộc"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_79.png"
+      ]
+    },
+    "conditions": [
+      "Returns exclusive upper bound, not inclusive maximum; no repeater delay."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "csma_ca_max_length_bound",
+    "expression": "l < u/(2*v)",
+    "inputs": {
+      "rate": "rate",
+      "speed": "speed"
+    },
+    "output_unit": "m",
+    "source": {
+      "block_ids": [
+        "b00400",
+        "b00401",
+        "b00402"
+      ],
+      "pdf_pages": [
+        81
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.5 Truy nhập bus",
+          "2.5.6 CSMA/CA",
+          "Điều kiện ràng buộc"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.5 Truy nhập bus",
+          "2.5.6 CSMA/CA",
+          "Điều kiện ràng buộc"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.5 Truy nhập bus",
+          "2.5.6 CSMA/CA",
+          "Điều kiện ràng buộc"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_81.png"
+      ]
+    },
+    "conditions": [
+      "Exclusive bound, book bitwise arbitration model, no repeater delay."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "modbus_ascii_wire_bits",
+    "expression": "(2*(data_bytes+3)+3)*10",
+    "inputs": {
+      "data_bytes": "int"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b01176",
+        "b01177",
+        "b01191"
+      ],
+      "pdf_pages": [
+        200,
+        201
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.2 Chế độ truyền",
+          "Chế độ ASCII"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.2 Chế độ truyền",
+          "Chế độ ASCII"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.3 Cấu trúc bức điện",
+          "Khung ASCII"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_200.png",
+        "evidence_pages/pdf_201.png"
+      ]
+    },
+    "conditions": [
+      "7 data bits, start and either parity+1 stop or 2 stops; excludes idle gaps."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "modbus_rtu_wire_bits",
+    "expression": "(data_bytes+4)*11",
+    "inputs": {
+      "data_bytes": "int"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b01182",
+        "b01198"
+      ],
+      "pdf_pages": [
+        200,
+        202
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.2 Chế độ truyền",
+          "Chế độ RTU"
+        ],
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.4 Modbus",
+          "4.4.3 Cấu trúc bức điện",
+          "Khung RTU"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_200.png",
+        "evidence_pages/pdf_202.png"
+      ]
+    },
+    "conditions": [
+      "8 data bits, start and either parity+1 stop or 2 stops; excludes idle gaps."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "parity_2d_syndrome",
+    "expression": "odd row indices and odd column indices",
+    "inputs": {
+      "rows": "rows"
+    },
+    "output_unit": "syndrome",
+    "source": {
+      "block_ids": [
+        "b00445",
+        "b00446"
+      ],
+      "pdf_pages": [
+        86
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.3 Bit chẵn lẻ 2 chiều"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.3 Bit chẵn lẻ 2 chiều"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_86.png"
+      ]
+    },
+    "conditions": [
+      "Received rectangular matrix including parity row/col; even parity; syndrome does not prove number of errors."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "rs485_max_devices",
+    "expression": "floor(max_UL/per_device_UL)",
+    "inputs": {
+      "limit": "load",
+      "per_device": "load"
+    },
+    "output_unit": "count",
+    "source": {
+      "block_ids": [
+        "b00598",
+        "b00602"
+      ],
+      "pdf_pages": [
+        108,
+        109
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.8 Kỹ thuật truyền dẫn",
+          "2.8.4 RS-485",
+          "Số trạm tham gia"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.8 Kỹ thuật truyền dẫn",
+          "2.8.4 RS-485",
+          "Tốc độ truyền tải và chiều dài dây dẫn"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_108.png",
+        "evidence_pages/pdf_109.png"
+      ]
+    },
+    "conditions": [
+      "Load-only bound; does not guarantee speed/distance or other constraints."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "mbp_station_current_bound",
+    "expression": "floor((limit-reserve)/per_station)",
+    "inputs": {
+      "limit": "current",
+      "reserve": "current",
+      "per_station": "current"
+    },
+    "output_unit": "count",
+    "source": {
+      "block_ids": [
+        "b00637",
+        "b00638"
+      ],
+      "pdf_pages": [
+        114
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.8 Kỹ thuật truyền dẫn",
+          "2.8.5 MBP (IEC 1158-2)"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.8 Kỹ thuật truyền dẫn",
+          "2.8.5 MBP (IEC 1158-2)"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_114.png"
+      ]
+    },
+    "conditions": [
+      "Electrical current-only bound; enforce separate segment and source safety limits."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "reference_based_not_automatic"
+  },
+  {
+    "id": "common_mode_average",
+    "expression": "V_CM=(V_A+V_B)/2",
+    "inputs": {
+      "va": "voltage",
+      "vb": "voltage"
+    },
+    "output_unit": "V",
+    "source": {
+      "block_ids": [
+        "b00541"
+      ],
+      "pdf_pages": [
+        99
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.8 Kỹ thuật truyền dẫn",
+          "2.8.1 Phương thức truyền dẫn tín hiệu",
+          "Truyền dẫn chênh lệch đối xứng"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_99.png"
+      ]
+    },
+    "conditions": [
+      "Both line potentials referenced to the same ground, include effects exactly once."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "source_relation_checked"
+  },
+  {
+    "id": "differential_voltage",
+    "expression": "V_OD=V_A-V_B",
+    "inputs": {
+      "va": "voltage",
+      "vb": "voltage"
+    },
+    "output_unit": "V",
+    "source": {
+      "block_ids": [
+        "b00536",
+        "b00541"
+      ],
+      "pdf_pages": [
+        99
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.8 Kỹ thuật truyền dẫn",
+          "2.8.1 Phương thức truyền dẫn tín hiệu",
+          "Truyền dẫn chênh lệch đối xứng"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.8 Kỹ thuật truyền dẫn",
+          "2.8.1 Phương thức truyền dẫn tín hiệu",
+          "Truyền dẫn chênh lệch đối xứng"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_99.png"
+      ]
+    },
+    "conditions": [
+      "Use A minus B convention; do not infer bit state without protocol polarity."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "source_relation_checked"
+  },
+  {
+    "id": "termination_current",
+    "expression": "I=V/R_eq",
+    "inputs": {
+      "voltage": "voltage",
+      "resistance": "resistance"
+    },
+    "output_unit": "A",
+    "source": {
+      "block_ids": [
+        "b00598"
+      ],
+      "pdf_pages": [
+        108
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.8 Kỹ thuật truyền dẫn",
+          "2.8.4 RS-485",
+          "Số trạm tham gia"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_108.png"
+      ]
+    },
+    "conditions": [
+      "Resistive termination, explicit equivalent resistance."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "source_relation_checked"
+  },
+  {
+    "id": "router_addresses",
+    "expression": "n addresses for n connected networks",
+    "inputs": {
+      "networks": "int"
+    },
+    "output_unit": "count",
+    "source": {
+      "block_ids": [
+        "b00823"
+      ],
+      "pdf_pages": [
+        144
+      ],
+      "heading_paths": [
+        [
+          "Chương 3: Các thành phần hệ thống mạng",
+          "3.4 Thiết bị liên kết mạng",
+          "3.4.3 Router"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_144.png"
+      ]
+    },
+    "conditions": [
+      "Book simple model, one address per connected network; not modern subinterface enumeration."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "source_relation_checked"
+  },
+  {
+    "id": "hdlc_frame_unstuffed",
+    "expression": "16+address_bits+8+data_bits+fcs_bits",
+    "inputs": {
+      "address_bits": "int",
+      "data_bits": "int",
+      "fcs_bits": "int"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b00226",
+        "b00227"
+      ],
+      "pdf_pages": [
+        51
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.4 Kiến trúc giao thức",
+          "2.4.2 Giao thức",
+          "Giao thức HDLC"
+        ],
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.4 Kiến trúc giao thức",
+          "2.4.2 Giao thức",
+          "Giao thức HDLC"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_51.png"
+      ]
+    },
+    "conditions": [
+      "Includes both flags; before stuffing; no shared-flag assumption; address width 8/16, FCS 16/32."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "source_relation_checked"
+  },
+  {
+    "id": "destuff_ones",
+    "expression": "remove zero after n consecutive ones",
+    "inputs": {
+      "data": "bit_string",
+      "threshold": "int"
+    },
+    "output_unit": "bit_string",
+    "source": {
+      "block_ids": [
+        "b00472"
+      ],
+      "pdf_pages": [
+        90
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.6 Bảo toàn dữ liệu",
+          "2.6.5 Nhồi bit (Bit Stuffing)"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_90.png"
+      ]
+    },
+    "conditions": [
+      "Payload region only, not flags; missing or invalid stuffed bit rejected."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "source_relation_checked"
+  },
+  {
+    "id": "destuff_can",
+    "expression": "remove complementary bit after 5 equal wire bits",
+    "inputs": {
+      "data": "bit_string"
+    },
+    "output_unit": "bit_string",
+    "source": {
+      "block_ids": [
+        "b01086"
+      ],
+      "pdf_pages": [
+        184
+      ],
+      "heading_paths": [
+        [
+          "Chương 4: Các hệ thống bus tiêu biểu",
+          "4.2 CAN",
+          "4.2.6 Bảo toàn dữ liệu"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_184.png"
+      ]
+    },
+    "conditions": [
+      "Only stuffed region explicitly supplied; missing or invalid complementary bit rejected."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "source_relation_checked"
+  },
+  {
+    "id": "minimum_bits_for_symbols",
+    "expression": "ceil(log2(N))",
+    "inputs": {
+      "symbols": "int"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b00069"
+      ],
+      "pdf_pages": [
+        27,
+        28
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.1 Các khái niệm cơ bản",
+          "2.1.1 Thông tin, dữ liệu và tín hiệu",
+          "Lượng thông tin"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_27.png",
+        "evidence_pages/pdf_28.png"
+      ]
+    },
+    "conditions": [
+      "Fixed-width binary code, N>=2; not Shannon entropy."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "source_relation_checked"
+  },
+  {
+    "id": "book_information_bits",
+    "expression": "quantity*1024^power",
+    "inputs": {
+      "quantity": "scalar",
+      "power": "int"
+    },
+    "output_unit": "bit",
+    "source": {
+      "block_ids": [
+        "b00069"
+      ],
+      "pdf_pages": [
+        27,
+        28
+      ],
+      "heading_paths": [
+        [
+          "Chương 2: Cơ sở kỹ thuật",
+          "2.1 Các khái niệm cơ bản",
+          "2.1.1 Thông tin, dữ liệu và tín hiệu",
+          "Lượng thông tin"
+        ]
+      ],
+      "evidence_files": [
+        "evidence_pages/pdf_27.png",
+        "evidence_pages/pdf_28.png"
+      ]
+    },
+    "conditions": [
+      "Only book convention for information amount kbit/Mbit/Gbit, NOT line rate; power=0..3."
+    ],
+    "kind": "derived_from_textbook",
+    "status": "reference_tested",
+    "automatic_answer_allowed": false,
+    "source_review": "source_relation_checked"
+  }
+]

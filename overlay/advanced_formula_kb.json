@@ -1,0 +1,1056 @@
+{
+  "quantities": {
+    "rate": {
+      "dimension": "rate",
+      "symbol": "v",
+      "aliases": [
+        "tốc độ bit",
+        "tốc độ truyền",
+        "tốc độ truyền bit"
+      ],
+      "domain": "positive"
+    },
+    "clock": {
+      "dimension": "frequency",
+      "symbol": "f",
+      "aliases": [
+        "tần số nhịp",
+        "tần số nhịp bus"
+      ],
+      "domain": "positive"
+    },
+    "per_tick": {
+      "dimension": "count",
+      "symbol": "n",
+      "aliases": [
+        "số bit mỗi nhịp",
+        "số bit trong một nhịp"
+      ],
+      "domain": "positive_integer"
+    },
+    "period": {
+      "dimension": "time",
+      "symbol": "T_B",
+      "aliases": [
+        "chu kỳ bit",
+        "thời gian bit"
+      ],
+      "domain": "positive"
+    },
+    "bits": {
+      "dimension": "bits",
+      "symbol": "N",
+      "aliases": [
+        "số bit",
+        "số bit dữ liệu",
+        "chiều dài bức điện"
+      ],
+      "domain": "positive_integer"
+    },
+    "serialization": {
+      "dimension": "time",
+      "symbol": "T",
+      "aliases": [
+        "thời gian truyền bức điện",
+        "thời gian truyền toàn bộ số bit",
+        "thời gian phát bức điện"
+      ],
+      "domain": "positive"
+    },
+    "distance": {
+      "dimension": "length",
+      "symbol": "l",
+      "aliases": [
+        "chiều dài dây dẫn",
+        "chiều dài cáp",
+        "chiều dài đường truyền",
+        "khoảng cách truyền"
+      ],
+      "domain": "positive"
+    },
+    "speed": {
+      "dimension": "speed",
+      "symbol": "u",
+      "aliases": [
+        "vận tốc lan truyền tín hiệu",
+        "tốc độ lan truyền tín hiệu",
+        "vận tốc lan truyền"
+      ],
+      "domain": "positive"
+    },
+    "vacuum": {
+      "dimension": "speed",
+      "symbol": "c",
+      "aliases": [
+        "tốc độ ánh sáng trong chân không"
+      ],
+      "domain": "positive"
+    },
+    "factor": {
+      "dimension": "ratio",
+      "symbol": "k",
+      "aliases": [
+        "hệ số giảm tốc độ",
+        "hệ số giảm tốc độ truyền",
+        "hệ số vận tốc"
+      ],
+      "domain": "unit_positive"
+    },
+    "epsilon": {
+      "dimension": "ratio",
+      "symbol": "ε",
+      "aliases": [
+        "hằng số điện môi"
+      ],
+      "domain": "at_least_one"
+    },
+    "propagation": {
+      "dimension": "time",
+      "symbol": "T_S",
+      "aliases": [
+        "thời gian lan truyền",
+        "thời gian lan truyền tín hiệu"
+      ],
+      "domain": "positive"
+    },
+    "roundtrip": {
+      "dimension": "time",
+      "symbol": "T_RT",
+      "aliases": [
+        "thời gian lan truyền khứ hồi",
+        "thời gian lan truyền hai chiều"
+      ],
+      "domain": "positive"
+    },
+    "prop_ratio": {
+      "dimension": "ratio",
+      "symbol": "a",
+      "aliases": [
+        "tỷ số thời gian lan truyền trên chu kỳ bit",
+        "tỉ số thời gian lan truyền trên chu kỳ bit",
+        "tỷ số thời gian lan truyền và chu kỳ bit"
+      ],
+      "domain": "positive"
+    },
+    "ber": {
+      "dimension": "ratio",
+      "symbol": "p",
+      "aliases": [
+        "tỉ lệ bit lỗi",
+        "tỷ lệ bit lỗi",
+        "xác suất bit lỗi"
+      ],
+      "domain": "unit"
+    },
+    "total_bits": {
+      "dimension": "bits",
+      "symbol": "N",
+      "aliases": [
+        "tổng số bit",
+        "tổng số bit truyền",
+        "tổng số bit được truyền đi"
+      ],
+      "domain": "positive_integer"
+    },
+    "error_bits": {
+      "dimension": "bits",
+      "symbol": "m",
+      "aliases": [
+        "số bit lỗi",
+        "số bit bị lỗi"
+      ],
+      "domain": "nonnegative_integer"
+    },
+    "residual": {
+      "dimension": "ratio",
+      "symbol": "R",
+      "aliases": [
+        "tỉ lệ lỗi còn lại",
+        "tỷ lệ lỗi còn lại"
+      ],
+      "domain": "unit"
+    },
+    "total_frames": {
+      "dimension": "count",
+      "symbol": "N",
+      "aliases": [
+        "tổng số bức điện",
+        "tổng số bức điện được truyền",
+        "tổng số khung"
+      ],
+      "domain": "positive_integer"
+    },
+    "error_frames": {
+      "dimension": "count",
+      "symbol": "m",
+      "aliases": [
+        "số bức điện lỗi không phát hiện được",
+        "số bức điện bị lỗi không phát hiện được",
+        "số khung lỗi không phát hiện được"
+      ],
+      "domain": "nonnegative_integer"
+    },
+    "mtbf": {
+      "dimension": "time",
+      "symbol": "T_MTBF",
+      "aliases": [
+        "thời gian trung bình giữa hai lần lỗi",
+        "thời gian trung bình giữa hai lỗi",
+        "mtbf"
+      ],
+      "domain": "positive"
+    },
+    "frame_bits": {
+      "dimension": "bits",
+      "symbol": "n",
+      "aliases": [
+        "chiều dài bức điện",
+        "số bit bức điện",
+        "chiều dài khung",
+        "số bit khung"
+      ],
+      "domain": "positive_integer"
+    },
+    "min_frame": {
+      "dimension": "bits",
+      "symbol": "n_min",
+      "aliases": [
+        "số bit tối thiểu",
+        "chiều dài bức điện tối thiểu",
+        "số bit bức điện tối thiểu",
+        "chiều dài khung tối thiểu"
+      ],
+      "domain": "positive_integer"
+    },
+    "length_bound": {
+      "dimension": "length",
+      "symbol": "l_lim",
+      "aliases": [
+        "cận trên chiều dài dây dẫn",
+        "cận trên chiều dài đường truyền"
+      ],
+      "domain": "positive"
+    },
+    "rate_bound": {
+      "dimension": "rate",
+      "symbol": "v_lim",
+      "aliases": [
+        "cận trên tốc độ bit",
+        "cận trên tốc độ truyền"
+      ],
+      "domain": "positive"
+    },
+    "base_frames": {
+      "dimension": "count",
+      "symbol": "N",
+      "aliases": [
+        "số bức điện ban đầu",
+        "số bức điện không lỗi",
+        "số bức điện khi không có lỗi"
+      ],
+      "domain": "positive_integer"
+    },
+    "retries": {
+      "dimension": "count",
+      "symbol": "r",
+      "aliases": [
+        "số bức điện gửi lại",
+        "số lần gửi lại",
+        "số bức điện phải gửi lại"
+      ],
+      "domain": "nonnegative_integer"
+    },
+    "frames": {
+      "dimension": "count",
+      "symbol": "M",
+      "aliases": [
+        "tổng số bức điện",
+        "số bức điện trong chu kỳ"
+      ],
+      "domain": "positive_integer"
+    },
+    "cycle": {
+      "dimension": "time",
+      "symbol": "T",
+      "aliases": [
+        "thời gian chu kỳ bus",
+        "chu kỳ bus",
+        "thời gian một chu kỳ bus"
+      ],
+      "domain": "positive"
+    },
+    "hd": {
+      "dimension": "count",
+      "symbol": "HD",
+      "aliases": [
+        "khoảng cách hamming"
+      ],
+      "domain": "positive_integer"
+    },
+    "detect": {
+      "dimension": "count",
+      "symbol": "d",
+      "aliases": [
+        "số bit lỗi chắc chắn phát hiện được",
+        "số bit lỗi tối đa chắc chắn phát hiện được"
+      ],
+      "domain": "nonnegative_integer"
+    },
+    "payload": {
+      "dimension": "bytes",
+      "symbol": "m",
+      "aliases": [
+        "số byte dữ liệu",
+        "chiều dài dữ liệu",
+        "độ dài dữ liệu"
+      ],
+      "domain": "nonnegative_integer"
+    },
+    "padding": {
+      "dimension": "bytes",
+      "symbol": "P",
+      "aliases": [
+        "số byte pad",
+        "số byte đệm",
+        "số byte padding"
+      ],
+      "domain": "nonnegative_integer"
+    },
+    "mac_data": {
+      "dimension": "bytes",
+      "symbol": "D",
+      "aliases": [
+        "chiều dài ô dữ liệu sau khi đệm",
+        "số byte dữ liệu và pad"
+      ],
+      "domain": "positive_integer"
+    }
+  },
+  "relations": [
+    {
+      "id": "clock_rate",
+      "scope": "bit",
+      "target": "rate",
+      "expression": [
+        "mul",
+        "clock",
+        "per_tick"
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          33
+        ],
+        "block_ids": [
+          "b00105"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "n bits per clock tick",
+      "invertible": true,
+      "status": "verified"
+    },
+    {
+      "id": "bit_period",
+      "scope": "bit",
+      "target": "period",
+      "expression": [
+        "div",
+        [
+          "const",
+          "1"
+        ],
+        "rate"
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          33
+        ],
+        "block_ids": [
+          "b00109"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "bit period is reciprocal of bit rate",
+      "invertible": true,
+      "status": "verified"
+    },
+    {
+      "id": "serialization",
+      "scope": "bit",
+      "target": "serialization",
+      "expression": [
+        "div",
+        "bits",
+        "rate"
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          33,
+          79
+        ],
+        "block_ids": [
+          "b00105",
+          "b00388"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "serialization only; no propagation/processing",
+      "invertible": true,
+      "status": "verified"
+    },
+    {
+      "id": "propagation",
+      "scope": "prop",
+      "target": "propagation",
+      "expression": [
+        "div",
+        "distance",
+        "speed"
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          34
+        ],
+        "block_ids": [
+          "b00113",
+          "b00114"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "one-way, uniform signal speed",
+      "invertible": true,
+      "status": "verified"
+    },
+    {
+      "id": "roundtrip",
+      "scope": "prop",
+      "target": "roundtrip",
+      "expression": [
+        "mul",
+        [
+          "const",
+          "2"
+        ],
+        "propagation"
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          79,
+          81
+        ],
+        "block_ids": [
+          "b00388",
+          "b00400"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "same path in both directions; no repeater delay",
+      "invertible": true,
+      "status": "verified"
+    },
+    {
+      "id": "speed_factor",
+      "scope": "dielectric",
+      "target": "speed",
+      "expression": [
+        "mul",
+        "factor",
+        "vacuum"
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          34
+        ],
+        "block_ids": [
+          "b00113",
+          "b00114"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "uniform dielectric",
+      "invertible": true,
+      "status": "verified"
+    },
+    {
+      "id": "dielectric_factor",
+      "scope": "dielectric",
+      "target": "factor",
+      "expression": [
+        "div",
+        [
+          "const",
+          "1"
+        ],
+        [
+          "sqrt",
+          "epsilon"
+        ]
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          34
+        ],
+        "block_ids": [
+          "b00115"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "textbook dielectric relation; exact rational roots only",
+      "invertible": true,
+      "status": "verified"
+    },
+    {
+      "id": "prop_ratio",
+      "scope": "prop",
+      "target": "prop_ratio",
+      "expression": [
+        "div",
+        "propagation",
+        "period"
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          33,
+          34
+        ],
+        "block_ids": [
+          "b00109",
+          "b00113"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "derived ratio of one-way propagation and bit period",
+      "invertible": true,
+      "status": "verified"
+    },
+    {
+      "id": "ber",
+      "scope": "ber",
+      "target": "ber",
+      "expression": [
+        "div",
+        "error_bits",
+        "total_bits"
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          82,
+          83
+        ],
+        "block_ids": [
+          "b00418"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "observed bit error fraction",
+      "invertible": true,
+      "status": "verified"
+    },
+    {
+      "id": "residual",
+      "scope": "residual",
+      "target": "residual",
+      "expression": [
+        "div",
+        "error_frames",
+        "total_frames"
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          83
+        ],
+        "block_ids": [
+          "b00420"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "undetected erroneous telegram fraction",
+      "invertible": true,
+      "status": "verified"
+    },
+    {
+      "id": "mtbf",
+      "scope": "mtbf",
+      "target": "mtbf",
+      "expression": [
+        "div",
+        "frame_bits",
+        [
+          "mul",
+          "rate",
+          "residual"
+        ]
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          83
+        ],
+        "block_ids": [
+          "b00423",
+          "b00424"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "continuous frames of same length",
+      "invertible": true,
+      "status": "verified"
+    },
+    {
+      "id": "csma_cd_min_frame",
+      "scope": "cd",
+      "target": "min_frame",
+      "expression": [
+        "floor_plus_one",
+        [
+          "mul",
+          "rate",
+          "roundtrip"
+        ]
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          79
+        ],
+        "block_ids": [
+          "b00388"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "strict n/v > 2Ts; minimum integer bit count; ignores additional protocol minima",
+      "invertible": false,
+      "status": "verified"
+    },
+    {
+      "id": "csma_cd_length_bound",
+      "scope": "cd",
+      "target": "length_bound",
+      "expression": [
+        "div",
+        [
+          "mul",
+          "frame_bits",
+          "speed"
+        ],
+        [
+          "mul",
+          [
+            "const",
+            "2"
+          ],
+          "rate"
+        ]
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          79
+        ],
+        "block_ids": [
+          "b00388"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "strict upper boundary, NOT inclusive maximum",
+      "invertible": false,
+      "status": "verified"
+    },
+    {
+      "id": "csma_cd_rate_bound",
+      "scope": "cd",
+      "target": "rate_bound",
+      "expression": [
+        "div",
+        [
+          "mul",
+          "frame_bits",
+          "speed"
+        ],
+        [
+          "mul",
+          [
+            "const",
+            "2"
+          ],
+          "distance"
+        ]
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          79
+        ],
+        "block_ids": [
+          "b00388"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "strict upper boundary, NOT inclusive maximum",
+      "invertible": false,
+      "status": "verified"
+    },
+    {
+      "id": "csma_ca_length_bound",
+      "scope": "ca",
+      "target": "length_bound",
+      "expression": [
+        "div",
+        "speed",
+        [
+          "mul",
+          [
+            "const",
+            "2"
+          ],
+          "rate"
+        ]
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          81
+        ],
+        "block_ids": [
+          "b00400",
+          "b00401"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "textbook CSMA/CA strict upper boundary, NOT inclusive maximum",
+      "invertible": false,
+      "status": "verified"
+    },
+    {
+      "id": "csma_ca_rate_bound",
+      "scope": "ca",
+      "target": "rate_bound",
+      "expression": [
+        "div",
+        "speed",
+        [
+          "mul",
+          [
+            "const",
+            "2"
+          ],
+          "distance"
+        ]
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          81
+        ],
+        "block_ids": [
+          "b00400",
+          "b00401"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "textbook CSMA/CA strict upper boundary, NOT inclusive maximum",
+      "invertible": false,
+      "status": "verified"
+    },
+    {
+      "id": "asi_frames",
+      "scope": "asi",
+      "target": "frames",
+      "expression": [
+        "add",
+        "base_frames",
+        "retries"
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          225,
+          226
+        ],
+        "block_ids": [
+          "b01347",
+          "b01348",
+          "b01350",
+          "b01352"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "each retry adds one telegram",
+      "invertible": true,
+      "status": "verified"
+    },
+    {
+      "id": "asi_cycle",
+      "scope": "asi",
+      "target": "cycle",
+      "expression": [
+        "mul",
+        [
+          "mul",
+          "frames",
+          "frame_bits"
+        ],
+        "period"
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          226
+        ],
+        "block_ids": [
+          "b01348",
+          "b01350",
+          "b01352"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "same bit count and bit time for each telegram",
+      "invertible": true,
+      "status": "verified"
+    },
+    {
+      "id": "hamming_detect",
+      "scope": "hd",
+      "target": "detect",
+      "expression": [
+        "sub",
+        "hd",
+        [
+          "const",
+          "1"
+        ]
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          83,
+          84,
+          85,
+          87
+        ],
+        "block_ids": [
+          "b00427",
+          "b00441",
+          "b00452"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "minimum Hamming distance; detection guarantee, not correction",
+      "invertible": true,
+      "status": "verified"
+    },
+    {
+      "id": "eth_padding",
+      "scope": "pad",
+      "target": "padding",
+      "expression": [
+        "max0",
+        [
+          "sub",
+          [
+            "const",
+            "46"
+          ],
+          "payload"
+        ]
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          244
+        ],
+        "block_ids": [
+          "b01465"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "Ethernet/802.3 minimum payload incl. pad 46 bytes, untagged; payload <=1500",
+      "invertible": false,
+      "status": "verified"
+    },
+    {
+      "id": "eth_mac_data",
+      "scope": "pad",
+      "target": "mac_data",
+      "expression": [
+        "add",
+        "payload",
+        "padding"
+      ],
+      "source": {
+        "document": "Data-AI4I-Hackathon.pdf",
+        "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+        "pdf_pages": [
+          244
+        ],
+        "block_ids": [
+          "b01465"
+        ],
+        "verification": "visual PDF check"
+      },
+      "condition": "untagged Ethernet data and pad",
+      "invertible": false,
+      "status": "verified"
+    }
+  ],
+  "scopes": {
+    "bit": {
+      "aliases": [
+        "truyền bit",
+        "tốc độ bit",
+        "chu kỳ bit",
+        "thời gian phát bức điện"
+      ],
+      "scopes": [
+        "bit"
+      ]
+    },
+    "prop": {
+      "aliases": [
+        "lan truyền một chiều",
+        "thời gian lan truyền",
+        "tỷ số lan truyền",
+        "tỉ số lan truyền"
+      ],
+      "scopes": [
+        "prop",
+        "bit"
+      ],
+      "exclude": [
+        "clock_rate",
+        "serialization"
+      ]
+    },
+    "dielectric": {
+      "aliases": [
+        "lan truyền trong điện môi",
+        "điện môi không từ tính"
+      ],
+      "scopes": [
+        "prop",
+        "bit",
+        "dielectric"
+      ],
+      "constants": {
+        "vacuum": "300000000"
+      },
+      "exclude": [
+        "clock_rate",
+        "serialization"
+      ]
+    },
+    "ber": {
+      "aliases": [
+        "tỉ lệ bit lỗi",
+        "tỷ lệ bit lỗi",
+        "ber"
+      ],
+      "scopes": [
+        "ber"
+      ]
+    },
+    "residual": {
+      "aliases": [
+        "tỉ lệ lỗi còn lại",
+        "tỷ lệ lỗi còn lại"
+      ],
+      "scopes": [
+        "residual"
+      ]
+    },
+    "mtbf": {
+      "aliases": [
+        "mtbf",
+        "thời gian trung bình giữa hai lần lỗi",
+        "mtbf truyền liên tục"
+      ],
+      "scopes": [
+        "mtbf"
+      ]
+    },
+    "cd": {
+      "aliases": [
+        "điều kiện csma/cd",
+        "ràng buộc csma/cd"
+      ],
+      "scopes": [
+        "cd",
+        "prop"
+      ],
+      "exclude": [
+        "prop_ratio"
+      ]
+    },
+    "ca": {
+      "aliases": [
+        "điều kiện csma/ca trong giáo trình",
+        "ràng buộc csma/ca trong giáo trình"
+      ],
+      "scopes": [
+        "ca",
+        "prop"
+      ],
+      "exclude": [
+        "prop_ratio"
+      ]
+    },
+    "asi": {
+      "aliases": [
+        "chu kỳ bus as-i",
+        "chu kỳ as-i"
+      ],
+      "scopes": [
+        "asi"
+      ]
+    },
+    "hd": {
+      "aliases": [
+        "khoảng cách hamming",
+        "hamming"
+      ],
+      "scopes": [
+        "hd"
+      ]
+    },
+    "pad": {
+      "aliases": [
+        "padding ethernet không vlan",
+        "pad ethernet không vlan",
+        "đệm ethernet không vlan"
+      ],
+      "scopes": [
+        "pad"
+      ]
+    }
+  }
+}

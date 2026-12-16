@@ -1,0 +1,555 @@
+{
+  "schema_version": "3.1.0",
+  "records": [
+    {
+      "id": "bit",
+      "quantity_kind": "bits",
+      "physical_dimension": "dimensionless_information",
+      "canonical_unit": "bit",
+      "scale_exact": "1",
+      "legacy_dimension": "bits",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "byte",
+      "quantity_kind": "bits",
+      "physical_dimension": "dimensionless_information",
+      "canonical_unit": "bit",
+      "scale_exact": "8",
+      "legacy_dimension": "bits",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "bit/s",
+      "quantity_kind": "rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "bit/s",
+      "scale_exact": "1",
+      "legacy_dimension": "rate",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "kbit/s",
+      "quantity_kind": "rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "bit/s",
+      "scale_exact": "1000",
+      "legacy_dimension": "rate",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "Mbit/s",
+      "quantity_kind": "rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "bit/s",
+      "scale_exact": "1000000",
+      "legacy_dimension": "rate",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "Gbit/s",
+      "quantity_kind": "rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "bit/s",
+      "scale_exact": "1000000000",
+      "legacy_dimension": "rate",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "kbps",
+      "quantity_kind": "rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "bit/s",
+      "scale_exact": "1000",
+      "legacy_dimension": "rate",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "Mbps",
+      "quantity_kind": "rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "bit/s",
+      "scale_exact": "1000000",
+      "legacy_dimension": "rate",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "MB/s",
+      "quantity_kind": "rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "bit/s",
+      "scale_exact": "8000000",
+      "legacy_dimension": "rate",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "Mb/s",
+      "quantity_kind": "rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "bit/s",
+      "scale_exact": "1000000",
+      "legacy_dimension": "rate",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "s",
+      "quantity_kind": "time",
+      "physical_dimension": "time",
+      "canonical_unit": "s",
+      "scale_exact": "1",
+      "legacy_dimension": "time",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "ms",
+      "quantity_kind": "time",
+      "physical_dimension": "time",
+      "canonical_unit": "s",
+      "scale_exact": "1/1000",
+      "legacy_dimension": "time",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "ns",
+      "quantity_kind": "time",
+      "physical_dimension": "time",
+      "canonical_unit": "s",
+      "scale_exact": "1/1000000000",
+      "legacy_dimension": "time",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "us",
+      "quantity_kind": "time",
+      "physical_dimension": "time",
+      "canonical_unit": "s",
+      "scale_exact": "1/1000000",
+      "legacy_dimension": "time",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "µs",
+      "quantity_kind": "time",
+      "physical_dimension": "time",
+      "canonical_unit": "s",
+      "scale_exact": "1/1000000",
+      "legacy_dimension": "time",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "μs",
+      "quantity_kind": "time",
+      "physical_dimension": "time",
+      "canonical_unit": "s",
+      "scale_exact": "1/1000000",
+      "legacy_dimension": "time",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "Hz",
+      "quantity_kind": "frequency",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "Hz",
+      "scale_exact": "1",
+      "legacy_dimension": "freq",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "kHz",
+      "quantity_kind": "frequency",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "Hz",
+      "scale_exact": "1000",
+      "legacy_dimension": "freq",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "baud",
+      "quantity_kind": "symbol_rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "baud",
+      "scale_exact": "1",
+      "legacy_dimension": "freq",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "kbaud",
+      "quantity_kind": "symbol_rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "baud",
+      "scale_exact": "1000",
+      "legacy_dimension": "freq",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "Mbaud",
+      "quantity_kind": "symbol_rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "baud",
+      "scale_exact": "1000000",
+      "legacy_dimension": "freq",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "MHz",
+      "quantity_kind": "frequency",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "Hz",
+      "scale_exact": "1000000",
+      "legacy_dimension": "freq",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "m",
+      "quantity_kind": "length",
+      "physical_dimension": "length",
+      "canonical_unit": "m",
+      "scale_exact": "1",
+      "legacy_dimension": "length",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "km",
+      "quantity_kind": "length",
+      "physical_dimension": "length",
+      "canonical_unit": "m",
+      "scale_exact": "1000",
+      "legacy_dimension": "length",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "m/s",
+      "quantity_kind": "speed",
+      "physical_dimension": "length*time^-1",
+      "canonical_unit": "m/s",
+      "scale_exact": "1",
+      "legacy_dimension": "speed",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "1",
+      "quantity_kind": "scalar",
+      "physical_dimension": "dimensionless",
+      "canonical_unit": "1",
+      "scale_exact": "1",
+      "legacy_dimension": "scalar",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "dB",
+      "quantity_kind": "snr_db",
+      "physical_dimension": "logarithmic_ratio",
+      "canonical_unit": "dB",
+      "scale_exact": "1",
+      "legacy_dimension": "db",
+      "conversion": "logarithmic_explicit_only",
+      "case_sensitive": true
+    },
+    {
+      "id": "V",
+      "quantity_kind": "voltage",
+      "physical_dimension": "mass*length^2*time^-3*current^-1",
+      "canonical_unit": "V",
+      "scale_exact": "1",
+      "legacy_dimension": "voltage",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "mV",
+      "quantity_kind": "voltage",
+      "physical_dimension": "mass*length^2*time^-3*current^-1",
+      "canonical_unit": "V",
+      "scale_exact": "1/1000",
+      "legacy_dimension": "voltage",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "A",
+      "quantity_kind": "current",
+      "physical_dimension": "current",
+      "canonical_unit": "A",
+      "scale_exact": "1",
+      "legacy_dimension": "current",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "mA",
+      "quantity_kind": "current",
+      "physical_dimension": "current",
+      "canonical_unit": "A",
+      "scale_exact": "1/1000",
+      "legacy_dimension": "current",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "uA",
+      "quantity_kind": "current",
+      "physical_dimension": "current",
+      "canonical_unit": "A",
+      "scale_exact": "1/1000000",
+      "legacy_dimension": "current",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "Ω",
+      "quantity_kind": "resistance",
+      "physical_dimension": "mass*length^2*time^-3*current^-2",
+      "canonical_unit": "Ω",
+      "scale_exact": "1",
+      "legacy_dimension": "resistance",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "ohm",
+      "quantity_kind": "resistance",
+      "physical_dimension": "mass*length^2*time^-3*current^-2",
+      "canonical_unit": "Ω",
+      "scale_exact": "1",
+      "legacy_dimension": "resistance",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "kΩ",
+      "quantity_kind": "resistance",
+      "physical_dimension": "mass*length^2*time^-3*current^-2",
+      "canonical_unit": "Ω",
+      "scale_exact": "1000",
+      "legacy_dimension": "resistance",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "UL",
+      "quantity_kind": "load",
+      "physical_dimension": "dimensionless",
+      "canonical_unit": "UL",
+      "scale_exact": "1",
+      "legacy_dimension": "load",
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "symbol",
+      "quantity_kind": "symbol_count",
+      "physical_dimension": "dimensionless",
+      "canonical_unit": "symbol",
+      "scale_exact": "1",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "mm",
+      "quantity_kind": "length",
+      "physical_dimension": "length",
+      "canonical_unit": "m",
+      "scale_exact": "1/1000",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "cm",
+      "quantity_kind": "length",
+      "physical_dimension": "length",
+      "canonical_unit": "m",
+      "scale_exact": "1/100",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "Gbaud",
+      "quantity_kind": "symbol_rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "baud",
+      "scale_exact": "1000000000",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "GHz",
+      "quantity_kind": "frequency",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "Hz",
+      "scale_exact": "1000000000",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "Gbps",
+      "quantity_kind": "rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "bit/s",
+      "scale_exact": "1000000000",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "B/s",
+      "quantity_kind": "rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "bit/s",
+      "scale_exact": "8",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "kB/s",
+      "quantity_kind": "rate",
+      "physical_dimension": "time^-1",
+      "canonical_unit": "bit/s",
+      "scale_exact": "8000",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "μA",
+      "quantity_kind": "current",
+      "physical_dimension": "current",
+      "canonical_unit": "A",
+      "scale_exact": "1/1000000",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "µA",
+      "quantity_kind": "current",
+      "physical_dimension": "current",
+      "canonical_unit": "A",
+      "scale_exact": "1/1000000",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "kohm",
+      "quantity_kind": "resistance",
+      "physical_dimension": "mass*length^2*time^-3*current^-2",
+      "canonical_unit": "Ω",
+      "scale_exact": "1000",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "Mohm",
+      "quantity_kind": "resistance",
+      "physical_dimension": "mass*length^2*time^-3*current^-2",
+      "canonical_unit": "Ω",
+      "scale_exact": "1000000",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "MΩ",
+      "quantity_kind": "resistance",
+      "physical_dimension": "mass*length^2*time^-3*current^-2",
+      "canonical_unit": "Ω",
+      "scale_exact": "1000000",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "rad",
+      "quantity_kind": "angle",
+      "physical_dimension": "dimensionless",
+      "canonical_unit": "rad",
+      "scale_exact": "1",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "count",
+      "quantity_kind": "count",
+      "physical_dimension": "dimensionless",
+      "canonical_unit": "count",
+      "scale_exact": "1",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "character",
+      "quantity_kind": "character_count",
+      "physical_dimension": "dimensionless",
+      "canonical_unit": "character",
+      "scale_exact": "1",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "slot",
+      "quantity_kind": "backoff_slot_count",
+      "physical_dimension": "dimensionless",
+      "canonical_unit": "slot",
+      "scale_exact": "1",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "bit/symbol",
+      "quantity_kind": "bits_per_symbol",
+      "physical_dimension": "dimensionless",
+      "canonical_unit": "bit/symbol",
+      "scale_exact": "1",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    },
+    {
+      "id": "bit/character",
+      "quantity_kind": "bits_per_character",
+      "physical_dimension": "dimensionless",
+      "canonical_unit": "bit/character",
+      "scale_exact": "1",
+      "legacy_dimension": null,
+      "conversion": "linear_exact",
+      "case_sensitive": true
+    }
+  ]
+}

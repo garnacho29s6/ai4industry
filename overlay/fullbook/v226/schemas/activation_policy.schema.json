@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai4industry.invalid/knowledge/v3.1/activation_policy.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "3.1.0"
+    },
+    "default": {
+      "type": "string"
+    },
+    "automatic_answer_allowed": {
+      "type": "boolean"
+    },
+    "formula_review_gate": {
+      "type": "array"
+    },
+    "all_formulas_require_core_e2e": {
+      "type": "array"
+    },
+    "table_review_flags": {
+      "type": "array"
+    },
+    "all_relationships_evidence_only": {
+      "type": "boolean"
+    },
+    "source_issues": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "default",
+    "automatic_answer_allowed",
+    "formula_review_gate",
+    "all_formulas_require_core_e2e",
+    "table_review_flags",
+    "all_relationships_evidence_only",
+    "source_issues"
+  ],
+  "additionalProperties": true
+}

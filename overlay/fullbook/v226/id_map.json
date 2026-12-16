@@ -1,0 +1,497 @@
+{
+  "schema_version": "3.1.0",
+  "records": [
+    {
+      "reviewed_v2_id": "bit_rate",
+      "v3_id": "bit_rate",
+      "v226_id": "bit_rate",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "bit_time",
+      "v3_id": "bit_time",
+      "v226_id": "bit_time",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "frame_time",
+      "v3_id": "frame_time",
+      "v226_id": "frame_time",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "prop_delay",
+      "v3_id": "prop_delay",
+      "v226_id": "prop_delay",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "velocity_factor",
+      "v3_id": "velocity_factor",
+      "v226_id": "velocity_factor",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "prop_dielectric",
+      "v3_id": "prop_dielectric",
+      "v226_id": "prop_dielectric",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "prop_approx",
+      "v3_id": "prop_approx",
+      "v226_id": "prop_approx",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "total_delay",
+      "v3_id": "total_delay",
+      "v226_id": "total_delay",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "nyquist",
+      "v3_id": "nyquist",
+      "v226_id": "nyquist",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "shannon",
+      "v3_id": "shannon",
+      "v226_id": "shannon",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "snr_db_to_linear",
+      "v3_id": "snr_db_to_linear",
+      "v226_id": "snr_db_to_linear",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "csma_cd",
+      "v3_id": "csma_cd",
+      "v226_id": "csma_cd",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "csma_ca",
+      "v3_id": "csma_ca",
+      "v226_id": "csma_ca",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "ber",
+      "v3_id": "ber",
+      "v226_id": "ber",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "residual_error",
+      "v3_id": "residual_error",
+      "v226_id": "residual_error",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "mtbf",
+      "v3_id": "mtbf",
+      "v226_id": "mtbf",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "efficiency",
+      "v3_id": "efficiency",
+      "v226_id": "efficiency",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "hamming_distance",
+      "v3_id": "hamming_distance",
+      "v226_id": "hamming_distance",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "detectable_errors",
+      "v3_id": "detectable_errors",
+      "v226_id": "detectable_errors",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "parity_even",
+      "v3_id": "parity_even",
+      "v226_id": "parity_even",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "parity_odd",
+      "v3_id": "parity_odd",
+      "v226_id": "parity_odd",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "parity_2d",
+      "v3_id": "parity_2d",
+      "v226_id": "parity_2d",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "parity_2d_size",
+      "v3_id": "parity_2d_size",
+      "v226_id": "parity_2d_size",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "crc_gf2",
+      "v3_id": "crc_gf2",
+      "v226_id": "crc_gf2",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "crc_check",
+      "v3_id": "crc_check",
+      "v226_id": "crc_check",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "stuff_ones",
+      "v3_id": "stuff_ones",
+      "v226_id": "stuff_ones",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "stuff_can",
+      "v3_id": "stuff_can",
+      "v226_id": "stuff_can",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "lrc_modbus",
+      "v3_id": "lrc_modbus",
+      "v226_id": "lrc_modbus",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "common_mode",
+      "v3_id": "common_mode",
+      "v226_id": "common_mode",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "rs485_load",
+      "v3_id": "rs485_load",
+      "v226_id": "rs485_load",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "parallel_termination",
+      "v3_id": "parallel_termination",
+      "v226_id": "parallel_termination",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "mbp_current",
+      "v3_id": "mbp_current",
+      "v226_id": "mbp_current",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "uart_length",
+      "v3_id": "uart_length",
+      "v226_id": "uart_length",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "modbus_ascii_chars",
+      "v3_id": "modbus_ascii_chars",
+      "v226_id": "modbus_ascii_chars",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "modbus_rtu_bytes",
+      "v3_id": "modbus_rtu_bytes",
+      "v226_id": "modbus_rtu_bytes",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "modbus_silence",
+      "v3_id": "modbus_silence",
+      "v226_id": "modbus_silence",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "asi_cycle_example",
+      "v3_id": "asi_cycle_example",
+      "v226_id": "asi_cycle_example",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "poll_cycle",
+      "v3_id": "poll_cycle",
+      "v226_id": "poll_cycle",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "ethernet_efficiency",
+      "v3_id": "ethernet_efficiency",
+      "v226_id": "ethernet_efficiency",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "ethernet_backoff_max",
+      "v3_id": "ethernet_backoff_max",
+      "v226_id": "ethernet_backoff_max",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "ethernet_padding",
+      "v3_id": "ethernet_padding",
+      "v226_id": "ethernet_padding",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "ethernet_frame",
+      "v3_id": "ethernet_frame",
+      "v226_id": "ethernet_frame",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "address_space",
+      "v3_id": "address_space",
+      "v226_id": "address_space",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "encoding_4b5b",
+      "v3_id": "encoding_4b5b",
+      "v226_id": "encoding_4b5b",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "can_frame_unstuffed",
+      "v3_id": "can_frame_unstuffed",
+      "v226_id": "can_frame_unstuffed",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "interbus_l2_bytes",
+      "v3_id": "interbus_l2_bytes",
+      "v226_id": "interbus_l2_bytes",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "interbus_l1_bits",
+      "v3_id": "interbus_l1_bits",
+      "v226_id": "interbus_l1_bits",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "ff_dll_bytes",
+      "v3_id": "ff_dll_bytes",
+      "v226_id": "ff_dll_bytes",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "asi_exchange",
+      "v3_id": "asi_exchange",
+      "v226_id": "asi_exchange",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "bus_utilization",
+      "v3_id": "bus_utilization",
+      "v226_id": "bus_utilization",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "optical_critical_printed",
+      "v3_id": "optical_critical_printed",
+      "v226_id": "optical_critical_printed",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "optical_acceptance_printed",
+      "v3_id": "optical_acceptance_printed",
+      "v226_id": "optical_acceptance_printed",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "can_crc_polynomial",
+      "v3_id": "can_crc_polynomial",
+      "v226_id": "can_crc_polynomial",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "modbus_crc_polynomial",
+      "v3_id": "modbus_crc_polynomial",
+      "v226_id": "modbus_crc_polynomial",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "ethernet_crc_polynomial",
+      "v3_id": "ethernet_crc_polynomial",
+      "v226_id": "ethernet_crc_polynomial",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "crc_code_8i",
+      "v3_id": "crc_code_8i",
+      "v226_id": "crc_code_8i",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "ethernet_collision_probability",
+      "v3_id": "ethernet_collision_probability",
+      "v226_id": "ethernet_collision_probability",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "optical_critical_snell",
+      "v3_id": "optical_critical_snell",
+      "v226_id": "optical_critical_snell",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "optical_acceptance_general",
+      "v3_id": "optical_acceptance_general",
+      "v226_id": "optical_acceptance_general",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "can_crc15_remainder",
+      "v3_id": "can_crc15_remainder",
+      "v226_id": "can_crc15_remainder",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "crc_reflected_bytes",
+      "v3_id": "crc_reflected_bytes",
+      "v226_id": "crc_reflected_bytes",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "crc_ft2_check_byte",
+      "v3_id": "crc_ft2_check_byte",
+      "v226_id": "crc_ft2_check_byte",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "ethernet_collision_beb_capped",
+      "v3_id": "ethernet_collision_beb_capped",
+      "v226_id": "ethernet_collision_beb_capped",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "profibus_fdl_bytes",
+      "v3_id": "profibus_fdl_bytes",
+      "v226_id": "profibus_fdl_bytes",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "ff_physical_bytes",
+      "v3_id": "ff_physical_bytes",
+      "v226_id": "ff_physical_bytes",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "csma_cd_min_bits",
+      "v3_id": "csma_cd_min_bits",
+      "v226_id": "csma_cd_min_bits",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "csma_cd_max_length_bound",
+      "v3_id": "csma_cd_max_length_bound",
+      "v226_id": "csma_cd_max_length_bound",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "csma_ca_max_length_bound",
+      "v3_id": "csma_ca_max_length_bound",
+      "v226_id": "csma_ca_max_length_bound",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "modbus_ascii_wire_bits",
+      "v3_id": "modbus_ascii_wire_bits",
+      "v226_id": "modbus_ascii_wire_bits",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "modbus_rtu_wire_bits",
+      "v3_id": "modbus_rtu_wire_bits",
+      "v226_id": "modbus_rtu_wire_bits",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "parity_2d_syndrome",
+      "v3_id": "parity_2d_syndrome",
+      "v226_id": "parity_2d_syndrome",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "rs485_max_devices",
+      "v3_id": "rs485_max_devices",
+      "v226_id": "rs485_max_devices",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "mbp_station_current_bound",
+      "v3_id": "mbp_station_current_bound",
+      "v226_id": "mbp_station_current_bound",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "common_mode_average",
+      "v3_id": "common_mode_average",
+      "v226_id": "common_mode_average",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "differential_voltage",
+      "v3_id": "differential_voltage",
+      "v226_id": "differential_voltage",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "termination_current",
+      "v3_id": "termination_current",
+      "v226_id": "termination_current",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "router_addresses",
+      "v3_id": "router_addresses",
+      "v226_id": "router_addresses",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "hdlc_frame_unstuffed",
+      "v3_id": "hdlc_frame_unstuffed",
+      "v226_id": "hdlc_frame_unstuffed",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "destuff_ones",
+      "v3_id": "destuff_ones",
+      "v226_id": "destuff_ones",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "destuff_can",
+      "v3_id": "destuff_can",
+      "v226_id": "destuff_can",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "minimum_bits_for_symbols",
+      "v3_id": "minimum_bits_for_symbols",
+      "v226_id": "minimum_bits_for_symbols",
+      "status": "unchanged"
+    },
+    {
+      "reviewed_v2_id": "book_information_bits",
+      "v3_id": "book_information_bits",
+      "v226_id": "book_information_bits",
+      "status": "unchanged"
+    }
+  ]
+}

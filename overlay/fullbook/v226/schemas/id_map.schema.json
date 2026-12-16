@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai4industry.invalid/knowledge/v3.1/id_map.schema.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "records"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "3.1.0"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "reviewed_v2_id",
+          "v3_id",
+          "v226_id",
+          "status"
+        ],
+        "properties": {
+          "reviewed_v2_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "v3_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "v226_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "ast": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "const"
+          ],
+          "properties": {
+            "const": {
+              "type": "string",
+              "pattern": "^-?[0-9]+$"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "var"
+          ],
+          "properties": {
+            "var": {
+              "type": "string",
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]*$"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "op",
+            "args"
+          ],
+          "properties": {
+            "op": {
+              "enum": [
+                "add",
+                "sub",
+                "mul",
+                "div",
+                "pow",
+                "mod",
+                "gt",
+                "ge",
+                "lt",
+                "le",
+                "eq",
+                "ne",
+                "neg",
+                "sqrt",
+                "log2",
+                "asin",
+                "atan",
+                "floor",
+                "ceil",
+                "min",
+                "max"
+              ]
+            },
+            "args": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 2,
+              "items": {
+                "$ref": "#/$defs/ast"
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

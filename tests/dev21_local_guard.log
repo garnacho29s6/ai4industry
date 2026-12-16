@@ -1,0 +1,10 @@
+test_abstention (__main__.Guarded.test_abstention) ... ok
+test_audit (__main__.Guarded.test_audit) ... ok
+test_mode (__main__.Guarded.test_mode) ... ok
+test_mutation (__main__.Guarded.test_mutation) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.568s
+
+OK
+GUARD_MUTATION {"cases": 450, "wrong": 0, "p50_ms": 1.6320055001415312, "p95_ms": 3.6855750004178844, "max_ms": 7.525670996983536}

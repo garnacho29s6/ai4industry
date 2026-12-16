@@ -1,0 +1,102 @@
+{
+  "totals": {
+    "total": 2100,
+    "expected_abstention": 750,
+    "abstain": 2100,
+    "correct_abstention": 750
+  },
+  "groups": {
+    "parameter": {
+      "total": 150,
+      "expected_abstention": 0,
+      "abstain": 150,
+      "correct_abstention": 0
+    },
+    "shuffle": {
+      "total": 150,
+      "expected_abstention": 0,
+      "abstain": 150,
+      "correct_abstention": 0
+    },
+    "paraphrase": {
+      "total": 150,
+      "expected_abstention": 0,
+      "abstain": 150,
+      "correct_abstention": 0
+    },
+    "ocr_noise": {
+      "total": 150,
+      "expected_abstention": 0,
+      "abstain": 150,
+      "correct_abstention": 0
+    },
+    "unit": {
+      "total": 150,
+      "expected_abstention": 0,
+      "abstain": 150,
+      "correct_abstention": 0
+    },
+    "distractor": {
+      "total": 150,
+      "expected_abstention": 0,
+      "abstain": 150,
+      "correct_abstention": 0
+    },
+    "multiple_objects": {
+      "total": 150,
+      "expected_abstention": 0,
+      "abstain": 150,
+      "correct_abstention": 0
+    },
+    "inverse": {
+      "total": 150,
+      "expected_abstention": 0,
+      "abstain": 150,
+      "correct_abstention": 0
+    },
+    "multi_step": {
+      "total": 150,
+      "expected_abstention": 0,
+      "abstain": 150,
+      "correct_abstention": 0
+    },
+    "insufficient": {
+      "total": 150,
+      "expected_abstention": 150,
+      "abstain": 150,
+      "correct_abstention": 150
+    },
+    "contradiction": {
+      "total": 150,
+      "expected_abstention": 150,
+      "abstain": 150,
+      "correct_abstention": 150
+    },
+    "ambiguous_options": {
+      "total": 150,
+      "expected_abstention": 150,
+      "abstain": 150,
+      "correct_abstention": 150
+    },
+    "no_matching_option": {
+      "total": 150,
+      "expected_abstention": 150,
+      "abstain": 150,
+      "correct_abstention": 150
+    },
+    "wrong_unit": {
+      "total": 150,
+      "expected_abstention": 150,
+      "abstain": 150,
+      "correct_abstention": 150
+    }
+  },
+  "latency_ms": {
+    "p50": 0.2689339999051299,
+    "p95": 0.49683600082062185,
+    "p99": 0.7773370016366243,
+    "max": 2.5725300001795404
+  },
+  "prediction_sha256": "1ea0808b59a1caf2e6173a29e2302ebf547f676273edf6afbac3de71cf2f9d78",
+  "scope": "CPU candidate only; no baseline/GPU; no promotion"
+}

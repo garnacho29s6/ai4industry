@@ -1,0 +1,61 @@
+{
+  "version": "v226-dev1",
+  "stage": "CPU development only",
+  "mutation": {
+    "cases": 600,
+    "families": {
+      "frame_time": 240,
+      "inverse": 80,
+      "bit_time": 70,
+      "nyquist": 70,
+      "shannon": 70,
+      "prop_delay": 70
+    },
+    "p50_ms": 1.294,
+    "p95_ms": 3.384,
+    "p99_ms": 4.763,
+    "max_ms": 8.098,
+    "wrong_candidate": 0
+  },
+  "compiler_unit_methods": {
+    "pass": 10,
+    "skip": 2
+  },
+  "service_isolation": {
+    "pass": 1
+  },
+  "hypothesis": {
+    "skip": 1
+  },
+  "reviewed_handoff_methods": {
+    "pass": 16
+  },
+  "old_integration_methods": {
+    "pass": 8,
+    "skip": 1
+  },
+  "old_final_fixture_methods": {
+    "pass": 4,
+    "skip": 1
+  },
+  "explicit_reference_cases": 86,
+  "explicit_ids": 82,
+  "production_manifest_verified": 214,
+  "local_python": "3.13.5",
+  "installed_tested": {
+    "sympy": "1.14.0",
+    "networkx": "3.6.1",
+    "pydantic": "2.13.5",
+    "rapidfuzz": "3.14.3"
+  },
+  "missing_local": [
+    "pint",
+    "z3-solver",
+    "hypothesis"
+  ],
+  "gpu_e2e": false,
+  "real_ftready": false,
+  "automatic_override": false,
+  "benchmark_or_holdout_read_for_new_cases": false,
+  "latency_scope": "warm CPU probe only; no Pint/Z3/OCR/GPU/network; synthetic cases; no production timing claim"
+}

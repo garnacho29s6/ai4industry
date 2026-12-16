@@ -1,0 +1,2826 @@
+{
+  "source_pdf_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+  "scope": "same-author visual verification; exact local review only; no production authorization",
+  "entries": [
+    {
+      "id": "b00709_r3_c1",
+      "kind": "facts",
+      "entity": "Sợi đa chế độ: hệ số bước",
+      "attribute": "Đường kính trong",
+      "scope": "printed table_b00709",
+      "conditions": [
+        "Bảng 3.2; do not infer empty or merged cells; historical textbook"
+      ],
+      "mode": "reported",
+      "dimension": "diameter_um",
+      "value": "50",
+      "relation": "eq",
+      "note": "Bảng 3.2: đường kính đúng hàng/cột in; không điền ô trống.",
+      "source": {
+        "block_ids": [
+          "b00709"
+        ],
+        "pdf_pages": [
+          125
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.3 Cáp quang"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_125.png"
+        ]
+      },
+      "record_sha256": "4690c8240656aec00382e89eb630e27a64e0f58fbe2df199e2d84aa456039884",
+      "block_hashes": {
+        "b00709": "cabdea74f29b73321ada93b5b172752a08b104d965545d52ac8244d530c17d38"
+      },
+      "page_hashes": {
+        "125": "749c4f42c7346e8754d29f221fd33c00558c8b7df3c6ca938fed0224b8ab640b"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b00709:3:1",
+        "sha256": "1246b014957348409d6e72c4215bd9abdaec5398eb7f35ce392f742f152a0541"
+      }
+    },
+    {
+      "id": "b00709_r3_c3",
+      "kind": "facts",
+      "entity": "Sợi đơn chế độ",
+      "attribute": "Đường kính trong",
+      "scope": "printed table_b00709",
+      "conditions": [
+        "Bảng 3.2; do not infer empty or merged cells; historical textbook"
+      ],
+      "mode": "reported",
+      "dimension": "diameter_um",
+      "value": "9",
+      "relation": "eq",
+      "note": "Bảng 3.2: đường kính đúng hàng/cột in; không điền ô trống.",
+      "source": {
+        "block_ids": [
+          "b00709"
+        ],
+        "pdf_pages": [
+          125
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.3 Cáp quang"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_125.png"
+        ]
+      },
+      "record_sha256": "df9084f7f311a316d828a2da0f504a7c00f7bafaa41bc635af998dd993f9d3b1",
+      "block_hashes": {
+        "b00709": "cabdea74f29b73321ada93b5b172752a08b104d965545d52ac8244d530c17d38"
+      },
+      "page_hashes": {
+        "125": "749c4f42c7346e8754d29f221fd33c00558c8b7df3c6ca938fed0224b8ab640b"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b00709:3:3",
+        "sha256": "d2220be93f1ccd258cf4e3b694876a2f870696a17925a3ca440f6a4086882a07"
+      }
+    },
+    {
+      "id": "b00709_r4_c1",
+      "kind": "facts",
+      "entity": "Sợi đa chế độ: hệ số bước",
+      "attribute": "Đường kính ngoài",
+      "scope": "printed table_b00709",
+      "conditions": [
+        "Bảng 3.2; do not infer empty or merged cells; historical textbook"
+      ],
+      "mode": "reported",
+      "dimension": "diameter_um",
+      "value": "250",
+      "relation": "eq",
+      "note": "Bảng 3.2: đường kính đúng hàng/cột in; không điền ô trống.",
+      "source": {
+        "block_ids": [
+          "b00709"
+        ],
+        "pdf_pages": [
+          125
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.3 Cáp quang"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_125.png"
+        ]
+      },
+      "record_sha256": "8d1097db3cd42e4ac7565ddde13387b234122ef8c43266649f7a5a3b4ce9d7da",
+      "block_hashes": {
+        "b00709": "cabdea74f29b73321ada93b5b172752a08b104d965545d52ac8244d530c17d38"
+      },
+      "page_hashes": {
+        "125": "749c4f42c7346e8754d29f221fd33c00558c8b7df3c6ca938fed0224b8ab640b"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b00709:4:1",
+        "sha256": "53e05f8bdea74c212198574b0a882977f1f190577075e785c2401c50deffc5c4"
+      }
+    },
+    {
+      "id": "b00709_r4_c2",
+      "kind": "facts",
+      "entity": "Sợi đa chế độ: hệ số dốc",
+      "attribute": "Đường kính ngoài",
+      "scope": "printed table_b00709",
+      "conditions": [
+        "Bảng 3.2; do not infer empty or merged cells; historical textbook"
+      ],
+      "mode": "reported",
+      "dimension": "diameter_um",
+      "value": "125",
+      "relation": "eq",
+      "note": "Bảng 3.2: đường kính đúng hàng/cột in; không điền ô trống.",
+      "source": {
+        "block_ids": [
+          "b00709"
+        ],
+        "pdf_pages": [
+          125
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.3 Cáp quang"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_125.png"
+        ]
+      },
+      "record_sha256": "feebfc9c7ab9bc2d7f910855d9d37c866753def5d6cbce587bf222c741a2c81b",
+      "block_hashes": {
+        "b00709": "cabdea74f29b73321ada93b5b172752a08b104d965545d52ac8244d530c17d38"
+      },
+      "page_hashes": {
+        "125": "749c4f42c7346e8754d29f221fd33c00558c8b7df3c6ca938fed0224b8ab640b"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b00709:4:2",
+        "sha256": "4b3943b3fa53c46eb8671eb971747591f26828aae17266af2bffa0d0e2e9f154"
+      }
+    },
+    {
+      "id": "b00709_r4_c3",
+      "kind": "facts",
+      "entity": "Sợi đơn chế độ",
+      "attribute": "Đường kính ngoài",
+      "scope": "printed table_b00709",
+      "conditions": [
+        "Bảng 3.2; do not infer empty or merged cells; historical textbook"
+      ],
+      "mode": "reported",
+      "dimension": "diameter_um",
+      "value": "125",
+      "relation": "eq",
+      "note": "Bảng 3.2: đường kính đúng hàng/cột in; không điền ô trống.",
+      "source": {
+        "block_ids": [
+          "b00709"
+        ],
+        "pdf_pages": [
+          125
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.3 Cáp quang"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_125.png"
+        ]
+      },
+      "record_sha256": "f0bccfccbe2f7040deabfb164644fe43d7a0c53e887e262dee821abcf715685c",
+      "block_hashes": {
+        "b00709": "cabdea74f29b73321ada93b5b172752a08b104d965545d52ac8244d530c17d38"
+      },
+      "page_hashes": {
+        "125": "749c4f42c7346e8754d29f221fd33c00558c8b7df3c6ca938fed0224b8ab640b"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b00709:4:3",
+        "sha256": "3a63eb67326048cf3854c02e04d8217f2ef0c857a1d8ee266a3a17b9a43eff17"
+      }
+    },
+    {
+      "id": "b00709_r5_c1",
+      "kind": "facts",
+      "entity": "Sợi đa chế độ: hệ số bước",
+      "attribute": "Độ suy giảm 1 dB/100 m ở tần số",
+      "scope": "printed table_b00709",
+      "conditions": [
+        "Bảng 3.2; do not infer empty or merged cells; historical textbook"
+      ],
+      "mode": "reported",
+      "dimension": "frequency_mhz",
+      "value": "100",
+      "relation": "eq",
+      "note": "Bảng 3.2: tần số tại độ suy giảm 1 dB/100 m, không phải băng thông hoặc tốc độ bit.",
+      "source": {
+        "block_ids": [
+          "b00709"
+        ],
+        "pdf_pages": [
+          125
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.3 Cáp quang"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_125.png"
+        ]
+      },
+      "record_sha256": "9e9fd0c882c2afb936d81afddf0e93d182edd35f607b1ab8d147e5fb2bcb52e2",
+      "block_hashes": {
+        "b00709": "cabdea74f29b73321ada93b5b172752a08b104d965545d52ac8244d530c17d38"
+      },
+      "page_hashes": {
+        "125": "749c4f42c7346e8754d29f221fd33c00558c8b7df3c6ca938fed0224b8ab640b"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b00709:5:1",
+        "sha256": "6377fbc7f5a0cd676134433e179a0c5c012ba2ce292252dbcf2023c9af1fc527"
+      }
+    },
+    {
+      "id": "b00709_r5_c2",
+      "kind": "facts",
+      "entity": "Sợi đa chế độ: hệ số dốc",
+      "attribute": "Độ suy giảm 1 dB/100 m ở tần số",
+      "scope": "printed table_b00709",
+      "conditions": [
+        "Bảng 3.2; do not infer empty or merged cells; historical textbook"
+      ],
+      "mode": "reported",
+      "dimension": "frequency_mhz",
+      "value": "1000",
+      "relation": "eq",
+      "note": "Bảng 3.2: tần số tại độ suy giảm 1 dB/100 m, không phải băng thông hoặc tốc độ bit.",
+      "source": {
+        "block_ids": [
+          "b00709"
+        ],
+        "pdf_pages": [
+          125
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.3 Cáp quang"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_125.png"
+        ]
+      },
+      "record_sha256": "cd4bcab06a1428e424acbe2987896d8e0d05b5c65c1536a544092b9c27e72e8c",
+      "block_hashes": {
+        "b00709": "cabdea74f29b73321ada93b5b172752a08b104d965545d52ac8244d530c17d38"
+      },
+      "page_hashes": {
+        "125": "749c4f42c7346e8754d29f221fd33c00558c8b7df3c6ca938fed0224b8ab640b"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b00709:5:2",
+        "sha256": "a2022ba8b8f3ed071bea19557d5c3d89cc9e48d953107000e508e5187dd12394"
+      }
+    },
+    {
+      "id": "b00709_r5_c3",
+      "kind": "facts",
+      "entity": "Sợi đơn chế độ",
+      "attribute": "Độ suy giảm 1 dB/100 m ở tần số",
+      "scope": "printed table_b00709",
+      "conditions": [
+        "Bảng 3.2; do not infer empty or merged cells; historical textbook"
+      ],
+      "mode": "reported",
+      "dimension": "frequency_mhz",
+      "value": "100000",
+      "relation": "eq",
+      "note": "Bảng 3.2: tần số tại độ suy giảm 1 dB/100 m, không phải băng thông hoặc tốc độ bit.",
+      "source": {
+        "block_ids": [
+          "b00709"
+        ],
+        "pdf_pages": [
+          125
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.3 Cáp quang"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_125.png"
+        ]
+      },
+      "record_sha256": "e3f97d04cf157c16f7b05fd294e2ef9752d192182b5c245c7819097c3e545d6c",
+      "block_hashes": {
+        "b00709": "cabdea74f29b73321ada93b5b172752a08b104d965545d52ac8244d530c17d38"
+      },
+      "page_hashes": {
+        "125": "749c4f42c7346e8754d29f221fd33c00558c8b7df3c6ca938fed0224b8ab640b"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b00709:5:3",
+        "sha256": "00c5abec27506cad14dadd843c62d986f8a05034be7a736c55bc20c8c7291365"
+      }
+    },
+    {
+      "id": "b01441_r1_c1",
+      "kind": "facts",
+      "entity": "Ethernet 10BASE5",
+      "attribute": "Loại cáp",
+      "scope": "printed table_b01441",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "literal",
+      "value": "Cáp đồng trục dày",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể. dầy/dày là chuẩn hóa chính tả riêng ô 10BASE5.",
+      "source": {
+        "block_ids": [
+          "b01441"
+        ],
+        "pdf_pages": [
+          240
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_240.png"
+        ]
+      },
+      "record_sha256": "c747094c6dc2c9bdd0ea783bce812151c00af35aff62e0cbb0ee1d800b72bfda",
+      "block_hashes": {
+        "b01441": "beb41e5e8278ec7faec9ec72344b1556a5285296fb01bf3cafa63a55ce9ef391"
+      },
+      "page_hashes": {
+        "240": "46284565177f70817d670121273427b3c9b5c1a8a48f23f1abb34eb15489dd74"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01441:1:1",
+        "sha256": "0236808636e1931e0cb0175c836d0699c747bdacae991bc33bd4e71ce5510531"
+      }
+    },
+    {
+      "id": "b01441_r1_c2",
+      "kind": "facts",
+      "entity": "Ethernet 10BASE5",
+      "attribute": "Chiều dài đoạn tối đa",
+      "scope": "printed table_b01441",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "distance_m",
+      "value": "500",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01441"
+        ],
+        "pdf_pages": [
+          240
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_240.png"
+        ]
+      },
+      "record_sha256": "bc4f51d097e8606187054dcd091c831bfbcf31bdcbc91fe6281164c1179fc9d1",
+      "block_hashes": {
+        "b01441": "beb41e5e8278ec7faec9ec72344b1556a5285296fb01bf3cafa63a55ce9ef391"
+      },
+      "page_hashes": {
+        "240": "46284565177f70817d670121273427b3c9b5c1a8a48f23f1abb34eb15489dd74"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01441:1:2",
+        "sha256": "a94f1b5b4c99339b1062e576bc183bb9b7418c4c1d63dc5212480669f7c9d75f"
+      }
+    },
+    {
+      "id": "b01441_r1_c3",
+      "kind": "facts",
+      "entity": "Ethernet 10BASE5",
+      "attribute": "Số trạm tối đa/đoạn",
+      "scope": "printed table_b01441",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "count",
+      "value": "100",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01441"
+        ],
+        "pdf_pages": [
+          240
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_240.png"
+        ]
+      },
+      "record_sha256": "02e475b94770f9254886607b7445b87d174c814f51249cbfca3731adce6c1022",
+      "block_hashes": {
+        "b01441": "beb41e5e8278ec7faec9ec72344b1556a5285296fb01bf3cafa63a55ce9ef391"
+      },
+      "page_hashes": {
+        "240": "46284565177f70817d670121273427b3c9b5c1a8a48f23f1abb34eb15489dd74"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01441:1:3",
+        "sha256": "542c567db3d552ee5442a7d3de193d5043748151d138ddf159db002681895069"
+      }
+    },
+    {
+      "id": "b01441_r2_c1",
+      "kind": "facts",
+      "entity": "Ethernet 10BASE2",
+      "attribute": "Loại cáp",
+      "scope": "printed table_b01441",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "literal",
+      "value": "Cáp đồng trục mỏng",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01441"
+        ],
+        "pdf_pages": [
+          240
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_240.png"
+        ]
+      },
+      "record_sha256": "2f7a9140da1f9e60a6a36ceef7392bdaa283723fd98643bf0336bba890764915",
+      "block_hashes": {
+        "b01441": "beb41e5e8278ec7faec9ec72344b1556a5285296fb01bf3cafa63a55ce9ef391"
+      },
+      "page_hashes": {
+        "240": "46284565177f70817d670121273427b3c9b5c1a8a48f23f1abb34eb15489dd74"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01441:2:1",
+        "sha256": "1ddb55910f1f34061aaf27c8ac909e420c85724e73cfaf0b4889832dc0f3d068"
+      }
+    },
+    {
+      "id": "b01441_r2_c2",
+      "kind": "facts",
+      "entity": "Ethernet 10BASE2",
+      "attribute": "Chiều dài đoạn tối đa",
+      "scope": "printed table_b01441",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "distance_m",
+      "value": "200",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01441"
+        ],
+        "pdf_pages": [
+          240
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_240.png"
+        ]
+      },
+      "record_sha256": "621d44ae57031b225343997e26f612e45c9fb8acd08fab2774588c815f738f88",
+      "block_hashes": {
+        "b01441": "beb41e5e8278ec7faec9ec72344b1556a5285296fb01bf3cafa63a55ce9ef391"
+      },
+      "page_hashes": {
+        "240": "46284565177f70817d670121273427b3c9b5c1a8a48f23f1abb34eb15489dd74"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01441:2:2",
+        "sha256": "78a6cb321a78aaf3614d36dc67d8775d0820bbc8a2fea9dc196eaf22cfd3c00a"
+      }
+    },
+    {
+      "id": "b01441_r2_c3",
+      "kind": "facts",
+      "entity": "Ethernet 10BASE2",
+      "attribute": "Số trạm tối đa/đoạn",
+      "scope": "printed table_b01441",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "count",
+      "value": "30",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01441"
+        ],
+        "pdf_pages": [
+          240
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_240.png"
+        ]
+      },
+      "record_sha256": "1355c85fe5202e4d71be5083060d97b67155bc5e9fc37743b40b6367cf28aaa8",
+      "block_hashes": {
+        "b01441": "beb41e5e8278ec7faec9ec72344b1556a5285296fb01bf3cafa63a55ce9ef391"
+      },
+      "page_hashes": {
+        "240": "46284565177f70817d670121273427b3c9b5c1a8a48f23f1abb34eb15489dd74"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01441:2:3",
+        "sha256": "3e773dea9c4f91a14ecc7f1ba74c432f164d46e92cf1ae420d338e76c217e0d6"
+      }
+    },
+    {
+      "id": "b01441_r3_c1",
+      "kind": "facts",
+      "entity": "Ethernet 10BASE-T",
+      "attribute": "Loại cáp",
+      "scope": "printed table_b01441",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "literal",
+      "value": "Đôi dây xoắn",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01441"
+        ],
+        "pdf_pages": [
+          240
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_240.png"
+        ]
+      },
+      "record_sha256": "3162cb9507019b382ddff836e82318586c5ec0d050e543feb987d7641d5de187",
+      "block_hashes": {
+        "b01441": "beb41e5e8278ec7faec9ec72344b1556a5285296fb01bf3cafa63a55ce9ef391"
+      },
+      "page_hashes": {
+        "240": "46284565177f70817d670121273427b3c9b5c1a8a48f23f1abb34eb15489dd74"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01441:3:1",
+        "sha256": "a21187fcffc0af88f33fa41d0d95d9e84a531da25eee8ef82834632ed0a5bb8f"
+      }
+    },
+    {
+      "id": "b01441_r3_c2",
+      "kind": "facts",
+      "entity": "Ethernet 10BASE-T",
+      "attribute": "Chiều dài đoạn tối đa",
+      "scope": "printed table_b01441",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "distance_m",
+      "value": "100",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01441"
+        ],
+        "pdf_pages": [
+          240
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_240.png"
+        ]
+      },
+      "record_sha256": "22e63e994da51a7cd76e79ca8f19f057e319739c0a5ea6c1039b207366f928fc",
+      "block_hashes": {
+        "b01441": "beb41e5e8278ec7faec9ec72344b1556a5285296fb01bf3cafa63a55ce9ef391"
+      },
+      "page_hashes": {
+        "240": "46284565177f70817d670121273427b3c9b5c1a8a48f23f1abb34eb15489dd74"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01441:3:2",
+        "sha256": "52560f842efcc4241d6294b22537094efb615cb7c7f82241a6da342db9fe8636"
+      }
+    },
+    {
+      "id": "b01441_r3_c3",
+      "kind": "facts",
+      "entity": "Ethernet 10BASE-T",
+      "attribute": "Số trạm tối đa/đoạn",
+      "scope": "printed table_b01441",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "count",
+      "value": "1024",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01441"
+        ],
+        "pdf_pages": [
+          240
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_240.png"
+        ]
+      },
+      "record_sha256": "f55de26ea5643813d9fa3c4052b25cd26ddc37f62493e41989952393aebf4c96",
+      "block_hashes": {
+        "b01441": "beb41e5e8278ec7faec9ec72344b1556a5285296fb01bf3cafa63a55ce9ef391"
+      },
+      "page_hashes": {
+        "240": "46284565177f70817d670121273427b3c9b5c1a8a48f23f1abb34eb15489dd74"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01441:3:3",
+        "sha256": "4048d728dc9684c8651a21e609e5d4de8f42b3377f97227b0c84f304d7cd2867"
+      }
+    },
+    {
+      "id": "b01441_r4_c1",
+      "kind": "facts",
+      "entity": "Ethernet 10BASE-F",
+      "attribute": "Loại cáp",
+      "scope": "printed table_b01441",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "literal",
+      "value": "Cáp quang",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01441"
+        ],
+        "pdf_pages": [
+          240
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_240.png"
+        ]
+      },
+      "record_sha256": "5e97c2582c2a8d062a40248df2bef4f94aa3cfab026dc2beffda5deff2c81ff0",
+      "block_hashes": {
+        "b01441": "beb41e5e8278ec7faec9ec72344b1556a5285296fb01bf3cafa63a55ce9ef391"
+      },
+      "page_hashes": {
+        "240": "46284565177f70817d670121273427b3c9b5c1a8a48f23f1abb34eb15489dd74"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01441:4:1",
+        "sha256": "8d6eaf7c0b63a4b6eee300238184b69f5ad2e32e66841ecba28641c5ce25f097"
+      }
+    },
+    {
+      "id": "b01441_r4_c2",
+      "kind": "facts",
+      "entity": "Ethernet 10BASE-F",
+      "attribute": "Chiều dài đoạn tối đa",
+      "scope": "printed table_b01441",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "distance_m",
+      "value": "2000",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01441"
+        ],
+        "pdf_pages": [
+          240
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_240.png"
+        ]
+      },
+      "record_sha256": "d985a61777c641600a175247c51222793ff4d1974a4cc2911ec19b5adc4160c8",
+      "block_hashes": {
+        "b01441": "beb41e5e8278ec7faec9ec72344b1556a5285296fb01bf3cafa63a55ce9ef391"
+      },
+      "page_hashes": {
+        "240": "46284565177f70817d670121273427b3c9b5c1a8a48f23f1abb34eb15489dd74"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01441:4:2",
+        "sha256": "cde6cb71d78fdd658adbf11ead6e0fe62ab4d49510b6776622ebcce6726e7d31"
+      }
+    },
+    {
+      "id": "b01441_r4_c3",
+      "kind": "facts",
+      "entity": "Ethernet 10BASE-F",
+      "attribute": "Số trạm tối đa/đoạn",
+      "scope": "printed table_b01441",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "count",
+      "value": "1024",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01441"
+        ],
+        "pdf_pages": [
+          240
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_240.png"
+        ]
+      },
+      "record_sha256": "4d401fa079c216a61e5c0ea652ecaea436783c624539a2aa573b794ccb427287",
+      "block_hashes": {
+        "b01441": "beb41e5e8278ec7faec9ec72344b1556a5285296fb01bf3cafa63a55ce9ef391"
+      },
+      "page_hashes": {
+        "240": "46284565177f70817d670121273427b3c9b5c1a8a48f23f1abb34eb15489dd74"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01441:4:3",
+        "sha256": "fde3db944df149ae668055c14c62ba60b2158d2c1fced66cebbd8bef423cc4b5"
+      }
+    },
+    {
+      "id": "b01492_r1_c1",
+      "kind": "facts",
+      "entity": "Fast Ethernet 100BASE-T4",
+      "attribute": "Loại cáp",
+      "scope": "printed table_b01492",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "literal",
+      "value": "Đôi dây xoắn hạng 3",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01492"
+        ],
+        "pdf_pages": [
+          248
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.8 Fast Ethernet"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_248.png"
+        ]
+      },
+      "record_sha256": "ac0959abe7af2ee2b6d595dddd028c6b09233f56c3441da0aa63ef57e176e6c2",
+      "block_hashes": {
+        "b01492": "8530c17be34b3a7278550a83bdb932910c873480f043e07f60dc327af911bd2d"
+      },
+      "page_hashes": {
+        "248": "ebee8c78a96d78fe76af7d5b3a6a51f48ce7b5a8b50d8ac1212c1f59f99343ce"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01492:1:1",
+        "sha256": "9bacdf44f430d845160106e648aaef8462bf21ec2c3deb117ebccf76456a8ecd"
+      }
+    },
+    {
+      "id": "b01492_r1_c2",
+      "kind": "facts",
+      "entity": "Fast Ethernet 100BASE-T4",
+      "attribute": "Chiều dài đoạn tối đa",
+      "scope": "printed table_b01492",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "distance_m",
+      "value": "100",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01492"
+        ],
+        "pdf_pages": [
+          248
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.8 Fast Ethernet"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_248.png"
+        ]
+      },
+      "record_sha256": "a7835c6e6f9028cdd28a62a9325c81085800666182bc77ae1a93cff4365ab148",
+      "block_hashes": {
+        "b01492": "8530c17be34b3a7278550a83bdb932910c873480f043e07f60dc327af911bd2d"
+      },
+      "page_hashes": {
+        "248": "ebee8c78a96d78fe76af7d5b3a6a51f48ce7b5a8b50d8ac1212c1f59f99343ce"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01492:1:2",
+        "sha256": "adab946aa3ccea4e7e86cadae025a3ccd854a73b19accced66a565d2bc30cccd"
+      }
+    },
+    {
+      "id": "b01492_r2_c1",
+      "kind": "facts",
+      "entity": "Fast Ethernet 100BASE-TX",
+      "attribute": "Loại cáp",
+      "scope": "printed table_b01492",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "literal",
+      "value": "Đôi dây xoắn hạng 5",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01492"
+        ],
+        "pdf_pages": [
+          248
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.8 Fast Ethernet"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_248.png"
+        ]
+      },
+      "record_sha256": "22e9868395896c0430f67742508e49fc594ed478a23f1722ff57ef3e4ba089d7",
+      "block_hashes": {
+        "b01492": "8530c17be34b3a7278550a83bdb932910c873480f043e07f60dc327af911bd2d"
+      },
+      "page_hashes": {
+        "248": "ebee8c78a96d78fe76af7d5b3a6a51f48ce7b5a8b50d8ac1212c1f59f99343ce"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01492:2:1",
+        "sha256": "0593dec790599cb4f4755f468884e9547fe4e1a9a741a214c20bcf6f20aefbcc"
+      }
+    },
+    {
+      "id": "b01492_r2_c2",
+      "kind": "facts",
+      "entity": "Fast Ethernet 100BASE-TX",
+      "attribute": "Chiều dài đoạn tối đa",
+      "scope": "printed table_b01492",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "distance_m",
+      "value": "100",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01492"
+        ],
+        "pdf_pages": [
+          248
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.8 Fast Ethernet"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_248.png"
+        ]
+      },
+      "record_sha256": "e7208d4a3d6f34971c3379619e1148de9acd97ae47e59489794f55245d1adca6",
+      "block_hashes": {
+        "b01492": "8530c17be34b3a7278550a83bdb932910c873480f043e07f60dc327af911bd2d"
+      },
+      "page_hashes": {
+        "248": "ebee8c78a96d78fe76af7d5b3a6a51f48ce7b5a8b50d8ac1212c1f59f99343ce"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01492:2:2",
+        "sha256": "5b1c925aecfaf0e1f89869c621062ad617e521578c8fa18daed883267de98006"
+      }
+    },
+    {
+      "id": "b01492_r3_c1",
+      "kind": "facts",
+      "entity": "Fast Ethernet 100BASE-FX",
+      "attribute": "Loại cáp",
+      "scope": "printed table_b01492",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "literal",
+      "value": "Cáp quang",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01492"
+        ],
+        "pdf_pages": [
+          248
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.8 Fast Ethernet"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_248.png"
+        ]
+      },
+      "record_sha256": "61ee1c97b4f3e36fbd092c8f84bcad8ced5d8240977388e56caa6d6bd1249573",
+      "block_hashes": {
+        "b01492": "8530c17be34b3a7278550a83bdb932910c873480f043e07f60dc327af911bd2d"
+      },
+      "page_hashes": {
+        "248": "ebee8c78a96d78fe76af7d5b3a6a51f48ce7b5a8b50d8ac1212c1f59f99343ce"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01492:3:1",
+        "sha256": "3a3295fa3f991c789d7abcbbae00ebdebf7b731d53d840590272fe9aced7ff63"
+      }
+    },
+    {
+      "id": "b01492_r3_c2",
+      "kind": "facts",
+      "entity": "Fast Ethernet 100BASE-FX",
+      "attribute": "Chiều dài đoạn tối đa",
+      "scope": "printed table_b01492",
+      "conditions": [
+        "specific row as printed; do not generalize to other protocols"
+      ],
+      "mode": "reported",
+      "dimension": "distance_m",
+      "value": "2000",
+      "relation": "eq",
+      "note": "Bảng 4.10/4.11, chỉ thông số in của đúng biến thể; không suy ra tiêu chuẩn hiện hành.",
+      "source": {
+        "block_ids": [
+          "b01492"
+        ],
+        "pdf_pages": [
+          248
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.8 Fast Ethernet"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_248.png"
+        ]
+      },
+      "record_sha256": "6fe0170c30abc17731bdf18da35c884ca98f0efa9db139c5cdc2ac414b99a2ec",
+      "block_hashes": {
+        "b01492": "8530c17be34b3a7278550a83bdb932910c873480f043e07f60dc327af911bd2d"
+      },
+      "page_hashes": {
+        "248": "ebee8c78a96d78fe76af7d5b3a6a51f48ce7b5a8b50d8ac1212c1f59f99343ce"
+      },
+      "automatic_answer_allowed": false,
+      "cell": {
+        "id": "table_b01492:3:2",
+        "sha256": "addb5699d84644b717c936976aaee848a10117ddc2dc7b92b868431195377a0f"
+      }
+    },
+    {
+      "id": "rs485_term",
+      "kind": "facts",
+      "entity": "RS-485",
+      "attribute": "termination example",
+      "scope": "individual textbook observation",
+      "conditions": [
+        "each physical end; 2 in parallel"
+      ],
+      "mode": "example",
+      "dimension": "resistance_ohm",
+      "value": "120",
+      "relation": "eq",
+      "note": "PDF 108: 120 Ω tại mỗi đầu trong ví dụ hai trở mắc song song; không phải quy tắc mọi RS-485.",
+      "source": {
+        "block_ids": [
+          "b00598"
+        ],
+        "pdf_pages": [
+          108
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Số trạm tham gia"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "record_sha256": "c60487bd0d1f2a4746c251fad411cc27a397178efc9fa80f1cd8a11995f2ef7f",
+      "block_hashes": {
+        "b00598": "dcd0f5234125f23d56fb3de8b6be56b9778e47b32e86a0d48f88269b2fe2d2ac"
+      },
+      "page_hashes": {
+        "108": "e1f10f71dfbac5f0aa0200ca499d63dabab7227009fbb32af12aadf91844bd06"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "asi_call",
+      "kind": "facts",
+      "entity": "AS-i",
+      "attribute": "master call",
+      "scope": "individual textbook observation",
+      "conditions": [
+        "call not cycle"
+      ],
+      "mode": "exact",
+      "dimension": "bits",
+      "value": "14",
+      "relation": "eq",
+      "note": "Lời gọi riêng lẻ, không phải chu kỳ",
+      "source": {
+        "block_ids": [
+          "b01325",
+          "b01329"
+        ],
+        "pdf_pages": [
+          222
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.6 AS-i",
+            "4.6.3 Cơ chế giao tiếp"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.6 AS-i",
+            "4.6.4 Cấu trúc bức điện"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "record_sha256": "387ca0115c7776142bf210cc44145ebf61d1565583d300be25c774307814daac",
+      "block_hashes": {
+        "b01325": "914c7ec70b8209005b630fb978ca3af795bad0bbb0ecfee012c36b16a67bb403",
+        "b01329": "daa922676aa82782befee919105af8334f8cccfcbe69813ae9b43f06b03fe063"
+      },
+      "page_hashes": {
+        "222": "04f6573d9e519e3f4d955a53fe7730fc46f2e53a3ef6c99fc5e42487d0b792b8"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "asi_reply",
+      "kind": "facts",
+      "entity": "AS-i",
+      "attribute": "slave reply",
+      "scope": "individual textbook observation",
+      "conditions": [
+        "reply not cycle"
+      ],
+      "mode": "exact",
+      "dimension": "bits",
+      "value": "7",
+      "relation": "eq",
+      "note": "Trả lời riêng lẻ",
+      "source": {
+        "block_ids": [
+          "b01325",
+          "b01329"
+        ],
+        "pdf_pages": [
+          222
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.6 AS-i",
+            "4.6.3 Cơ chế giao tiếp"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.6 AS-i",
+            "4.6.4 Cấu trúc bức điện"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "record_sha256": "b35ef9dfd27263c36f5e65d2df67a771dac272694457bdc0d243bb777116cc95",
+      "block_hashes": {
+        "b01325": "914c7ec70b8209005b630fb978ca3af795bad0bbb0ecfee012c36b16a67bb403",
+        "b01329": "daa922676aa82782befee919105af8334f8cccfcbe69813ae9b43f06b03fe063"
+      },
+      "page_hashes": {
+        "222": "04f6573d9e519e3f4d955a53fe7730fc46f2e53a3ef6c99fc5e42487d0b792b8"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "modbus_lrc",
+      "kind": "facts",
+      "entity": "Modbus ASCII",
+      "attribute": "LRC length",
+      "scope": "individual textbook observation",
+      "conditions": [
+        "two ASCII hex characters"
+      ],
+      "mode": "exact",
+      "dimension": "bits",
+      "value": "8",
+      "relation": "eq",
+      "note": "Mã LRC đã giải mã, truyền hai ký tự ASCII",
+      "source": {
+        "block_ids": [
+          "b01219"
+        ],
+        "pdf_pages": [
+          205
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.4 Bảo toàn dữ liệu",
+            "Kiểm soát LRC"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "record_sha256": "9e8ecdbfb4157a13aad4c0ac66d516e37886a821906e2f00a53f5b8a3a20c646",
+      "block_hashes": {
+        "b01219": "5d47db41d7c1fad328e8677afb40085519d17902e4b1129d4c8aeb3b458fb701"
+      },
+      "page_hashes": {
+        "205": "3717a71ae8765bf72648a2f34d64314d7cb164ad93aa2378cb053cd235d742fd"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "modbus_crc",
+      "kind": "facts",
+      "entity": "Modbus RTU",
+      "attribute": "CRC length",
+      "scope": "individual textbook observation",
+      "conditions": [
+        "low byte first"
+      ],
+      "mode": "exact",
+      "dimension": "bits",
+      "value": "16",
+      "relation": "eq",
+      "note": "Mã CRC RTU, byte thấp đi trước",
+      "source": {
+        "block_ids": [
+          "b01221"
+        ],
+        "pdf_pages": [
+          205
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.4 Bảo toàn dữ liệu",
+            "Kiểm soát CRC"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "record_sha256": "163fc074cd6b554e3f195c270cfb4b7645f4e86a675e6a7c8a48fbe4ac491f3a",
+      "block_hashes": {
+        "b01221": "59f74f8652402830ce38d3763e2a3206b72df446e18c158f575ad86151dceb19"
+      },
+      "page_hashes": {
+        "205": "3717a71ae8765bf72648a2f34d64314d7cb164ad93aa2378cb053cd235d742fd"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_min",
+      "kind": "facts",
+      "entity": "IEEE 802.3",
+      "attribute": "minimum MAC frame",
+      "scope": "individual textbook observation",
+      "conditions": [
+        "excludes preamble/SFD"
+      ],
+      "mode": "bound",
+      "dimension": "bytes",
+      "value": "64",
+      "relation": "ge",
+      "note": "Khung MAC cổ điển không tính preamble/SFD; không nói mọi khung dài 64 byte.",
+      "source": {
+        "block_ids": [
+          "b01465"
+        ],
+        "pdf_pages": [
+          244
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.4 Cấu trúc bức điện"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "record_sha256": "a1755b2f43d6e784e982e4f772bfcbf688675c66ad7544cf8486eb71e2f6167e",
+      "block_hashes": {
+        "b01465": "bf036ba504287a13ba296a0abed2448cc2ea6917b069d855e33221a9d98e7c75"
+      },
+      "page_hashes": {
+        "244": "6d57db8dff8e356be4c57af05a9a3c530d56a480cd214f3e97dee710c2dd9f52"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_data_min",
+      "kind": "facts",
+      "entity": "IEEE 802.3",
+      "attribute": "data+PAD",
+      "scope": "individual textbook observation",
+      "conditions": [
+        "classic frame"
+      ],
+      "mode": "bound",
+      "dimension": "bytes",
+      "value": "46",
+      "relation": "ge",
+      "note": "Ô dữ liệu + PAD, không phải dữ liệu hữu ích; chỉ phát biểu về trường được đệm.",
+      "source": {
+        "block_ids": [
+          "b01465"
+        ],
+        "pdf_pages": [
+          244
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.4 Cấu trúc bức điện"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "record_sha256": "72ea7604fb87fcc5b056acb917733a7049d7108a7314c9bb03b48b637feae93c",
+      "block_hashes": {
+        "b01465": "bf036ba504287a13ba296a0abed2448cc2ea6917b069d855e33221a9d98e7c75"
+      },
+      "page_hashes": {
+        "244": "6d57db8dff8e356be4c57af05a9a3c530d56a480cd214f3e97dee710c2dd9f52"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_mbp_rate",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "bit rate",
+      "scope": "MBP IEC1158-2",
+      "conditions": [
+        "book_mbp"
+      ],
+      "mode": "reported",
+      "dimension": "rate_kbit_s",
+      "value": "31.25",
+      "relation": "eq",
+      "note": "Tốc độ ghi trong sách; không suy ra sai số clock.",
+      "source": {
+        "block_ids": [
+          "b00629",
+          "b00634"
+        ],
+        "pdf_pages": [
+          113,
+          114
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_113.png",
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "record_sha256": "ea9ff00a8d17e4e10a3cd65682ec6029eccfc4be5bf982ef053c043a6a8805c6",
+      "block_hashes": {
+        "b00629": "31476332d8bee5ca0255d693ccc5a3ce48420362e8ec311e7acacc943c0b737d",
+        "b00634": "6082a103a54570eda27d61886321cf5b3a0cd6039e38688536df9949e81eb151"
+      },
+      "page_hashes": {
+        "113": "ccb5140207d2c7ce17aded9f5e5657aadcbc932b245a3dbb97bbe02bbfb4d113",
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_mbp_sources",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "power source count",
+      "scope": "MBP FISCO segment",
+      "conditions": [
+        "fisco_segment"
+      ],
+      "mode": "bound",
+      "dimension": "count",
+      "value": "1",
+      "relation": "le",
+      "note": "Chỉ được phép một bộ nguồn mỗi đoạn FISCO; không suy ra số nguồn đang hoạt động.",
+      "source": {
+        "block_ids": [
+          "b00631"
+        ],
+        "pdf_pages": [
+          113
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_113.png"
+        ]
+      },
+      "record_sha256": "999869678f49318188a414acba559788be4f0d90be2c972af339ebaacd269977",
+      "block_hashes": {
+        "b00631": "c937a10cc9c2ff88cc14d7638ae3aae8b405decd765a4a24346e36ea982b056e"
+      },
+      "page_hashes": {
+        "113": "ccb5140207d2c7ce17aded9f5e5657aadcbc932b245a3dbb97bbe02bbfb4d113"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_mbp_current_floor",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "base station current",
+      "scope": "MBP FISCO station",
+      "conditions": [
+        "normal_operation",
+        "fisco_station"
+      ],
+      "mode": "bound",
+      "dimension": "current_ma",
+      "value": "10",
+      "relation": "ge",
+      "note": "Dòng cơ sở mỗi thiết bị ở trạng thái bình thường.",
+      "source": {
+        "block_ids": [
+          "b00631"
+        ],
+        "pdf_pages": [
+          113
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_113.png"
+        ]
+      },
+      "record_sha256": "60fc7e404322b05ee552e6d2414d4b44ae705926cf9e811c5f597345a3f920b7",
+      "block_hashes": {
+        "b00631": "c937a10cc9c2ff88cc14d7638ae3aae8b405decd765a4a24346e36ea982b056e"
+      },
+      "page_hashes": {
+        "113": "ccb5140207d2c7ce17aded9f5e5657aadcbc932b245a3dbb97bbe02bbfb4d113"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_mbp_station_count",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "stations per segment",
+      "scope": "MBP segment",
+      "conditions": [
+        "single_segment"
+      ],
+      "mode": "bound",
+      "dimension": "count",
+      "value": "32",
+      "relation": "le",
+      "note": "Giới hạn tối đa mỗi đoạn; không chứng minh mọi số lượng đều khả thi.",
+      "source": {
+        "block_ids": [
+          "b00634"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "record_sha256": "45961051e0f07a0dfbf84e5da79054216ee97aeab2acd3f2e10155f37fd4265d",
+      "block_hashes": {
+        "b00634": "6082a103a54570eda27d61886321cf5b3a0cd6039e38688536df9949e81eb151"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_mbp_total_stations",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "total stations",
+      "scope": "MBP network",
+      "conditions": [
+        "book_mbp"
+      ],
+      "mode": "bound",
+      "dimension": "count",
+      "value": "126",
+      "relation": "le",
+      "note": "Giới hạn tối đa tổng mạng; không chứng minh mọi số lượng đều khả thi.",
+      "source": {
+        "block_ids": [
+          "b00634"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "record_sha256": "8a2c4df69a63d3a051cdf81f325527a95c9eb6805866ef6f6bff6072e4c00db1",
+      "block_hashes": {
+        "b00634": "6082a103a54570eda27d61886321cf5b3a0cd6039e38688536df9949e81eb151"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_mbp_repeaters",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "repeaters",
+      "scope": "MBP network",
+      "conditions": [
+        "book_mbp"
+      ],
+      "mode": "bound",
+      "dimension": "count",
+      "value": "4",
+      "relation": "le",
+      "note": "Giới hạn tối đa tổng bộ lặp; không chứng minh mọi số lượng đều khả thi.",
+      "source": {
+        "block_ids": [
+          "b00634"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "record_sha256": "14aa7465fc82efae5e598905a66ab6f0d1cc9aedc2f17732750bd16ec71f411c",
+      "block_hashes": {
+        "b00634": "6082a103a54570eda27d61886321cf5b3a0cd6039e38688536df9949e81eb151"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_mbp_fde_reserve",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "reserve current",
+      "scope": "MBP segment FDE",
+      "conditions": [
+        "book_fde_reserve_per_segment"
+      ],
+      "mode": "exact",
+      "dimension": "current_ma",
+      "value": "9",
+      "relation": "eq",
+      "note": "Dòng dự trữ FDE mỗi đoạn, khi tính tổng tiêu hao theo bảng 2.7.",
+      "source": {
+        "block_ids": [
+          "b00638"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "record_sha256": "2530ec5172b2603f9ead783a62a55f15dbc1f61605ae521e2b24d14aedaae365",
+      "block_hashes": {
+        "b00638": "b65bf8ff7b7c1cffd7ba64cadda494ff562ca75ada6bb61d225d2dde135e58a4"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_can_payload",
+      "kind": "facts",
+      "entity": "CAN",
+      "attribute": "data field length",
+      "scope": "Classical CAN data frame",
+      "conditions": [
+        "classical_can",
+        "data_field_only"
+      ],
+      "mode": "domain",
+      "dimension": "bytes",
+      "value": [
+        "0",
+        "8"
+      ],
+      "relation": "between",
+      "note": "Miền số byte nguyên của ô dữ liệu CAN cổ điển, không phải số bit bất kỳ hay CAN FD.",
+      "source": {
+        "block_ids": [
+          "b01057",
+          "b01062"
+        ],
+        "pdf_pages": [
+          180,
+          181
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_180.png",
+          "evidence_pages/pdf_181.png"
+        ]
+      },
+      "record_sha256": "e25a9bbc2fc89eff9ee34acd1909281c2cf50ef91c521d207bab557b4621e7c1",
+      "block_hashes": {
+        "b01057": "dbff61f54a9324331e20bb9877e29251f28c607ca919dfa5fa9784b7de207ba2",
+        "b01062": "89a2d378a110e719c0214f65c29139842e569c881c5ab5b2710865650aafa9dc"
+      },
+      "page_hashes": {
+        "180": "f7750a18a8911f63c16cc6f89519a909289e7a214458e30115e1b2e33746ed57",
+        "181": "7b893e1e2ef8c9e31e81316981dd25cd24b428e4d38d42819ae3437054609b8e"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_devicenet_mac",
+      "kind": "facts",
+      "entity": "DeviceNet",
+      "attribute": "MAC ID",
+      "scope": "DeviceNet node",
+      "conditions": [
+        "mac_id"
+      ],
+      "mode": "domain",
+      "dimension": "count",
+      "value": [
+        "0",
+        "63"
+      ],
+      "relation": "between",
+      "note": "Miền MAC-ID, không phải số trạm hoặc CAN identifier.",
+      "source": {
+        "block_ids": [
+          "b01118",
+          "b01133"
+        ],
+        "pdf_pages": [
+          189,
+          192
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_189.png"
+        ]
+      },
+      "record_sha256": "d047dc4716768fa098b3e364f67041154e74a191520a6a9583eccd2204bd19a2",
+      "block_hashes": {
+        "b01118": "8b14c52a38ec7b5ab40803685a2f7ea33ea448bb140c460ffc4739dba1f82ab0",
+        "b01133": "8c864ebf62567577aac789261e28c5c2cf7dc6647650289bee9023b9592e59e8"
+      },
+      "page_hashes": {
+        "189": "0ee91e1e6978767fd146005faf261b920b75a898c8923cf264d86d103ca9f10d",
+        "192": "17ad08330b654fe10132a8bfbd43865fa6903b10bb72c484dd0f42b8114a4690"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_modbus_address",
+      "kind": "facts",
+      "entity": "Modbus",
+      "attribute": "address",
+      "scope": "Standard Modbus message",
+      "conditions": [
+        "standard_modbus",
+        "address_field_including_broadcast_not_unicast_only"
+      ],
+      "mode": "domain",
+      "dimension": "count",
+      "value": [
+        "0",
+        "247"
+      ],
+      "relation": "between",
+      "note": "Miền trường địa chỉ Modbus chuẩn, 0 là broadcast; không phải miền unicast.",
+      "source": {
+        "block_ids": [
+          "b01203"
+        ],
+        "pdf_pages": [
+          202
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_202.png"
+        ]
+      },
+      "record_sha256": "aefaba4d1e61025b89dfc7d592af8b0e17e6231d2725a54be691d7d721dee0b8",
+      "block_hashes": {
+        "b01203": "20f7815cff6b1eb432b13c8d1349b13dff6bcda3076a3e312dee19ae3b4c1141"
+      },
+      "page_hashes": {
+        "202": "8828d5c375f1678517a4338a35cc26d28428241ff4b6877fe68070a5d99dfb60"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_modbus_ascii_lrc",
+      "kind": "facts",
+      "entity": "Modbus ASCII",
+      "attribute": "LRC width",
+      "scope": "Modbus ASCII LRC",
+      "conditions": [
+        "decoded_lrc"
+      ],
+      "mode": "exact",
+      "dimension": "bits",
+      "value": "8",
+      "relation": "eq",
+      "note": "Độ dài mã LRC, không phải độ dài truyền UART.",
+      "source": {
+        "block_ids": [
+          "b01219"
+        ],
+        "pdf_pages": [
+          205
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_205.png"
+        ]
+      },
+      "record_sha256": "325886b2d21590692008c4e9889c3ff350233919dca53797dc1d29fedca8559f",
+      "block_hashes": {
+        "b01219": "5d47db41d7c1fad328e8677afb40085519d17902e4b1129d4c8aeb3b458fb701"
+      },
+      "page_hashes": {
+        "205": "3717a71ae8765bf72648a2f34d64314d7cb164ad93aa2378cb053cd235d742fd"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_modbus_ascii_repr",
+      "kind": "facts",
+      "entity": "Modbus ASCII",
+      "attribute": "ASCII characters per byte",
+      "scope": "Modbus ASCII encoded byte",
+      "conditions": [
+        "encoded_data_byte"
+      ],
+      "mode": "exact",
+      "dimension": "count",
+      "value": "2",
+      "relation": "eq",
+      "note": "Hai ký tự ASCII hex mỗi byte thông báo.",
+      "source": {
+        "block_ids": [
+          "b01176",
+          "b01219"
+        ],
+        "pdf_pages": [
+          200,
+          205
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_200.png",
+          "evidence_pages/pdf_205.png"
+        ]
+      },
+      "record_sha256": "693547289787cccf94385f57d591adaf3986e14cd5441b6836be3048284b8aab",
+      "block_hashes": {
+        "b01176": "9e6c06a04443a8b7e594d9525b42edaec9901637b226833f3cdfa504db07dbc9",
+        "b01219": "5d47db41d7c1fad328e8677afb40085519d17902e4b1129d4c8aeb3b458fb701"
+      },
+      "page_hashes": {
+        "200": "d4588f216fb53dba8c76046b458328c4c09e055b12d7643a9e7442c517ee0cbd",
+        "205": "3717a71ae8765bf72648a2f34d64314d7cb164ad93aa2378cb053cd235d742fd"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_modbus_crc_width",
+      "kind": "facts",
+      "entity": "Modbus RTU",
+      "attribute": "CRC width",
+      "scope": "Modbus RTU CRC",
+      "conditions": [
+        "rtu_crc"
+      ],
+      "mode": "exact",
+      "dimension": "bits",
+      "value": "16",
+      "relation": "eq",
+      "note": "Mã CRC RTU, không gồm overhead UART.",
+      "source": {
+        "block_ids": [
+          "b01221"
+        ],
+        "pdf_pages": [
+          205
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_205.png"
+        ]
+      },
+      "record_sha256": "45dcb5ffd75c292223bb2864d104adfd7bbfdd2dd7f9125a29fcf7e057214b18",
+      "block_hashes": {
+        "b01221": "59f74f8652402830ce38d3763e2a3206b72df446e18c158f575ad86151dceb19"
+      },
+      "page_hashes": {
+        "205": "3717a71ae8765bf72648a2f34d64314d7cb164ad93aa2378cb053cd235d742fd"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_modbus_crc_order",
+      "kind": "facts",
+      "entity": "Modbus RTU",
+      "attribute": "CRC byte order",
+      "scope": "Modbus RTU CRC",
+      "conditions": [
+        "rtu_crc"
+      ],
+      "mode": "literal",
+      "dimension": "literal",
+      "value": "low_byte_first",
+      "relation": "eq",
+      "note": "Thứ tự byte thấp rồi byte cao, không suy ra thứ tự bit.",
+      "source": {
+        "block_ids": [
+          "b01221"
+        ],
+        "pdf_pages": [
+          205
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_205.png"
+        ]
+      },
+      "record_sha256": "f4b771cf103cf2dc7b6f19e14f6617a5c1aaf47296c6cce9f99959295ddd1ec0",
+      "block_hashes": {
+        "b01221": "59f74f8652402830ce38d3763e2a3206b72df446e18c158f575ad86151dceb19"
+      },
+      "page_hashes": {
+        "205": "3717a71ae8765bf72648a2f34d64314d7cb164ad93aa2378cb053cd235d742fd"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_asi_call",
+      "kind": "facts",
+      "entity": "AS-i",
+      "attribute": "frame length",
+      "scope": "AS-i master call",
+      "conditions": [
+        "book_asi",
+        "individual_frame"
+      ],
+      "mode": "exact",
+      "dimension": "bits",
+      "value": "14",
+      "relation": "eq",
+      "note": "Lời gọi chủ riêng lẻ.",
+      "source": {
+        "block_ids": [
+          "b01329",
+          "b01330"
+        ],
+        "pdf_pages": [
+          222,
+          223
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_222.png",
+          "evidence_pages/pdf_223.png"
+        ]
+      },
+      "record_sha256": "f3427f4548ac1ce6282b608e4b86db89155b5ae513e9c2c8661b9fc1b044c94c",
+      "block_hashes": {
+        "b01329": "daa922676aa82782befee919105af8334f8cccfcbe69813ae9b43f06b03fe063",
+        "b01330": "4227576c3a53c4fc2e072ef240e161152dbc84c162f4a1ab6d19b152884cfe6e"
+      },
+      "page_hashes": {
+        "222": "04f6573d9e519e3f4d955a53fe7730fc46f2e53a3ef6c99fc5e42487d0b792b8",
+        "223": "dda7158f3029d2769a0dcd0af17c1c8231f9d40c252c88a863bd1e7650c56de1"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_asi_reply",
+      "kind": "facts",
+      "entity": "AS-i",
+      "attribute": "frame length",
+      "scope": "AS-i slave reply",
+      "conditions": [
+        "book_asi",
+        "individual_frame"
+      ],
+      "mode": "exact",
+      "dimension": "bits",
+      "value": "7",
+      "relation": "eq",
+      "note": "Trả lời tớ riêng lẻ.",
+      "source": {
+        "block_ids": [
+          "b01329",
+          "b01330"
+        ],
+        "pdf_pages": [
+          222,
+          223
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_222.png",
+          "evidence_pages/pdf_223.png"
+        ]
+      },
+      "record_sha256": "926cd60c6392e7c743b2ab518f3ea5797f969f83d2be8bac1ba1e3a7812e0718",
+      "block_hashes": {
+        "b01329": "daa922676aa82782befee919105af8334f8cccfcbe69813ae9b43f06b03fe063",
+        "b01330": "4227576c3a53c4fc2e072ef240e161152dbc84c162f4a1ab6d19b152884cfe6e"
+      },
+      "page_hashes": {
+        "222": "04f6573d9e519e3f4d955a53fe7730fc46f2e53a3ef6c99fc5e42487d0b792b8",
+        "223": "dda7158f3029d2769a0dcd0af17c1c8231f9d40c252c88a863bd1e7650c56de1"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_asi_gap",
+      "kind": "facts",
+      "entity": "AS-i",
+      "attribute": "reply gap",
+      "scope": "AS-i call-to-reply gap",
+      "conditions": [
+        "bit_time_ratio",
+        "call_to_reply"
+      ],
+      "mode": "domain",
+      "dimension": "bit_time_ratio",
+      "value": [
+        "3",
+        "8"
+      ],
+      "relation": "between",
+      "note": "Khoảng nghỉ lời gọi → trả lời, không phải toàn bộ chu kỳ.",
+      "source": {
+        "block_ids": [
+          "b01330"
+        ],
+        "pdf_pages": [
+          223
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_223.png"
+        ]
+      },
+      "record_sha256": "b2535f0e492f6d3066d1bf1d2a2ab88b66806c210073e08407881540bb7b9736",
+      "block_hashes": {
+        "b01330": "4227576c3a53c4fc2e072ef240e161152dbc84c162f4a1ab6d19b152884cfe6e"
+      },
+      "page_hashes": {
+        "223": "dda7158f3029d2769a0dcd0af17c1c8231f9d40c252c88a863bd1e7650c56de1"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_ff_payload",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "user data length",
+      "scope": "Foundation Fieldbus user data",
+      "conditions": [
+        "user_data_only",
+        "book_frame"
+      ],
+      "mode": "bound",
+      "dimension": "bytes",
+      "value": "251",
+      "relation": "le",
+      "note": "Sách chỉ nêu tối đa 251 byte; không cấp quyền membership cho toàn bộ 0..251.",
+      "source": {
+        "block_ids": [
+          "b01388"
+        ],
+        "pdf_pages": [
+          232
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_232.png"
+        ]
+      },
+      "record_sha256": "3adadeace279551eeb8c99f3fc152f2de2e71d757c3ee41d01cb20d0c7fc5aee",
+      "block_hashes": {
+        "b01388": "1c33ee291e396966d5b2d782c517e2b4278493a02c713cec6c4f25edd7212b9d"
+      },
+      "page_hashes": {
+        "232": "24b01a47340e500ab8c758c67a3dcac9bfe0a5bb728cddbd9bfc6f0f67a55bb8"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_ethernet_payload",
+      "kind": "facts",
+      "entity": "Ethernet",
+      "attribute": "payload length",
+      "scope": "Classic untagged Ethernet MAC",
+      "conditions": [
+        "classic_untagged",
+        "user_payload_only",
+        "IEEE_802_3_length_field_not_Ethernet_II_type_field"
+      ],
+      "mode": "domain",
+      "dimension": "bytes",
+      "value": [
+        "0",
+        "1500"
+      ],
+      "relation": "between",
+      "note": "Trường số byte dữ liệu IEEE 802.3 trong đối chiếu sách, không gồm PAD.",
+      "source": {
+        "block_ids": [
+          "b01463",
+          "b01465"
+        ],
+        "pdf_pages": [
+          244
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_244.png"
+        ]
+      },
+      "record_sha256": "6f483aed82561f3d2f792f02c24141ba569e4eaccb086f88cc12ee0f334a03ec",
+      "block_hashes": {
+        "b01463": "19093cf715c6e819d7ff7326e9974d976a7f6ce247d909a99cb58c45a0c4af8d",
+        "b01465": "bf036ba504287a13ba296a0abed2448cc2ea6917b069d855e33221a9d98e7c75"
+      },
+      "page_hashes": {
+        "244": "6d57db8dff8e356be4c57af05a9a3c530d56a480cd214f3e97dee710c2dd9f52"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_ethernet_data_pad",
+      "kind": "facts",
+      "entity": "Ethernet",
+      "attribute": "data plus PAD length",
+      "scope": "Classic untagged Ethernet MAC",
+      "conditions": [
+        "classic_untagged",
+        "data_plus_pad"
+      ],
+      "mode": "domain",
+      "dimension": "bytes",
+      "value": [
+        "46",
+        "1500"
+      ],
+      "relation": "between",
+      "note": "Trường dữ liệu + PAD, không phải user payload.",
+      "source": {
+        "block_ids": [
+          "b01457",
+          "b01465"
+        ],
+        "pdf_pages": [
+          243,
+          244
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_243.png",
+          "evidence_pages/pdf_244.png"
+        ]
+      },
+      "record_sha256": "9dc10fba2c02ea6289cc13618a56ee3166c538013a2347fec6109552a67429c3",
+      "block_hashes": {
+        "b01457": "ac7ea3d8af2170fb1a401bff2e4dec53d13729ff18ef61adaf5cccda6af6f889",
+        "b01465": "bf036ba504287a13ba296a0abed2448cc2ea6917b069d855e33221a9d98e7c75"
+      },
+      "page_hashes": {
+        "243": "7f6cb8462eae9223b1c3ed8aa19d9e84d9e20e7688732e9bc8687e2580aa3acf",
+        "244": "6d57db8dff8e356be4c57af05a9a3c530d56a480cd214f3e97dee710c2dd9f52"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_ethernet_min_frame",
+      "kind": "facts",
+      "entity": "Ethernet",
+      "attribute": "minimum frame length",
+      "scope": "Classic untagged Ethernet MAC",
+      "conditions": [
+        "classic_untagged",
+        "mac_without_preamble_sfd"
+      ],
+      "mode": "bound",
+      "dimension": "bytes",
+      "value": "64",
+      "relation": "ge",
+      "note": "MAC cổ điển không gồm preamble và SFD.",
+      "source": {
+        "block_ids": [
+          "b01465"
+        ],
+        "pdf_pages": [
+          244
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_244.png"
+        ]
+      },
+      "record_sha256": "d4d6f70969f6d4f105e4a5426ae4bed210c05c48c22df0a85c64dcf6d3720441",
+      "block_hashes": {
+        "b01465": "bf036ba504287a13ba296a0abed2448cc2ea6917b069d855e33221a9d98e7c75"
+      },
+      "page_hashes": {
+        "244": "6d57db8dff8e356be4c57af05a9a3c530d56a480cd214f3e97dee710c2dd9f52"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "constraint_fact_ethernet_beb",
+      "kind": "facts",
+      "entity": "Ethernet",
+      "attribute": "backoff slots",
+      "scope": "Classic Ethernet BEB after tenth collision",
+      "conditions": [
+        "collision_count_10_to_15",
+        "half_duplex_csma_cd"
+      ],
+      "mode": "domain",
+      "dimension": "count",
+      "value": [
+        "0",
+        "1023"
+      ],
+      "relation": "between",
+      "note": "Sau va chạm 10–15 trong CSMA/CD cổ điển, lần 16 báo lỗi.",
+      "source": {
+        "block_ids": [
+          "b01471"
+        ],
+        "pdf_pages": [
+          244,
+          245
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_244.png",
+          "evidence_pages/pdf_245.png"
+        ]
+      },
+      "record_sha256": "afe380b1d03f9d9aedeadade7271b58fcaa4058da0e5f53b6abb9f0dfc71cacb",
+      "block_hashes": {
+        "b01471": "d7c2a01d238fd53f5df7c95215e16ada484b97f6b6632580da0fdc4939e43b3a"
+      },
+      "page_hashes": {
+        "244": "6d57db8dff8e356be4c57af05a9a3c530d56a480cd214f3e97dee710c2dd9f52",
+        "245": "9cc836ff283c6229a19f760228b630150ef97df6c63d2fb80dacda9e1c19fd88"
+      },
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "edge_rule_017",
+      "kind": "relationships",
+      "entity": "RS-485",
+      "attribute": "limited_by",
+      "scope": "giới hạn tải theo sách",
+      "conditions": [
+        "Không đồng nghĩa 32 thiết bị khi tải khác 1 UL."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "32 tải đơn vị",
+      "relation": "eq",
+      "note": "Mệnh đề hướng đúng theo sách; giữ nguyên predicate, scope và conditions. Không suy ra đảo chiều, bắc cầu hoặc quan hệ không có trong nguồn.",
+      "source": {
+        "block_ids": [
+          "b00597"
+        ],
+        "pdf_pages": [
+          108
+        ]
+      },
+      "record_sha256": "0088eab0f28cf6acb75bb22ee531ad0548b4585bcdf9ebbb5742c599b36a930b",
+      "block_hashes": {
+        "b00597": "68288e607c182f9bac746b83732acfe75c7e44e968781714f42403b2ca88b9ef"
+      },
+      "page_hashes": {
+        "108": "e1f10f71dfbac5f0aa0200ca499d63dabab7227009fbb32af12aadf91844bd06"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    },
+    {
+      "id": "edge_rule_018",
+      "kind": "relationships",
+      "entity": "MBP FISCO",
+      "attribute": "requires",
+      "scope": "mô hình FISCO trong sách",
+      "conditions": [
+        "Điều kiện an toàn cần kiểm tra riêng."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "một nguồn mỗi đoạn",
+      "relation": "eq",
+      "note": "Mệnh đề hướng đúng theo sách; giữ nguyên predicate, scope và conditions. Không suy ra đảo chiều, bắc cầu hoặc quan hệ không có trong nguồn.",
+      "source": {
+        "block_ids": [
+          "b00631"
+        ],
+        "pdf_pages": [
+          113
+        ]
+      },
+      "record_sha256": "b7408221c555cd29a462d68f710e4ef0aa72628022cbe4f545519a234f69311a",
+      "block_hashes": {
+        "b00631": "c937a10cc9c2ff88cc14d7638ae3aae8b405decd765a4a24346e36ea982b056e"
+      },
+      "page_hashes": {
+        "113": "ccb5140207d2c7ce17aded9f5e5657aadcbc932b245a3dbb97bbe02bbfb4d113"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    },
+    {
+      "id": "edge_rule_019",
+      "kind": "relationships",
+      "entity": "MBP FISCO",
+      "attribute": "requires",
+      "scope": "mô hình FISCO trong sách",
+      "conditions": [
+        "Dòng cơ sở cố định ít nhất 10 mA theo sách."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "thiết bị trường tiêu hao dòng thụ động",
+      "relation": "eq",
+      "note": "Mệnh đề hướng đúng theo sách; giữ nguyên predicate, scope và conditions. Không suy ra đảo chiều, bắc cầu hoặc quan hệ không có trong nguồn.",
+      "source": {
+        "block_ids": [
+          "b00631"
+        ],
+        "pdf_pages": [
+          113
+        ]
+      },
+      "record_sha256": "713e0872bd7dd7725a6d0c9e551d8739ea0f96afb01000011b3ee64258d480b1",
+      "block_hashes": {
+        "b00631": "c937a10cc9c2ff88cc14d7638ae3aae8b405decd765a4a24346e36ea982b056e"
+      },
+      "page_hashes": {
+        "113": "ccb5140207d2c7ce17aded9f5e5657aadcbc932b245a3dbb97bbe02bbfb4d113"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    },
+    {
+      "id": "edge_rule_020",
+      "kind": "relationships",
+      "entity": "MBP FISCO",
+      "attribute": "requires",
+      "scope": "mô hình FISCO trong sách",
+      "conditions": [
+        "Không suy ra số trạm từ công suất đơn thuần."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "trở đầu cuối thụ động tại mỗi đầu",
+      "relation": "eq",
+      "note": "Mệnh đề hướng đúng theo sách; giữ nguyên predicate, scope và conditions. Không suy ra đảo chiều, bắc cầu hoặc quan hệ không có trong nguồn.",
+      "source": {
+        "block_ids": [
+          "b00631"
+        ],
+        "pdf_pages": [
+          113
+        ]
+      },
+      "record_sha256": "6c3dbdfdd8b55441d2eadacd54ab9fe214bedb6288a617e8d568d2d2d6cedd83",
+      "block_hashes": {
+        "b00631": "c937a10cc9c2ff88cc14d7638ae3aae8b405decd765a4a24346e36ea982b056e"
+      },
+      "page_hashes": {
+        "113": "ccb5140207d2c7ce17aded9f5e5657aadcbc932b245a3dbb97bbe02bbfb4d113"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    },
+    {
+      "id": "edge_rule_030",
+      "kind": "relationships",
+      "entity": "DeviceNet",
+      "attribute": "requires",
+      "scope": "DeviceNet trong sách",
+      "conditions": [
+        "Không dùng CAN extended frame trong mô tả này."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "khung CAN chuẩn 11 bit",
+      "relation": "eq",
+      "note": "Mệnh đề hướng đúng theo sách; giữ nguyên predicate, scope và conditions. Không suy ra đảo chiều, bắc cầu hoặc quan hệ không có trong nguồn.",
+      "source": {
+        "block_ids": [
+          "b01137"
+        ],
+        "pdf_pages": [
+          192
+        ]
+      },
+      "record_sha256": "0ea3a42f912437afd82643d3f59d84f72f47cf81cfcd6f1fe70e93096cb004d5",
+      "block_hashes": {
+        "b01137": "47dde38d980730a747cf709f3c264b284828c16db7b7aa2f2a9d7b4997021d51"
+      },
+      "page_hashes": {
+        "192": "17ad08330b654fe10132a8bfbd43865fa6903b10bb72c484dd0f42b8114a4690"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    },
+    {
+      "id": "edge_rule_033",
+      "kind": "relationships",
+      "entity": "Modbus ASCII",
+      "attribute": "encodes",
+      "scope": "khung ASCII",
+      "conditions": [
+        "Không coi mỗi byte là một ký tự trên dây."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "mỗi byte thành hai ký tự ASCII hex",
+      "relation": "eq",
+      "note": "Mệnh đề hướng đúng theo sách; giữ nguyên predicate, scope và conditions. Không suy ra đảo chiều, bắc cầu hoặc quan hệ không có trong nguồn.",
+      "source": {
+        "block_ids": [
+          "b01176"
+        ],
+        "pdf_pages": [
+          200
+        ]
+      },
+      "record_sha256": "7ba0c2d5520ed0f755eaca6d6f6f4988143f7231386d0e7a0a362096f6410e27",
+      "block_hashes": {
+        "b01176": "9e6c06a04443a8b7e594d9525b42edaec9901637b226833f3cdfa504db07dbc9"
+      },
+      "page_hashes": {
+        "200": "d4588f216fb53dba8c76046b458328c4c09e055b12d7643a9e7442c517ee0cbd"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    },
+    {
+      "id": "edge_rule_034",
+      "kind": "relationships",
+      "entity": "Modbus RTU",
+      "attribute": "encodes",
+      "scope": "khung RTU",
+      "conditions": [
+        "UART còn start/parity/stop."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "mỗi byte thành một ký tự 8 bit dữ liệu",
+      "relation": "eq",
+      "note": "Mệnh đề hướng đúng theo sách; giữ nguyên predicate, scope và conditions. Không suy ra đảo chiều, bắc cầu hoặc quan hệ không có trong nguồn.",
+      "source": {
+        "block_ids": [
+          "b01181"
+        ],
+        "pdf_pages": [
+          200
+        ]
+      },
+      "record_sha256": "9fff82a95056de5847bad43e3043ce3c46433bd75944250d2c0a133b99d8e375",
+      "block_hashes": {
+        "b01181": "d2e96fc8d8617831502a176c7f71d6eef5599810c33204ee2fd37ef5132164e2"
+      },
+      "page_hashes": {
+        "200": "d4588f216fb53dba8c76046b458328c4c09e055b12d7643a9e7442c517ee0cbd"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    },
+    {
+      "id": "edge_rule_035",
+      "kind": "relationships",
+      "entity": "Modbus RTU",
+      "attribute": "requires",
+      "scope": "giữa hai khung theo sách",
+      "conditions": [
+        "Biên kết thúc và mở đầu có thể là cùng khoảng trống."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "khoảng trống 3,5 thời gian ký tự",
+      "relation": "eq",
+      "note": "PDF 202: khoảng trống TỐI THIỂU 3,5 thời gian ký tự ở biên RTU; không suy ra thời gian chờ đúng bằng 3,5.",
+      "source": {
+        "block_ids": [
+          "b01197"
+        ],
+        "pdf_pages": [
+          202
+        ]
+      },
+      "record_sha256": "e78deb7a94683eb350f05a30e5eb1e0911f30816f31f5d0432bd38d31852d0cc",
+      "block_hashes": {
+        "b01197": "ba71f4de232558b960b7ce36fae40402390b1383527eaf39d3a5db06d2ed6826"
+      },
+      "page_hashes": {
+        "202": "8828d5c375f1678517a4338a35cc26d28428241ff4b6877fe68070a5d99dfb60"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    },
+    {
+      "id": "edge_rule_036",
+      "kind": "relationships",
+      "entity": "Modbus ASCII LRC",
+      "attribute": "excludes",
+      "scope": "tính LRC",
+      "conditions": [
+        "Chỉ địa chỉ, mã hàm, dữ liệu nhị phân."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "dấu đầu và cuối khung",
+      "relation": "eq",
+      "note": "Mệnh đề hướng đúng theo sách; giữ nguyên predicate, scope và conditions. Không suy ra đảo chiều, bắc cầu hoặc quan hệ không có trong nguồn.",
+      "source": {
+        "block_ids": [
+          "b01219"
+        ],
+        "pdf_pages": [
+          205
+        ]
+      },
+      "record_sha256": "f0b065f0d045fc1e23eb948b74322454e2e7754b359917897dc14ceef068c2be",
+      "block_hashes": {
+        "b01219": "5d47db41d7c1fad328e8677afb40085519d17902e4b1129d4c8aeb3b458fb701"
+      },
+      "page_hashes": {
+        "205": "3717a71ae8765bf72648a2f34d64314d7cb164ad93aa2378cb053cd235d742fd"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "negative_relation"
+    },
+    {
+      "id": "edge_rule_037",
+      "kind": "relationships",
+      "entity": "Modbus RTU CRC",
+      "attribute": "requires",
+      "scope": "truyền CRC16 trên dây",
+      "conditions": [
+        "Không suy ra tham số CRC chỉ từ mask."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "byte thấp trước byte cao",
+      "relation": "eq",
+      "note": "Mệnh đề hướng đúng theo sách; giữ nguyên predicate, scope và conditions. Không suy ra đảo chiều, bắc cầu hoặc quan hệ không có trong nguồn.",
+      "source": {
+        "block_ids": [
+          "b01221"
+        ],
+        "pdf_pages": [
+          205
+        ]
+      },
+      "record_sha256": "debbb34dc66445df7129a539a5afd596b2f9a91e6606a9aa78895262a373a1c0",
+      "block_hashes": {
+        "b01221": "59f74f8652402830ce38d3763e2a3206b72df446e18c158f575ad86151dceb19"
+      },
+      "page_hashes": {
+        "205": "3717a71ae8765bf72648a2f34d64314d7cb164ad93aa2378cb053cd235d742fd"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    },
+    {
+      "id": "edge_rule_040",
+      "kind": "relationships",
+      "entity": "AS-i",
+      "attribute": "requires",
+      "scope": "một chu kỳ bus thông thường",
+      "conditions": [
+        "Tính thời gian cả khoảng nghỉ và trao đổi phụ."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "mỗi slave được hỏi tuần tự",
+      "relation": "eq",
+      "note": "Mệnh đề hướng đúng theo sách; giữ nguyên predicate, scope và conditions. Không suy ra đảo chiều, bắc cầu hoặc quan hệ không có trong nguồn.",
+      "source": {
+        "block_ids": [
+          "b01325"
+        ],
+        "pdf_pages": [
+          222
+        ]
+      },
+      "record_sha256": "18175a6baa29e912466764ada18e81bac9a1ec9f2f533f5803ba020aace8259b",
+      "block_hashes": {
+        "b01325": "914c7ec70b8209005b630fb978ca3af795bad0bbb0ecfee012c36b16a67bb403"
+      },
+      "page_hashes": {
+        "222": "04f6573d9e519e3f4d955a53fe7730fc46f2e53a3ef6c99fc5e42487d0b792b8"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    },
+    {
+      "id": "edge_rule_041",
+      "kind": "relationships",
+      "entity": "AS-i",
+      "attribute": "limited_by",
+      "scope": "mạng AS-i mô tả trong sách",
+      "conditions": [
+        "Không mặc định mọi cấu hình đời mới."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "5 ms với 31 trạm tớ",
+      "relation": "eq",
+      "note": "PDF 222: thời gian chu kỳ tối đa không lớn hơn 5 ms với 31 trạm tớ, không phải mọi chu kỳ đúng 5 ms.",
+      "source": {
+        "block_ids": [
+          "b01325"
+        ],
+        "pdf_pages": [
+          222
+        ]
+      },
+      "record_sha256": "55bbb025afd3a93eb3b060f2c29a21acff654461192a5792338ed97d1aa0ce0d",
+      "block_hashes": {
+        "b01325": "914c7ec70b8209005b630fb978ca3af795bad0bbb0ecfee012c36b16a67bb403"
+      },
+      "page_hashes": {
+        "222": "04f6573d9e519e3f4d955a53fe7730fc46f2e53a3ef6c99fc5e42487d0b792b8"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    },
+    {
+      "id": "edge_rule_045",
+      "kind": "relationships",
+      "entity": "Ethernet II",
+      "attribute": "encodes",
+      "scope": "ô hai byte sau địa chỉ",
+      "conditions": [
+        "IEEE 802.3 dùng độ dài dữ liệu trong đối chiếu sách."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "mã giao thức lớp trên",
+      "relation": "eq",
+      "note": "Mệnh đề hướng đúng theo sách; giữ nguyên predicate, scope và conditions. Không suy ra đảo chiều, bắc cầu hoặc quan hệ không có trong nguồn.",
+      "source": {
+        "block_ids": [
+          "b01463"
+        ],
+        "pdf_pages": [
+          244
+        ]
+      },
+      "record_sha256": "bb2930cab874c3c6b313258eb8d7b88ec4a9d22291dec57df14f2b1e80c98505",
+      "block_hashes": {
+        "b01463": "19093cf715c6e819d7ff7326e9974d976a7f6ce247d909a99cb58c45a0c4af8d"
+      },
+      "page_hashes": {
+        "244": "6d57db8dff8e356be4c57af05a9a3c530d56a480cd214f3e97dee710c2dd9f52"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    },
+    {
+      "id": "edge_rule_046",
+      "kind": "relationships",
+      "entity": "IEEE 802.3 cổ điển",
+      "attribute": "requires",
+      "scope": "MAC frame cổ điển 10 Mbit/s",
+      "conditions": [
+        "Không tính preamble và SFD vào 64 byte."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "PAD khi dữ liệu dưới 46 byte",
+      "relation": "eq",
+      "note": "Mệnh đề hướng đúng theo sách; giữ nguyên predicate, scope và conditions. Không suy ra đảo chiều, bắc cầu hoặc quan hệ không có trong nguồn.",
+      "source": {
+        "block_ids": [
+          "b01465"
+        ],
+        "pdf_pages": [
+          244
+        ]
+      },
+      "record_sha256": "f8901014e14c58a43e2f3ef6036ab6c4c5863f27e0073850cfd7b4661961fff3",
+      "block_hashes": {
+        "b01465": "bf036ba504287a13ba296a0abed2448cc2ea6917b069d855e33221a9d98e7c75"
+      },
+      "page_hashes": {
+        "244": "6d57db8dff8e356be4c57af05a9a3c530d56a480cd214f3e97dee710c2dd9f52"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    },
+    {
+      "id": "edge_rule_047",
+      "kind": "relationships",
+      "entity": "Ethernet BEB",
+      "attribute": "limited_by",
+      "scope": "CSMA/CD cổ điển",
+      "conditions": [
+        "Lần va chạm thứ 16 báo lỗi."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "1023 khe chờ tối đa từ va chạm thứ 10",
+      "relation": "eq",
+      "note": "Mệnh đề hướng đúng theo sách; giữ nguyên predicate, scope và conditions. Không suy ra đảo chiều, bắc cầu hoặc quan hệ không có trong nguồn.",
+      "source": {
+        "block_ids": [
+          "b01471"
+        ],
+        "pdf_pages": [
+          244,
+          245
+        ]
+      },
+      "record_sha256": "0e792782f5eafd65180229b1d893252fe8458abf08b44e952597fb8ddfefc97e",
+      "block_hashes": {
+        "b01471": "d7c2a01d238fd53f5df7c95215e16ada484b97f6b6632580da0fdc4939e43b3a"
+      },
+      "page_hashes": {
+        "244": "6d57db8dff8e356be4c57af05a9a3c530d56a480cd214f3e97dee710c2dd9f52",
+        "245": "9cc836ff283c6229a19f760228b630150ef97df6c63d2fb80dacda9e1c19fd88"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    },
+    {
+      "id": "edge_rule_048",
+      "kind": "relationships",
+      "entity": "Ethernet 100BASE-TX",
+      "attribute": "encodes",
+      "scope": "mã hóa mô tả sách",
+      "conditions": [
+        "16/32 tổ hợp biểu diễn dữ liệu; còn lại điều khiển."
+      ],
+      "mode": "edge",
+      "dimension": "literal",
+      "value": "4B5B",
+      "relation": "eq",
+      "note": "Mệnh đề hướng đúng theo sách; giữ nguyên predicate, scope và conditions. Không suy ra đảo chiều, bắc cầu hoặc quan hệ không có trong nguồn.",
+      "source": {
+        "block_ids": [
+          "b01494"
+        ],
+        "pdf_pages": [
+          248
+        ]
+      },
+      "record_sha256": "9cb736dec09c09123851726ea60d3d42b53de6f93c1b58a860abc81d40162600",
+      "block_hashes": {
+        "b01494": "ae138ed06f088aab17f31d77392c8831c25f49c34c1cf4451e3a787f285762f3"
+      },
+      "page_hashes": {
+        "248": "ebee8c78a96d78fe76af7d5b3a6a51f48ce7b5a8b50d8ac1212c1f59f99343ce"
+      },
+      "automatic_answer_allowed": false,
+      "polarity": "positive_relation"
+    }
+  ]
+}

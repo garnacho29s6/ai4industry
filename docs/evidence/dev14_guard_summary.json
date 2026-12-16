@@ -1,0 +1,24 @@
+{
+  "n": 22,
+  "valid": 22,
+  "correct": 22,
+  "baseline_off_correct": 20,
+  "rescued": [
+    "end-to-end",
+    "scope"
+  ],
+  "regressions": [],
+  "guard_activations": [
+    "frame",
+    "frame-prose",
+    "end-to-end",
+    "bit",
+    "prop",
+    "nyquist",
+    "shannon",
+    "scope"
+  ],
+  "p50_s": 0.03493405099993652,
+  "p95_s": 5.540342847000375,
+  "scope": "Paired development replay against prior runtime; GPU may differ, latency comparison not controlled; not a holdout, not Docker L40S."
+}

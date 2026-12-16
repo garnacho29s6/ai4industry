@@ -1,0 +1,291 @@
+[
+  {
+    "id": "nyquist",
+    "kind": "formula",
+    "status": "verified",
+    "source": {
+      "pdf_page": 117,
+      "block_id": "b00652",
+      "document": "Data-AI4I-Hackathon.pdf",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check"
+    },
+    "expression": "C = 2 H log2(X)",
+    "scope": "nyquist",
+    "fields": [
+      [
+        "H",
+        "bandwidth",
+        "frequency",
+        [
+          "băng thông"
+        ]
+      ],
+      [
+        "X",
+        "signal_levels",
+        "ratio",
+        [
+          "số mức tín hiệu",
+          "số mức trạng thái tín hiệu"
+        ]
+      ]
+    ],
+    "target": [
+      "C",
+      "capacity",
+      "rate",
+      [
+        "tốc độ bit tối đa",
+        "tốc độ truyền tối đa"
+      ]
+    ],
+    "domain": "noiseless; X integer >=2"
+  },
+  {
+    "id": "shannon",
+    "kind": "formula",
+    "status": "verified",
+    "source": {
+      "pdf_page": 118,
+      "block_id": "b00655",
+      "document": "Data-AI4I-Hackathon.pdf",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check"
+    },
+    "expression": "C = H log2(1 + S/N)",
+    "scope": "shannon",
+    "fields": [
+      [
+        "H",
+        "bandwidth",
+        "frequency",
+        [
+          "băng thông"
+        ]
+      ],
+      [
+        "S/N",
+        "snr_linear",
+        "ratio",
+        [
+          "tỉ lệ tín hiệu-nhiễu",
+          "tỷ lệ tín hiệu-nhiễu",
+          "snr"
+        ]
+      ]
+    ],
+    "target": [
+      "C",
+      "capacity",
+      "rate",
+      [
+        "tốc độ bit tối đa",
+        "tốc độ truyền tối đa"
+      ]
+    ],
+    "domain": "linear S/N; not dB"
+  },
+  {
+    "id": "data_efficiency",
+    "kind": "formula",
+    "status": "verified",
+    "source": {
+      "pdf_page": 84,
+      "block_id": "b00431",
+      "document": "Data-AI4I-Hackathon.pdf",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check"
+    },
+    "expression": "E = m(1-p)^n/n",
+    "scope": "hiệu suất truyền dữ liệu",
+    "fields": [
+      [
+        "m",
+        "payload_bits",
+        "bits",
+        [
+          "số bit dữ liệu"
+        ]
+      ],
+      [
+        "n",
+        "frame_bits",
+        "bits",
+        [
+          "chiều dài bức điện",
+          "số bit bức điện"
+        ]
+      ],
+      [
+        "p",
+        "bit_error_rate",
+        "ratio",
+        [
+          "tỉ lệ bit lỗi",
+          "tỷ lệ bit lỗi"
+        ]
+      ]
+    ],
+    "target": [
+      "E",
+      "data_efficiency",
+      "ratio",
+      [
+        "hiệu suất truyền dữ liệu",
+        "hiệu suất"
+      ]
+    ],
+    "domain": "0<m<=n integers, 0<=p<=1"
+  },
+  {
+    "id": "common_mode",
+    "kind": "formula",
+    "status": "verified",
+    "source": {
+      "pdf_page": 99,
+      "block_id": "b00542",
+      "document": "Data-AI4I-Hackathon.pdf",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check"
+    },
+    "expression": "V_CM = V_OS + V_NOISE + V_GPD",
+    "scope": "điện áp chế độ chung",
+    "fields": [
+      [
+        "V_OS",
+        "offset_voltage",
+        "voltage",
+        [
+          "điện áp dịch"
+        ]
+      ],
+      [
+        "V_NOISE",
+        "noise_voltage",
+        "voltage",
+        [
+          "điện áp nhiễu"
+        ]
+      ],
+      [
+        "V_GPD",
+        "ground_difference",
+        "voltage",
+        [
+          "chênh lệch điện áp đất"
+        ]
+      ]
+    ],
+    "target": [
+      "V_CM",
+      "common_mode_voltage",
+      "voltage",
+      [
+        "điện áp chế độ chung"
+      ]
+    ],
+    "domain": "signed voltages; same reference"
+  },
+  {
+    "id": "ethernet_efficiency",
+    "kind": "formula",
+    "status": "verified",
+    "source": {
+      "pdf_page": 245,
+      "block_id": "b01474",
+      "document": "Data-AI4I-Hackathon.pdf",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check"
+    },
+    "expression": "E = 1/(1+2evl/(cn))",
+    "scope": "hiệu suất tối ưu ethernet",
+    "fields": [
+      [
+        "e",
+        "contention_slots",
+        "ratio",
+        [
+          "số khe tranh chấp tối ưu"
+        ]
+      ],
+      [
+        "v",
+        "bit_rate",
+        "rate",
+        [
+          "tốc độ bit",
+          "tốc độ truyền"
+        ]
+      ],
+      [
+        "l",
+        "distance",
+        "length",
+        [
+          "chiều dài dây dẫn"
+        ]
+      ],
+      [
+        "c",
+        "signal_speed",
+        "speed",
+        [
+          "tốc độ lan truyền tín hiệu"
+        ]
+      ],
+      [
+        "n",
+        "frame_bits",
+        "bits",
+        [
+          "chiều dài trung bình khung"
+        ]
+      ]
+    ],
+    "target": [
+      "E",
+      "ethernet_efficiency",
+      "ratio",
+      [
+        "hiệu suất tối ưu",
+        "hiệu suất đường truyền tối ưu"
+      ]
+    ],
+    "domain": "large steady load; c is signal speed not vacuum"
+  },
+  {
+    "id": "beb",
+    "kind": "formula",
+    "status": "verified",
+    "source": {
+      "pdf_page": 245,
+      "block_id": "b01471",
+      "document": "Data-AI4I-Hackathon.pdf",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check"
+    },
+    "expression": "K = 2^min(i,10)-1",
+    "scope": "beb",
+    "fields": [
+      [
+        "i",
+        "collision_count",
+        "ratio",
+        [
+          "số lần xung đột"
+        ]
+      ]
+    ],
+    "target": [
+      "K",
+      "max_backoff_slots",
+      "ratio",
+      [
+        "số khe thời gian chờ tối đa",
+        "số khe tối đa"
+      ]
+    ],
+    "domain": "1<=i<=15 integer; at 16 abort"
+  }
+]

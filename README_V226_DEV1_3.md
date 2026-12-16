@@ -1,0 +1,25 @@
+# AI4Industry v226 DEV1.3 — Neural Planner diagnostic and typed graph completion
+
+Development only; baseline response remains unchanged. Knowledge v3.1, FT3 Epoch 2, RAG and native parser unchanged. DEV2 text reasoning is not part of this patch.
+
+## Planner modes
+- `AI4I_V226_MODE=off` (default): compiler and planner do not run.
+- `AI4I_V226_MODE=shadow AI4I_V226_PLANNER=off` (default planner setting): existing CPU compiler shadow only.
+- `AI4I_V226_MODE=shadow AI4I_V226_PLANNER=trace`: attempts to reuse a standalone JSON plan in baseline `raw`, without extra inference. The FT3 prompt is NOT altered, so typically no JSON plan is present. This is not demonstrated same-pass planning.
+- `AI4I_V226_MODE=shadow AI4I_V226_PLANNER=diagnostic`: only on valid nonvisual SC fallback, if the CPU report has no candidate and shortlist/number checks pass, call the existing resident model once more. No options provided to this planner prompt. Max input 2048 tokens, max new tokens 384, soft generation max_time=8 s. Actual model/tokenizer compatibility must be tested on FTReady GPU. The service logs `V226_PLANNER`; baseline HTTP answer is unchanged. Do not use diagnostic mode in the competition by default; extra inference can increase latency and VRAM. A model runtime failure can still affect GPU health.
+
+Planner selects formula ID from metadata shortlist, returns exact target/slot quotations. Strict JSON schema, no arbitrary code; source span/role/unit checks, local scope risk checks, exact matching, no inferred zero, no arbitrary rounding. Five direct formula families (frame time, bit time, propagation, Nyquist, Shannon) and one end-to-end graph are available for conditional advisory arithmetic; for other shortlisted non-review-gated IDs only verbatim proposal auditing, no execution. Model-supplied values cannot override source. Semantic scope remains unverified: local markers are not a general semantic proof, and advisory arithmetic is hypothetical. `automatic_answer_allowed=false` on every result. Inverse or complex implicit graph planning is not implemented by this planner. CPU DEV1.2 remains unchanged.
+
+## Graphs
+`contract.execute_plan` now supports the two pending typed templates. `bus_polling_deadline` needs explicit independently validated worst-case response, same scope and deadline; it never substitutes cycle time for response time. Units for those two previously unspecified external ports are seconds. `mbp_power_and_length` needs caller-verified safety, power, device count, reserve, exact table ID, exact column and cable area in mm². Requires FDE reserve >=9 mA for this route. It looks up only reviewed cells in table_b00640, rejects unknown/flagged values, and returns a table bound (not a guaranteed feasible system). Both return structured evidence, not an MCQ answer. Extra required condition keys and typed usage are shown in `tests/test_v226_typed_graphs.py`. These are typed caller APIs, not raw-question recognition.
+
+## QA performed locally
+- Planner: 7 unit methods including 100 developer-generated frame mutations with mocked model proposals, graph example, invalid JSON/slot/role/condition/scope rejections, duplicate options, mocked resident generation adapter, service answer isolation. No real model generation tested.
+- Two new graph unit methods pass; six previous typed graphs pass via 4 contract methods. 8/8 templates have typed execution paths; not 8/8 raw-language graph routes.
+- DEV1 600 mutation cases, DEV1.2 460 mutation cases and 34 abstention cases pass on local CPU. Existing compiler tests 10 executed / 2 skipped (Pint/Z3). Hypothesis test skipped (not installed). Attempted pip installation failed. Docker executable absent. No native FTReady, GPU accuracy, or GPU latency tests. No fresh independent suite run. No benchmark/holdout read or training.
+- Manifest 261/261, reviewed evidence 140/140, JS syntax/UI static contract pass. Base fieldbus v225.2 patch restored for local manifest verification; actual cumulative patch still inherits pinned v225.2 Docker image.
+
+## Deployment
+Use cumulative patch alone on build repo or delta only over exact DEV1.2 K31. Preserve `.github`. Run Actions `AI4Industry v226 Dev1.3 Planner CPU Gate`, `publish_dev=false` by default. It requires dependency and native FTReady CPU tests, then optionally publishes development tag `garnacho29s6/ai4industry:v226-dev1-3-k31`. Not a final submission. No image built or pushed here. Do not enable diagnostic mode in a final compose without GPU QA. Use v225.2 as fallback.
+
+For GPU diagnostic, enable `AI4I_V226_MODE=shadow`, `AI4I_V226_PLANNER=diagnostic` before starting the existing service; send new numerical SC questions via `/api/text`, read server logs `V226_SHADOW` and `V226_PLANNER` (compare baseline answer, conditional candidate, extra_inference, total_latency_ms). Repeat in planner-off mode under identical conditions; measure P50/P95 including Qwen. Reuse trace mode only if baseline actually emitted a schema-valid plan. Don't tune on evaluation gold. Restore planner-off after trial.

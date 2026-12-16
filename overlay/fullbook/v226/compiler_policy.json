@@ -1,0 +1,67 @@
+{
+  "schema_version": "3.1.0",
+  "ast_allowlist": [
+    "add",
+    "sub",
+    "mul",
+    "div",
+    "pow",
+    "mod",
+    "neg",
+    "sqrt",
+    "log2",
+    "asin",
+    "atan",
+    "floor",
+    "ceil",
+    "min",
+    "max",
+    "gt",
+    "ge",
+    "lt",
+    "le",
+    "eq",
+    "ne"
+  ],
+  "arity": {
+    "unary": [
+      "neg",
+      "sqrt",
+      "log2",
+      "asin",
+      "atan",
+      "floor",
+      "ceil"
+    ],
+    "binary": [
+      "add",
+      "sub",
+      "mul",
+      "div",
+      "pow",
+      "mod",
+      "min",
+      "max",
+      "gt",
+      "ge",
+      "lt",
+      "le",
+      "eq",
+      "ne"
+    ]
+  },
+  "resource_limits_recommendation": {
+    "max_ast_depth": 40,
+    "max_integer_literal_digits": 30,
+    "max_bit_string_length": 100000,
+    "max_graph_depth": "Core sets budget",
+    "runtime": "validate domain before any expensive symbolic simplification; bound variable magnitudes; no arbitrary exponent expansion"
+  },
+  "sympy": "construct expressions via allowlisted constructors, no sympify(raw string), no eval, no dynamic import or arbitrary code",
+  "pint": "physical conversion plus semantic quantity kind gate, explicit custom information counts and UL; dB requires power-ratio conversion",
+  "z3": "only lower supported Boolean, comparisons, bounded integer and rational arithmetic; unsupported nonlinear/transcendental cases delegate or abstain; three-valued semantics before solver",
+  "networkx": "validate DAG and exact typed ports, no automatic cross-object joins",
+  "pydantic": "validate schema version, preserve source and typed value provenance",
+  "rapidfuzz": "alias candidate generation only, not answer authority",
+  "hypothesis": "use domain-limited generated inputs and independent oracle; do not tune with evaluator_gold"
+}

@@ -1,0 +1,270 @@
+[
+  {
+    "id": "dev28-s01",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về CAN (CAN cổ điển; khung chuẩn; chỉ xét trường định danh)?\nA. Độ rộng định danh là 11 bit\nB. Độ rộng định danh là 29 bit",
+    "answer": "A",
+    "expected_selection": "cpu"
+  },
+  {
+    "id": "dev28-s02",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về CAN (CAN cổ điển; khung mở rộng; chỉ xét trường định danh)?\nA. Độ dài định danh là 11 bit\nB. Độ dài định danh là 29 bit",
+    "answer": "B",
+    "expected_selection": "cpu"
+  },
+  {
+    "id": "dev28-s03",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (đầu thu)?\nA. Điện áp chế độ chung không vượt quá 12 V\nB. Điện áp chế độ chung ít nhất 15 V",
+    "answer": "A",
+    "expected_selection": "cpu"
+  },
+  {
+    "id": "dev28-s04",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (đầu thu)?\nA. Điện áp chế độ chung ít nhất 9 V\nB. Điện áp chế độ chung không vượt quá 7 V",
+    "answer": "B",
+    "expected_selection": "cpu"
+  },
+  {
+    "id": "dev28-s05",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (điều kiện kết thúc bus; bus tuyến tính)?\nA. Số điện trở kết thúc là 2\nB. Số điện trở kết thúc là 3",
+    "answer": "A",
+    "expected_selection": "cpu"
+  },
+  {
+    "id": "dev28-s06",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về INTERBUS (mạng theo giáo trình)?\nA. Số lượng trạm không vượt quá 256\nB. Số lượng trạm ít nhất 300",
+    "answer": "A",
+    "expected_selection": "cpu"
+  },
+  {
+    "id": "dev28-s07",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Foundation Fieldbus (cáp B; theo bảng loại cáp; đúng loại cáp)?\nA. Chiều dài cáp ít nhất 2 km\nB. Chiều dài cáp không vượt quá 1200 m",
+    "answer": "B",
+    "expected_selection": "cpu"
+  },
+  {
+    "id": "dev28-s08",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về PROFIBUS RS-485 (tốc độ 500 kbit/s; theo bảng 4.1; cáp phù hợp)?\nA. Chiều dài đoạn mạng không vượt quá 400 m\nB. Chiều dài đoạn mạng ít nhất 1 km",
+    "answer": "A",
+    "expected_selection": "cpu"
+  },
+  {
+    "id": "dev28-s09",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về DeviceNet (DeviceNet theo giáo trình)?\nA. Độ dài định danh là 29 bit\nB. Độ dài định danh là 11 bit",
+    "answer": "B",
+    "expected_selection": "cpu"
+  },
+  {
+    "id": "dev28-s10",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về INTERBUS (cáp đôi xoắn RS-485; 500 kbit/s)?\nA. Khoảng cách giữa thiết bị không vượt quá 400 m\nB. Khoảng cách giữa thiết bị ít nhất 500 m",
+    "answer": "A",
+    "expected_selection": "cpu"
+  },
+  {
+    "id": "dev28-n01",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về CAN (CAN cổ điển; khung chuẩn; chỉ xét trường định danh)?\nA. Kích thước định danh bằng 11 bit\nB. Kích thước định danh bằng 29 bit",
+    "answer": "A",
+    "expected_selection": "cpu",
+    "origin": "historical failed neural probe; now lexical CPU regression",
+    "expected_source": "b01052"
+  },
+  {
+    "id": "dev28-n02",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (đầu thu)?\nA. Mức điện áp đồng pha không vượt quá 12 V\nB. Mức điện áp đồng pha ít nhất 15 V",
+    "answer": "A",
+    "expected_selection": "cpu",
+    "origin": "historical failed neural probe; now lexical CPU regression",
+    "expected_source": "b00584"
+  },
+  {
+    "id": "dev28-n03",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Foundation Fieldbus (cáp C; theo bảng loại cáp; đúng loại cáp)?\nA. Kích thước chiều dài cáp ít nhất 1000 m\nB. Kích thước chiều dài cáp không vượt quá 400 m",
+    "answer": "B",
+    "expected_selection": "cpu",
+    "origin": "historical failed neural probe; now lexical CPU regression",
+    "expected_source": "b01371"
+  },
+  {
+    "id": "dev28-s11",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào SAI về CAN (CAN cổ điển; khung chuẩn; chỉ xét trường định danh)?\nA. Độ rộng định danh là 11 bit\nB. Độ rộng định danh là 29 bit",
+    "answer": "B",
+    "expected_selection": "cpu"
+  },
+  {
+    "id": "dev28-r01",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về CAN (CAN cổ điển; chỉ xét trường định danh)?\nA. Độ rộng định danh là 11 bit\nB. Độ rộng định danh là 29 bit",
+    "kind": "single_choice",
+    "answer": null,
+    "expected_selection": "abstain"
+  },
+  {
+    "id": "dev28-r02",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về CAN (CAN cổ điển; khung chuẩn)?\nA. Độ rộng định danh là 11 bit\nB. Độ rộng định danh là 29 bit",
+    "kind": "single_choice",
+    "answer": null,
+    "expected_selection": "abstain"
+  },
+  {
+    "id": "dev28-r03",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về CAN (CAN cổ điển; khung chuẩn; chỉ xét trường định danh)?\nA. Độ rộng định danh là 11 byte hoặc 29 bit\nB. Độ rộng định danh là 29 bit",
+    "kind": "single_choice",
+    "answer": null,
+    "expected_selection": "abstain"
+  },
+  {
+    "id": "dev28-r04",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Foundation Fieldbus (cáp B; theo bảng loại cáp; cáp không đúng loại)?\nA. Chiều dài cáp ít nhất 2 km\nB. Chiều dài cáp không vượt quá 1200 m",
+    "kind": "single_choice",
+    "answer": null,
+    "expected_selection": "abstain"
+  },
+  {
+    "id": "dev28-r05",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về PROFIBUS RS-485 (tốc độ 1500 kbit/s; theo bảng 4.1; cáp phù hợp)?\nA. Chiều dài đoạn mạng không vượt quá 400 m khi có tải\nB. Chiều dài đoạn mạng ít nhất 1 km",
+    "kind": "single_choice",
+    "answer": null,
+    "expected_selection": "abstain"
+  },
+  {
+    "id": "dev282-c01",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về CAN (CAN cổ điển; khung mở rộng; chỉ xét trường định danh)?\nA. Chiều dài định danh là 11 bit\nB. Chiều dài định danh là 29 bit",
+    "answer": "B",
+    "expected_selection": "cpu",
+    "origin": "source-led cross-protocol lexical composition"
+  },
+  {
+    "id": "dev282-c02",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về DeviceNet (DeviceNet theo giáo trình)?\nA. Kích thước định danh là 29 bit\nB. Kích thước định danh là 11 bit",
+    "answer": "B",
+    "expected_selection": "cpu",
+    "origin": "source-led cross-protocol lexical composition"
+  },
+  {
+    "id": "dev282-c03",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về PROFIBUS RS-485 (tốc độ 500 kbit/s; theo bảng 4.1; cáp phù hợp)?\nA. Độ dài đoạn mạng không vượt quá 400 m\nB. Độ dài đoạn mạng ít nhất 1 km",
+    "answer": "A",
+    "expected_selection": "cpu",
+    "origin": "source-led cross-protocol lexical composition"
+  },
+  {
+    "id": "dev282-c04",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Foundation Fieldbus (cáp B; theo bảng loại cáp; đúng loại cáp)?\nA. Kích thước chiều dài cáp ít nhất 2 km\nB. Kích thước chiều dài cáp không vượt quá 1200 m",
+    "answer": "B",
+    "expected_selection": "cpu",
+    "origin": "source-led cross-protocol lexical composition"
+  },
+  {
+    "id": "dev282-c05",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (đầu thu)?\nA. Mức điện áp chế độ chung ít nhất 9 V\nB. Mức điện áp chế độ chung không vượt quá 7 V",
+    "answer": "B",
+    "expected_selection": "cpu",
+    "origin": "source-led cross-protocol lexical composition"
+  },
+  {
+    "id": "dev282-n01",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng phía phát không vượt quá 100 Ω\nB. Trở kháng phía phát ít nhất 4 kΩ",
+    "kind": "single_choice",
+    "answer": "A",
+    "expected_selection": "neural",
+    "expected_attribute": "Trở kháng đầu ra",
+    "min_plans": 2,
+    "expected_source": "b00577",
+    "origin": "two competing attribute links; source-led"
+  },
+  {
+    "id": "dev282-n02",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng phía thu không vượt quá 100 Ω\nB. Trở kháng phía thu ít nhất 4 kΩ",
+    "kind": "single_choice",
+    "answer": "B",
+    "expected_selection": "neural",
+    "expected_attribute": "Trở kháng đầu vào",
+    "min_plans": 2,
+    "expected_source": "b00577",
+    "origin": "two competing attribute links; source-led"
+  },
+  {
+    "id": "dev282-n03",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (đầu thu)?\nA. Mức thế đồng pha không vượt quá 12 V\nB. Mức thế đồng pha ít nhất 15 V",
+    "kind": "single_choice",
+    "answer": "A",
+    "expected_selection": "neural",
+    "expected_attribute": "common mode voltage",
+    "min_plans": 1,
+    "expected_source": "b00584",
+    "origin": "unseen lexical interpretation; source-led"
+  },
+  {
+    "id": "dev282-r06",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng không vượt quá 100 Ω\nB. Trở kháng ít nhất 4 kΩ",
+    "kind": "single_choice",
+    "answer": null,
+    "expected_selection": "abstain",
+    "origin": "missing input/output qualifier"
+  },
+  {
+    "id": "dev282-r07",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về CAN (CAN cổ điển; khung chuẩn; chỉ xét trường định danh)?\nA. Kích thước định danh khi có lỗi bằng 11 bit\nB. Kích thước định danh khi có lỗi bằng 29 bit",
+    "answer": null,
+    "expected_selection": "abstain",
+    "origin": "adversarial context / composition"
+  },
+  {
+    "id": "dev282-r08",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (đầu thu)?\nA. Không phải mức điện áp đồng pha không vượt quá 12 V\nB. Không phải mức điện áp đồng pha ít nhất 15 V",
+    "answer": null,
+    "expected_selection": "abstain",
+    "origin": "adversarial context / composition"
+  },
+  {
+    "id": "dev282-r09",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Foundation Fieldbus (cáp C; theo bảng loại cáp; đúng loại cáp)?\nA. Kích thước chiều dài cáp hoặc độ rộng khung ít nhất 1000 m\nB. Kích thước chiều dài cáp hoặc độ rộng khung không vượt quá 400 m",
+    "answer": null,
+    "expected_selection": "abstain",
+    "origin": "adversarial context / composition"
+  },
+  {
+    "id": "dev282-r10",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về PROFIBUS RS-485 (tốc độ 250 kbit/s; theo bảng 4.1; cáp phù hợp)?\nA. Chiều dài đoạn mạng không vượt quá 400 m\nB. Chiều dài đoạn mạng ít nhất 1 km",
+    "answer": null,
+    "expected_selection": "abstain",
+    "origin": "adversarial context / composition"
+  },
+  {
+    "id": "dev282-r11",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Foundation Fieldbus (cáp B; cáp C; theo bảng loại cáp; đúng loại cáp)?\nA. Chiều dài cáp ít nhất 2 km\nB. Chiều dài cáp không vượt quá 1200 m",
+    "answer": null,
+    "expected_selection": "abstain",
+    "origin": "adversarial context / composition"
+  },
+  {
+    "id": "dev282-r12",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Foundation Fieldbus (cáp C; theo bảng loại cáp; đúng loại cáp)?\nA. Kích thước cáp ít nhất 1000 m\nB. Kích thước cáp không vượt quá 400 m",
+    "answer": null,
+    "expected_selection": "abstain",
+    "origin": "ambiguous cable size versus length"
+  }
+]

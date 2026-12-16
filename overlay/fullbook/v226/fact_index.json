@@ -1,0 +1,2718 @@
+{
+  "schema_version": "3.1.0",
+  "policy": "exact casefolded text keys for navigation only; numeric and unit values never casefolded",
+  "indexes": {
+    "entity": {
+      "rs-232": [
+        "b00559_r1_c3",
+        "b00559_r2_c2",
+        "b00559_r2_c3",
+        "b00559_r3_c3",
+        "b00559_r4_c3",
+        "b00559_r5_c3",
+        "b00559_r6_c2",
+        "b00559_r6_c3",
+        "b00559_r7_c3",
+        "b00559_r8_c2"
+      ],
+      "rs-422": [
+        "b00577_r1_c3",
+        "b00577_r2_c2",
+        "b00577_r3_c3",
+        "b00577_r4_c3",
+        "b00577_r5_c3",
+        "b00577_r6_c3",
+        "b00577_r7_c3",
+        "b00577_r8_c2",
+        "b00577_r8_c3",
+        "b00577_r9_c2",
+        "constraint_fact_rs422_vcm"
+      ],
+      "rs-485": [
+        "b00586_r1_c2",
+        "b00586_r1_c3",
+        "b00586_r2_c2",
+        "b00586_r2_c3",
+        "b00586_r3_c3",
+        "b00586_r4_c3",
+        "b00586_r5_c2",
+        "b00586_r5_c3",
+        "b00586_r6_c3",
+        "b00586_r7_c2",
+        "b00586_r7_c3",
+        "b00586_r8_c2",
+        "constraint_fact_rs485_termination",
+        "constraint_fact_rs485_termination_count",
+        "constraint_fact_rs485_ul",
+        "constraint_fact_rs485_vcm",
+        "rs485_term",
+        "rs485_ul"
+      ],
+      "awg 28": [
+        "b00674_r1_c1",
+        "b00674_r2_c1",
+        "b00674_r3_c1"
+      ],
+      "awg 26": [
+        "b00674_r1_c2",
+        "b00674_r2_c2",
+        "b00674_r3_c2"
+      ],
+      "awg 24": [
+        "b00674_r1_c3",
+        "b00674_r2_c3",
+        "b00674_r3_c3"
+      ],
+      "awg 22": [
+        "b00674_r1_c4",
+        "b00674_r2_c4",
+        "b00674_r3_c4"
+      ],
+      "awg 20": [
+        "b00674_r1_c5",
+        "b00674_r2_c5",
+        "b00674_r3_c5"
+      ],
+      "profibus stp loại a": [
+        "b00876_r1_c1",
+        "b00876_r1_c2",
+        "b00876_r1_c3",
+        "b00876_r1_c4",
+        "b00876_r1_c5"
+      ],
+      "sợi đa chế độ: hệ số bước": [
+        "b00709_r3_c1",
+        "b00709_r4_c1",
+        "b00709_r5_c1"
+      ],
+      "sợi đơn chế độ": [
+        "b00709_r3_c3",
+        "b00709_r4_c3",
+        "b00709_r5_c3"
+      ],
+      "sợi đa chế độ: hệ số dốc": [
+        "b00709_r4_c2",
+        "b00709_r5_c2"
+      ],
+      "iec 1158-2 kiểu i / 110 ma": [
+        "b00640_r1_c1",
+        "b00640_r2_c1",
+        "b00640_r3_c1",
+        "b00640_r4_c1"
+      ],
+      "iec 1158-2 kiểu ii / 110 ma": [
+        "b00640_r1_c2",
+        "b00640_r2_c2",
+        "b00640_r3_c2",
+        "b00640_r4_c2"
+      ],
+      "iec 1158-2 kiểu iii / 250 ma": [
+        "b00640_r1_c3",
+        "b00640_r2_c3",
+        "b00640_r3_c3",
+        "b00640_r4_c3"
+      ],
+      "iec 1158-2 kiểu iv / 110 ma": [
+        "b00640_r1_c4",
+        "b00640_r2_c4",
+        "b00640_r3_c4",
+        "b00640_r4_c4"
+      ],
+      "iec 1158-2 kiểu iv / 250 ma": [
+        "b00640_r1_c5",
+        "b00640_r2_c5",
+        "b00640_r3_c5",
+        "b00640_r4_c5"
+      ],
+      "iec 1158-2 kiểu iv / 500 ma": [
+        "b00640_r1_c6",
+        "b00640_r2_c6",
+        "b00640_r3_c6",
+        "b00640_r4_c6"
+      ],
+      "mbp iec 1158-2": [
+        "b00634_r1_c1",
+        "b00634_r2_c1",
+        "b00634_r3_c1",
+        "b00634_r4_c1",
+        "b00634_r5_c1",
+        "b00634_r6_c1",
+        "b00634_r7_c1",
+        "b00634_r8_c1",
+        "b00634_r9_c1"
+      ],
+      "iec 1158-2 supply i": [
+        "b00637_r1_c1",
+        "b00637_r1_c2",
+        "b00637_r1_c3",
+        "b00637_r1_c4",
+        "b00637_r1_c5"
+      ],
+      "iec 1158-2 supply ii": [
+        "b00637_r2_c1",
+        "b00637_r2_c2",
+        "b00637_r2_c3",
+        "b00637_r2_c4",
+        "b00637_r2_c5"
+      ],
+      "iec 1158-2 supply iii": [
+        "b00637_r3_c1",
+        "b00637_r3_c2",
+        "b00637_r3_c3",
+        "b00637_r3_c4",
+        "b00637_r3_c5"
+      ],
+      "iec 1158-2 supply iv": [
+        "b00637_r4_c1",
+        "b00637_r4_c2",
+        "b00637_r4_c3",
+        "b00637_r4_c4",
+        "b00637_r4_c5"
+      ],
+      "foundation fieldbus cable a": [
+        "b01371_r1_c1",
+        "b01371_r1_c2",
+        "b01371_r1_c3"
+      ],
+      "foundation fieldbus cable b": [
+        "b01371_r2_c1",
+        "b01371_r2_c2",
+        "b01371_r2_c3"
+      ],
+      "foundation fieldbus cable c": [
+        "b01371_r3_c1",
+        "b01371_r3_c2",
+        "b01371_r3_c3"
+      ],
+      "foundation fieldbus cable d": [
+        "b01371_r4_c1",
+        "b01371_r4_c2",
+        "b01371_r4_c3"
+      ],
+      "ethernet 10base5": [
+        "b01441_r1_c1",
+        "b01441_r1_c2",
+        "b01441_r1_c3"
+      ],
+      "ethernet 10base2": [
+        "b01441_r2_c1",
+        "b01441_r2_c2",
+        "b01441_r2_c3"
+      ],
+      "ethernet 10base-t": [
+        "b01441_r3_c1",
+        "b01441_r3_c2",
+        "b01441_r3_c3"
+      ],
+      "ethernet 10base-f": [
+        "b01441_r4_c1",
+        "b01441_r4_c2",
+        "b01441_r4_c3"
+      ],
+      "fast ethernet 100base-t4": [
+        "b01492_r1_c1",
+        "b01492_r1_c2"
+      ],
+      "fast ethernet 100base-tx": [
+        "b01492_r2_c1",
+        "b01492_r2_c2"
+      ],
+      "fast ethernet 100base-fx": [
+        "b01492_r3_c1",
+        "b01492_r3_c2"
+      ],
+      "devicenet": [
+        "constraint_fact_devicenet_id",
+        "constraint_fact_devicenet_mac",
+        "devnet_branch",
+        "devnet_stations"
+      ],
+      "interbus": [
+        "constraint_fact_interbus_length",
+        "constraint_fact_interbus_nodes",
+        "constraint_fact_interbus_payload",
+        "interbus_distance",
+        "interbus_nodes",
+        "interbus_rate",
+        "interbus_total"
+      ],
+      "as-i": [
+        "asi_call",
+        "asi_nodes",
+        "asi_rate",
+        "asi_reply",
+        "constraint_fact_asi_call",
+        "constraint_fact_asi_gap",
+        "constraint_fact_asi_reply"
+      ],
+      "modbus ascii": [
+        "constraint_fact_modbus_ascii_lrc",
+        "constraint_fact_modbus_ascii_repr",
+        "modbus_lrc"
+      ],
+      "modbus rtu": [
+        "constraint_fact_modbus_crc_order",
+        "constraint_fact_modbus_crc_width",
+        "constraint_fact_modbus_rtu_intraframe",
+        "constraint_fact_modbus_rtu_silence",
+        "modbus_crc",
+        "modbus_gap"
+      ],
+      "foundation fieldbus": [
+        "constraint_fact_ff_length_A",
+        "constraint_fact_ff_length_B",
+        "constraint_fact_ff_length_C",
+        "constraint_fact_ff_length_D",
+        "constraint_fact_ff_payload",
+        "ff_seg"
+      ],
+      "ieee 802.3": [
+        "ethernet_data_min",
+        "ethernet_min"
+      ],
+      "mbp": [
+        "constraint_fact_mbp_current_floor",
+        "constraint_fact_mbp_fde_reserve",
+        "constraint_fact_mbp_rate",
+        "constraint_fact_mbp_repeaters",
+        "constraint_fact_mbp_sources",
+        "constraint_fact_mbp_station_count",
+        "constraint_fact_mbp_total_stations"
+      ],
+      "profibus rs-485": [
+        "constraint_fact_profibus_length_1",
+        "constraint_fact_profibus_length_10",
+        "constraint_fact_profibus_length_2",
+        "constraint_fact_profibus_length_3",
+        "constraint_fact_profibus_length_4",
+        "constraint_fact_profibus_length_5",
+        "constraint_fact_profibus_length_6",
+        "constraint_fact_profibus_length_7",
+        "constraint_fact_profibus_length_8",
+        "constraint_fact_profibus_length_9",
+        "constraint_fact_profibus_repeaters",
+        "constraint_fact_profibus_segment_stations",
+        "constraint_fact_profibus_total"
+      ],
+      "can": [
+        "constraint_fact_can_id_extended",
+        "constraint_fact_can_id_standard",
+        "constraint_fact_can_payload"
+      ],
+      "modbus": [
+        "constraint_fact_modbus_address"
+      ],
+      "ethernet": [
+        "constraint_fact_ethernet_beb",
+        "constraint_fact_ethernet_data_pad",
+        "constraint_fact_ethernet_min_frame",
+        "constraint_fact_ethernet_payload"
+      ]
+    },
+    "attribute": {
+      "điện áp đầu ra hở mạch": [
+        "b00559_r1_c3",
+        "b00577_r1_c3",
+        "b00586_r1_c2",
+        "b00586_r1_c3"
+      ],
+      "điện áp đầu ra khi có tải": [
+        "b00559_r2_c2",
+        "b00559_r2_c3",
+        "b00577_r2_c2",
+        "b00586_r2_c2",
+        "b00586_r2_c3"
+      ],
+      "trở kháng đầu ra khi cắt nguồn": [
+        "b00559_r3_c3"
+      ],
+      "dòng ra ngắn mạch": [
+        "b00559_r4_c3",
+        "b00577_r4_c3",
+        "b00586_r3_c3"
+      ],
+      "điện dung tải": [
+        "b00559_r5_c3"
+      ],
+      "trở kháng đầu vào": [
+        "b00559_r6_c2",
+        "b00559_r6_c3",
+        "b00577_r9_c2",
+        "b00586_r8_c2"
+      ],
+      "ngưỡng cho giá trị logic 0": [
+        "b00559_r7_c3"
+      ],
+      "ngưỡng cho giá trị logic 1": [
+        "b00559_r8_c2"
+      ],
+      "trở kháng đầu ra": [
+        "b00577_r3_c3"
+      ],
+      "thời gian quá độ đầu ra": [
+        "b00577_r5_c3",
+        "b00586_r4_c3"
+      ],
+      "điện áp chế độ chung đầu ra $v_{oc}$": [
+        "b00577_r6_c3",
+        "b00586_r5_c2",
+        "b00586_r5_c3"
+      ],
+      "độ nhạy cảm đầu vào": [
+        "b00577_r7_c3",
+        "b00586_r6_c3"
+      ],
+      "điện áp chế độ chung $v_{cm}$": [
+        "b00577_r8_c2",
+        "b00577_r8_c3",
+        "b00586_r7_c2",
+        "b00586_r7_c3"
+      ],
+      "tiết diện dây (mm²)": [
+        "b00674_r1_c1",
+        "b00674_r1_c2",
+        "b00674_r1_c3",
+        "b00674_r1_c4",
+        "b00674_r1_c5"
+      ],
+      "đường kính dây (mm)": [
+        "b00674_r2_c1",
+        "b00674_r2_c2",
+        "b00674_r2_c3",
+        "b00674_r2_c4",
+        "b00674_r2_c5"
+      ],
+      "điện trở $\\delta r$ (ω/m)": [
+        "b00674_r3_c1",
+        "b00674_r3_c2",
+        "b00674_r3_c3",
+        "b00674_r3_c4",
+        "b00674_r3_c5"
+      ],
+      "chiều dài tối đa (mét)": [
+        "b00876_r1_c1",
+        "b00876_r1_c2",
+        "b00876_r1_c3",
+        "b00876_r1_c4",
+        "b00876_r1_c5"
+      ],
+      "đường kính trong": [
+        "b00709_r3_c1",
+        "b00709_r3_c3"
+      ],
+      "đường kính ngoài": [
+        "b00709_r4_c1",
+        "b00709_r4_c2",
+        "b00709_r4_c3"
+      ],
+      "độ suy giảm 1 db/100 m ở tần số": [
+        "b00709_r5_c1",
+        "b00709_r5_c2",
+        "b00709_r5_c3"
+      ],
+      "điện thế (v)": [
+        "b00640_r1_c1",
+        "b00640_r1_c2",
+        "b00640_r1_c3",
+        "b00640_r1_c4",
+        "b00640_r1_c5",
+        "b00640_r1_c6"
+      ],
+      "tổng dòng tiêu hao tối đa (ma)": [
+        "b00640_r2_c1",
+        "b00640_r2_c2",
+        "b00640_r2_c3",
+        "b00640_r2_c4",
+        "b00640_r2_c5",
+        "b00640_r2_c6"
+      ],
+      "chiều dài tối đa (m), tiết diện 0,8 mm²": [
+        "b00640_r3_c1",
+        "b00640_r3_c2",
+        "b00640_r3_c3",
+        "b00640_r3_c4",
+        "b00640_r3_c5",
+        "b00640_r3_c6"
+      ],
+      "chiều dài tối đa (m), tiết diện 1,5 mm²": [
+        "b00640_r4_c1",
+        "b00640_r4_c2",
+        "b00640_r4_c3",
+        "b00640_r4_c4",
+        "b00640_r4_c5",
+        "b00640_r4_c6"
+      ],
+      "chế độ truyền": [
+        "b00634_r1_c1"
+      ],
+      "mã hóa bit": [
+        "b00634_r2_c1"
+      ],
+      "tốc độ truyền": [
+        "b00634_r3_c1"
+      ],
+      "cáp truyền": [
+        "b00634_r4_c1"
+      ],
+      "cung cấp nguồn từ xa": [
+        "b00634_r5_c1"
+      ],
+      "mức bảo vệ cháy nổ": [
+        "b00634_r6_c1"
+      ],
+      "topology": [
+        "b00634_r7_c1"
+      ],
+      "số trạm": [
+        "b00634_r8_c1",
+        "b00637_r1_c5",
+        "b00637_r2_c5",
+        "b00637_r3_c5",
+        "b00637_r4_c5"
+      ],
+      "số bộ lặp": [
+        "b00634_r9_c1"
+      ],
+      "mức an toàn riêng": [
+        "b00637_r1_c1",
+        "b00637_r2_c1",
+        "b00637_r3_c1",
+        "b00637_r4_c1"
+      ],
+      "điện thế": [
+        "b00637_r1_c2",
+        "b00637_r2_c2",
+        "b00637_r3_c2",
+        "b00637_r4_c2"
+      ],
+      "dòng tối đa": [
+        "b00637_r1_c3",
+        "b00637_r2_c3",
+        "b00637_r3_c3",
+        "b00637_r4_c3"
+      ],
+      "công suất": [
+        "b00637_r1_c4",
+        "b00637_r2_c4",
+        "b00637_r3_c4",
+        "b00637_r4_c4"
+      ],
+      "mô tả": [
+        "b01371_r1_c1",
+        "b01371_r2_c1",
+        "b01371_r3_c1",
+        "b01371_r4_c1"
+      ],
+      "kích cỡ": [
+        "b01371_r1_c2",
+        "b01371_r2_c2",
+        "b01371_r3_c2",
+        "b01371_r4_c2"
+      ],
+      "chiều dài tối đa": [
+        "b01371_r1_c3",
+        "b01371_r2_c3",
+        "b01371_r3_c3",
+        "b01371_r4_c3"
+      ],
+      "loại cáp": [
+        "b01441_r1_c1",
+        "b01441_r2_c1",
+        "b01441_r3_c1",
+        "b01441_r4_c1",
+        "b01492_r1_c1",
+        "b01492_r2_c1",
+        "b01492_r3_c1"
+      ],
+      "chiều dài đoạn tối đa": [
+        "b01441_r1_c2",
+        "b01441_r2_c2",
+        "b01441_r3_c2",
+        "b01441_r4_c2",
+        "b01492_r1_c2",
+        "b01492_r2_c2",
+        "b01492_r3_c2"
+      ],
+      "số trạm tối đa/đoạn": [
+        "b01441_r1_c3",
+        "b01441_r2_c3",
+        "b01441_r3_c3",
+        "b01441_r4_c3"
+      ],
+      "segment load limit": [
+        "rs485_ul"
+      ],
+      "termination example": [
+        "rs485_term"
+      ],
+      "stations": [
+        "devnet_stations",
+        "interbus_nodes"
+      ],
+      "branch length": [
+        "devnet_branch"
+      ],
+      "bit rate": [
+        "constraint_fact_mbp_rate",
+        "interbus_rate"
+      ],
+      "between devices": [
+        "interbus_distance"
+      ],
+      "total length": [
+        "interbus_total"
+      ],
+      "slave count": [
+        "asi_nodes"
+      ],
+      "rate": [
+        "asi_rate"
+      ],
+      "master call": [
+        "asi_call"
+      ],
+      "slave reply": [
+        "asi_reply"
+      ],
+      "lrc length": [
+        "modbus_lrc"
+      ],
+      "crc length": [
+        "modbus_crc"
+      ],
+      "silence": [
+        "modbus_gap"
+      ],
+      "stations without repeater": [
+        "ff_seg"
+      ],
+      "minimum mac frame": [
+        "ethernet_min"
+      ],
+      "data+pad": [
+        "ethernet_data_min"
+      ],
+      "common mode voltage": [
+        "constraint_fact_rs422_vcm",
+        "constraint_fact_rs485_vcm"
+      ],
+      "total unit load": [
+        "constraint_fact_rs485_ul"
+      ],
+      "termination resistance": [
+        "constraint_fact_rs485_termination"
+      ],
+      "termination count": [
+        "constraint_fact_rs485_termination_count"
+      ],
+      "power source count": [
+        "constraint_fact_mbp_sources"
+      ],
+      "base station current": [
+        "constraint_fact_mbp_current_floor"
+      ],
+      "stations per segment": [
+        "constraint_fact_mbp_station_count",
+        "constraint_fact_profibus_segment_stations"
+      ],
+      "total stations": [
+        "constraint_fact_mbp_total_stations",
+        "constraint_fact_profibus_total"
+      ],
+      "repeaters": [
+        "constraint_fact_mbp_repeaters",
+        "constraint_fact_profibus_repeaters"
+      ],
+      "reserve current": [
+        "constraint_fact_mbp_fde_reserve"
+      ],
+      "segment length": [
+        "constraint_fact_profibus_length_1",
+        "constraint_fact_profibus_length_10",
+        "constraint_fact_profibus_length_2",
+        "constraint_fact_profibus_length_3",
+        "constraint_fact_profibus_length_4",
+        "constraint_fact_profibus_length_5",
+        "constraint_fact_profibus_length_6",
+        "constraint_fact_profibus_length_7",
+        "constraint_fact_profibus_length_8",
+        "constraint_fact_profibus_length_9"
+      ],
+      "data field length": [
+        "constraint_fact_can_payload"
+      ],
+      "identifier width": [
+        "constraint_fact_can_id_extended",
+        "constraint_fact_can_id_standard"
+      ],
+      "mac id": [
+        "constraint_fact_devicenet_mac"
+      ],
+      "can identifier width": [
+        "constraint_fact_devicenet_id"
+      ],
+      "interframe gap": [
+        "constraint_fact_modbus_rtu_silence"
+      ],
+      "intraframe gap": [
+        "constraint_fact_modbus_rtu_intraframe"
+      ],
+      "address": [
+        "constraint_fact_modbus_address"
+      ],
+      "lrc width": [
+        "constraint_fact_modbus_ascii_lrc"
+      ],
+      "ascii characters per byte": [
+        "constraint_fact_modbus_ascii_repr"
+      ],
+      "crc width": [
+        "constraint_fact_modbus_crc_width"
+      ],
+      "crc byte order": [
+        "constraint_fact_modbus_crc_order"
+      ],
+      "station count": [
+        "constraint_fact_interbus_nodes"
+      ],
+      "distance between devices": [
+        "constraint_fact_interbus_length"
+      ],
+      "l2 payload": [
+        "constraint_fact_interbus_payload"
+      ],
+      "frame length": [
+        "constraint_fact_asi_call",
+        "constraint_fact_asi_reply"
+      ],
+      "reply gap": [
+        "constraint_fact_asi_gap"
+      ],
+      "cable length": [
+        "constraint_fact_ff_length_A",
+        "constraint_fact_ff_length_B",
+        "constraint_fact_ff_length_C",
+        "constraint_fact_ff_length_D"
+      ],
+      "user data length": [
+        "constraint_fact_ff_payload"
+      ],
+      "payload length": [
+        "constraint_fact_ethernet_payload"
+      ],
+      "data plus pad length": [
+        "constraint_fact_ethernet_data_pad"
+      ],
+      "minimum frame length": [
+        "constraint_fact_ethernet_min_frame"
+      ],
+      "backoff slots": [
+        "constraint_fact_ethernet_beb"
+      ]
+    },
+    "qualifier": {
+      "maximum": [
+        "asi_nodes",
+        "b00559_r1_c3",
+        "b00559_r2_c3",
+        "b00559_r3_c3",
+        "b00559_r4_c3",
+        "b00559_r5_c3",
+        "b00559_r6_c3",
+        "b00559_r7_c3",
+        "b00577_r1_c3",
+        "b00577_r3_c3",
+        "b00577_r4_c3",
+        "b00577_r5_c3",
+        "b00577_r6_c3",
+        "b00577_r7_c3",
+        "b00577_r8_c3",
+        "b00586_r1_c3",
+        "b00586_r2_c3",
+        "b00586_r3_c3",
+        "b00586_r4_c3",
+        "b00586_r5_c3",
+        "b00586_r6_c3",
+        "b00586_r7_c3",
+        "devnet_stations",
+        "ff_seg",
+        "interbus_distance",
+        "interbus_nodes",
+        "interbus_total",
+        "rs485_ul"
+      ],
+      "minimum": [
+        "b00559_r2_c2",
+        "b00559_r6_c2",
+        "b00559_r8_c2",
+        "b00577_r2_c2",
+        "b00577_r8_c2",
+        "b00577_r9_c2",
+        "b00586_r1_c2",
+        "b00586_r2_c2",
+        "b00586_r5_c2",
+        "b00586_r7_c2",
+        "b00586_r8_c2",
+        "ethernet_data_min",
+        "ethernet_min",
+        "modbus_gap"
+      ],
+      "as_printed": [
+        "b00634_r1_c1",
+        "b00634_r2_c1",
+        "b00634_r3_c1",
+        "b00634_r4_c1",
+        "b00634_r5_c1",
+        "b00634_r6_c1",
+        "b00634_r7_c1",
+        "b00634_r8_c1",
+        "b00634_r9_c1",
+        "b00637_r1_c1",
+        "b00637_r1_c2",
+        "b00637_r1_c3",
+        "b00637_r1_c4",
+        "b00637_r1_c5",
+        "b00637_r2_c1",
+        "b00637_r2_c2",
+        "b00637_r2_c3",
+        "b00637_r2_c4",
+        "b00637_r2_c5",
+        "b00637_r3_c1",
+        "b00637_r3_c2",
+        "b00637_r3_c3",
+        "b00637_r3_c4",
+        "b00637_r3_c5",
+        "b00637_r4_c1",
+        "b00637_r4_c2",
+        "b00637_r4_c3",
+        "b00637_r4_c4",
+        "b00637_r4_c5",
+        "b00640_r1_c1",
+        "b00640_r1_c2",
+        "b00640_r1_c3",
+        "b00640_r1_c4",
+        "b00640_r1_c5",
+        "b00640_r1_c6",
+        "b00640_r2_c1",
+        "b00640_r2_c2",
+        "b00640_r2_c3",
+        "b00640_r2_c4",
+        "b00640_r2_c5",
+        "b00640_r2_c6",
+        "b00640_r3_c1",
+        "b00640_r3_c2",
+        "b00640_r3_c3",
+        "b00640_r3_c4",
+        "b00640_r3_c5",
+        "b00640_r3_c6",
+        "b00640_r4_c1",
+        "b00640_r4_c2",
+        "b00640_r4_c3",
+        "b00640_r4_c4",
+        "b00640_r4_c5",
+        "b00640_r4_c6",
+        "b00674_r1_c1",
+        "b00674_r1_c2",
+        "b00674_r1_c3",
+        "b00674_r1_c4",
+        "b00674_r1_c5",
+        "b00674_r2_c1",
+        "b00674_r2_c2",
+        "b00674_r2_c3",
+        "b00674_r2_c4",
+        "b00674_r2_c5",
+        "b00674_r3_c1",
+        "b00674_r3_c2",
+        "b00674_r3_c3",
+        "b00674_r3_c4",
+        "b00674_r3_c5",
+        "b00709_r3_c1",
+        "b00709_r3_c3",
+        "b00709_r4_c1",
+        "b00709_r4_c2",
+        "b00709_r4_c3",
+        "b00709_r5_c1",
+        "b00709_r5_c2",
+        "b00709_r5_c3",
+        "b00876_r1_c1",
+        "b00876_r1_c2",
+        "b00876_r1_c3",
+        "b00876_r1_c4",
+        "b00876_r1_c5",
+        "b01371_r1_c1",
+        "b01371_r1_c2",
+        "b01371_r1_c3",
+        "b01371_r2_c1",
+        "b01371_r2_c2",
+        "b01371_r2_c3",
+        "b01371_r3_c1",
+        "b01371_r3_c2",
+        "b01371_r3_c3",
+        "b01371_r4_c1",
+        "b01371_r4_c2",
+        "b01371_r4_c3",
+        "b01441_r1_c1",
+        "b01441_r1_c2",
+        "b01441_r1_c3",
+        "b01441_r2_c1",
+        "b01441_r2_c2",
+        "b01441_r2_c3",
+        "b01441_r3_c1",
+        "b01441_r3_c2",
+        "b01441_r3_c3",
+        "b01441_r4_c1",
+        "b01441_r4_c2",
+        "b01441_r4_c3",
+        "b01492_r1_c1",
+        "b01492_r1_c2",
+        "b01492_r2_c1",
+        "b01492_r2_c2",
+        "b01492_r3_c1",
+        "b01492_r3_c2"
+      ],
+      "example": [
+        "rs485_term"
+      ],
+      "strict_upper_bound": [
+        "devnet_branch"
+      ],
+      "stated": [
+        "interbus_rate"
+      ],
+      "nominal": [
+        "asi_rate"
+      ],
+      "exact": [
+        "asi_call",
+        "asi_reply",
+        "modbus_crc",
+        "modbus_lrc"
+      ],
+      "between": [
+        "constraint_fact_asi_gap",
+        "constraint_fact_can_payload",
+        "constraint_fact_devicenet_mac",
+        "constraint_fact_ethernet_beb",
+        "constraint_fact_ethernet_data_pad",
+        "constraint_fact_ethernet_payload",
+        "constraint_fact_ff_length_A",
+        "constraint_fact_ff_length_B",
+        "constraint_fact_ff_length_C",
+        "constraint_fact_ff_length_D",
+        "constraint_fact_ff_payload",
+        "constraint_fact_interbus_length",
+        "constraint_fact_interbus_nodes",
+        "constraint_fact_interbus_payload",
+        "constraint_fact_mbp_repeaters",
+        "constraint_fact_mbp_station_count",
+        "constraint_fact_mbp_total_stations",
+        "constraint_fact_modbus_address",
+        "constraint_fact_modbus_rtu_intraframe",
+        "constraint_fact_profibus_length_1",
+        "constraint_fact_profibus_length_10",
+        "constraint_fact_profibus_length_2",
+        "constraint_fact_profibus_length_3",
+        "constraint_fact_profibus_length_4",
+        "constraint_fact_profibus_length_5",
+        "constraint_fact_profibus_length_6",
+        "constraint_fact_profibus_length_7",
+        "constraint_fact_profibus_length_8",
+        "constraint_fact_profibus_length_9",
+        "constraint_fact_profibus_repeaters",
+        "constraint_fact_profibus_segment_stations",
+        "constraint_fact_profibus_total",
+        "constraint_fact_rs422_vcm",
+        "constraint_fact_rs485_termination",
+        "constraint_fact_rs485_ul",
+        "constraint_fact_rs485_vcm"
+      ],
+      "eq": [
+        "constraint_fact_asi_call",
+        "constraint_fact_asi_reply",
+        "constraint_fact_can_id_extended",
+        "constraint_fact_can_id_standard",
+        "constraint_fact_devicenet_id",
+        "constraint_fact_mbp_fde_reserve",
+        "constraint_fact_mbp_rate",
+        "constraint_fact_mbp_sources",
+        "constraint_fact_modbus_ascii_lrc",
+        "constraint_fact_modbus_ascii_repr",
+        "constraint_fact_modbus_crc_width",
+        "constraint_fact_rs485_termination_count"
+      ],
+      "ge": [
+        "constraint_fact_ethernet_min_frame",
+        "constraint_fact_mbp_current_floor",
+        "constraint_fact_modbus_rtu_silence"
+      ],
+      "in": [
+        "constraint_fact_modbus_crc_order"
+      ]
+    },
+    "conditions": {
+      "—": [
+        "b00559_r1_c3",
+        "b00559_r4_c3",
+        "b00559_r5_c3",
+        "b00559_r7_c3",
+        "b00559_r8_c2",
+        "b00577_r1_c3",
+        "b00577_r3_c3",
+        "b00577_r4_c3",
+        "b00577_r8_c2",
+        "b00577_r8_c3",
+        "b00577_r9_c2",
+        "b00586_r1_c2",
+        "b00586_r1_c3",
+        "b00586_r3_c3",
+        "b00586_r7_c2",
+        "b00586_r7_c3",
+        "b00586_r8_c2"
+      ],
+      "as printed in textbook, polarity retained": [
+        "b00559_r1_c3",
+        "b00559_r2_c2",
+        "b00559_r2_c3",
+        "b00559_r3_c3",
+        "b00559_r4_c3",
+        "b00559_r5_c3",
+        "b00559_r6_c2",
+        "b00559_r6_c3",
+        "b00559_r7_c3",
+        "b00559_r8_c2",
+        "b00577_r1_c3",
+        "b00577_r2_c2",
+        "b00577_r3_c3",
+        "b00577_r4_c3",
+        "b00577_r5_c3",
+        "b00577_r6_c3",
+        "b00577_r7_c3",
+        "b00577_r8_c2",
+        "b00577_r8_c3",
+        "b00577_r9_c2",
+        "b00586_r1_c2",
+        "b00586_r1_c3",
+        "b00586_r2_c2",
+        "b00586_r2_c3",
+        "b00586_r3_c3",
+        "b00586_r4_c3",
+        "b00586_r5_c2",
+        "b00586_r5_c3",
+        "b00586_r6_c3",
+        "b00586_r7_c2",
+        "b00586_r7_c3",
+        "b00586_r8_c2"
+      ],
+      "$3\\text{ k}\\omega \\le r_l \\le 7\\text{ k}\\omega$": [
+        "b00559_r2_c2",
+        "b00559_r2_c3"
+      ],
+      "$-2\\text{ v} \\le v_o \\le 2\\text{ v}$": [
+        "b00559_r3_c3"
+      ],
+      "$3\\text{ v} \\le v_i \\le 25\\text{ v}$": [
+        "b00559_r6_c2",
+        "b00559_r6_c3"
+      ],
+      "$r_t = 100\\text{ }\\omega$": [
+        "b00577_r2_c2",
+        "b00577_r5_c3",
+        "b00577_r6_c3"
+      ],
+      "$-7\\text{ v} \\le v_{cm} \\le 7\\text{ v}$": [
+        "b00577_r7_c3"
+      ],
+      "$r_{load} = 54\\text{ }\\omega$": [
+        "b00586_r2_c2",
+        "b00586_r2_c3",
+        "b00586_r5_c2",
+        "b00586_r5_c3"
+      ],
+      "$r_{load} = 54\\text{ }\\omega;\\ c_{load} = 54\\text{ pf}$": [
+        "b00586_r4_c3"
+      ],
+      "$-7\\text{ v} \\le v_{cm} \\le 12\\text{ v}$": [
+        "b00586_r6_c3"
+      ],
+      "stp cable, awg as printed": [
+        "b00674_r1_c1",
+        "b00674_r1_c2",
+        "b00674_r1_c3",
+        "b00674_r1_c4",
+        "b00674_r1_c5",
+        "b00674_r2_c1",
+        "b00674_r2_c2",
+        "b00674_r2_c3",
+        "b00674_r2_c4",
+        "b00674_r2_c5",
+        "b00674_r3_c1",
+        "b00674_r3_c2",
+        "b00674_r3_c3",
+        "b00674_r3_c4",
+        "b00674_r3_c5"
+      ],
+      "rate (kbit/s) 9,6 / 19,2 / 45,45 / 93,75": [
+        "b00876_r1_c1"
+      ],
+      "rate (kbit/s) 187,5": [
+        "b00876_r1_c2"
+      ],
+      "rate (kbit/s) 500": [
+        "b00876_r1_c3"
+      ],
+      "rate (kbit/s) 1500": [
+        "b00876_r1_c4"
+      ],
+      "rate (kbit/s) 3000 / 6000 / 12000": [
+        "b00876_r1_c5"
+      ],
+      "bảng 3.2; do not infer empty or merged cells; historical textbook": [
+        "b00709_r3_c1",
+        "b00709_r3_c3",
+        "b00709_r4_c1",
+        "b00709_r4_c2",
+        "b00709_r4_c3",
+        "b00709_r5_c1",
+        "b00709_r5_c2",
+        "b00709_r5_c3"
+      ],
+      "supply type and current column": [
+        "b00640_r1_c1",
+        "b00640_r1_c2",
+        "b00640_r1_c3",
+        "b00640_r1_c4",
+        "b00640_r1_c5",
+        "b00640_r1_c6",
+        "b00640_r2_c1",
+        "b00640_r2_c2",
+        "b00640_r2_c3",
+        "b00640_r2_c4",
+        "b00640_r2_c5",
+        "b00640_r2_c6",
+        "b00640_r3_c1",
+        "b00640_r3_c2",
+        "b00640_r3_c3",
+        "b00640_r3_c4",
+        "b00640_r3_c5",
+        "b00640_r3_c6",
+        "b00640_r4_c1",
+        "b00640_r4_c2",
+        "b00640_r4_c3",
+        "b00640_r4_c4",
+        "b00640_r4_c5",
+        "b00640_r4_c6"
+      ],
+      "cable cross-section as row header": [
+        "b00640_r1_c1",
+        "b00640_r1_c2",
+        "b00640_r1_c3",
+        "b00640_r1_c4",
+        "b00640_r1_c5",
+        "b00640_r1_c6",
+        "b00640_r2_c1",
+        "b00640_r2_c2",
+        "b00640_r2_c3",
+        "b00640_r2_c4",
+        "b00640_r2_c5",
+        "b00640_r2_c6",
+        "b00640_r3_c1",
+        "b00640_r3_c2",
+        "b00640_r3_c3",
+        "b00640_r3_c4",
+        "b00640_r3_c5",
+        "b00640_r3_c6",
+        "b00640_r4_c1",
+        "b00640_r4_c2",
+        "b00640_r4_c3",
+        "b00640_r4_c4",
+        "b00640_r4_c5",
+        "b00640_r4_c6"
+      ],
+      "textbook iec 1158-2; segment vs whole network": [
+        "b00634_r1_c1",
+        "b00634_r2_c1",
+        "b00634_r3_c1",
+        "b00634_r4_c1",
+        "b00634_r5_c1",
+        "b00634_r6_c1",
+        "b00634_r7_c1",
+        "b00634_r8_c1",
+        "b00634_r9_c1"
+      ],
+      "specific row as printed; do not generalize to other protocols": [
+        "b00637_r1_c1",
+        "b00637_r1_c2",
+        "b00637_r1_c3",
+        "b00637_r1_c4",
+        "b00637_r1_c5",
+        "b00637_r2_c1",
+        "b00637_r2_c2",
+        "b00637_r2_c3",
+        "b00637_r2_c4",
+        "b00637_r2_c5",
+        "b00637_r3_c1",
+        "b00637_r3_c2",
+        "b00637_r3_c3",
+        "b00637_r3_c4",
+        "b00637_r3_c5",
+        "b00637_r4_c1",
+        "b00637_r4_c2",
+        "b00637_r4_c3",
+        "b00637_r4_c4",
+        "b00637_r4_c5",
+        "b01371_r1_c1",
+        "b01371_r1_c2",
+        "b01371_r1_c3",
+        "b01371_r2_c1",
+        "b01371_r2_c2",
+        "b01371_r2_c3",
+        "b01371_r3_c1",
+        "b01371_r3_c2",
+        "b01371_r3_c3",
+        "b01371_r4_c1",
+        "b01371_r4_c2",
+        "b01371_r4_c3",
+        "b01441_r1_c1",
+        "b01441_r1_c2",
+        "b01441_r1_c3",
+        "b01441_r2_c1",
+        "b01441_r2_c2",
+        "b01441_r2_c3",
+        "b01441_r3_c1",
+        "b01441_r3_c2",
+        "b01441_r3_c3",
+        "b01441_r4_c1",
+        "b01441_r4_c2",
+        "b01441_r4_c3",
+        "b01492_r1_c1",
+        "b01492_r1_c2",
+        "b01492_r2_c1",
+        "b01492_r2_c2",
+        "b01492_r3_c1",
+        "b01492_r3_c2"
+      ],
+      "unit loads, not guaranteed device count": [
+        "rs485_ul"
+      ],
+      "each physical end; 2 in parallel": [
+        "rs485_term"
+      ],
+      "per network; mac-id 0–63": [
+        "devnet_stations"
+      ],
+      "trunk/drop-line; text says below 6 m": [
+        "devnet_branch"
+      ],
+      "twisted pair / rs-485 example": [
+        "interbus_rate"
+      ],
+      "500 kbit/s; twisted pair": [
+        "interbus_distance"
+      ],
+      "devices act as repeaters": [
+        "interbus_total"
+      ],
+      "book limit": [
+        "interbus_nodes"
+      ],
+      "classic as-i in book": [
+        "asi_nodes"
+      ],
+      "book rounded nominal rate": [
+        "asi_rate"
+      ],
+      "call not cycle": [
+        "asi_call"
+      ],
+      "reply not cycle": [
+        "asi_reply"
+      ],
+      "two ascii hex characters": [
+        "modbus_lrc"
+      ],
+      "low byte first": [
+        "modbus_crc"
+      ],
+      "minimum between messages; gap shared": [
+        "modbus_gap"
+      ],
+      "depends on power and cable": [
+        "ff_seg"
+      ],
+      "excludes preamble/sfd": [
+        "ethernet_min"
+      ],
+      "classic frame": [
+        "ethernet_data_min"
+      ],
+      "receiver_common_mode": [
+        "constraint_fact_rs422_vcm",
+        "constraint_fact_rs485_vcm"
+      ],
+      "single_segment": [
+        "constraint_fact_mbp_station_count",
+        "constraint_fact_profibus_segment_stations",
+        "constraint_fact_rs485_ul"
+      ],
+      "total_receiver_load": [
+        "constraint_fact_rs485_ul"
+      ],
+      "termination_required": [
+        "constraint_fact_rs485_termination",
+        "constraint_fact_rs485_termination_count"
+      ],
+      "per_end_resistance": [
+        "constraint_fact_rs485_termination"
+      ],
+      "linear_bus": [
+        "constraint_fact_rs485_termination_count"
+      ],
+      "book_mbp": [
+        "constraint_fact_mbp_rate",
+        "constraint_fact_mbp_repeaters",
+        "constraint_fact_mbp_total_stations"
+      ],
+      "fisco_segment": [
+        "constraint_fact_mbp_sources"
+      ],
+      "normal_operation": [
+        "constraint_fact_mbp_current_floor"
+      ],
+      "fisco_station": [
+        "constraint_fact_mbp_current_floor"
+      ],
+      "book_fde_reserve_per_segment": [
+        "constraint_fact_mbp_fde_reserve"
+      ],
+      "book_table_4_1": [
+        "constraint_fact_profibus_length_1",
+        "constraint_fact_profibus_length_10",
+        "constraint_fact_profibus_length_2",
+        "constraint_fact_profibus_length_3",
+        "constraint_fact_profibus_length_4",
+        "constraint_fact_profibus_length_5",
+        "constraint_fact_profibus_length_6",
+        "constraint_fact_profibus_length_7",
+        "constraint_fact_profibus_length_8",
+        "constraint_fact_profibus_length_9"
+      ],
+      "rate_scope_confirmed": [
+        "constraint_fact_profibus_length_1",
+        "constraint_fact_profibus_length_10",
+        "constraint_fact_profibus_length_2",
+        "constraint_fact_profibus_length_3",
+        "constraint_fact_profibus_length_4",
+        "constraint_fact_profibus_length_5",
+        "constraint_fact_profibus_length_6",
+        "constraint_fact_profibus_length_7",
+        "constraint_fact_profibus_length_8",
+        "constraint_fact_profibus_length_9"
+      ],
+      "appropriate_cable": [
+        "constraint_fact_profibus_length_1",
+        "constraint_fact_profibus_length_10",
+        "constraint_fact_profibus_length_2",
+        "constraint_fact_profibus_length_3",
+        "constraint_fact_profibus_length_4",
+        "constraint_fact_profibus_length_5",
+        "constraint_fact_profibus_length_6",
+        "constraint_fact_profibus_length_7",
+        "constraint_fact_profibus_length_8",
+        "constraint_fact_profibus_length_9"
+      ],
+      "book_rs485_network": [
+        "constraint_fact_profibus_repeaters",
+        "constraint_fact_profibus_total"
+      ],
+      "classical_can": [
+        "constraint_fact_can_id_extended",
+        "constraint_fact_can_id_standard",
+        "constraint_fact_can_payload"
+      ],
+      "data_field_only": [
+        "constraint_fact_can_payload"
+      ],
+      "identifier_only": [
+        "constraint_fact_can_id_extended",
+        "constraint_fact_can_id_standard"
+      ],
+      "mac_id": [
+        "constraint_fact_devicenet_mac"
+      ],
+      "book_devicenet": [
+        "constraint_fact_devicenet_id"
+      ],
+      "char_time_ratio": [
+        "constraint_fact_modbus_rtu_intraframe",
+        "constraint_fact_modbus_rtu_silence"
+      ],
+      "book_rtu": [
+        "constraint_fact_modbus_rtu_intraframe",
+        "constraint_fact_modbus_rtu_silence"
+      ],
+      "standard_modbus": [
+        "constraint_fact_modbus_address"
+      ],
+      "decoded_lrc": [
+        "constraint_fact_modbus_ascii_lrc"
+      ],
+      "encoded_data_byte": [
+        "constraint_fact_modbus_ascii_repr"
+      ],
+      "rtu_crc": [
+        "constraint_fact_modbus_crc_order",
+        "constraint_fact_modbus_crc_width"
+      ],
+      "book_interbus": [
+        "constraint_fact_interbus_nodes"
+      ],
+      "twisted_pair_rs485": [
+        "constraint_fact_interbus_length"
+      ],
+      "rate_500_kbit_s": [
+        "constraint_fact_interbus_length"
+      ],
+      "layer2_payload": [
+        "constraint_fact_interbus_payload"
+      ],
+      "book_asi": [
+        "constraint_fact_asi_call",
+        "constraint_fact_asi_reply"
+      ],
+      "individual_frame": [
+        "constraint_fact_asi_call",
+        "constraint_fact_asi_reply"
+      ],
+      "bit_time_ratio": [
+        "constraint_fact_asi_gap"
+      ],
+      "call_to_reply": [
+        "constraint_fact_asi_gap"
+      ],
+      "book_table_cable_type": [
+        "constraint_fact_ff_length_A",
+        "constraint_fact_ff_length_B",
+        "constraint_fact_ff_length_C",
+        "constraint_fact_ff_length_D"
+      ],
+      "matching_cable_type": [
+        "constraint_fact_ff_length_A",
+        "constraint_fact_ff_length_B",
+        "constraint_fact_ff_length_C",
+        "constraint_fact_ff_length_D"
+      ],
+      "user_data_only": [
+        "constraint_fact_ff_payload"
+      ],
+      "book_frame": [
+        "constraint_fact_ff_payload"
+      ],
+      "classic_untagged": [
+        "constraint_fact_ethernet_data_pad",
+        "constraint_fact_ethernet_min_frame",
+        "constraint_fact_ethernet_payload"
+      ],
+      "user_payload_only": [
+        "constraint_fact_ethernet_payload"
+      ],
+      "data_plus_pad": [
+        "constraint_fact_ethernet_data_pad"
+      ],
+      "mac_without_preamble_sfd": [
+        "constraint_fact_ethernet_min_frame"
+      ],
+      "collision_count_10_to_15": [
+        "constraint_fact_ethernet_beb"
+      ],
+      "half_duplex_csma_cd": [
+        "constraint_fact_ethernet_beb"
+      ]
+    },
+    "protocol_or_section": {
+      "chương 2: cơ sở kỹ thuật": [
+        "b00559_r1_c3",
+        "b00559_r2_c2",
+        "b00559_r2_c3",
+        "b00559_r3_c3",
+        "b00559_r4_c3",
+        "b00559_r5_c3",
+        "b00559_r6_c2",
+        "b00559_r6_c3",
+        "b00559_r7_c3",
+        "b00559_r8_c2",
+        "b00577_r1_c3",
+        "b00577_r2_c2",
+        "b00577_r3_c3",
+        "b00577_r4_c3",
+        "b00577_r5_c3",
+        "b00577_r6_c3",
+        "b00577_r7_c3",
+        "b00577_r8_c2",
+        "b00577_r8_c3",
+        "b00577_r9_c2",
+        "b00586_r1_c2",
+        "b00586_r1_c3",
+        "b00586_r2_c2",
+        "b00586_r2_c3",
+        "b00586_r3_c3",
+        "b00586_r4_c3",
+        "b00586_r5_c2",
+        "b00586_r5_c3",
+        "b00586_r6_c3",
+        "b00586_r7_c2",
+        "b00586_r7_c3",
+        "b00586_r8_c2",
+        "b00634_r1_c1",
+        "b00634_r2_c1",
+        "b00634_r3_c1",
+        "b00634_r4_c1",
+        "b00634_r5_c1",
+        "b00634_r6_c1",
+        "b00634_r7_c1",
+        "b00634_r8_c1",
+        "b00634_r9_c1",
+        "b00637_r1_c1",
+        "b00637_r1_c2",
+        "b00637_r1_c3",
+        "b00637_r1_c4",
+        "b00637_r1_c5",
+        "b00637_r2_c1",
+        "b00637_r2_c2",
+        "b00637_r2_c3",
+        "b00637_r2_c4",
+        "b00637_r2_c5",
+        "b00637_r3_c1",
+        "b00637_r3_c2",
+        "b00637_r3_c3",
+        "b00637_r3_c4",
+        "b00637_r3_c5",
+        "b00637_r4_c1",
+        "b00637_r4_c2",
+        "b00637_r4_c3",
+        "b00637_r4_c4",
+        "b00637_r4_c5",
+        "b00640_r1_c1",
+        "b00640_r1_c2",
+        "b00640_r1_c3",
+        "b00640_r1_c4",
+        "b00640_r1_c5",
+        "b00640_r1_c6",
+        "b00640_r2_c1",
+        "b00640_r2_c2",
+        "b00640_r2_c3",
+        "b00640_r2_c4",
+        "b00640_r2_c5",
+        "b00640_r2_c6",
+        "b00640_r3_c1",
+        "b00640_r3_c2",
+        "b00640_r3_c3",
+        "b00640_r3_c4",
+        "b00640_r3_c5",
+        "b00640_r3_c6",
+        "b00640_r4_c1",
+        "b00640_r4_c2",
+        "b00640_r4_c3",
+        "b00640_r4_c4",
+        "b00640_r4_c5",
+        "b00640_r4_c6",
+        "rs485_term",
+        "rs485_ul"
+      ],
+      "2.8 kỹ thuật truyền dẫn": [
+        "b00559_r1_c3",
+        "b00559_r2_c2",
+        "b00559_r2_c3",
+        "b00559_r3_c3",
+        "b00559_r4_c3",
+        "b00559_r5_c3",
+        "b00559_r6_c2",
+        "b00559_r6_c3",
+        "b00559_r7_c3",
+        "b00559_r8_c2",
+        "b00577_r1_c3",
+        "b00577_r2_c2",
+        "b00577_r3_c3",
+        "b00577_r4_c3",
+        "b00577_r5_c3",
+        "b00577_r6_c3",
+        "b00577_r7_c3",
+        "b00577_r8_c2",
+        "b00577_r8_c3",
+        "b00577_r9_c2",
+        "b00586_r1_c2",
+        "b00586_r1_c3",
+        "b00586_r2_c2",
+        "b00586_r2_c3",
+        "b00586_r3_c3",
+        "b00586_r4_c3",
+        "b00586_r5_c2",
+        "b00586_r5_c3",
+        "b00586_r6_c3",
+        "b00586_r7_c2",
+        "b00586_r7_c3",
+        "b00586_r8_c2",
+        "b00634_r1_c1",
+        "b00634_r2_c1",
+        "b00634_r3_c1",
+        "b00634_r4_c1",
+        "b00634_r5_c1",
+        "b00634_r6_c1",
+        "b00634_r7_c1",
+        "b00634_r8_c1",
+        "b00634_r9_c1",
+        "b00637_r1_c1",
+        "b00637_r1_c2",
+        "b00637_r1_c3",
+        "b00637_r1_c4",
+        "b00637_r1_c5",
+        "b00637_r2_c1",
+        "b00637_r2_c2",
+        "b00637_r2_c3",
+        "b00637_r2_c4",
+        "b00637_r2_c5",
+        "b00637_r3_c1",
+        "b00637_r3_c2",
+        "b00637_r3_c3",
+        "b00637_r3_c4",
+        "b00637_r3_c5",
+        "b00637_r4_c1",
+        "b00637_r4_c2",
+        "b00637_r4_c3",
+        "b00637_r4_c4",
+        "b00637_r4_c5",
+        "b00640_r1_c1",
+        "b00640_r1_c2",
+        "b00640_r1_c3",
+        "b00640_r1_c4",
+        "b00640_r1_c5",
+        "b00640_r1_c6",
+        "b00640_r2_c1",
+        "b00640_r2_c2",
+        "b00640_r2_c3",
+        "b00640_r2_c4",
+        "b00640_r2_c5",
+        "b00640_r2_c6",
+        "b00640_r3_c1",
+        "b00640_r3_c2",
+        "b00640_r3_c3",
+        "b00640_r3_c4",
+        "b00640_r3_c5",
+        "b00640_r3_c6",
+        "b00640_r4_c1",
+        "b00640_r4_c2",
+        "b00640_r4_c3",
+        "b00640_r4_c4",
+        "b00640_r4_c5",
+        "b00640_r4_c6",
+        "rs485_term",
+        "rs485_ul"
+      ],
+      "2.8.2 rs-232": [
+        "b00559_r1_c3",
+        "b00559_r2_c2",
+        "b00559_r2_c3",
+        "b00559_r3_c3",
+        "b00559_r4_c3",
+        "b00559_r5_c3",
+        "b00559_r6_c2",
+        "b00559_r6_c3",
+        "b00559_r7_c3",
+        "b00559_r8_c2"
+      ],
+      "đặc tính điện học": [
+        "b00559_r1_c3",
+        "b00559_r2_c2",
+        "b00559_r2_c3",
+        "b00559_r3_c3",
+        "b00559_r4_c3",
+        "b00559_r5_c3",
+        "b00559_r6_c2",
+        "b00559_r6_c3",
+        "b00559_r7_c3",
+        "b00559_r8_c2",
+        "b00586_r1_c2",
+        "b00586_r1_c3",
+        "b00586_r2_c2",
+        "b00586_r2_c3",
+        "b00586_r3_c3",
+        "b00586_r4_c3",
+        "b00586_r5_c2",
+        "b00586_r5_c3",
+        "b00586_r6_c3",
+        "b00586_r7_c2",
+        "b00586_r7_c3",
+        "b00586_r8_c2"
+      ],
+      "2.8.3 rs-422": [
+        "b00577_r1_c3",
+        "b00577_r2_c2",
+        "b00577_r3_c3",
+        "b00577_r4_c3",
+        "b00577_r5_c3",
+        "b00577_r6_c3",
+        "b00577_r7_c3",
+        "b00577_r8_c2",
+        "b00577_r8_c3",
+        "b00577_r9_c2"
+      ],
+      "2.8.4 rs-485": [
+        "b00586_r1_c2",
+        "b00586_r1_c3",
+        "b00586_r2_c2",
+        "b00586_r2_c3",
+        "b00586_r3_c3",
+        "b00586_r4_c3",
+        "b00586_r5_c2",
+        "b00586_r5_c3",
+        "b00586_r6_c3",
+        "b00586_r7_c2",
+        "b00586_r7_c3",
+        "b00586_r8_c2",
+        "rs485_term",
+        "rs485_ul"
+      ],
+      "chương 3: các thành phần hệ thống mạng": [
+        "b00674_r1_c1",
+        "b00674_r1_c2",
+        "b00674_r1_c3",
+        "b00674_r1_c4",
+        "b00674_r1_c5",
+        "b00674_r2_c1",
+        "b00674_r2_c2",
+        "b00674_r2_c3",
+        "b00674_r2_c4",
+        "b00674_r2_c5",
+        "b00674_r3_c1",
+        "b00674_r3_c2",
+        "b00674_r3_c3",
+        "b00674_r3_c4",
+        "b00674_r3_c5",
+        "b00709_r3_c1",
+        "b00709_r3_c3",
+        "b00709_r4_c1",
+        "b00709_r4_c2",
+        "b00709_r4_c3",
+        "b00709_r5_c1",
+        "b00709_r5_c2",
+        "b00709_r5_c3"
+      ],
+      "3.1 phương tiện truyền dẫn": [
+        "b00674_r1_c1",
+        "b00674_r1_c2",
+        "b00674_r1_c3",
+        "b00674_r1_c4",
+        "b00674_r1_c5",
+        "b00674_r2_c1",
+        "b00674_r2_c2",
+        "b00674_r2_c3",
+        "b00674_r2_c4",
+        "b00674_r2_c5",
+        "b00674_r3_c1",
+        "b00674_r3_c2",
+        "b00674_r3_c3",
+        "b00674_r3_c4",
+        "b00674_r3_c5",
+        "b00709_r3_c1",
+        "b00709_r3_c3",
+        "b00709_r4_c1",
+        "b00709_r4_c2",
+        "b00709_r4_c3",
+        "b00709_r5_c1",
+        "b00709_r5_c2",
+        "b00709_r5_c3"
+      ],
+      "3.1.1 đôi dây xoắn": [
+        "b00674_r1_c1",
+        "b00674_r1_c2",
+        "b00674_r1_c3",
+        "b00674_r1_c4",
+        "b00674_r1_c5",
+        "b00674_r2_c1",
+        "b00674_r2_c2",
+        "b00674_r2_c3",
+        "b00674_r2_c4",
+        "b00674_r2_c5",
+        "b00674_r3_c1",
+        "b00674_r3_c2",
+        "b00674_r3_c3",
+        "b00674_r3_c4",
+        "b00674_r3_c5"
+      ],
+      "chương 4: các hệ thống bus tiêu biểu": [
+        "asi_call",
+        "asi_nodes",
+        "asi_rate",
+        "asi_reply",
+        "b00876_r1_c1",
+        "b00876_r1_c2",
+        "b00876_r1_c3",
+        "b00876_r1_c4",
+        "b00876_r1_c5",
+        "b01371_r1_c1",
+        "b01371_r1_c2",
+        "b01371_r1_c3",
+        "b01371_r2_c1",
+        "b01371_r2_c2",
+        "b01371_r2_c3",
+        "b01371_r3_c1",
+        "b01371_r3_c2",
+        "b01371_r3_c3",
+        "b01371_r4_c1",
+        "b01371_r4_c2",
+        "b01371_r4_c3",
+        "b01441_r1_c1",
+        "b01441_r1_c2",
+        "b01441_r1_c3",
+        "b01441_r2_c1",
+        "b01441_r2_c2",
+        "b01441_r2_c3",
+        "b01441_r3_c1",
+        "b01441_r3_c2",
+        "b01441_r3_c3",
+        "b01441_r4_c1",
+        "b01441_r4_c2",
+        "b01441_r4_c3",
+        "b01492_r1_c1",
+        "b01492_r1_c2",
+        "b01492_r2_c1",
+        "b01492_r2_c2",
+        "b01492_r3_c1",
+        "b01492_r3_c2",
+        "devnet_branch",
+        "devnet_stations",
+        "ethernet_data_min",
+        "ethernet_min",
+        "ff_seg",
+        "interbus_distance",
+        "interbus_nodes",
+        "interbus_rate",
+        "interbus_total",
+        "modbus_crc",
+        "modbus_gap",
+        "modbus_lrc"
+      ],
+      "4.1 profibus": [
+        "b00876_r1_c1",
+        "b00876_r1_c2",
+        "b00876_r1_c3",
+        "b00876_r1_c4",
+        "b00876_r1_c5"
+      ],
+      "4.1.2 cấu trúc mạng và kỹ thuật truyền dẫn": [
+        "b00876_r1_c1",
+        "b00876_r1_c2",
+        "b00876_r1_c3",
+        "b00876_r1_c4",
+        "b00876_r1_c5"
+      ],
+      "truyền dẫn với rs-485": [
+        "b00876_r1_c1",
+        "b00876_r1_c2",
+        "b00876_r1_c3",
+        "b00876_r1_c4",
+        "b00876_r1_c5"
+      ],
+      "3.1.3 cáp quang": [
+        "b00709_r3_c1",
+        "b00709_r3_c3",
+        "b00709_r4_c1",
+        "b00709_r4_c2",
+        "b00709_r4_c3",
+        "b00709_r5_c1",
+        "b00709_r5_c2",
+        "b00709_r5_c3"
+      ],
+      "2.8.5 mbp (iec 1158-2)": [
+        "b00634_r1_c1",
+        "b00634_r2_c1",
+        "b00634_r3_c1",
+        "b00634_r4_c1",
+        "b00634_r5_c1",
+        "b00634_r6_c1",
+        "b00634_r7_c1",
+        "b00634_r8_c1",
+        "b00634_r9_c1",
+        "b00637_r1_c1",
+        "b00637_r1_c2",
+        "b00637_r1_c3",
+        "b00637_r1_c4",
+        "b00637_r1_c5",
+        "b00637_r2_c1",
+        "b00637_r2_c2",
+        "b00637_r2_c3",
+        "b00637_r2_c4",
+        "b00637_r2_c5",
+        "b00637_r3_c1",
+        "b00637_r3_c2",
+        "b00637_r3_c3",
+        "b00637_r3_c4",
+        "b00637_r3_c5",
+        "b00637_r4_c1",
+        "b00637_r4_c2",
+        "b00637_r4_c3",
+        "b00637_r4_c4",
+        "b00637_r4_c5",
+        "b00640_r1_c1",
+        "b00640_r1_c2",
+        "b00640_r1_c3",
+        "b00640_r1_c4",
+        "b00640_r1_c5",
+        "b00640_r1_c6",
+        "b00640_r2_c1",
+        "b00640_r2_c2",
+        "b00640_r2_c3",
+        "b00640_r2_c4",
+        "b00640_r2_c5",
+        "b00640_r2_c6",
+        "b00640_r3_c1",
+        "b00640_r3_c2",
+        "b00640_r3_c3",
+        "b00640_r3_c4",
+        "b00640_r3_c5",
+        "b00640_r3_c6",
+        "b00640_r4_c1",
+        "b00640_r4_c2",
+        "b00640_r4_c3",
+        "b00640_r4_c4",
+        "b00640_r4_c5",
+        "b00640_r4_c6"
+      ],
+      "4.7 foundation fieldbus": [
+        "b01371_r1_c1",
+        "b01371_r1_c2",
+        "b01371_r1_c3",
+        "b01371_r2_c1",
+        "b01371_r2_c2",
+        "b01371_r2_c3",
+        "b01371_r3_c1",
+        "b01371_r3_c2",
+        "b01371_r3_c3",
+        "b01371_r4_c1",
+        "b01371_r4_c2",
+        "b01371_r4_c3",
+        "ff_seg"
+      ],
+      "4.7.2 cấu trúc mạng và kỹ thuật truyền dẫn": [
+        "b01371_r1_c1",
+        "b01371_r1_c2",
+        "b01371_r1_c3",
+        "b01371_r2_c1",
+        "b01371_r2_c2",
+        "b01371_r2_c3",
+        "b01371_r3_c1",
+        "b01371_r3_c2",
+        "b01371_r3_c3",
+        "b01371_r4_c1",
+        "b01371_r4_c2",
+        "b01371_r4_c3",
+        "ff_seg"
+      ],
+      "4.8 ethernet": [
+        "b01441_r1_c1",
+        "b01441_r1_c2",
+        "b01441_r1_c3",
+        "b01441_r2_c1",
+        "b01441_r2_c2",
+        "b01441_r2_c3",
+        "b01441_r3_c1",
+        "b01441_r3_c2",
+        "b01441_r3_c3",
+        "b01441_r4_c1",
+        "b01441_r4_c2",
+        "b01441_r4_c3",
+        "b01492_r1_c1",
+        "b01492_r1_c2",
+        "b01492_r2_c1",
+        "b01492_r2_c2",
+        "b01492_r3_c1",
+        "b01492_r3_c2",
+        "ethernet_data_min",
+        "ethernet_min"
+      ],
+      "4.8.2 cấu trúc mạng và kỹ thuật truyền dẫn": [
+        "b01441_r1_c1",
+        "b01441_r1_c2",
+        "b01441_r1_c3",
+        "b01441_r2_c1",
+        "b01441_r2_c2",
+        "b01441_r2_c3",
+        "b01441_r3_c1",
+        "b01441_r3_c2",
+        "b01441_r3_c3",
+        "b01441_r4_c1",
+        "b01441_r4_c2",
+        "b01441_r4_c3"
+      ],
+      "4.8.8 fast ethernet": [
+        "b01492_r1_c1",
+        "b01492_r1_c2",
+        "b01492_r2_c1",
+        "b01492_r2_c2",
+        "b01492_r3_c1",
+        "b01492_r3_c2"
+      ],
+      "số trạm tham gia": [
+        "rs485_term",
+        "rs485_ul"
+      ],
+      "4.3 devicenet": [
+        "devnet_branch",
+        "devnet_stations"
+      ],
+      "4.5 interbus": [
+        "interbus_distance",
+        "interbus_nodes",
+        "interbus_rate",
+        "interbus_total"
+      ],
+      "4.5.2 cấu trúc mạng và kỹ thuật truyền dẫn": [
+        "interbus_distance",
+        "interbus_nodes",
+        "interbus_rate",
+        "interbus_total"
+      ],
+      "4.6 as-i": [
+        "asi_call",
+        "asi_nodes",
+        "asi_rate",
+        "asi_reply"
+      ],
+      "4.6.2 cấu trúc mạng và cáp truyền": [
+        "asi_nodes",
+        "asi_rate"
+      ],
+      "4.6.3 cơ chế giao tiếp": [
+        "asi_call",
+        "asi_reply"
+      ],
+      "4.6.4 cấu trúc bức điện": [
+        "asi_call",
+        "asi_reply"
+      ],
+      "4.4 modbus": [
+        "modbus_crc",
+        "modbus_gap",
+        "modbus_lrc"
+      ],
+      "4.4.4 bảo toàn dữ liệu": [
+        "modbus_crc",
+        "modbus_lrc"
+      ],
+      "kiểm soát lrc": [
+        "modbus_lrc"
+      ],
+      "kiểm soát crc": [
+        "modbus_crc"
+      ],
+      "4.4.3 cấu trúc bức điện": [
+        "modbus_gap"
+      ],
+      "khung rtu": [
+        "modbus_gap"
+      ],
+      "4.8.4 cấu trúc bức điện": [
+        "ethernet_data_min",
+        "ethernet_min"
+      ]
+    },
+    "pdf_page": {
+      "102": [
+        "b00559_r1_c3",
+        "b00559_r2_c2",
+        "b00559_r2_c3",
+        "b00559_r3_c3",
+        "b00559_r4_c3",
+        "b00559_r5_c3",
+        "b00559_r6_c2",
+        "b00559_r6_c3",
+        "b00559_r7_c3",
+        "b00559_r8_c2"
+      ],
+      "105": [
+        "b00577_r1_c3",
+        "b00577_r2_c2",
+        "b00577_r3_c3",
+        "b00577_r4_c3",
+        "b00577_r5_c3",
+        "b00577_r6_c3",
+        "b00577_r7_c3",
+        "b00577_r8_c2",
+        "b00577_r8_c3",
+        "b00577_r9_c2",
+        "constraint_fact_rs422_vcm"
+      ],
+      "106": [
+        "b00586_r1_c2",
+        "b00586_r1_c3",
+        "b00586_r2_c2",
+        "b00586_r2_c3",
+        "b00586_r3_c3",
+        "b00586_r4_c3",
+        "b00586_r5_c2",
+        "b00586_r5_c3",
+        "b00586_r6_c3",
+        "b00586_r7_c2",
+        "b00586_r7_c3",
+        "b00586_r8_c2",
+        "constraint_fact_rs422_vcm",
+        "constraint_fact_rs485_vcm"
+      ],
+      "120": [
+        "b00674_r1_c1",
+        "b00674_r1_c2",
+        "b00674_r1_c3",
+        "b00674_r1_c4",
+        "b00674_r1_c5",
+        "b00674_r2_c1",
+        "b00674_r2_c2",
+        "b00674_r2_c3",
+        "b00674_r2_c4",
+        "b00674_r2_c5",
+        "b00674_r3_c1",
+        "b00674_r3_c2",
+        "b00674_r3_c3",
+        "b00674_r3_c4",
+        "b00674_r3_c5"
+      ],
+      "152": [
+        "b00876_r1_c1",
+        "b00876_r1_c2",
+        "b00876_r1_c3",
+        "b00876_r1_c4",
+        "b00876_r1_c5",
+        "constraint_fact_profibus_length_1",
+        "constraint_fact_profibus_length_10",
+        "constraint_fact_profibus_length_2",
+        "constraint_fact_profibus_length_3",
+        "constraint_fact_profibus_length_4",
+        "constraint_fact_profibus_length_5",
+        "constraint_fact_profibus_length_6",
+        "constraint_fact_profibus_length_7",
+        "constraint_fact_profibus_length_8",
+        "constraint_fact_profibus_length_9",
+        "constraint_fact_profibus_repeaters",
+        "constraint_fact_profibus_segment_stations",
+        "constraint_fact_profibus_total"
+      ],
+      "125": [
+        "b00709_r3_c1",
+        "b00709_r3_c3",
+        "b00709_r4_c1",
+        "b00709_r4_c2",
+        "b00709_r4_c3",
+        "b00709_r5_c1",
+        "b00709_r5_c2",
+        "b00709_r5_c3"
+      ],
+      "115": [
+        "b00640_r1_c1",
+        "b00640_r1_c2",
+        "b00640_r1_c3",
+        "b00640_r1_c4",
+        "b00640_r1_c5",
+        "b00640_r1_c6",
+        "b00640_r2_c1",
+        "b00640_r2_c2",
+        "b00640_r2_c3",
+        "b00640_r2_c4",
+        "b00640_r2_c5",
+        "b00640_r2_c6",
+        "b00640_r3_c1",
+        "b00640_r3_c2",
+        "b00640_r3_c3",
+        "b00640_r3_c4",
+        "b00640_r3_c5",
+        "b00640_r3_c6",
+        "b00640_r4_c1",
+        "b00640_r4_c2",
+        "b00640_r4_c3",
+        "b00640_r4_c4",
+        "b00640_r4_c5",
+        "b00640_r4_c6"
+      ],
+      "114": [
+        "b00634_r1_c1",
+        "b00634_r2_c1",
+        "b00634_r3_c1",
+        "b00634_r4_c1",
+        "b00634_r5_c1",
+        "b00634_r6_c1",
+        "b00634_r7_c1",
+        "b00634_r8_c1",
+        "b00634_r9_c1",
+        "b00637_r1_c1",
+        "b00637_r1_c2",
+        "b00637_r1_c3",
+        "b00637_r1_c4",
+        "b00637_r1_c5",
+        "b00637_r2_c1",
+        "b00637_r2_c2",
+        "b00637_r2_c3",
+        "b00637_r2_c4",
+        "b00637_r2_c5",
+        "b00637_r3_c1",
+        "b00637_r3_c2",
+        "b00637_r3_c3",
+        "b00637_r3_c4",
+        "b00637_r3_c5",
+        "b00637_r4_c1",
+        "b00637_r4_c2",
+        "b00637_r4_c3",
+        "b00637_r4_c4",
+        "b00637_r4_c5",
+        "constraint_fact_mbp_fde_reserve",
+        "constraint_fact_mbp_rate",
+        "constraint_fact_mbp_repeaters",
+        "constraint_fact_mbp_station_count",
+        "constraint_fact_mbp_total_stations"
+      ],
+      "229": [
+        "b01371_r1_c1",
+        "b01371_r1_c2",
+        "b01371_r1_c3",
+        "b01371_r2_c1",
+        "b01371_r2_c2",
+        "b01371_r2_c3",
+        "b01371_r3_c1",
+        "b01371_r3_c2",
+        "b01371_r3_c3",
+        "b01371_r4_c1",
+        "b01371_r4_c2",
+        "b01371_r4_c3",
+        "constraint_fact_ff_length_A",
+        "constraint_fact_ff_length_B",
+        "constraint_fact_ff_length_C",
+        "constraint_fact_ff_length_D"
+      ],
+      "240": [
+        "b01441_r1_c1",
+        "b01441_r1_c2",
+        "b01441_r1_c3",
+        "b01441_r2_c1",
+        "b01441_r2_c2",
+        "b01441_r2_c3",
+        "b01441_r3_c1",
+        "b01441_r3_c2",
+        "b01441_r3_c3",
+        "b01441_r4_c1",
+        "b01441_r4_c2",
+        "b01441_r4_c3"
+      ],
+      "248": [
+        "b01492_r1_c1",
+        "b01492_r1_c2",
+        "b01492_r2_c1",
+        "b01492_r2_c2",
+        "b01492_r3_c1",
+        "b01492_r3_c2"
+      ],
+      "108": [
+        "constraint_fact_rs485_ul",
+        "rs485_term",
+        "rs485_ul"
+      ],
+      "189": [
+        "constraint_fact_devicenet_mac",
+        "devnet_branch",
+        "devnet_stations"
+      ],
+      "210": [
+        "constraint_fact_interbus_length",
+        "constraint_fact_interbus_nodes",
+        "interbus_distance",
+        "interbus_nodes",
+        "interbus_rate",
+        "interbus_total"
+      ],
+      "211": [
+        "constraint_fact_interbus_length",
+        "constraint_fact_interbus_nodes",
+        "interbus_distance",
+        "interbus_nodes",
+        "interbus_rate",
+        "interbus_total"
+      ],
+      "221": [
+        "asi_nodes",
+        "asi_rate"
+      ],
+      "222": [
+        "asi_call",
+        "asi_reply",
+        "constraint_fact_asi_call",
+        "constraint_fact_asi_reply"
+      ],
+      "205": [
+        "constraint_fact_modbus_ascii_lrc",
+        "constraint_fact_modbus_ascii_repr",
+        "constraint_fact_modbus_crc_order",
+        "constraint_fact_modbus_crc_width",
+        "modbus_crc",
+        "modbus_lrc"
+      ],
+      "202": [
+        "constraint_fact_modbus_address",
+        "constraint_fact_modbus_rtu_intraframe",
+        "constraint_fact_modbus_rtu_silence",
+        "modbus_gap"
+      ],
+      "230": [
+        "ff_seg"
+      ],
+      "244": [
+        "constraint_fact_ethernet_beb",
+        "constraint_fact_ethernet_data_pad",
+        "constraint_fact_ethernet_min_frame",
+        "constraint_fact_ethernet_payload",
+        "ethernet_data_min",
+        "ethernet_min"
+      ],
+      "107": [
+        "constraint_fact_rs485_ul"
+      ],
+      "110": [
+        "constraint_fact_rs485_termination",
+        "constraint_fact_rs485_termination_count"
+      ],
+      "111": [
+        "constraint_fact_rs485_termination",
+        "constraint_fact_rs485_termination_count"
+      ],
+      "113": [
+        "constraint_fact_mbp_current_floor",
+        "constraint_fact_mbp_rate",
+        "constraint_fact_mbp_sources"
+      ],
+      "151": [
+        "constraint_fact_profibus_length_1",
+        "constraint_fact_profibus_length_10",
+        "constraint_fact_profibus_length_2",
+        "constraint_fact_profibus_length_3",
+        "constraint_fact_profibus_length_4",
+        "constraint_fact_profibus_length_5",
+        "constraint_fact_profibus_length_6",
+        "constraint_fact_profibus_length_7",
+        "constraint_fact_profibus_length_8",
+        "constraint_fact_profibus_length_9",
+        "constraint_fact_profibus_repeaters",
+        "constraint_fact_profibus_segment_stations",
+        "constraint_fact_profibus_total"
+      ],
+      "180": [
+        "constraint_fact_can_payload"
+      ],
+      "181": [
+        "constraint_fact_can_payload"
+      ],
+      "179": [
+        "constraint_fact_can_id_extended",
+        "constraint_fact_can_id_standard"
+      ],
+      "192": [
+        "constraint_fact_devicenet_id",
+        "constraint_fact_devicenet_mac"
+      ],
+      "200": [
+        "constraint_fact_modbus_ascii_repr"
+      ],
+      "214": [
+        "constraint_fact_interbus_payload"
+      ],
+      "223": [
+        "constraint_fact_asi_call",
+        "constraint_fact_asi_gap",
+        "constraint_fact_asi_reply"
+      ],
+      "232": [
+        "constraint_fact_ff_payload"
+      ],
+      "243": [
+        "constraint_fact_ethernet_data_pad"
+      ],
+      "245": [
+        "constraint_fact_ethernet_beb"
+      ]
+    },
+    "scope": {
+      "rs-422 receiver": [
+        "constraint_fact_rs422_vcm"
+      ],
+      "rs-485 receiver": [
+        "constraint_fact_rs485_vcm"
+      ],
+      "rs-485 segment": [
+        "constraint_fact_rs485_ul"
+      ],
+      "rs-485 terminated bus": [
+        "constraint_fact_rs485_termination",
+        "constraint_fact_rs485_termination_count"
+      ],
+      "mbp iec1158-2": [
+        "constraint_fact_mbp_rate"
+      ],
+      "mbp fisco segment": [
+        "constraint_fact_mbp_sources"
+      ],
+      "mbp fisco station": [
+        "constraint_fact_mbp_current_floor"
+      ],
+      "mbp segment": [
+        "constraint_fact_mbp_station_count"
+      ],
+      "mbp network": [
+        "constraint_fact_mbp_repeaters",
+        "constraint_fact_mbp_total_stations"
+      ],
+      "mbp segment fde": [
+        "constraint_fact_mbp_fde_reserve"
+      ],
+      "profibus rs-485 9.6 kbit/s": [
+        "constraint_fact_profibus_length_1"
+      ],
+      "profibus rs-485 19.2 kbit/s": [
+        "constraint_fact_profibus_length_2"
+      ],
+      "profibus rs-485 45.45 kbit/s": [
+        "constraint_fact_profibus_length_3"
+      ],
+      "profibus rs-485 93.75 kbit/s": [
+        "constraint_fact_profibus_length_4"
+      ],
+      "profibus rs-485 187.5 kbit/s": [
+        "constraint_fact_profibus_length_5"
+      ],
+      "profibus rs-485 500 kbit/s": [
+        "constraint_fact_profibus_length_6"
+      ],
+      "profibus rs-485 1500 kbit/s": [
+        "constraint_fact_profibus_length_7"
+      ],
+      "profibus rs-485 3000 kbit/s": [
+        "constraint_fact_profibus_length_8"
+      ],
+      "profibus rs-485 6000 kbit/s": [
+        "constraint_fact_profibus_length_9"
+      ],
+      "profibus rs-485 12000 kbit/s": [
+        "constraint_fact_profibus_length_10"
+      ],
+      "profibus rs-485 segment": [
+        "constraint_fact_profibus_segment_stations"
+      ],
+      "profibus rs-485 network": [
+        "constraint_fact_profibus_repeaters",
+        "constraint_fact_profibus_total"
+      ],
+      "classical can data frame": [
+        "constraint_fact_can_payload"
+      ],
+      "classical can standard frame": [
+        "constraint_fact_can_id_standard"
+      ],
+      "classical can extended frame": [
+        "constraint_fact_can_id_extended"
+      ],
+      "devicenet node": [
+        "constraint_fact_devicenet_mac"
+      ],
+      "devicenet can frame": [
+        "constraint_fact_devicenet_id"
+      ],
+      "modbus rtu interframe": [
+        "constraint_fact_modbus_rtu_silence"
+      ],
+      "modbus rtu intraframe": [
+        "constraint_fact_modbus_rtu_intraframe"
+      ],
+      "standard modbus message": [
+        "constraint_fact_modbus_address"
+      ],
+      "modbus ascii lrc": [
+        "constraint_fact_modbus_ascii_lrc"
+      ],
+      "modbus ascii encoded byte": [
+        "constraint_fact_modbus_ascii_repr"
+      ],
+      "modbus rtu crc": [
+        "constraint_fact_modbus_crc_order",
+        "constraint_fact_modbus_crc_width"
+      ],
+      "interbus network": [
+        "constraint_fact_interbus_nodes"
+      ],
+      "interbus twisted pair 500 kbit/s": [
+        "constraint_fact_interbus_length"
+      ],
+      "interbus l2 frame": [
+        "constraint_fact_interbus_payload"
+      ],
+      "as-i master call": [
+        "constraint_fact_asi_call"
+      ],
+      "as-i slave reply": [
+        "constraint_fact_asi_reply"
+      ],
+      "as-i call-to-reply gap": [
+        "constraint_fact_asi_gap"
+      ],
+      "foundation fieldbus cable a": [
+        "constraint_fact_ff_length_A"
+      ],
+      "foundation fieldbus cable b": [
+        "constraint_fact_ff_length_B"
+      ],
+      "foundation fieldbus cable c": [
+        "constraint_fact_ff_length_C"
+      ],
+      "foundation fieldbus cable d": [
+        "constraint_fact_ff_length_D"
+      ],
+      "foundation fieldbus user data": [
+        "constraint_fact_ff_payload"
+      ],
+      "classic untagged ethernet mac": [
+        "constraint_fact_ethernet_data_pad",
+        "constraint_fact_ethernet_min_frame",
+        "constraint_fact_ethernet_payload"
+      ],
+      "classic ethernet beb after tenth collision": [
+        "constraint_fact_ethernet_beb"
+      ]
+    },
+    "protocol_id": {
+      "section_2_8": [
+        "b00559_r1_c3",
+        "b00559_r2_c2",
+        "b00559_r2_c3",
+        "b00559_r3_c3",
+        "b00559_r4_c3",
+        "b00559_r5_c3",
+        "b00559_r6_c2",
+        "b00559_r6_c3",
+        "b00559_r7_c3",
+        "b00559_r8_c2",
+        "b00577_r1_c3",
+        "b00577_r2_c2",
+        "b00577_r3_c3",
+        "b00577_r4_c3",
+        "b00577_r5_c3",
+        "b00577_r6_c3",
+        "b00577_r7_c3",
+        "b00577_r8_c2",
+        "b00577_r8_c3",
+        "b00577_r9_c2",
+        "b00586_r1_c2",
+        "b00586_r1_c3",
+        "b00586_r2_c2",
+        "b00586_r2_c3",
+        "b00586_r3_c3",
+        "b00586_r4_c3",
+        "b00586_r5_c2",
+        "b00586_r5_c3",
+        "b00586_r6_c3",
+        "b00586_r7_c2",
+        "b00586_r7_c3",
+        "b00586_r8_c2",
+        "b00640_r1_c1",
+        "b00640_r1_c2",
+        "b00640_r1_c3",
+        "b00640_r1_c4",
+        "b00640_r1_c5",
+        "b00640_r1_c6",
+        "b00640_r2_c1",
+        "b00640_r2_c2",
+        "b00640_r2_c3",
+        "b00640_r2_c4",
+        "b00640_r2_c5",
+        "b00640_r2_c6",
+        "b00640_r3_c1",
+        "b00640_r3_c2",
+        "b00640_r3_c3",
+        "b00640_r3_c4",
+        "b00640_r3_c5",
+        "b00640_r3_c6",
+        "b00640_r4_c1",
+        "b00640_r4_c2",
+        "b00640_r4_c3",
+        "b00640_r4_c4",
+        "b00640_r4_c5",
+        "b00640_r4_c6",
+        "b00634_r1_c1",
+        "b00634_r2_c1",
+        "b00634_r3_c1",
+        "b00634_r4_c1",
+        "b00634_r5_c1",
+        "b00634_r6_c1",
+        "b00634_r7_c1",
+        "b00634_r8_c1",
+        "b00634_r9_c1",
+        "b00637_r1_c1",
+        "b00637_r1_c2",
+        "b00637_r1_c3",
+        "b00637_r1_c4",
+        "b00637_r1_c5",
+        "b00637_r2_c1",
+        "b00637_r2_c2",
+        "b00637_r2_c3",
+        "b00637_r2_c4",
+        "b00637_r2_c5",
+        "b00637_r3_c1",
+        "b00637_r3_c2",
+        "b00637_r3_c3",
+        "b00637_r3_c4",
+        "b00637_r3_c5",
+        "b00637_r4_c1",
+        "b00637_r4_c2",
+        "b00637_r4_c3",
+        "b00637_r4_c4",
+        "b00637_r4_c5",
+        "rs485_ul",
+        "rs485_term",
+        "constraint_fact_rs422_vcm",
+        "constraint_fact_rs485_vcm",
+        "constraint_fact_rs485_ul",
+        "constraint_fact_rs485_termination",
+        "constraint_fact_rs485_termination_count",
+        "constraint_fact_mbp_rate",
+        "constraint_fact_mbp_sources",
+        "constraint_fact_mbp_current_floor",
+        "constraint_fact_mbp_station_count",
+        "constraint_fact_mbp_total_stations",
+        "constraint_fact_mbp_repeaters",
+        "constraint_fact_mbp_fde_reserve"
+      ],
+      "section_3_1": [
+        "b00674_r1_c1",
+        "b00674_r1_c2",
+        "b00674_r1_c3",
+        "b00674_r1_c4",
+        "b00674_r1_c5",
+        "b00674_r2_c1",
+        "b00674_r2_c2",
+        "b00674_r2_c3",
+        "b00674_r2_c4",
+        "b00674_r2_c5",
+        "b00674_r3_c1",
+        "b00674_r3_c2",
+        "b00674_r3_c3",
+        "b00674_r3_c4",
+        "b00674_r3_c5",
+        "b00709_r3_c1",
+        "b00709_r3_c3",
+        "b00709_r4_c1",
+        "b00709_r4_c2",
+        "b00709_r4_c3",
+        "b00709_r5_c1",
+        "b00709_r5_c2",
+        "b00709_r5_c3"
+      ],
+      "section_4_1": [
+        "b00876_r1_c1",
+        "b00876_r1_c2",
+        "b00876_r1_c3",
+        "b00876_r1_c4",
+        "b00876_r1_c5",
+        "constraint_fact_profibus_length_1",
+        "constraint_fact_profibus_length_2",
+        "constraint_fact_profibus_length_3",
+        "constraint_fact_profibus_length_4",
+        "constraint_fact_profibus_length_5",
+        "constraint_fact_profibus_length_6",
+        "constraint_fact_profibus_length_7",
+        "constraint_fact_profibus_length_8",
+        "constraint_fact_profibus_length_9",
+        "constraint_fact_profibus_length_10",
+        "constraint_fact_profibus_segment_stations",
+        "constraint_fact_profibus_total",
+        "constraint_fact_profibus_repeaters"
+      ],
+      "section_4_7": [
+        "b01371_r1_c1",
+        "b01371_r1_c2",
+        "b01371_r1_c3",
+        "b01371_r2_c1",
+        "b01371_r2_c2",
+        "b01371_r2_c3",
+        "b01371_r3_c1",
+        "b01371_r3_c2",
+        "b01371_r3_c3",
+        "b01371_r4_c1",
+        "b01371_r4_c2",
+        "b01371_r4_c3",
+        "ff_seg",
+        "constraint_fact_ff_length_A",
+        "constraint_fact_ff_length_B",
+        "constraint_fact_ff_length_C",
+        "constraint_fact_ff_length_D",
+        "constraint_fact_ff_payload"
+      ],
+      "section_4_8": [
+        "b01441_r1_c1",
+        "b01441_r1_c2",
+        "b01441_r1_c3",
+        "b01441_r2_c1",
+        "b01441_r2_c2",
+        "b01441_r2_c3",
+        "b01441_r3_c1",
+        "b01441_r3_c2",
+        "b01441_r3_c3",
+        "b01441_r4_c1",
+        "b01441_r4_c2",
+        "b01441_r4_c3",
+        "b01492_r1_c1",
+        "b01492_r1_c2",
+        "b01492_r2_c1",
+        "b01492_r2_c2",
+        "b01492_r3_c1",
+        "b01492_r3_c2",
+        "ethernet_min",
+        "ethernet_data_min",
+        "constraint_fact_ethernet_payload",
+        "constraint_fact_ethernet_data_pad",
+        "constraint_fact_ethernet_min_frame",
+        "constraint_fact_ethernet_beb"
+      ],
+      "section_4_3": [
+        "devnet_stations",
+        "devnet_branch",
+        "constraint_fact_devicenet_mac",
+        "constraint_fact_devicenet_id"
+      ],
+      "section_4_5": [
+        "interbus_rate",
+        "interbus_distance",
+        "interbus_total",
+        "interbus_nodes",
+        "constraint_fact_interbus_nodes",
+        "constraint_fact_interbus_length",
+        "constraint_fact_interbus_payload"
+      ],
+      "section_4_6": [
+        "asi_nodes",
+        "asi_rate",
+        "asi_call",
+        "asi_reply",
+        "constraint_fact_asi_call",
+        "constraint_fact_asi_reply",
+        "constraint_fact_asi_gap"
+      ],
+      "section_4_4": [
+        "modbus_lrc",
+        "modbus_crc",
+        "modbus_gap",
+        "constraint_fact_modbus_rtu_silence",
+        "constraint_fact_modbus_rtu_intraframe",
+        "constraint_fact_modbus_address",
+        "constraint_fact_modbus_ascii_lrc",
+        "constraint_fact_modbus_ascii_repr",
+        "constraint_fact_modbus_crc_width",
+        "constraint_fact_modbus_crc_order"
+      ],
+      "section_4_2": [
+        "constraint_fact_can_payload",
+        "constraint_fact_can_id_standard",
+        "constraint_fact_can_id_extended"
+      ]
+    }
+  }
+}

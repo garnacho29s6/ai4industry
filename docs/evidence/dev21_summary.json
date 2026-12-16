@@ -1,0 +1,82 @@
+{
+  "new_text_paired": {
+    "n": 12,
+    "before_correct": 11,
+    "after_correct": 11,
+    "rescue": [],
+    "regression": [],
+    "before_p50_s": 6.099754992000044,
+    "after_p50_s": 7.105315794500029,
+    "before_p95_s": 9.430654058000073,
+    "after_p95_s": 9.602070268000034
+  },
+  "legacy_text_paired": {
+    "n": 12,
+    "before_correct": 11,
+    "after_correct": 11,
+    "rescue": [],
+    "regression": [],
+    "before_p50_s": 6.099754992000044,
+    "after_p50_s": 6.039515169499964,
+    "before_p95_s": 9.430654058000073,
+    "after_p95_s": 9.80922154699988
+  },
+  "contrastive_vs_legacy": {
+    "n": 12,
+    "before_correct": 11,
+    "after_correct": 11,
+    "rescue": [],
+    "regression": [],
+    "before_p50_s": 6.039515169499964,
+    "after_p50_s": 7.105315794500029,
+    "before_p95_s": 9.80922154699988,
+    "after_p95_s": 9.602070268000034
+  },
+  "old_guard_regression": {
+    "n": 22,
+    "before_correct": 22,
+    "after_correct": 22,
+    "rescue": [],
+    "regression": [],
+    "before_p50_s": 0.03493405099993652,
+    "after_p50_s": 0.030698943999937,
+    "before_p95_s": 5.540342847000375,
+    "after_p95_s": 5.437614316999998
+  },
+  "assist_reports": 21,
+  "nonempty_packets": 12,
+  "packet_chars": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    898,
+    889,
+    0,
+    0,
+    887,
+    663,
+    664,
+    348,
+    385,
+    896,
+    659,
+    0,
+    879,
+    667,
+    517,
+    0
+  ],
+  "guard_activations": [
+    "frame",
+    "frame-prose",
+    "end-to-end",
+    "bit",
+    "prop",
+    "nyquist",
+    "shannon",
+    "scope"
+  ],
+  "scope": "Developer source-led questions and known regression; no holdout. Control/assist use same GPU only if session unchanged. Prior guard latency not controlled."
+}

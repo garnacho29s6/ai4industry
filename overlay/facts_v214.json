@@ -1,0 +1,1373 @@
+[
+  {
+    "id": "osi.count",
+    "subject": [
+      "mô hình osi",
+      "mô hình iso/osi",
+      "osi",
+      "iso/osi",
+      "mô hình quy chiếu osi"
+    ],
+    "relation": [
+      "số lớp",
+      "số tầng",
+      "có bao nhiêu lớp",
+      "gồm bao nhiêu lớp",
+      "có mấy lớp",
+      "gồm mấy lớp",
+      "được chia thành bao nhiêu lớp"
+    ],
+    "value": 7,
+    "unit": "lớp",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00253",
+      "pdf_pages": [
+        55
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "Theo mô hình OSI, chức năng hay dịch vụ của một hệ thống truyền thông được chia thành bảy lớp, tương ứng với mỗi lớp dịch vụ là một lớp giao thức. Các lớp này có thể do phần cứng hoặc phần mềm thực hiện, tuy nhiên chuẩn này không đề cập tới chi tiết một đối tác truyền thông phải thực hiện từng lớp đó như thế nào. Một lớp trên thực hiện dịch vụ của mình trên cơ sở sử dụng các dịch vụ ở một lớp phía dưới và theo đúng giao thức quy định tương ứng. Thông thường, các dịch vụ cấp thấp do phần cứng (các vi mạch điện tử) thực hiện, trong khi các dịch vụ cao cấp do phần mềm (hệ điều hành, phần mềm điều khiển, phần mềm ứng dụng) đảm nhiệm.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "osi.layer1",
+    "subject": [
+      "lớp vật lý trong mô hình osi",
+      "tầng vật lý trong osi",
+      "lớp physical trong osi",
+      "lớp vật lý của osi"
+    ],
+    "relation": [
+      "là lớp thứ mấy",
+      "là lớp số mấy",
+      "có số thứ tự bao nhiêu",
+      "là tầng thứ mấy",
+      "thuộc lớp số mấy"
+    ],
+    "value": 1,
+    "unit": "lớp",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00257",
+      "pdf_pages": [
+        56
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "| Lớp | Tên tiếng Anh | Tên tiếng Việt |\n|---:|---|---|\n| 7 | Application | Lớp ứng dụng |\n| 6 | Presentation | Lớp biểu diễn dữ liệu |\n| 5 | Session | Lớp kiểm soát nối |\n| 4 | Transport | Lớp vận chuyển |\n| 3 | Network | Lớp mạng |\n| 2 | Data Link | Lớp liên kết dữ liệu |\n| 1 | Physical | Lớp vật lý |",
+      "verification": "PDF visual + OCR"
+    }
+  },
+  {
+    "id": "osi.name1",
+    "subject": [
+      "lớp 1 trong mô hình osi",
+      "lớp 1 của osi",
+      "tầng 1 của osi",
+      "lớp thứ 1 trong osi"
+    ],
+    "relation": [
+      "là lớp gì",
+      "là lớp nào",
+      "có tên là gì",
+      "được gọi là gì"
+    ],
+    "value": "vật lý",
+    "unit": "",
+    "aliases": [
+      "lớp vật lý",
+      "physical",
+      "physical layer",
+      "tầng vật lý"
+    ],
+    "kind": "text",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00257",
+      "pdf_pages": [
+        56
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "| Lớp | Tên tiếng Anh | Tên tiếng Việt |\n|---:|---|---|\n| 7 | Application | Lớp ứng dụng |\n| 6 | Presentation | Lớp biểu diễn dữ liệu |\n| 5 | Session | Lớp kiểm soát nối |\n| 4 | Transport | Lớp vận chuyển |\n| 3 | Network | Lớp mạng |\n| 2 | Data Link | Lớp liên kết dữ liệu |\n| 1 | Physical | Lớp vật lý |",
+      "verification": "PDF visual + OCR"
+    }
+  },
+  {
+    "id": "osi.layer2",
+    "subject": [
+      "lớp liên kết dữ liệu trong mô hình osi",
+      "tầng liên kết dữ liệu trong osi",
+      "lớp data link trong osi",
+      "lớp liên kết dữ liệu của osi"
+    ],
+    "relation": [
+      "là lớp thứ mấy",
+      "là lớp số mấy",
+      "có số thứ tự bao nhiêu",
+      "là tầng thứ mấy",
+      "thuộc lớp số mấy"
+    ],
+    "value": 2,
+    "unit": "lớp",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00257",
+      "pdf_pages": [
+        56
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "| Lớp | Tên tiếng Anh | Tên tiếng Việt |\n|---:|---|---|\n| 7 | Application | Lớp ứng dụng |\n| 6 | Presentation | Lớp biểu diễn dữ liệu |\n| 5 | Session | Lớp kiểm soát nối |\n| 4 | Transport | Lớp vận chuyển |\n| 3 | Network | Lớp mạng |\n| 2 | Data Link | Lớp liên kết dữ liệu |\n| 1 | Physical | Lớp vật lý |",
+      "verification": "PDF visual + OCR"
+    }
+  },
+  {
+    "id": "osi.name2",
+    "subject": [
+      "lớp 2 trong mô hình osi",
+      "lớp 2 của osi",
+      "tầng 2 của osi",
+      "lớp thứ 2 trong osi"
+    ],
+    "relation": [
+      "là lớp gì",
+      "là lớp nào",
+      "có tên là gì",
+      "được gọi là gì"
+    ],
+    "value": "liên kết dữ liệu",
+    "unit": "",
+    "aliases": [
+      "lớp liên kết dữ liệu",
+      "data link",
+      "data link layer",
+      "tầng liên kết dữ liệu"
+    ],
+    "kind": "text",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00257",
+      "pdf_pages": [
+        56
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "| Lớp | Tên tiếng Anh | Tên tiếng Việt |\n|---:|---|---|\n| 7 | Application | Lớp ứng dụng |\n| 6 | Presentation | Lớp biểu diễn dữ liệu |\n| 5 | Session | Lớp kiểm soát nối |\n| 4 | Transport | Lớp vận chuyển |\n| 3 | Network | Lớp mạng |\n| 2 | Data Link | Lớp liên kết dữ liệu |\n| 1 | Physical | Lớp vật lý |",
+      "verification": "PDF visual + OCR"
+    }
+  },
+  {
+    "id": "osi.layer3",
+    "subject": [
+      "lớp mạng trong mô hình osi",
+      "tầng mạng trong osi",
+      "lớp network trong osi",
+      "lớp mạng của osi"
+    ],
+    "relation": [
+      "là lớp thứ mấy",
+      "là lớp số mấy",
+      "có số thứ tự bao nhiêu",
+      "là tầng thứ mấy",
+      "thuộc lớp số mấy"
+    ],
+    "value": 3,
+    "unit": "lớp",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00257",
+      "pdf_pages": [
+        56
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "| Lớp | Tên tiếng Anh | Tên tiếng Việt |\n|---:|---|---|\n| 7 | Application | Lớp ứng dụng |\n| 6 | Presentation | Lớp biểu diễn dữ liệu |\n| 5 | Session | Lớp kiểm soát nối |\n| 4 | Transport | Lớp vận chuyển |\n| 3 | Network | Lớp mạng |\n| 2 | Data Link | Lớp liên kết dữ liệu |\n| 1 | Physical | Lớp vật lý |",
+      "verification": "PDF visual + OCR"
+    }
+  },
+  {
+    "id": "osi.name3",
+    "subject": [
+      "lớp 3 trong mô hình osi",
+      "lớp 3 của osi",
+      "tầng 3 của osi",
+      "lớp thứ 3 trong osi"
+    ],
+    "relation": [
+      "là lớp gì",
+      "là lớp nào",
+      "có tên là gì",
+      "được gọi là gì"
+    ],
+    "value": "mạng",
+    "unit": "",
+    "aliases": [
+      "lớp mạng",
+      "network",
+      "network layer",
+      "tầng mạng"
+    ],
+    "kind": "text",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00257",
+      "pdf_pages": [
+        56
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "| Lớp | Tên tiếng Anh | Tên tiếng Việt |\n|---:|---|---|\n| 7 | Application | Lớp ứng dụng |\n| 6 | Presentation | Lớp biểu diễn dữ liệu |\n| 5 | Session | Lớp kiểm soát nối |\n| 4 | Transport | Lớp vận chuyển |\n| 3 | Network | Lớp mạng |\n| 2 | Data Link | Lớp liên kết dữ liệu |\n| 1 | Physical | Lớp vật lý |",
+      "verification": "PDF visual + OCR"
+    }
+  },
+  {
+    "id": "osi.layer4",
+    "subject": [
+      "lớp vận chuyển trong mô hình osi",
+      "tầng vận chuyển trong osi",
+      "lớp transport trong osi",
+      "lớp vận chuyển của osi"
+    ],
+    "relation": [
+      "là lớp thứ mấy",
+      "là lớp số mấy",
+      "có số thứ tự bao nhiêu",
+      "là tầng thứ mấy",
+      "thuộc lớp số mấy"
+    ],
+    "value": 4,
+    "unit": "lớp",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00257",
+      "pdf_pages": [
+        56
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "| Lớp | Tên tiếng Anh | Tên tiếng Việt |\n|---:|---|---|\n| 7 | Application | Lớp ứng dụng |\n| 6 | Presentation | Lớp biểu diễn dữ liệu |\n| 5 | Session | Lớp kiểm soát nối |\n| 4 | Transport | Lớp vận chuyển |\n| 3 | Network | Lớp mạng |\n| 2 | Data Link | Lớp liên kết dữ liệu |\n| 1 | Physical | Lớp vật lý |",
+      "verification": "PDF visual + OCR"
+    }
+  },
+  {
+    "id": "osi.name4",
+    "subject": [
+      "lớp 4 trong mô hình osi",
+      "lớp 4 của osi",
+      "tầng 4 của osi",
+      "lớp thứ 4 trong osi"
+    ],
+    "relation": [
+      "là lớp gì",
+      "là lớp nào",
+      "có tên là gì",
+      "được gọi là gì"
+    ],
+    "value": "vận chuyển",
+    "unit": "",
+    "aliases": [
+      "lớp vận chuyển",
+      "transport",
+      "transport layer",
+      "tầng vận chuyển"
+    ],
+    "kind": "text",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00257",
+      "pdf_pages": [
+        56
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "| Lớp | Tên tiếng Anh | Tên tiếng Việt |\n|---:|---|---|\n| 7 | Application | Lớp ứng dụng |\n| 6 | Presentation | Lớp biểu diễn dữ liệu |\n| 5 | Session | Lớp kiểm soát nối |\n| 4 | Transport | Lớp vận chuyển |\n| 3 | Network | Lớp mạng |\n| 2 | Data Link | Lớp liên kết dữ liệu |\n| 1 | Physical | Lớp vật lý |",
+      "verification": "PDF visual + OCR"
+    }
+  },
+  {
+    "id": "osi.layer5",
+    "subject": [
+      "lớp kiểm soát nối trong mô hình osi",
+      "tầng kiểm soát nối trong osi",
+      "lớp session trong osi",
+      "lớp kiểm soát nối của osi"
+    ],
+    "relation": [
+      "là lớp thứ mấy",
+      "là lớp số mấy",
+      "có số thứ tự bao nhiêu",
+      "là tầng thứ mấy",
+      "thuộc lớp số mấy"
+    ],
+    "value": 5,
+    "unit": "lớp",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00257",
+      "pdf_pages": [
+        56
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "| Lớp | Tên tiếng Anh | Tên tiếng Việt |\n|---:|---|---|\n| 7 | Application | Lớp ứng dụng |\n| 6 | Presentation | Lớp biểu diễn dữ liệu |\n| 5 | Session | Lớp kiểm soát nối |\n| 4 | Transport | Lớp vận chuyển |\n| 3 | Network | Lớp mạng |\n| 2 | Data Link | Lớp liên kết dữ liệu |\n| 1 | Physical | Lớp vật lý |",
+      "verification": "PDF visual + OCR"
+    }
+  },
+  {
+    "id": "osi.name5",
+    "subject": [
+      "lớp 5 trong mô hình osi",
+      "lớp 5 của osi",
+      "tầng 5 của osi",
+      "lớp thứ 5 trong osi"
+    ],
+    "relation": [
+      "là lớp gì",
+      "là lớp nào",
+      "có tên là gì",
+      "được gọi là gì"
+    ],
+    "value": "kiểm soát nối",
+    "unit": "",
+    "aliases": [
+      "lớp kiểm soát nối",
+      "session",
+      "session layer",
+      "tầng kiểm soát nối"
+    ],
+    "kind": "text",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00257",
+      "pdf_pages": [
+        56
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "| Lớp | Tên tiếng Anh | Tên tiếng Việt |\n|---:|---|---|\n| 7 | Application | Lớp ứng dụng |\n| 6 | Presentation | Lớp biểu diễn dữ liệu |\n| 5 | Session | Lớp kiểm soát nối |\n| 4 | Transport | Lớp vận chuyển |\n| 3 | Network | Lớp mạng |\n| 2 | Data Link | Lớp liên kết dữ liệu |\n| 1 | Physical | Lớp vật lý |",
+      "verification": "PDF visual + OCR"
+    }
+  },
+  {
+    "id": "osi.layer6",
+    "subject": [
+      "lớp biểu diễn dữ liệu trong mô hình osi",
+      "tầng biểu diễn dữ liệu trong osi",
+      "lớp presentation trong osi",
+      "lớp biểu diễn dữ liệu của osi"
+    ],
+    "relation": [
+      "là lớp thứ mấy",
+      "là lớp số mấy",
+      "có số thứ tự bao nhiêu",
+      "là tầng thứ mấy",
+      "thuộc lớp số mấy"
+    ],
+    "value": 6,
+    "unit": "lớp",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00257",
+      "pdf_pages": [
+        56
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "| Lớp | Tên tiếng Anh | Tên tiếng Việt |\n|---:|---|---|\n| 7 | Application | Lớp ứng dụng |\n| 6 | Presentation | Lớp biểu diễn dữ liệu |\n| 5 | Session | Lớp kiểm soát nối |\n| 4 | Transport | Lớp vận chuyển |\n| 3 | Network | Lớp mạng |\n| 2 | Data Link | Lớp liên kết dữ liệu |\n| 1 | Physical | Lớp vật lý |",
+      "verification": "PDF visual + OCR"
+    }
+  },
+  {
+    "id": "osi.name6",
+    "subject": [
+      "lớp 6 trong mô hình osi",
+      "lớp 6 của osi",
+      "tầng 6 của osi",
+      "lớp thứ 6 trong osi"
+    ],
+    "relation": [
+      "là lớp gì",
+      "là lớp nào",
+      "có tên là gì",
+      "được gọi là gì"
+    ],
+    "value": "biểu diễn dữ liệu",
+    "unit": "",
+    "aliases": [
+      "lớp biểu diễn dữ liệu",
+      "presentation",
+      "presentation layer",
+      "tầng biểu diễn dữ liệu"
+    ],
+    "kind": "text",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00257",
+      "pdf_pages": [
+        56
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "| Lớp | Tên tiếng Anh | Tên tiếng Việt |\n|---:|---|---|\n| 7 | Application | Lớp ứng dụng |\n| 6 | Presentation | Lớp biểu diễn dữ liệu |\n| 5 | Session | Lớp kiểm soát nối |\n| 4 | Transport | Lớp vận chuyển |\n| 3 | Network | Lớp mạng |\n| 2 | Data Link | Lớp liên kết dữ liệu |\n| 1 | Physical | Lớp vật lý |",
+      "verification": "PDF visual + OCR"
+    }
+  },
+  {
+    "id": "osi.layer7",
+    "subject": [
+      "lớp ứng dụng trong mô hình osi",
+      "tầng ứng dụng trong osi",
+      "lớp application trong osi",
+      "lớp ứng dụng của osi"
+    ],
+    "relation": [
+      "là lớp thứ mấy",
+      "là lớp số mấy",
+      "có số thứ tự bao nhiêu",
+      "là tầng thứ mấy",
+      "thuộc lớp số mấy"
+    ],
+    "value": 7,
+    "unit": "lớp",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00257",
+      "pdf_pages": [
+        56
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "| Lớp | Tên tiếng Anh | Tên tiếng Việt |\n|---:|---|---|\n| 7 | Application | Lớp ứng dụng |\n| 6 | Presentation | Lớp biểu diễn dữ liệu |\n| 5 | Session | Lớp kiểm soát nối |\n| 4 | Transport | Lớp vận chuyển |\n| 3 | Network | Lớp mạng |\n| 2 | Data Link | Lớp liên kết dữ liệu |\n| 1 | Physical | Lớp vật lý |",
+      "verification": "PDF visual + OCR"
+    }
+  },
+  {
+    "id": "osi.name7",
+    "subject": [
+      "lớp 7 trong mô hình osi",
+      "lớp 7 của osi",
+      "tầng 7 của osi",
+      "lớp thứ 7 trong osi"
+    ],
+    "relation": [
+      "là lớp gì",
+      "là lớp nào",
+      "có tên là gì",
+      "được gọi là gì"
+    ],
+    "value": "ứng dụng",
+    "unit": "",
+    "aliases": [
+      "lớp ứng dụng",
+      "application",
+      "application layer",
+      "tầng ứng dụng"
+    ],
+    "kind": "text",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00257",
+      "pdf_pages": [
+        56
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.4 Kiến trúc giao thức",
+        "2.4.4 Kiến trúc giao thức OSI"
+      ],
+      "excerpt": "| Lớp | Tên tiếng Anh | Tên tiếng Việt |\n|---:|---|---|\n| 7 | Application | Lớp ứng dụng |\n| 6 | Presentation | Lớp biểu diễn dữ liệu |\n| 5 | Session | Lớp kiểm soát nối |\n| 4 | Transport | Lớp vận chuyển |\n| 3 | Network | Lớp mạng |\n| 2 | Data Link | Lớp liên kết dữ liệu |\n| 1 | Physical | Lớp vật lý |",
+      "verification": "PDF visual + OCR"
+    }
+  },
+  {
+    "id": "parity.1d.hd",
+    "subject": [
+      "phương pháp bit chẵn lẻ một chiều",
+      "phương pháp parity một chiều",
+      "mã parity một chiều",
+      "bit chẵn lẻ một chiều",
+      "phương pháp bit chẵn lẻ 1 chiều"
+    ],
+    "relation": [
+      "khoảng cách hamming",
+      "khoảng cách hamming bằng bao nhiêu",
+      "có khoảng cách hamming là bao nhiêu",
+      "có khoảng cách hamming bằng bao nhiêu"
+    ],
+    "value": 2,
+    "unit": "bit",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00441",
+      "pdf_pages": [
+        85
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.2 Bit chẵn lẻ (Parity bit)"
+      ],
+      "excerpt": "Giả sử chỉ một hoặc ba bit trong bức điện gửi đi bị đảo, bên nhận sẽ so sánh và phát hiện được. Nhưng chỉ cần hai bit trong một bức điện bị lỗi, thì bên nhận sẽ không phát hiện được nhờ bit chẵn lẻ. Nói một cách khác, số bit lỗi chắc chắn phát hiện được ở đây là chỉ 1. Vì vậy, khoảng cách Hamming của phương pháp bit chẵn lẻ một chiều luôn là 2. Điều này nói lên khả năng phát hiện lỗi thấp, vì vậy bit chẵn lẻ ít khi được dùng độc lập mà thường phải kết hợp với các phương pháp khác.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "parity.2d.hd",
+    "subject": [
+      "phương pháp bit chẵn lẻ hai chiều",
+      "phương pháp parity hai chiều",
+      "mã parity hai chiều",
+      "bit chẵn lẻ hai chiều",
+      "phương pháp bit chẵn lẻ 2 chiều"
+    ],
+    "relation": [
+      "khoảng cách hamming",
+      "khoảng cách hamming bằng bao nhiêu",
+      "có khoảng cách hamming là bao nhiêu",
+      "có khoảng cách hamming bằng bao nhiêu"
+    ],
+    "value": 4,
+    "unit": "bit",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00452",
+      "pdf_pages": [
+        87
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.6 Bảo toàn dữ liệu",
+        "2.6.3 Bit chẵn lẻ 2 chiều"
+      ],
+      "excerpt": "Ta xét tiếp trường hợp 4 bit bị lỗi cùng nằm ở 2 hàng và 2 cột bất kỳ. Cách tính chẵn lẻ theo cả hai chiều đều không phát hiện được, tuy xác suất xảy ra tình huống này rất nhỏ. Vậy khoảng cách Hamming của mã dữ liệu thực hiện theo phương pháp này là 4.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "rs485.stations",
+    "subject": [
+      "một đoạn rs-485 không có bộ lặp",
+      "một đoạn rs-485 không dùng bộ lặp",
+      "một đoạn rs485 không có bộ lặp",
+      "một đoạn mạng rs-485 không dùng bộ lặp"
+    ],
+    "relation": [
+      "số trạm tối đa",
+      "có tối đa bao nhiêu trạm",
+      "hỗ trợ tối đa bao nhiêu trạm",
+      "ghép nối tối đa bao nhiêu trạm"
+    ],
+    "value": 32,
+    "unit": "trạm",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00588",
+      "pdf_pages": [
+        107
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.8 Kỹ thuật truyền dẫn",
+        "2.8.4 RS-485",
+        "Đặc tính điện học"
+      ],
+      "excerpt": "Đặc tính khác nhau cơ bản của RS-485 so với RS-422 là khả năng ghép nối nhiều điểm, vì thế được dùng phổ biến trong các hệ thống bus trường. Cụ thể, 32 trạm có thể tham gia ghép nối, được định địa chỉ và giao tiếp đồng thời trong một đoạn RS-485 mà không cần bộ lặp.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "rs485.length",
+    "subject": [
+      "một đoạn mạng rs-485",
+      "một đoạn rs-485"
+    ],
+    "relation": [
+      "khoảng cách tối đa giữa hai trạm đầu cuối",
+      "chiều dài tối đa của đoạn mạng"
+    ],
+    "value": 1200,
+    "unit": "m",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00602",
+      "pdf_pages": [
+        109
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.8 Kỹ thuật truyền dẫn",
+        "2.8.4 RS-485",
+        "Tốc độ truyền tải và chiều dài dây dẫn"
+      ],
+      "excerpt": "Cũng như RS-422, RS-485 cho phép khoảng cách tối đa giữa trạm đầu và trạm cuối trong một đoạn mạng là 1200 m, không phụ thuộc vào số trạm tham gia. Tốc độ truyền dẫn tối đa có thể lên tới 10 Mbit/s; một số hệ thống gần đây có khả năng làm việc với tốc độ 12 Mbit/s. Tuy nhiên có sự ràng buộc giữa tốc độ truyền dẫn tối đa và độ dài dây dẫn cho phép, tức là một mạng dài 1200 m không thể làm việc với tốc độ 10 Mbit/s. Quan hệ giữa chúng phụ thuộc nhiều vào chất lượng cáp dẫn được dùng cũng như việc đánh giá chất lượng tín hiệu. Một ví dụ đặc trưng được biểu diễn qua đồ thị trên Hình 2.42.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "mbp.rate",
+    "subject": [
+      "mbp",
+      "kỹ thuật truyền dẫn mbp"
+    ],
+    "relation": [
+      "tốc độ truyền",
+      "tốc độ truyền là bao nhiêu",
+      "có tốc độ truyền bao nhiêu",
+      "tốc độ bit"
+    ],
+    "value": 31250,
+    "unit": "bit/s",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00629",
+      "pdf_pages": [
+        113
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.8 Kỹ thuật truyền dẫn",
+        "2.8.5 MBP (IEC 1158-2)"
+      ],
+      "excerpt": "Như cái tên của nó đã thể hiện, MBP sử dụng mã Manchester, cho phép đồng tải nguồn trên đường bus, chế độ truyền đồng bộ và tốc độ truyền 31,25 kbit/s. Về mặt tín hiệu, thực chất MBP cũng sử dụng phương thức truyền dẫn chênh lệch đối xứng, với cáp đôi dây xoắn và trở đầu cuối là 100 Ω. Mức điện áp tối đa được quy định nằm trong khoảng 0,75–1 V. Trong phạm vi dải tần tín hiệu, các trạm phải có trở kháng rất lớn để việc chia nguồn không ảnh hưởng tới chất lượng truyền tải dữ liệu.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "mbp.code",
+    "subject": [
+      "mbp",
+      "kỹ thuật truyền dẫn mbp"
+    ],
+    "relation": [
+      "dùng mã nào",
+      "sử dụng mã hóa bit nào",
+      "sử dụng mã gì",
+      "phương pháp mã hóa bit"
+    ],
+    "value": "Manchester",
+    "unit": "",
+    "aliases": [
+      "mã manchester",
+      "mã hóa manchester"
+    ],
+    "kind": "text",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00629",
+      "pdf_pages": [
+        113
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.8 Kỹ thuật truyền dẫn",
+        "2.8.5 MBP (IEC 1158-2)"
+      ],
+      "excerpt": "Như cái tên của nó đã thể hiện, MBP sử dụng mã Manchester, cho phép đồng tải nguồn trên đường bus, chế độ truyền đồng bộ và tốc độ truyền 31,25 kbit/s. Về mặt tín hiệu, thực chất MBP cũng sử dụng phương thức truyền dẫn chênh lệch đối xứng, với cáp đôi dây xoắn và trở đầu cuối là 100 Ω. Mức điện áp tối đa được quy định nằm trong khoảng 0,75–1 V. Trong phạm vi dải tần tín hiệu, các trạm phải có trở kháng rất lớn để việc chia nguồn không ảnh hưởng tới chất lượng truyền tải dữ liệu.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "mbp.term",
+    "subject": [
+      "mbp",
+      "kỹ thuật truyền dẫn mbp"
+    ],
+    "relation": [
+      "điện trở đầu cuối",
+      "trở đầu cuối",
+      "trở đầu cuối là bao nhiêu"
+    ],
+    "value": 100,
+    "unit": "Ω",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00629",
+      "pdf_pages": [
+        113
+      ],
+      "section": [
+        "Chương 2: Cơ sở kỹ thuật",
+        "2.8 Kỹ thuật truyền dẫn",
+        "2.8.5 MBP (IEC 1158-2)"
+      ],
+      "excerpt": "Như cái tên của nó đã thể hiện, MBP sử dụng mã Manchester, cho phép đồng tải nguồn trên đường bus, chế độ truyền đồng bộ và tốc độ truyền 31,25 kbit/s. Về mặt tín hiệu, thực chất MBP cũng sử dụng phương thức truyền dẫn chênh lệch đối xứng, với cáp đôi dây xoắn và trở đầu cuối là 100 Ω. Mức điện áp tối đa được quy định nằm trong khoảng 0,75–1 V. Trong phạm vi dải tần tín hiệu, các trạm phải có trở kháng rất lớn để việc chia nguồn không ảnh hưởng tới chất lượng truyền tải dữ liệu.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "profibus.fdl",
+    "subject": [
+      "profibus"
+    ],
+    "relation": [
+      "lớp liên kết dữ liệu được gọi là gì",
+      "lớp liên kết dữ liệu có tên là gì",
+      "lớp liên kết dữ liệu là gì"
+    ],
+    "value": "FDL",
+    "unit": "",
+    "aliases": [
+      "fieldbus data link",
+      "lớp fdl"
+    ],
+    "kind": "text",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b00870",
+      "pdf_pages": [
+        151
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.1 PROFIBUS",
+        "4.1.1 Kiến trúc giao thức"
+      ],
+      "excerpt": "Lớp liên kết dữ liệu ở PROFIBUS được gọi là FDL (*Fieldbus Data Link*), có chức năng kiểm soát truy nhập bus, cung cấp các dịch vụ cơ bản (cấp thấp) cho việc trao đổi dữ liệu một cách tin cậy, không phụ thuộc vào phương pháp truyền dẫn ở lớp vật lý.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "can.std.id",
+    "subject": [
+      "khung chuẩn can",
+      "khung can chuẩn",
+      "khung chuẩn can2.0a",
+      "khung chuẩn của can"
+    ],
+    "relation": [
+      "độ dài mã căn cước",
+      "độ dài mã định danh",
+      "mã căn cước dài bao nhiêu bit",
+      "mã định danh dài bao nhiêu bit",
+      "có mã định danh bao nhiêu bit"
+    ],
+    "value": 11,
+    "unit": "bit",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01052",
+      "pdf_pages": [
+        179
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.2 CAN",
+        "4.2.4 Cấu trúc bức điện"
+      ],
+      "excerpt": "Mỗi đối tượng thông báo có một tên riêng biệt, hay nói cách khác là một căn cước (*IDENTIFIER*), được sử dụng để truy cập trên bus. Mỗi bức điện sẽ có một ô chứa căn cước của đối tượng với chiều dài 11 bit (dạng khung chuẩn theo CAN2.0A, *Standard Frames*) hoặc 29 bit (dạng khung mở rộng theo CAN2.0B, *Extended Frames*).",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "can.ext.id",
+    "subject": [
+      "khung mở rộng can",
+      "khung can mở rộng",
+      "khung mở rộng can2.0b",
+      "khung mở rộng của can"
+    ],
+    "relation": [
+      "độ dài mã căn cước",
+      "độ dài mã định danh",
+      "mã căn cước dài bao nhiêu bit",
+      "mã định danh dài bao nhiêu bit",
+      "có mã định danh bao nhiêu bit"
+    ],
+    "value": 29,
+    "unit": "bit",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01052",
+      "pdf_pages": [
+        179
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.2 CAN",
+        "4.2.4 Cấu trúc bức điện"
+      ],
+      "excerpt": "Mỗi đối tượng thông báo có một tên riêng biệt, hay nói cách khác là một căn cước (*IDENTIFIER*), được sử dụng để truy cập trên bus. Mỗi bức điện sẽ có một ô chứa căn cước của đối tượng với chiều dài 11 bit (dạng khung chuẩn theo CAN2.0A, *Standard Frames*) hoặc 29 bit (dạng khung mở rộng theo CAN2.0B, *Extended Frames*).",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "asi.slaves",
+    "subject": [
+      "mạng as-i theo giáo trình",
+      "mạng as-i phiên bản 31 địa chỉ",
+      "mạng as-i cơ bản"
+    ],
+    "relation": [
+      "số trạm tớ tối đa",
+      "có tối đa bao nhiêu trạm tớ",
+      "hỗ trợ tối đa bao nhiêu trạm tớ"
+    ],
+    "value": 31,
+    "unit": "trạm",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01319",
+      "pdf_pages": [
+        221
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.6 AS-i",
+        "4.6.2 Cấu trúc mạng và cáp truyền"
+      ],
+      "excerpt": "Chiều dài tổng cộng của cáp truyền cho phép tối đa là 100 mét. Với các khoảng cách lớn hơn, cần sử dụng các bộ lặp (*repeater*) hoặc bộ mở rộng (*extender*). Số trạm tớ tối đa trong một mạng là 31, tương ứng với tối đa 124 thiết bị (mỗi trạm tớ ghép nối được tối đa 4 thiết bị). Có nghĩa là, thực hiện truyền hai chiều sẽ cho phép một trạm chủ quản lý tối đa 124 kênh vào số và 124 kênh ra số. Tốc độ truyền được quy định là 167 kbit/s, tương đương với thời gian bit là 6 μs.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "asi.devices",
+    "subject": [
+      "mạng as-i theo giáo trình",
+      "mạng as-i phiên bản 31 địa chỉ",
+      "mạng as-i cơ bản"
+    ],
+    "relation": [
+      "số thiết bị tối đa",
+      "hỗ trợ tối đa bao nhiêu thiết bị"
+    ],
+    "value": 124,
+    "unit": "thiết bị",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01319",
+      "pdf_pages": [
+        221
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.6 AS-i",
+        "4.6.2 Cấu trúc mạng và cáp truyền"
+      ],
+      "excerpt": "Chiều dài tổng cộng của cáp truyền cho phép tối đa là 100 mét. Với các khoảng cách lớn hơn, cần sử dụng các bộ lặp (*repeater*) hoặc bộ mở rộng (*extender*). Số trạm tớ tối đa trong một mạng là 31, tương ứng với tối đa 124 thiết bị (mỗi trạm tớ ghép nối được tối đa 4 thiết bị). Có nghĩa là, thực hiện truyền hai chiều sẽ cho phép một trạm chủ quản lý tối đa 124 kênh vào số và 124 kênh ra số. Tốc độ truyền được quy định là 167 kbit/s, tương đương với thời gian bit là 6 μs.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "asi.length",
+    "subject": [
+      "mạng as-i không dùng bộ lặp hoặc bộ mở rộng",
+      "mạng as-i không có bộ lặp và bộ mở rộng"
+    ],
+    "relation": [
+      "chiều dài cáp tối đa",
+      "chiều dài tổng cộng tối đa của cáp truyền"
+    ],
+    "value": 100,
+    "unit": "m",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01319",
+      "pdf_pages": [
+        221
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.6 AS-i",
+        "4.6.2 Cấu trúc mạng và cáp truyền"
+      ],
+      "excerpt": "Chiều dài tổng cộng của cáp truyền cho phép tối đa là 100 mét. Với các khoảng cách lớn hơn, cần sử dụng các bộ lặp (*repeater*) hoặc bộ mở rộng (*extender*). Số trạm tớ tối đa trong một mạng là 31, tương ứng với tối đa 124 thiết bị (mỗi trạm tớ ghép nối được tối đa 4 thiết bị). Có nghĩa là, thực hiện truyền hai chiều sẽ cho phép một trạm chủ quản lý tối đa 124 kênh vào số và 124 kênh ra số. Tốc độ truyền được quy định là 167 kbit/s, tương đương với thời gian bit là 6 μs.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "asi.master.bits",
+    "subject": [
+      "bức điện trạm chủ as-i",
+      "bức điện của trạm chủ as-i",
+      "bức điện gửi của trạm chủ as-i"
+    ],
+    "relation": [
+      "chiều dài",
+      "dài bao nhiêu bit",
+      "gồm bao nhiêu bit",
+      "có bao nhiêu bit"
+    ],
+    "value": 14,
+    "unit": "bit",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01325",
+      "pdf_pages": [
+        222
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.6 AS-i",
+        "4.6.3 Cơ chế giao tiếp"
+      ],
+      "excerpt": "AS-i hoạt động theo cơ chế giao tiếp chủ-tớ. Trong một chu kỳ bus, trạm chủ thực hiện trao đổi với mỗi trạm tớ một lần theo phương pháp hỏi tuần tự (*polling*). Trạm chủ gửi một bức điện có chiều dài 14 bit, trong đó có chứa 5 bit địa chỉ trạm tớ và 5 bit thông tin (dữ liệu đầu ra hoặc mã gọi hàm) chờ đợi trạm tớ này trả lời nội trong một khoảng thời gian được định nghĩa trước. Bức điện trả lời của các trạm tớ có chiều dài 7 bit, trong đó có 4 bit thông tin (dữ liệu đầu vào hoặc kết quả thực hiện hàm). Vì khoảng cách truyền dẫn tương đối nhỏ, trong khi tốc độ truyền cố định là 167 kbit/s nên thời gian một chu kỳ bus phụ thuộc hoàn toàn vào số lượng trạm tớ ghép nối. Tuy tốc độ truyền không lớn, nhưng thời gian một chu kỳ bus tối đa được đảm bảo không lớn hơn 5 ms (với 31 trạm tớ).",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "asi.slave.bits",
+    "subject": [
+      "bức điện trả lời của trạm tớ as-i",
+      "bức điện trả lời trạm tớ as-i"
+    ],
+    "relation": [
+      "chiều dài",
+      "dài bao nhiêu bit",
+      "gồm bao nhiêu bit",
+      "có bao nhiêu bit"
+    ],
+    "value": 7,
+    "unit": "bit",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01325",
+      "pdf_pages": [
+        222
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.6 AS-i",
+        "4.6.3 Cơ chế giao tiếp"
+      ],
+      "excerpt": "AS-i hoạt động theo cơ chế giao tiếp chủ-tớ. Trong một chu kỳ bus, trạm chủ thực hiện trao đổi với mỗi trạm tớ một lần theo phương pháp hỏi tuần tự (*polling*). Trạm chủ gửi một bức điện có chiều dài 14 bit, trong đó có chứa 5 bit địa chỉ trạm tớ và 5 bit thông tin (dữ liệu đầu ra hoặc mã gọi hàm) chờ đợi trạm tớ này trả lời nội trong một khoảng thời gian được định nghĩa trước. Bức điện trả lời của các trạm tớ có chiều dài 7 bit, trong đó có 4 bit thông tin (dữ liệu đầu vào hoặc kết quả thực hiện hàm). Vì khoảng cách truyền dẫn tương đối nhỏ, trong khi tốc độ truyền cố định là 167 kbit/s nên thời gian một chu kỳ bus phụ thuộc hoàn toàn vào số lượng trạm tớ ghép nối. Tuy tốc độ truyền không lớn, nhưng thời gian một chu kỳ bus tối đa được đảm bảo không lớn hơn 5 ms (với 31 trạm tớ).",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "asi.addr.bits",
+    "subject": [
+      "ô địa chỉ trạm tớ trong bức điện trạm chủ as-i",
+      "trường địa chỉ trong bức điện trạm chủ as-i"
+    ],
+    "relation": [
+      "chiều dài",
+      "dài bao nhiêu bit",
+      "gồm bao nhiêu bit",
+      "có bao nhiêu bit"
+    ],
+    "value": 5,
+    "unit": "bit",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01325",
+      "pdf_pages": [
+        222
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.6 AS-i",
+        "4.6.3 Cơ chế giao tiếp"
+      ],
+      "excerpt": "AS-i hoạt động theo cơ chế giao tiếp chủ-tớ. Trong một chu kỳ bus, trạm chủ thực hiện trao đổi với mỗi trạm tớ một lần theo phương pháp hỏi tuần tự (*polling*). Trạm chủ gửi một bức điện có chiều dài 14 bit, trong đó có chứa 5 bit địa chỉ trạm tớ và 5 bit thông tin (dữ liệu đầu ra hoặc mã gọi hàm) chờ đợi trạm tớ này trả lời nội trong một khoảng thời gian được định nghĩa trước. Bức điện trả lời của các trạm tớ có chiều dài 7 bit, trong đó có 4 bit thông tin (dữ liệu đầu vào hoặc kết quả thực hiện hàm). Vì khoảng cách truyền dẫn tương đối nhỏ, trong khi tốc độ truyền cố định là 167 kbit/s nên thời gian một chu kỳ bus phụ thuộc hoàn toàn vào số lượng trạm tớ ghép nối. Tuy tốc độ truyền không lớn, nhưng thời gian một chu kỳ bus tối đa được đảm bảo không lớn hơn 5 ms (với 31 trạm tớ).",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "asi.slave.data",
+    "subject": [
+      "ô thông tin trong bức điện trả lời as-i",
+      "trường dữ liệu trong bức điện trả lời as-i"
+    ],
+    "relation": [
+      "chiều dài",
+      "dài bao nhiêu bit",
+      "gồm bao nhiêu bit",
+      "có bao nhiêu bit"
+    ],
+    "value": 4,
+    "unit": "bit",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01325",
+      "pdf_pages": [
+        222
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.6 AS-i",
+        "4.6.3 Cơ chế giao tiếp"
+      ],
+      "excerpt": "AS-i hoạt động theo cơ chế giao tiếp chủ-tớ. Trong một chu kỳ bus, trạm chủ thực hiện trao đổi với mỗi trạm tớ một lần theo phương pháp hỏi tuần tự (*polling*). Trạm chủ gửi một bức điện có chiều dài 14 bit, trong đó có chứa 5 bit địa chỉ trạm tớ và 5 bit thông tin (dữ liệu đầu ra hoặc mã gọi hàm) chờ đợi trạm tớ này trả lời nội trong một khoảng thời gian được định nghĩa trước. Bức điện trả lời của các trạm tớ có chiều dài 7 bit, trong đó có 4 bit thông tin (dữ liệu đầu vào hoặc kết quả thực hiện hàm). Vì khoảng cách truyền dẫn tương đối nhỏ, trong khi tốc độ truyền cố định là 167 kbit/s nên thời gian một chu kỳ bus phụ thuộc hoàn toàn vào số lượng trạm tớ ghép nối. Tuy tốc độ truyền không lớn, nhưng thời gian một chu kỳ bus tối đa được đảm bảo không lớn hơn 5 ms (với 31 trạm tớ).",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "ff.data",
+    "subject": [
+      "bức điện foundation fieldbus theo giáo trình"
+    ],
+    "relation": [
+      "dữ liệu sử dụng tối đa",
+      "độ dài dữ liệu sử dụng tối đa"
+    ],
+    "value": 251,
+    "unit": "byte",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01388",
+      "pdf_pages": [
+        232
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.7 Foundation Fieldbus",
+        "4.7.4 Cấu trúc bức điện"
+      ],
+      "excerpt": "Quá trình xây dựng bức điện qua từng lớp giao thức của Foundation Fieldbus được minh họa trên Hình 4.36. Độ dài mỗi ô trong bức điện được tính bằng byte. Dữ liệu sử dụng tối đa là 251 byte trong một bức điện. Qua mỗi lớp trong ngăn giao thức, bức điện lại được gắn thêm phần thông tin liên quan tới việc xử lý giao thức ở lớp đó. Ví dụ, phần FMS PCI mô tả kiểu đối tượng VFD và dịch vụ FMS được sử dụng, phần DLL PCI mang thông tin về cơ chế giao tiếp và kiểu liên kết. Ở lớp vật lý, khung tạo ra từ lớp liên kết dữ liệu còn được gắn thêm ô khởi đầu và các ô ngăn cách phục vụ mục đích đồng bộ hóa nhịp cũng như nhận biết đầu cuối của bức điện.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "eth.preamble",
+    "subject": [
+      "preamble ethernet",
+      "phần mở đầu ethernet không kể sfd",
+      "dãy bit mở đầu ethernet không kể sfd"
+    ],
+    "relation": [
+      "chiều dài",
+      "dài bao nhiêu byte",
+      "gồm bao nhiêu byte",
+      "có bao nhiêu byte"
+    ],
+    "value": 7,
+    "unit": "byte",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01460",
+      "pdf_pages": [
+        243
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.8 Ethernet",
+        "4.8.4 Cấu trúc bức điện"
+      ],
+      "excerpt": "Mở đầu một khung MAC là 56 bit 0 và 1 luân phiên, tức 7 byte giống nhau có giá trị `55H`. Với mã Manchester, tín hiệu tương ứng sẽ có dạng tuần hoàn, được bên nhận sử dụng để đồng bộ nhịp với bên gửi. Như vậy, việc đồng bộ hóa chỉ được thực hiện một lần cho cả bức điện. Ở tốc độ truyền 10 Mbit/s, khoảng thời gian đồng bộ hóa là 5,6 μs. Tiếp sau là một byte SFD (*Start of Frame Delimiter*) chứa dãy bit `10101011`, đánh dấu khởi đầu khung MAC. Đúng ra, dãy bit mở đầu và byte SFD không thực sự thuộc vào khung MAC.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "eth.sfd",
+    "subject": [
+      "sfd ethernet",
+      "byte sfd của ethernet"
+    ],
+    "relation": [
+      "chiều dài",
+      "dài bao nhiêu byte",
+      "gồm bao nhiêu byte",
+      "có bao nhiêu byte"
+    ],
+    "value": 1,
+    "unit": "byte",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01460",
+      "pdf_pages": [
+        243
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.8 Ethernet",
+        "4.8.4 Cấu trúc bức điện"
+      ],
+      "excerpt": "Mở đầu một khung MAC là 56 bit 0 và 1 luân phiên, tức 7 byte giống nhau có giá trị `55H`. Với mã Manchester, tín hiệu tương ứng sẽ có dạng tuần hoàn, được bên nhận sử dụng để đồng bộ nhịp với bên gửi. Như vậy, việc đồng bộ hóa chỉ được thực hiện một lần cho cả bức điện. Ở tốc độ truyền 10 Mbit/s, khoảng thời gian đồng bộ hóa là 5,6 μs. Tiếp sau là một byte SFD (*Start of Frame Delimiter*) chứa dãy bit `10101011`, đánh dấu khởi đầu khung MAC. Đúng ra, dãy bit mở đầu và byte SFD không thực sự thuộc vào khung MAC.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "eth.min",
+    "subject": [
+      "khung mac ethernet không kể preamble và sfd",
+      "khung mac ethernet không kể phần mở đầu và sfd",
+      "khung mac theo ieee 802.3"
+    ],
+    "relation": [
+      "chiều dài tối thiểu",
+      "kích thước tối thiểu",
+      "có chiều dài tối thiểu bao nhiêu byte"
+    ],
+    "value": 64,
+    "unit": "byte",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01465",
+      "pdf_pages": [
+        244
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.8 Ethernet",
+        "4.8.4 Cấu trúc bức điện"
+      ],
+      "excerpt": "để đảm bảo tốc độ truyền 10 Mbit/s và khoảng cách 2.500 m thì một bức điện phải dài hơn 250 bit hay 32 byte. Xét tới cả thời gian trễ qua bốn bộ lặp, chuẩn 802.3 quy định chiều dài khung tối thiểu là 64 byte (51,2 μs), không kể phần mở đầu và byte SFD. Như vậy, ô dữ liệu phải có chiều dài tối thiểu là 46 byte. Trong trường hợp dữ liệu thực ngắn hơn 46 byte, ô PAD (*padding*) được sử dụng để lấp đầy.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "eth.data.min",
+    "subject": [
+      "ô dữ liệu ethernet kể cả pad",
+      "ô dữ liệu của khung mac ethernet kể cả pad"
+    ],
+    "relation": [
+      "chiều dài tối thiểu",
+      "kích thước tối thiểu",
+      "có chiều dài tối thiểu bao nhiêu byte"
+    ],
+    "value": 46,
+    "unit": "byte",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01465",
+      "pdf_pages": [
+        244
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.8 Ethernet",
+        "4.8.4 Cấu trúc bức điện"
+      ],
+      "excerpt": "để đảm bảo tốc độ truyền 10 Mbit/s và khoảng cách 2.500 m thì một bức điện phải dài hơn 250 bit hay 32 byte. Xét tới cả thời gian trễ qua bốn bộ lặp, chuẩn 802.3 quy định chiều dài khung tối thiểu là 64 byte (51,2 μs), không kể phần mở đầu và byte SFD. Như vậy, ô dữ liệu phải có chiều dài tối thiểu là 46 byte. Trong trường hợp dữ liệu thực ngắn hơn 46 byte, ô PAD (*padding*) được sử dụng để lấp đầy.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "eth.slot",
+    "subject": [
+      "khe thời gian ethernet csma/cd"
+    ],
+    "relation": [
+      "độ dài tính theo thời gian bit",
+      "bằng bao nhiêu thời gian bit"
+    ],
+    "value": 512,
+    "unit": "thời gian bit",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01471",
+      "pdf_pages": [
+        244,
+        245
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.8 Ethernet",
+        "4.8.5 Truy nhập bus"
+      ],
+      "excerpt": "Thời gian lan truyền tín hiệu một lần qua lại đường truyền được gọi là khe thời gian. Giá trị này được tính cho tối đa 2,5 km đường truyền và bốn bộ lặp là 512 thời gian bit hay 51,2 μs. Sau lần xảy ra xung đột đầu tiên, mỗi trạm sẽ chọn ngẫu nhiên 0 hoặc 1 lần khe thời gian chờ trước khi thử gửi lại. Nếu hai trạm ngẫu nhiên cùng chọn một khoảng thời gian, hoặc có sự xung đột mới với một trạm thứ ba, thì số khe thời gian lựa chọn chờ sẽ là 0, 1, 2 hoặc 3. Sau lần xung đột thứ $i$, số khe thời gian chọn ngẫu nhiên nằm trong khoảng từ 0 tới $2^i - 1$. Tuy nhiên, sau mười lần xung đột, số khe thời gian chờ tối đa sẽ được giữ lại ở con số 1023. Sau 16 lần xung đột liên tiếp, các trạm sẽ coi là lỗi hệ thống và báo trở lại lớp giao thức phía trên. Thuật toán nổi tiếng này được gọi là *Binary Exponential Backoff* (BEB).",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "eth.beb",
+    "subject": [
+      "binary exponential backoff của ethernet sau mười lần xung đột",
+      "cơ chế backoff ethernet sau 10 lần xung đột"
+    ],
+    "relation": [
+      "số khe thời gian chờ tối đa",
+      "giới hạn số khe thời gian chờ"
+    ],
+    "value": 1023,
+    "unit": "khe",
+    "aliases": [],
+    "kind": "number",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01471",
+      "pdf_pages": [
+        244,
+        245
+      ],
+      "section": [
+        "Chương 4: Các hệ thống bus tiêu biểu",
+        "4.8 Ethernet",
+        "4.8.5 Truy nhập bus"
+      ],
+      "excerpt": "Thời gian lan truyền tín hiệu một lần qua lại đường truyền được gọi là khe thời gian. Giá trị này được tính cho tối đa 2,5 km đường truyền và bốn bộ lặp là 512 thời gian bit hay 51,2 μs. Sau lần xảy ra xung đột đầu tiên, mỗi trạm sẽ chọn ngẫu nhiên 0 hoặc 1 lần khe thời gian chờ trước khi thử gửi lại. Nếu hai trạm ngẫu nhiên cùng chọn một khoảng thời gian, hoặc có sự xung đột mới với một trạm thứ ba, thì số khe thời gian lựa chọn chờ sẽ là 0, 1, 2 hoặc 3. Sau lần xung đột thứ $i$, số khe thời gian chọn ngẫu nhiên nằm trong khoảng từ 0 tới $2^i - 1$. Tuy nhiên, sau mười lần xung đột, số khe thời gian chờ tối đa sẽ được giữ lại ở con số 1023. Sau 16 lần xung đột liên tiếp, các trạm sẽ coi là lỗi hệ thống và báo trở lại lớp giao thức phía trên. Thuật toán nổi tiếng này được gọi là *Binary Exponential Backoff* (BEB).",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  },
+  {
+    "id": "opc.base",
+    "subject": [
+      "opc cổ điển",
+      "opc theo giáo trình"
+    ],
+    "relation": [
+      "dựa trên mô hình nào",
+      "dựa trên công nghệ nào",
+      "xây dựng trên mô hình đối tượng thành phần nào"
+    ],
+    "value": "COM/DCOM",
+    "unit": "",
+    "aliases": [
+      "(d)com",
+      "dcom/com",
+      "com",
+      "mô hình com/dcom"
+    ],
+    "kind": "text",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "block_id": "b01601",
+      "pdf_pages": [
+        264,
+        265
+      ],
+      "section": [
+        "Chương 5: Một số vấn đề trong tích hợp hệ thống",
+        "5.3 Một số chuẩn phần mềm tích hợp hệ thống",
+        "5.3.2 OPC (OLE for Process Control)",
+        "Giới thiệu chung"
+      ],
+      "excerpt": "Dựa trên mô hình đối tượng thành phần (D)COM của hãng Microsoft, OPC định nghĩa thêm một số giao diện cho khai thác dữ liệu từ các quá trình kỹ thuật, tạo cơ sở cho việc xây dựng các ứng dụng điều khiển phân tán mà không bị phụ thuộc vào mạng công nghiệp cụ thể. Trong thời điểm hiện nay, OPC cũng như COM tuy mới được thực hiện trên nền Windows, song đã có nhiều cố gắng để phổ biến sang các hệ điều hành thông dụng khác.",
+      "verification": "OCR source text; visual not independently checked"
+    }
+  }
+]

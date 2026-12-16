@@ -1,0 +1,4369 @@
+{
+  "schema_version": "3.1.0",
+  "records": [
+    {
+      "id": "edge_rule_001",
+      "subject": "Master/Slave",
+      "predicate": "requires",
+      "object": "yêu cầu của master trước khi slave phát",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "trạm tớ trong cơ chế chủ/tớ",
+      "conditions": [
+        "Không áp cho trạm tích cực trong multi-master."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00347"
+        ],
+        "pdf_pages": [
+          72
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_002",
+      "subject": "Master/Slave",
+      "predicate": "depends_on",
+      "object": "master duy nhất",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "hệ chỉ một master không dự phòng",
+      "conditions": [
+        "Có thể dùng slave giám sát và thay thế."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00356"
+        ],
+        "pdf_pages": [
+          74
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_003",
+      "subject": "Polling",
+      "predicate": "supports",
+      "object": "dự tính chu kỳ bus",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "một master hỏi tuần tự",
+      "conditions": [
+        "Thời gian một vòng hỏi là cận tối thiểu, không tự bảo đảm deadline."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00351"
+        ],
+        "pdf_pages": [
+          72,
+          73
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_004",
+      "subject": "TDMA",
+      "predicate": "requires",
+      "object": "lát thời gian được quy định trước",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "cơ chế TDMA trong sách",
+      "conditions": [
+        "Có thể có hoặc không có master."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00359"
+        ],
+        "pdf_pages": [
+          74
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_005",
+      "subject": "TDMA",
+      "predicate": "supports",
+      "object": "giao tiếp trực tiếp giữa các trạm",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "cơ chế TDMA trong sách",
+      "conditions": [
+        "Master nếu có chỉ giám sát lát thời gian."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00359"
+        ],
+        "pdf_pages": [
+          74
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_006",
+      "subject": "TDMA",
+      "predicate": "supports",
+      "object": "khoảng dự trữ theo yêu cầu",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "ví dụ chu kỳ TDMA",
+      "conditions": [
+        "Thường có, không bắt buộc mọi mạng."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00362"
+        ],
+        "pdf_pages": [
+          74
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_007",
+      "subject": "Token Passing",
+      "predicate": "requires",
+      "object": "xóa token cũ và tạo token mới",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "token mất hoặc gia bội",
+      "conditions": [
+        "Trạm được chỉ định thực hiện."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00371"
+        ],
+        "pdf_pages": [
+          76
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_008",
+      "subject": "Token Passing",
+      "predicate": "requires",
+      "object": "đưa trạm mới hoặc quay lại vào vòng logic",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "quản lý token",
+      "conditions": [
+        "Không suy ra topology vật lý là vòng."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00371"
+        ],
+        "pdf_pages": [
+          76
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_009",
+      "subject": "Parity một chiều",
+      "predicate": "detects",
+      "object": "số bit lỗi lẻ",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "đảo bit, parity đơn",
+      "conditions": [
+        "Không phát hiện số bit lỗi chẵn; HD=2."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00441"
+        ],
+        "pdf_pages": [
+          85
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_010",
+      "subject": "Bit stuffing",
+      "predicate": "supports",
+      "object": "tránh mẫu cờ trùng trong dữ liệu",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "phương pháp nhồi bit tổng quát",
+      "conditions": [
+        "Không phải phương pháp bảo toàn dữ liệu độc lập."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00470"
+        ],
+        "pdf_pages": [
+          90
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_011",
+      "subject": "NRZ",
+      "predicate": "excludes",
+      "object": "tự đồng bộ trên dãy bit không đổi",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "negative_relation",
+      "contradiction": false,
+      "scope": "mã NRZ trong sách",
+      "conditions": [
+        "Không có chuyển mức trong chuỗi dài cùng bit."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00496"
+        ],
+        "pdf_pages": [
+          93
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_012",
+      "subject": "NRZ",
+      "predicate": "excludes",
+      "object": "triệt tiêu dòng một chiều",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "negative_relation",
+      "contradiction": false,
+      "scope": "NRZ kể cả lưỡng cực theo sách",
+      "conditions": [
+        "Không suy rộng sang mã có scrambler."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00496"
+        ],
+        "pdf_pages": [
+          93
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_013",
+      "subject": "Manchester",
+      "predicate": "requires",
+      "object": "chuyển mức giữa chu kỳ bit",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "mã Manchester trong sách",
+      "conditions": [
+        "Quy ước sườn bit tùy Manchester-I/II."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00501"
+        ],
+        "pdf_pages": [
+          94
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_014",
+      "subject": "AFP",
+      "predicate": "encodes",
+      "object": "thay đổi trạng thái bằng xung xoay chiều",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "AFP trong sách",
+      "conditions": [
+        "Không đồng nhất với Manchester."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00506"
+        ],
+        "pdf_pages": [
+          94
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_015",
+      "subject": "RS-485 hai dây",
+      "predicate": "supports",
+      "object": "half-duplex",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "cấu hình hai dây tín hiệu",
+      "conditions": [
+        "Dây đất không thể hiện trong hình."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00608"
+        ],
+        "pdf_pages": [
+          109,
+          110
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_016",
+      "subject": "RS-485",
+      "predicate": "requires",
+      "object": "hai trở đầu cuối ở hai đầu",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "cấu hình bus có termination",
+      "conditions": [
+        "Không đặt ở từng trạm; có ngoại lệ cáp ngắn tốc độ thấp."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00615"
+        ],
+        "pdf_pages": [
+          110,
+          111
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_017",
+      "subject": "RS-485",
+      "predicate": "limited_by",
+      "object": "32 tải đơn vị",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "giới hạn tải theo sách",
+      "conditions": [
+        "Không đồng nghĩa 32 thiết bị khi tải khác 1 UL."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00597"
+        ],
+        "pdf_pages": [
+          108
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_018",
+      "subject": "MBP FISCO",
+      "predicate": "requires",
+      "object": "một nguồn mỗi đoạn",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "mô hình FISCO trong sách",
+      "conditions": [
+        "Điều kiện an toàn cần kiểm tra riêng."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00631"
+        ],
+        "pdf_pages": [
+          113
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_019",
+      "subject": "MBP FISCO",
+      "predicate": "requires",
+      "object": "thiết bị trường tiêu hao dòng thụ động",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "mô hình FISCO trong sách",
+      "conditions": [
+        "Dòng cơ sở cố định ít nhất 10 mA theo sách."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00631"
+        ],
+        "pdf_pages": [
+          113
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_020",
+      "subject": "MBP FISCO",
+      "predicate": "requires",
+      "object": "trở đầu cuối thụ động tại mỗi đầu",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "mô hình FISCO trong sách",
+      "conditions": [
+        "Không suy ra số trạm từ công suất đơn thuần."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00631"
+        ],
+        "pdf_pages": [
+          113
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_021",
+      "subject": "Giao diện mạng driver",
+      "predicate": "connects",
+      "object": "phần cứng giao diện mạng với hệ điều hành",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "mô hình phần mềm hệ thống",
+      "conditions": [
+        "Khác giao diện lập trình ứng dụng."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b00787"
+        ],
+        "pdf_pages": [
+          138
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_022",
+      "subject": "CAN",
+      "predicate": "excludes",
+      "object": "quy định giao thức lớp ứng dụng",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "negative_relation",
+      "contradiction": false,
+      "scope": "CAN cơ sở trong sách",
+      "conditions": [
+        "Các hệ trên CAN định nghĩa lớp ứng dụng."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01094"
+        ],
+        "pdf_pages": [
+          185
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_023",
+      "subject": "CAN",
+      "predicate": "supports",
+      "object": "Remote Frame yêu cầu dữ liệu",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "CAN cổ điển",
+      "conditions": [
+        "Trạm cung cấp dữ liệu gửi Data Frame."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01048"
+        ],
+        "pdf_pages": [
+          178
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_024",
+      "subject": "CAN",
+      "predicate": "requires",
+      "object": "tốc độ truyền thống nhất toàn mạng",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "CAN trong sách",
+      "conditions": [
+        "Giới hạn chiều dài phụ thuộc tốc độ."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01043"
+        ],
+        "pdf_pages": [
+          177,
+          178
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_025",
+      "subject": "CAN",
+      "predicate": "excludes",
+      "object": "địa chỉ đích cố định cho từng thông báo",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "negative_relation",
+      "contradiction": false,
+      "scope": "giao tiếp hướng đối tượng CAN",
+      "conditions": [
+        "Identifier cho nội dung thông báo và lọc."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01047"
+        ],
+        "pdf_pages": [
+          178
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_026",
+      "subject": "CAN",
+      "predicate": "supports",
+      "object": "khung chuẩn và khung mở rộng",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "Data Frame và Remote Frame",
+      "conditions": [
+        "Không suy ra mọi kiểu khung đều có cả hai dạng."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01055"
+        ],
+        "pdf_pages": [
+          179,
+          180
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_027",
+      "subject": "CAN",
+      "predicate": "requires",
+      "object": "nhồi bit vùng SOF qua CRC sequence",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "CAN cổ điển trước mã hóa",
+      "conditions": [
+        "Không nhồi delimiter và EOF."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01092"
+        ],
+        "pdf_pages": [
+          185
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_028",
+      "subject": "CAN",
+      "predicate": "supports",
+      "object": "phân biệt lỗi nhất thời và kéo dài",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "cơ chế xử lý lỗi CAN",
+      "conditions": [
+        "Tách trạm lỗi về logic."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01090"
+        ],
+        "pdf_pages": [
+          184
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_029",
+      "subject": "DeviceNet",
+      "predicate": "supports",
+      "object": "mô hình producer/consumer",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "DeviceNet trong sách",
+      "conditions": [
+        "Nhiều trạm dùng cùng dữ liệu nguồn."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01120"
+        ],
+        "pdf_pages": [
+          189
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_030",
+      "subject": "DeviceNet",
+      "predicate": "requires",
+      "object": "khung CAN chuẩn 11 bit",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "DeviceNet trong sách",
+      "conditions": [
+        "Không dùng CAN extended frame trong mô tả này."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01137"
+        ],
+        "pdf_pages": [
+          192
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_031",
+      "subject": "DeviceNet",
+      "predicate": "supports",
+      "object": "Explicit Messaging và I/O Messaging",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "dịch vụ DeviceNet",
+      "conditions": [
+        "Phân biệt dữ liệu dịch vụ và dữ liệu I/O."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01141"
+        ],
+        "pdf_pages": [
+          193
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_032",
+      "subject": "Modbus serial",
+      "predicate": "requires",
+      "object": "một chế độ ASCII hoặc RTU thống nhất",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "mạng Modbus chuẩn",
+      "conditions": [
+        "Không trộn hai chế độ trong cùng mạng."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01174"
+        ],
+        "pdf_pages": [
+          199,
+          200
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_033",
+      "subject": "Modbus ASCII",
+      "predicate": "encodes",
+      "object": "mỗi byte thành hai ký tự ASCII hex",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "khung ASCII",
+      "conditions": [
+        "Không coi mỗi byte là một ký tự trên dây."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01176"
+        ],
+        "pdf_pages": [
+          200
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_034",
+      "subject": "Modbus RTU",
+      "predicate": "encodes",
+      "object": "mỗi byte thành một ký tự 8 bit dữ liệu",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "khung RTU",
+      "conditions": [
+        "UART còn start/parity/stop."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01181"
+        ],
+        "pdf_pages": [
+          200
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_035",
+      "subject": "Modbus RTU",
+      "predicate": "requires",
+      "object": "khoảng trống 3,5 thời gian ký tự",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "giữa hai khung theo sách",
+      "conditions": [
+        "Biên kết thúc và mở đầu có thể là cùng khoảng trống."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01197"
+        ],
+        "pdf_pages": [
+          202
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_036",
+      "subject": "Modbus ASCII LRC",
+      "predicate": "excludes",
+      "object": "dấu đầu và cuối khung",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "negative_relation",
+      "contradiction": false,
+      "scope": "tính LRC",
+      "conditions": [
+        "Chỉ địa chỉ, mã hàm, dữ liệu nhị phân."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01219"
+        ],
+        "pdf_pages": [
+          205
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_037",
+      "subject": "Modbus RTU CRC",
+      "predicate": "requires",
+      "object": "byte thấp trước byte cao",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "truyền CRC16 trên dây",
+      "conditions": [
+        "Không suy ra tham số CRC chỉ từ mask."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01221"
+        ],
+        "pdf_pages": [
+          205
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_038",
+      "subject": "INTERBUS",
+      "predicate": "supports",
+      "object": "điểm-điểm và lặp tín hiệu từng thiết bị",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "mạch vòng INTERBUS",
+      "conditions": [
+        "500 kbit/s, 400 m giữa hai thiết bị với cáp đôi xoắn trong ví dụ."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01256"
+        ],
+        "pdf_pages": [
+          210,
+          211
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_039",
+      "subject": "INTERBUS",
+      "predicate": "limited_by",
+      "object": "256 trạm",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "mô tả sách",
+      "conditions": [
+        "Không khẳng định chuẩn đời mới."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01256"
+        ],
+        "pdf_pages": [
+          210,
+          211
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_040",
+      "subject": "AS-i",
+      "predicate": "requires",
+      "object": "mỗi slave được hỏi tuần tự",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "một chu kỳ bus thông thường",
+      "conditions": [
+        "Tính thời gian cả khoảng nghỉ và trao đổi phụ."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01325"
+        ],
+        "pdf_pages": [
+          222
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_041",
+      "subject": "AS-i",
+      "predicate": "limited_by",
+      "object": "5 ms với 31 trạm tớ",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "mạng AS-i mô tả trong sách",
+      "conditions": [
+        "Không mặc định mọi cấu hình đời mới."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01325"
+        ],
+        "pdf_pages": [
+          222
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_042",
+      "subject": "Foundation Fieldbus LAS",
+      "predicate": "requires",
+      "object": "Link Master",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "thiết bị có khả năng thành LAS",
+      "conditions": [
+        "Basic Device không có khả năng này."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01381"
+        ],
+        "pdf_pages": [
+          231
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_043",
+      "subject": "Foundation Fieldbus LAS",
+      "predicate": "excludes",
+      "object": "bắt buộc tham gia trao đổi dữ liệu",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "negative_relation",
+      "contradiction": false,
+      "scope": "vai trò LAS",
+      "conditions": [
+        "LAS phân chia và kiểm soát truy nhập."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01381"
+        ],
+        "pdf_pages": [
+          231
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_044",
+      "subject": "Foundation Fieldbus Resource Block",
+      "predicate": "excludes",
+      "object": "liên kết tới các khối khác",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "negative_relation",
+      "contradiction": false,
+      "scope": "resource block",
+      "conditions": [
+        "Một khối duy nhất trên mỗi thiết bị."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01410"
+        ],
+        "pdf_pages": [
+          236
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_045",
+      "subject": "Ethernet II",
+      "predicate": "encodes",
+      "object": "mã giao thức lớp trên",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "ô hai byte sau địa chỉ",
+      "conditions": [
+        "IEEE 802.3 dùng độ dài dữ liệu trong đối chiếu sách."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01463"
+        ],
+        "pdf_pages": [
+          244
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_046",
+      "subject": "IEEE 802.3 cổ điển",
+      "predicate": "requires",
+      "object": "PAD khi dữ liệu dưới 46 byte",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "MAC frame cổ điển 10 Mbit/s",
+      "conditions": [
+        "Không tính preamble và SFD vào 64 byte."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01465"
+        ],
+        "pdf_pages": [
+          244
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_047",
+      "subject": "Ethernet BEB",
+      "predicate": "limited_by",
+      "object": "1023 khe chờ tối đa từ va chạm thứ 10",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "CSMA/CD cổ điển",
+      "conditions": [
+        "Lần va chạm thứ 16 báo lỗi."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01471"
+        ],
+        "pdf_pages": [
+          244,
+          245
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_048",
+      "subject": "Ethernet 100BASE-TX",
+      "predicate": "encodes",
+      "object": "4B5B",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "mã hóa mô tả sách",
+      "conditions": [
+        "16/32 tổ hợp biểu diễn dữ liệu; còn lại điều khiển."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01494"
+        ],
+        "pdf_pages": [
+          248
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_049",
+      "subject": "IEC 61131-5 STATUS",
+      "predicate": "excludes",
+      "object": "dữ liệu quá trình và cấu hình",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "negative_relation",
+      "contradiction": false,
+      "scope": "dịch vụ status theo sách",
+      "conditions": [
+        "Thông tin trạng thái thiết bị, phần cứng, firmware."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01576"
+        ],
+        "pdf_pages": [
+          261,
+          262
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_050",
+      "subject": "IEC 61131-5",
+      "predicate": "excludes",
+      "object": "PLC bắt buộc cung cấp tất cả dịch vụ",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "negative_relation",
+      "contradiction": false,
+      "scope": "danh sách bảng 5.1",
+      "conditions": [
+        "Tùy triển khai PLC."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01580"
+        ],
+        "pdf_pages": [
+          262
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_051",
+      "subject": "IEC 61131-5 UXXX",
+      "predicate": "supports",
+      "object": "dịch vụ không cần yêu cầu",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "khối chức năng theo bảng 5.2",
+      "conditions": [
+        "Unsolicited services."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01585"
+        ],
+        "pdf_pages": [
+          263
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_052",
+      "subject": "IEC 61131-5 READ",
+      "predicate": "supports",
+      "object": "đọc biến theo hỏi tuần tự",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "CFB theo sách",
+      "conditions": [
+        "USEND/URCV dùng dữ liệu do đối tác quyết định thời điểm."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01590"
+        ],
+        "pdf_pages": [
+          263
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_053",
+      "subject": "IEC 61131-5 WRITE",
+      "predicate": "supports",
+      "object": "điều khiển tham số",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "CFB theo sách",
+      "conditions": [
+        "SEND/RCV cho điều khiển liên động."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01593"
+        ],
+        "pdf_pages": [
+          263,
+          264
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_054",
+      "subject": "OPC Server",
+      "predicate": "contains",
+      "object": "OPC Group",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "OPC COM theo sách",
+      "conditions": [
+        "Group tổ chức OPC Item."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01609"
+        ],
+        "pdf_pages": [
+          266
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_055",
+      "subject": "OPC Group",
+      "predicate": "contains",
+      "object": "OPC Item",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "OPC COM theo sách",
+      "conditions": [
+        "Item biểu diễn biến quá trình/tham số/trạng thái."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01609"
+        ],
+        "pdf_pages": [
+          266
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_056",
+      "subject": "OPC Custom Interfaces",
+      "predicate": "depends_on",
+      "object": "COM thuần túy",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "OPC lịch sử trong sách",
+      "conditions": [
+        "Automation Interface dựa OLE-Automation."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01614"
+        ],
+        "pdf_pages": [
+          267
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_rule_057",
+      "subject": "OPC Automation Interface",
+      "predicate": "limited_by",
+      "object": "phạm vi chức năng và hiệu suất",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "OPC lịch sử trong sách",
+      "conditions": [
+        "Không áp cho mọi sản phẩm OPC UA hiện đại."
+      ],
+      "exceptions": [],
+      "source": {
+        "block_ids": [
+          "b01624"
+        ],
+        "pdf_pages": [
+          268
+        ]
+      },
+      "verification_status": "reviewed_against_KB_transcription",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_applicable",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_001",
+      "subject": "company management",
+      "predicate": "hierarchy_above",
+      "object": "production management",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_1_2",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_1_2",
+        "pdf_pages": [
+          20
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_1_2",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_002",
+      "subject": "production management",
+      "predicate": "hierarchy_above",
+      "object": "supervisory control",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_1_2",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_1_2",
+        "pdf_pages": [
+          20
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_1_2",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_003",
+      "subject": "supervisory control",
+      "predicate": "hierarchy_above",
+      "object": "control",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_1_2",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_1_2",
+        "pdf_pages": [
+          20
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_1_2",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_004",
+      "subject": "control",
+      "predicate": "hierarchy_above",
+      "object": "actuation",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_1_2",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_1_2",
+        "pdf_pages": [
+          20
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_1_2",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_005",
+      "subject": "bus topology examples",
+      "predicate": "contains",
+      "object": "daisy-chain",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_8",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_8",
+        "pdf_pages": [
+          43
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_8",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_006",
+      "subject": "bus topology examples",
+      "predicate": "contains",
+      "object": "trunk-line/drop-line",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_8",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_8",
+        "pdf_pages": [
+          43
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_8",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_007",
+      "subject": "bus topology examples",
+      "predicate": "contains",
+      "object": "passive ring",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_8",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_8",
+        "pdf_pages": [
+          43
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_8",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_008",
+      "subject": "(N)-PDU",
+      "predicate": "contains",
+      "object": "(N)-PCI",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_15",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_15",
+        "pdf_pages": [
+          54
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_15",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_009",
+      "subject": "(N)-PDU",
+      "predicate": "contains",
+      "object": "(N)-SDU",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_15",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_15",
+        "pdf_pages": [
+          54
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_15",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_010",
+      "subject": "(N+1)-PDU",
+      "predicate": "becomes",
+      "object": "(N)-SDU",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_15",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_15",
+        "pdf_pages": [
+          54
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_15",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_011",
+      "subject": "(N)-PDU",
+      "predicate": "becomes",
+      "object": "(N-1)-SDU",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_15",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_15",
+        "pdf_pages": [
+          54
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_15",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_012",
+      "subject": "Application",
+      "predicate": "layer",
+      "object": 7,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_16",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_16",
+        "pdf_pages": [
+          56
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_16",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_013",
+      "subject": "Presentation",
+      "predicate": "layer",
+      "object": 6,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_16",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_16",
+        "pdf_pages": [
+          56
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_16",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_014",
+      "subject": "Session",
+      "predicate": "layer",
+      "object": 5,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_16",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_16",
+        "pdf_pages": [
+          56
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_16",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_015",
+      "subject": "Transport",
+      "predicate": "layer",
+      "object": 4,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_16",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_16",
+        "pdf_pages": [
+          56
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_16",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_016",
+      "subject": "Network",
+      "predicate": "layer",
+      "object": 3,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_16",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_16",
+        "pdf_pages": [
+          56
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_16",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_017",
+      "subject": "Data Link",
+      "predicate": "layer",
+      "object": 2,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_16",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_16",
+        "pdf_pages": [
+          56
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_16",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_018",
+      "subject": "Physical",
+      "predicate": "layer",
+      "object": 1,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_16",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_16",
+        "pdf_pages": [
+          56
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_16",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_019",
+      "subject": "deterministic access",
+      "predicate": "contains",
+      "object": "centralized control",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_19",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_19",
+        "pdf_pages": [
+          71
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_19",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_020",
+      "subject": "deterministic access",
+      "predicate": "contains",
+      "object": "distributed control",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_19",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_19",
+        "pdf_pages": [
+          71
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_19",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_021",
+      "subject": "centralized control",
+      "predicate": "contains",
+      "object": "Master/Slave",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_19",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_19",
+        "pdf_pages": [
+          71
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_19",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_022",
+      "subject": "centralized control",
+      "predicate": "contains",
+      "object": "TDMA",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_19",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_19",
+        "pdf_pages": [
+          71
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_19",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_023",
+      "subject": "distributed control",
+      "predicate": "contains",
+      "object": "Token Passing",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_19",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_19",
+        "pdf_pages": [
+          71
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_19",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_024",
+      "subject": "random access",
+      "predicate": "contains",
+      "object": "CSMA/CD",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_19",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_19",
+        "pdf_pages": [
+          71
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_19",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_025",
+      "subject": "random access",
+      "predicate": "contains",
+      "object": "CSMA/CA",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_19",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_19",
+        "pdf_pages": [
+          71
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_19",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_026",
+      "subject": "Master",
+      "predicate": "controls",
+      "object": "Slave",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_20",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_20",
+        "pdf_pages": [
+          72
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_20",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_027",
+      "subject": "fixed slots 1..N",
+      "predicate": "precedes",
+      "object": "on-demand time",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_22",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_22",
+        "pdf_pages": [
+          74
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_22",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_028",
+      "subject": "Master",
+      "predicate": "passes_token_to",
+      "object": "Master",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_24",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_24",
+        "pdf_pages": [
+          77
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_24",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_029",
+      "subject": "Master",
+      "predicate": "controls",
+      "object": "Slave",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_24",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_24",
+        "pdf_pages": [
+          77
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_24",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_030",
+      "subject": "bit 0",
+      "predicate": "dominates",
+      "object": "bit 1",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_26",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_26",
+        "pdf_pages": [
+          80
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_26",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_031",
+      "subject": "logic 0",
+      "predicate": "polarity",
+      "object": "positive voltage",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_35",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_35",
+        "pdf_pages": [
+          101
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_35",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_032",
+      "subject": "logic 1",
+      "predicate": "polarity",
+      "object": "negative voltage",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_35",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_35",
+        "pdf_pages": [
+          101
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_35",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_033",
+      "subject": "RS-485 driver",
+      "predicate": "contains",
+      "object": "Enable",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_39",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_39",
+        "pdf_pages": [
+          107
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_39",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_034",
+      "subject": "two-wire bus",
+      "predicate": "contains",
+      "object": "termination at both ends",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_2_43",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_2_43",
+        "pdf_pages": [
+          110
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_2_43",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_035",
+      "subject": "STP example",
+      "predicate": "contains",
+      "object": "individual pair shielding",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_3",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_3",
+        "pdf_pages": [
+          120
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_3",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_036",
+      "subject": "UTP example",
+      "predicate": "excludes",
+      "object": "individual pair shielding",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "negative_relation",
+      "contradiction": false,
+      "scope": "fig_3_3",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_3",
+        "pdf_pages": [
+          120
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_3",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_037",
+      "subject": "PE insulation",
+      "predicate": "outer_to",
+      "object": "Cu core",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_5",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_5",
+        "pdf_pages": [
+          121
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_5",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_038",
+      "subject": "Cu outer conductor",
+      "predicate": "outer_to",
+      "object": "PE insulation",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_5",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_5",
+        "pdf_pages": [
+          121
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_5",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_039",
+      "subject": "PVC jacket",
+      "predicate": "outer_to",
+      "object": "Cu outer conductor",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_5",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_5",
+        "pdf_pages": [
+          121
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_5",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_040",
+      "subject": "bus connector",
+      "predicate": "connected_to",
+      "object": "transceiver",
+      "direction": "symmetric",
+      "symmetric": true,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "drawn bidirectional connector only; symmetry valid in this exact figure scope, no transitive closure or protocol generalization",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_041",
+      "subject": "transceiver",
+      "predicate": "connected_to",
+      "object": "isolation",
+      "direction": "symmetric",
+      "symmetric": true,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "drawn bidirectional connector only; symmetry valid in this exact figure scope, no transitive closure or protocol generalization",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_042",
+      "subject": "isolation",
+      "predicate": "connected_to",
+      "object": "UART",
+      "direction": "symmetric",
+      "symmetric": true,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "drawn bidirectional connector only; symmetry valid in this exact figure scope, no transitive closure or protocol generalization",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_043",
+      "subject": "UART",
+      "predicate": "connected_to",
+      "object": "processor",
+      "direction": "symmetric",
+      "symmetric": true,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "drawn bidirectional connector only; symmetry valid in this exact figure scope, no transitive closure or protocol generalization",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_044",
+      "subject": "processor",
+      "predicate": "connected_to",
+      "object": "device interface",
+      "direction": "symmetric",
+      "symmetric": true,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "drawn bidirectional connector only; symmetry valid in this exact figure scope, no transitive closure or protocol generalization",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_045",
+      "subject": "processor",
+      "predicate": "connected_to",
+      "object": "RAM",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_046",
+      "subject": "processor",
+      "predicate": "connected_to",
+      "object": "EPROM/EEPROM/Flash",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_047",
+      "subject": "dashed ASIC region",
+      "predicate": "contains",
+      "object": "UART",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_048",
+      "subject": "dashed ASIC region",
+      "predicate": "contains",
+      "object": "processor",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_049",
+      "subject": "dashed ASIC region",
+      "predicate": "contains",
+      "object": "RAM",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_050",
+      "subject": "dashed ASIC region",
+      "predicate": "contains",
+      "object": "EPROM/EEPROM/Flash",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_051",
+      "subject": "dashed ASIC region",
+      "predicate": "contains",
+      "object": "device interface",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_052",
+      "subject": "dashed ASIC region",
+      "predicate": "excludes",
+      "object": "transceiver",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "negative_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_053",
+      "subject": "dashed ASIC region",
+      "predicate": "excludes",
+      "object": "isolation",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "negative_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_054",
+      "subject": "dashed ASIC region",
+      "predicate": "excludes",
+      "object": "Timer/Watchdog",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "negative_relation",
+      "contradiction": false,
+      "scope": "fig_3_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN. Interpret dashed ASIC boundary literally; keep distinct from typical implementation variants."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_11",
+        "pdf_pages": [
+          129
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_11",
+      "evidence_region": {
+        "coordinate_system": "normalized_pdf_page_top_left_xyxy",
+        "pdf_page": 129,
+        "bbox": [
+          0.1191,
+          0.1889,
+          0.9986,
+          0.6974
+        ],
+        "granularity": "figure_region_not_edge_localized",
+        "review_method": "direct PDF page render visual review"
+      },
+      "region_status": "figure_region_verified",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_055",
+      "subject": "driver",
+      "predicate": "connects",
+      "object": "network interface hardware",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_22",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_22",
+        "pdf_pages": [
+          138
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_22",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_056",
+      "subject": "driver",
+      "predicate": "connects",
+      "object": "operating system",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_22",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_22",
+        "pdf_pages": [
+          138
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_22",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_057",
+      "subject": "Repeater",
+      "predicate": "layer",
+      "object": 1,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_23",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_23",
+        "pdf_pages": [
+          142
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_23",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_058",
+      "subject": "Bridge",
+      "predicate": "layer",
+      "object": 2,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_24",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_24",
+        "pdf_pages": [
+          143
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_24",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_059",
+      "subject": "Router",
+      "predicate": "layer",
+      "object": 3,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_25",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_25",
+        "pdf_pages": [
+          144
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_25",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_060",
+      "subject": "Gateway",
+      "predicate": "layer",
+      "object": 7,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_26",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_26",
+        "pdf_pages": [
+          145
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_26",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_061",
+      "subject": "Hub",
+      "predicate": "forwards_from_port_2",
+      "object": 1,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_28",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_28",
+        "pdf_pages": [
+          147
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_28",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_062",
+      "subject": "Hub",
+      "predicate": "forwards_from_port_2",
+      "object": 3,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_28",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_28",
+        "pdf_pages": [
+          147
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_28",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_063",
+      "subject": "Hub",
+      "predicate": "forwards_from_port_2",
+      "object": 4,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_28",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_28",
+        "pdf_pages": [
+          147
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_28",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_064",
+      "subject": "Hub",
+      "predicate": "forwards_from_port_2",
+      "object": 5,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_28",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_28",
+        "pdf_pages": [
+          147
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_28",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_065",
+      "subject": "Hub",
+      "predicate": "forwards_from_port_2",
+      "object": 6,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_28",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_28",
+        "pdf_pages": [
+          147
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_28",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_066",
+      "subject": "Switch",
+      "predicate": "forwards_from_port_2",
+      "object": 4,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_3_28",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_3_28",
+        "pdf_pages": [
+          147
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_3_28",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_067",
+      "subject": "PROFIBUS-FMS",
+      "predicate": "layer_2",
+      "object": "FDL",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_4_1",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_4_1",
+        "pdf_pages": [
+          150
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_4_1",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_068",
+      "subject": "PROFIBUS-DP",
+      "predicate": "layer_2",
+      "object": "FDL",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_4_1",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_4_1",
+        "pdf_pages": [
+          150
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_4_1",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_069",
+      "subject": "PROFIBUS-PA",
+      "predicate": "layer_2",
+      "object": "FDL",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_4_1",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_4_1",
+        "pdf_pages": [
+          150
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_4_1",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_070",
+      "subject": "PROFIBUS-PA",
+      "predicate": "layer_1",
+      "object": "MBP IEC 1158-2",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_4_1",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_4_1",
+        "pdf_pages": [
+          150
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_4_1",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "entity_or_literal_text"
+    },
+    {
+      "id": "edge_diagram_071",
+      "subject": "SOF",
+      "predicate": "bit_length",
+      "object": 1,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_4_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_4_11",
+        "pdf_pages": [
+          180
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_4_11",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_072",
+      "subject": "Control Field",
+      "predicate": "bit_length",
+      "object": 6,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_4_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_4_11",
+        "pdf_pages": [
+          180
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_4_11",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_073",
+      "subject": "CRC sequence",
+      "predicate": "bit_length",
+      "object": 15,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_4_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_4_11",
+        "pdf_pages": [
+          180
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_4_11",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_074",
+      "subject": "CRC delimiter",
+      "predicate": "bit_length",
+      "object": 1,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_4_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_4_11",
+        "pdf_pages": [
+          180
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_4_11",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_075",
+      "subject": "ACK slot",
+      "predicate": "bit_length",
+      "object": 1,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_4_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_4_11",
+        "pdf_pages": [
+          180
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_4_11",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_076",
+      "subject": "ACK delimiter",
+      "predicate": "bit_length",
+      "object": 1,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_4_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_4_11",
+        "pdf_pages": [
+          180
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_4_11",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_077",
+      "subject": "EOF",
+      "predicate": "bit_length",
+      "object": 7,
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_4_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_4_11",
+        "pdf_pages": [
+          180
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_4_11",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_number"
+    },
+    {
+      "id": "edge_diagram_078",
+      "subject": "Arbitration Field",
+      "predicate": "allowed_bit_lengths",
+      "object": [
+        12,
+        32
+      ],
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_4_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_4_11",
+        "pdf_pages": [
+          180
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_4_11",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_range"
+    },
+    {
+      "id": "edge_diagram_079",
+      "subject": "Data Field",
+      "predicate": "bit_range",
+      "object": [
+        0,
+        64
+      ],
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "positive_relation",
+      "contradiction": false,
+      "scope": "fig_4_11",
+      "conditions": [
+        "Only the drawn example; do not generalize to all implementations. Missing edge is UNKNOWN."
+      ],
+      "exceptions": [],
+      "source": {
+        "asset_id": "fig_4_11",
+        "pdf_pages": [
+          180
+        ]
+      },
+      "verification_status": "visual_page_reviewed",
+      "asset_id": "fig_4_11",
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "automatic_answer_allowed": false,
+      "inference_policy": "direct evidence only; no automatic inverse or transitive closure; absent relation UNKNOWN",
+      "object_kind": "literal_range"
+    },
+    {
+      "id": "edge_conflict_v226_01",
+      "subject": "printed arctan(n1/n2) threshold",
+      "predicate": "contradicts",
+      "object": "physical Snell asin(n2/n1) critical angle",
+      "object_kind": "literal_conflict_statement",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "conflict_not_boolean_negation",
+      "contradiction": true,
+      "scope": "optical",
+      "conditions": [
+        "source review issue; preserve both claims"
+      ],
+      "exceptions": [
+        "never auto-correct source or assert either proposition from conflict alone"
+      ],
+      "source": {
+        "pdf_pages": [
+          123
+        ],
+        "review_issue_id": "optical"
+      },
+      "verification_status": "inherited_source_conflict_review",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "inference_policy": "manual source resolution required; no auto inference",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "edge_conflict_v226_02",
+      "subject": "DeviceNet printed group 4 range 70C–7EF",
+      "predicate": "contradicts",
+      "object": "group 4 bit prefix in table 4.5",
+      "object_kind": "literal_conflict_statement",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "conflict_not_boolean_negation",
+      "contradiction": true,
+      "scope": "devicenet_range",
+      "conditions": [
+        "source review issue; preserve both claims"
+      ],
+      "exceptions": [
+        "never auto-correct source or assert either proposition from conflict alone"
+      ],
+      "source": {
+        "pdf_pages": [
+          193
+        ],
+        "review_issue_id": "devicenet_range"
+      },
+      "verification_status": "inherited_source_conflict_review",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "inference_policy": "manual source resolution required; no auto inference",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "edge_conflict_v226_03",
+      "subject": "Foundation Fieldbus physical FAS PDU 8..273",
+      "predicate": "contradicts",
+      "object": "DLL composition 12..263",
+      "object_kind": "literal_conflict_statement",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "conflict_not_boolean_negation",
+      "contradiction": true,
+      "scope": "ff_physical_length_conflict",
+      "conditions": [
+        "source review issue; preserve both claims"
+      ],
+      "exceptions": [
+        "never auto-correct source or assert either proposition from conflict alone"
+      ],
+      "source": {
+        "pdf_pages": [
+          233
+        ],
+        "review_issue_id": "ff_physical_length_conflict"
+      },
+      "verification_status": "inherited_source_conflict_review",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "inference_policy": "manual source resolution required; no auto inference",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "edge_conflict_v226_04",
+      "subject": "HDLC prose: 4-bit addresses correspond to 32",
+      "predicate": "contradicts",
+      "object": "binary address space 2^4=16",
+      "object_kind": "literal_conflict_statement",
+      "direction": "subject_to_object",
+      "symmetric": false,
+      "transitive": false,
+      "polarity": "conflict_not_boolean_negation",
+      "contradiction": true,
+      "scope": "hdlc_address_printed",
+      "conditions": [
+        "source review issue; preserve both claims"
+      ],
+      "exceptions": [
+        "never auto-correct source or assert either proposition from conflict alone"
+      ],
+      "source": {
+        "pdf_pages": [
+          51
+        ],
+        "review_issue_id": "hdlc_address_printed"
+      },
+      "verification_status": "inherited_source_conflict_review",
+      "asset_id": null,
+      "evidence_region": null,
+      "region_status": "not_localized",
+      "inference_policy": "manual source resolution required; no auto inference",
+      "automatic_answer_allowed": false
+    }
+  ]
+}

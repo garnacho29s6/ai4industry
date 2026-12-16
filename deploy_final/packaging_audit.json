@@ -1,0 +1,43 @@
+{
+  "source_original_files": 516,
+  "runtime_and_ui_files_unchanged": 263,
+  "original_files_unchanged_at_same_paths": 511,
+  "changed_only_packaging": [
+    "README.md",
+    "deploy_final/compose.yml",
+    "deploy_final/final_manifest.json",
+    "docker-compose.yml"
+  ],
+  "archived_legacy_workflow": [
+    ".github/workflows/build_v226_dev.yml"
+  ],
+  "added_files_excluding_frozen_manifest": [
+    "deploy_final/export_image.sh",
+    "deploy_final/packaging_audit.json",
+    "deploy_final/profile.rollback.env",
+    "deploy_final/profile.shadow.env",
+    "deploy_final/profile.trial.env",
+    "deploy_final/release_record.json",
+    "deploy_final/smoke_offline.sh",
+    "deploy_final/verify_frozen_source.py",
+    "docs/archive/README_DEV211_ROOT.md",
+    "docs/archive/build_v226_dev.yml",
+    "docs/archive/docker-compose_legacy.yml"
+  ],
+  "checks": {
+    "production_manifest": 281,
+    "reviewed_evidence": 140,
+    "python_syntax_original": 277,
+    "final_manifest": 22,
+    "local_contracts_passed": 31,
+    "local_contracts_total": 31,
+    "ui_static_js": "PASS",
+    "compose_yaml_static": "PASS",
+    "shell_syntax": "PASS"
+  },
+  "docker_cli_available": false,
+  "docker_build_executed": false,
+  "a30_executed": false,
+  "full_live_benchmark_executed": false,
+  "note": "Targeted GPU report pertains to byte-identical runtime/UI source in original Hotfix1 archive, not a new Docker build."
+}

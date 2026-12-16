@@ -1,0 +1,15 @@
+# AI4Industry v226 DEV1.1 — Knowledge v3.1 integration candidate
+
+Cumulative patch on pinned v225.2 image. Do not publish as final. No runtime model, adapter, RAG or UI change from DEV1. `AI4I_V226_MODE=off` remains default; `shadow` and `compare_all` are diagnostic only. FullBook v2 data remains compatible; v3.1 is additive under `overlay/fullbook/v226/`. All new data records remain evidence-only, including 10 review-gated formula IDs and 83 table cells. No gold, raw evaluation inputs or typed evaluator outputs in the Docker overlay.
+
+## Actual local validation
+- Incoming package: 241 checksums, 32 handoff unit tests passed. PDF SHA256 matched; root formula engine and registry byte-identical.
+- Contract adapter: SHA256/schema, stable IDs, 82 descriptors, whitelisted AST cross-check after typed reference validation, explicit inverse forward replay, three-state caller-bound comparisons, six graph templates exercised with synthetic typed inputs. MBP and polling deadline custom nodes intentionally pending. Conditions are caller assertions, not proof of semantic truth. Budget checks are cooperative, not hard process timeouts.
+- 86 old explicit route fixtures over 82 IDs passed. Under stricter v3.1 typed policy: 74 pass, 11 review-gated fixture cases, 1 old bit_rate fixture uses Hz rather than baud (rejected). 600 DEV1 mutations pass; Pint and Z3 skipped because not installed locally; Hypothesis also unavailable. CI requires them.
+- Raw 2100 evaluation: all 2100 abstain, including 750 expected abstentions and 1350 answerable cases. New compiler raw candidate coverage = 0%; candidate precision undefined. No measured baseline accuracy, no measured wrong-override rate. The handoff's synthetic generator was visible during source review; not a blind competition holdout. No tuning on its labels; freeze another independent set for any later change. `tests/v226_raw_report.json` records the result.
+- Existing compiler grammar remains unchanged apart from retrieval metadata (advisory) and IR contract audit; the latter deliberately returns UNKNOWN for unbound semantic constraints. Typed v3.1 executor is callable for diagnostics, not connected to production answer selection. A general raw-language slot/condition binder is still the main blocker. No new Qwen call.
+- Tables/facts/relationships/diagram data are staged for future DEV2; no new neural text/visual reasoning activated.
+- Source-only merge verified 256 production manifest entries. Local mock service test uses an empty vendor directory only to allow FastAPI import; actual offline vendor files must come from the pinned base image.
+
+## CPU gate
+Upload cumulative patch preserving paths to build repo; run `AI4Industry v226 Dev1.1 Knowledge v3.1 CPU Gate` with publish_dev=false. Workflow validates baseline native FTReady, offline assets, all manifests and mandatory dependencies, then exercises CPU integration. No image publication unless explicitly selected. Full GPU end-to-end baseline/ablation on real runtime and latency gate remain necessary. Never enable auto-answer based on typed QA alone.

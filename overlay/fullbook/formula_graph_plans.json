@@ -1,0 +1,189 @@
+[
+  {
+    "id": "frame_plus_propagation",
+    "nodes": [
+      {
+        "formula_id": "frame_time",
+        "output": "tx_seconds"
+      },
+      {
+        "formula_id": "prop_delay",
+        "output": "prop_seconds"
+      },
+      {
+        "formula_id": "total_delay",
+        "bindings": {
+          "frame_time": "tx_seconds",
+          "propagation": "prop_seconds",
+          "other_delay": "external_explicit"
+        },
+        "output": "total_seconds"
+      }
+    ],
+    "conditions": [
+      "same transmission path; delays sequential; other delay must be explicit"
+    ],
+    "status": "integration_plan_not_executed",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "dielectric_propagation",
+    "nodes": [
+      {
+        "formula_id": "velocity_factor",
+        "output": "k"
+      },
+      {
+        "formula_id": "prop_dielectric",
+        "output": "delay_seconds"
+      }
+    ],
+    "conditions": [
+      "relative permittivity model; no double application of k"
+    ],
+    "status": "integration_plan_not_executed",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "snr_db_capacity",
+    "nodes": [
+      {
+        "formula_id": "snr_db_to_linear",
+        "output": "linear_ratio"
+      },
+      {
+        "formula_id": "shannon",
+        "bindings": {
+          "snr_linear": "linear_ratio"
+        },
+        "output": "capacity_bps"
+      }
+    ],
+    "conditions": [
+      "noisy channel; dB denotes power ratio"
+    ],
+    "status": "integration_plan_not_executed",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "modbus_rtu_wire_time",
+    "nodes": [
+      {
+        "formula_id": "modbus_rtu_bytes",
+        "output": "frame_bytes"
+      },
+      {
+        "formula_id": "uart_length",
+        "output": "bits_per_character"
+      },
+      {
+        "operation": "multiply explicit frame_bytes by bits_per_character",
+        "output": "wire_bits"
+      },
+      {
+        "formula_id": "frame_time",
+        "bindings": {
+          "payload": "wire_bits",
+          "overhead": "explicit zero (already counted)"
+        },
+        "output": "tx_seconds"
+      },
+      {
+        "formula_id": "modbus_silence",
+        "output": "minimum_gap_seconds"
+      }
+    ],
+    "conditions": [
+      "UART settings explicit; gap not counted twice; sum only if requested"
+    ],
+    "status": "integration_plan_not_executed",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "interbus_wire_time",
+    "nodes": [
+      {
+        "formula_id": "interbus_l2_bytes",
+        "output": "layer2_bytes"
+      },
+      {
+        "formula_id": "interbus_l1_bits",
+        "bindings": {
+          "l2_bytes": "layer2_bytes"
+        },
+        "output": "wire_bits"
+      },
+      {
+        "formula_id": "frame_time",
+        "bindings": {
+          "payload": "wire_bits",
+          "overhead": "explicit zero (already counted)"
+        },
+        "output": "tx_seconds"
+      }
+    ],
+    "conditions": [
+      "frame format as textbook; no extra idle/propagation unless specified"
+    ],
+    "status": "integration_plan_not_executed",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "ethernet_wire_time",
+    "nodes": [
+      {
+        "formula_id": "ethernet_frame",
+        "output": "mac_bytes"
+      },
+      {
+        "formula_id": "frame_time",
+        "bindings": {
+          "payload": "mac_bytes",
+          "overhead": "explicit preamble/SFD or zero per question"
+        },
+        "output": "tx_seconds"
+      }
+    ],
+    "conditions": [
+      "classic untagged Ethernet; distinguish MAC length from on-wire length; IFG separate"
+    ],
+    "status": "integration_plan_not_executed",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "mbp_power_and_length",
+    "nodes": [
+      {
+        "formula_id": "mbp_current",
+        "output": "current_A"
+      },
+      {
+        "operation": "select exact supply type and current limit column in table_b00640; select cable cross-section row",
+        "output": "length_evidence"
+      }
+    ],
+    "conditions": [
+      "no interpolation; verify safety, current reserve, power, device count; repeated type IV columns require current"
+    ],
+    "status": "integration_plan_not_executed",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "bus_polling_deadline",
+    "nodes": [
+      {
+        "formula_id": "poll_cycle",
+        "output": "cycle_seconds"
+      },
+      {
+        "operation": "compare validated worst-case response with each explicit deadline",
+        "output": "timing_evidence"
+      }
+    ],
+    "conditions": [
+      "cycle time not automatically worst-case response; include phase/processing/wait times if required"
+    ],
+    "status": "integration_plan_not_executed",
+    "automatic_answer_allowed": false
+  }
+]

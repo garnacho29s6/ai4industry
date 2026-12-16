@@ -1,0 +1,548 @@
+﻿kind,id,pdf_pages,title_or_expression,status
+formula,bit_rate,33,v=f*n,reference_tested
+formula,bit_time,33,T_B=1/v,reference_tested
+formula,frame_time,33,T=(payload_bits+overhead_bits)/v,reference_tested
+formula,prop_delay,34,T_S=l/u,reference_tested
+formula,velocity_factor,34,k=1/sqrt(epsilon),reference_tested
+formula,prop_dielectric,34,T_S=l*sqrt(epsilon)/c,reference_tested
+formula,prop_approx,34,T_S=l/2e8,reference_tested
+formula,total_delay,"33,34",T=T_frame+T_prop+T_other,reference_tested
+formula,nyquist,117,C=2H log2 X,reference_tested
+formula,shannon,"117,118",C=H log2(1+S/N),reference_tested
+formula,snr_db_to_linear,118,S/N=10^(dB/10),reference_tested
+formula,csma_cd,"79,244",n/v > 2l/u,reference_tested
+formula,csma_ca,81,1/v > 2l/u,reference_tested
+formula,ber,"82,83",p=errors/total bits,reference_tested
+formula,residual_error,83,R=undetected frames/total frames,reference_tested
+formula,mtbf,83,T_MTBF=n/(vR),reference_tested
+formula,efficiency,84,E=m(1-p)^n/n,reference_tested
+formula,hamming_distance,"83,84","HD(a,b)=count unequal positions",reference_tested
+formula,detectable_errors,"83,84",k=HD-1,reference_tested
+formula,parity_even,85,p=sum(data) mod 2,reference_tested
+formula,parity_odd,85,p=1-sum(data) mod 2,reference_tested
+formula,parity_2d,86,even parity per row/column including corner,reference_tested
+formula,parity_2d_size,86,N=(rows+1)*(cols+1),reference_tested
+formula,crc_gf2,"88,89",R=(I<<degree(G)) mod G over GF(2),reference_tested
+formula,crc_check,"88,89",received polynomial mod G == 0,reference_tested
+formula,stuff_ones,"90,91",insert 0 after n consecutive ones,reference_tested
+formula,stuff_can,184,insert complement after 5 consecutive equal bits,reference_tested
+formula,lrc_modbus,205,LRC=(-sum(bytes)) mod 256,reference_tested
+formula,common_mode,99,V_CM=V_OS+V_NOISE+V_GPD,reference_tested
+formula,rs485_load,"107,108",UL_total=N*UL_per_device,reference_tested
+formula,parallel_termination,108,R_eq=R/N,reference_tested
+formula,mbp_current,114,I_total=N*I_station+I_reserve,reference_tested
+formula,uart_length,"52,200",bits=start+data+parity+stop,reference_tested
+formula,modbus_ascii_chars,"201,205",2*(data_bytes+3)+3,reference_tested
+formula,modbus_rtu_bytes,"202,205",data_bytes+4,reference_tested
+formula,modbus_silence,"200,202",3.5*bits_per_char/v,reference_tested
+formula,asi_cycle_example,"225,226",N*bits_per_exchange*T_B,reference_tested
+formula,poll_cycle,"168,169",N*(T_request+T_response+T_other)+T_fixed,reference_tested
+formula,ethernet_efficiency,245,1/(1+2e v l/(c n)),reference_tested
+formula,ethernet_backoff_max,"244,245","2^min(i,10)-1",reference_tested
+formula,ethernet_padding,244,"max(0,46-L_payload)",reference_tested
+formula,ethernet_frame,"243,244","18+max(L_payload,46)",reference_tested
+formula,address_space,"243,244",2^n,reference_tested
+formula,encoding_4b5b,248,5*n/4,reference_tested
+formula,can_frame_unstuffed,"180,181",1+A+6+8D+16+2+7,reference_tested
+formula,interbus_l2_bytes,214,D+6,reference_tested
+formula,interbus_l1_bits,214,13*L2_bytes,reference_tested
+formula,ff_dll_bytes,"232,233",user_bytes+4+1+5+2,reference_tested
+formula,asi_exchange,"222,223",(14+7+gap_bits)*T_B,reference_tested
+formula,bus_utilization,"70,71",useful_time/total_time,reference_tested
+formula,optical_critical_printed,123,alpha_min_printed = arctan(n1/n2),reference_tested
+formula,optical_acceptance_printed,123,phi = asin(sqrt(n1^2-n2^2)),reference_tested
+formula,can_crc_polynomial,181,G=X^15+X^14+X^10+X^8+X^7+X^4+X^3+1,reference_tested
+formula,modbus_crc_polynomial,205,G=1010 0000 0000 0001 (printed reflected mask),reference_tested
+formula,ethernet_crc_polynomial,244,G=x^32+x^26+x^23+x^22+x^16+x^12+x^11+x^10+x^8+x^7+x^5+x^4+x^2+x+1,reference_tested
+formula,crc_code_8i,90,"(8i+8,8i), 1<=i<=15",reference_tested
+formula,ethernet_collision_probability,"245,246",p(2)=1/2; p(i)=p(i-1)/2^(i-1),reference_tested
+formula,optical_critical_snell,123,alpha_c=asin(n2/n1),reference_tested
+formula,optical_acceptance_general,123,phi=asin(sqrt(n1^2-n2^2)/n0),reference_tested
+formula,can_crc15_remainder,"88,181",CRC remainder for supplied destuffed covered bit sequence,reference_tested
+formula,crc_reflected_bytes,"205,244",LSB-first register update with explicit mask/init/xorout,reference_tested
+formula,crc_ft2_check_byte,90,invert CRC7 remainder and even parity (parity placement explicit),reference_tested
+formula,ethernet_collision_beb_capped,"244,245,246","p(i)=product_{j=1..i-1}(2^-min(j,10))",reference_tested
+formula,profibus_fdl_bytes,157,SD1=6; SD3=14; SD2=9+D; SD4=3,reference_tested
+formula,ff_physical_bytes,"232,233",L_wire=L_DLL+L_preamble+2,reference_tested
+formula,csma_cd_min_bits,79,floor(2*l*v/u)+1,reference_tested
+formula,csma_cd_max_length_bound,79,l < n*u/(2*v),reference_tested
+formula,csma_ca_max_length_bound,81,l < u/(2*v),reference_tested
+formula,modbus_ascii_wire_bits,"200,201",(2*(data_bytes+3)+3)*10,reference_tested
+formula,modbus_rtu_wire_bits,"200,202",(data_bytes+4)*11,reference_tested
+formula,parity_2d_syndrome,86,odd row indices and odd column indices,reference_tested
+formula,rs485_max_devices,"108,109",floor(max_UL/per_device_UL),reference_tested
+formula,mbp_station_current_bound,114,floor((limit-reserve)/per_station),reference_tested
+formula,common_mode_average,99,V_CM=(V_A+V_B)/2,reference_tested
+formula,differential_voltage,99,V_OD=V_A-V_B,reference_tested
+formula,termination_current,108,I=V/R_eq,reference_tested
+formula,router_addresses,144,n addresses for n connected networks,reference_tested
+formula,hdlc_frame_unstuffed,51,16+address_bits+8+data_bits+fcs_bits,reference_tested
+formula,destuff_ones,90,remove zero after n consecutive ones,reference_tested
+formula,destuff_can,184,remove complementary bit after 5 equal wire bits,reference_tested
+formula,minimum_bits_for_symbols,"27,28",ceil(log2(N)),reference_tested
+formula,book_information_bits,"27,28",quantity*1024^power,reference_tested
+table,table_b00226,51,,visual_reviewed_structured_representation
+table,table_b00231,52,,visual_reviewed_structured_representation
+table,table_b00236,52,,visual_reviewed_structured_representation
+table,table_b00257,56,,visual_reviewed_structured_representation
+table,table_b00303,64,,visual_reviewed_structured_representation
+table,table_b00329,68,**Bảng 2.1: Tổng quan các dịch vụ MMS cơ bản**,visual_reviewed_numbered_table
+table,table_b00425,83,,visual_reviewed_structured_representation
+table,table_b00446,86,,visual_reviewed_structured_representation
+table,table_b00448,86,,visual_reviewed_structured_representation
+table,table_b00451,87,,visual_reviewed_structured_representation
+table,table_b00453,87,,visual_reviewed_structured_representation
+table,table_b00559,102,**Bảng 2.2: Tóm tắt các thông số quan trọng của RS-232**,visual_reviewed_numbered_table
+table,table_b00577,105,**Bảng 2.3: Tóm tắt các thông số quan trọng của RS-422**,visual_reviewed_numbered_table
+table,table_b00586,106,**Bảng 2.4: Tóm tắt các thông số quan trọng của RS-485**,visual_reviewed_numbered_table
+table,table_b00622,112,,visual_reviewed_structured_representation
+table,table_b00634,114,**Bảng 2.5: Một số đặc tính của MBP theo chuẩn IEC 1158-2**,visual_reviewed_numbered_table
+table,table_b00637,114,**Bảng 2.6: Một số bộ cung cấp nguồn chuẩn theo IEC 1158-2**,visual_reviewed_numbered_table
+table,table_b00640,115,**Bảng 2.7: Chiều dài cáp dẫn theo IEC 1158-2**,visual_reviewed_numbered_table
+table,table_b00674,120,**Bảng 3.1: Một số kiểu cáp STP theo quy chuẩn AWG**,visual_reviewed_numbered_table
+table,table_b00709,125,**Bảng 3.2: Các loại sợi thủy tinh**,visual_reviewed_numbered_table
+table,table_b00864,150,,visual_reviewed_structured_representation
+table,table_b00876,152,**Bảng 4.1: Chiều dài tối đa của một đoạn mạng PROFIBUS (cáp STP loại A)**,visual_reviewed_numbered_table
+table,table_b00908,157,,visual_reviewed_structured_representation
+table,table_b00910,157,,visual_reviewed_structured_representation
+table,table_b00912,157,,visual_reviewed_structured_representation
+table,table_b00914,157,,visual_reviewed_structured_representation
+table,table_b00917,157,**Bảng 4.2: Ngữ nghĩa khung bức điện FDL**,visual_reviewed_numbered_table
+table,table_b00940,161,,visual_reviewed_structured_representation
+table,table_b00947,162,**Bảng 4.3: Các kiểu dữ liệu chuẩn trong FMS**,visual_reviewed_numbered_table
+table,table_b00959,"164,165",**Bảng 4.4: Tóm tắt các dịch vụ FMS**,visual_reviewed_numbered_table
+table,table_b01058,180,,visual_reviewed_structured_representation
+table,table_b01069,182,,visual_reviewed_structured_representation
+table,table_b01077,183,,visual_reviewed_structured_representation
+table,table_b01139,193,**Bảng 4.5: Cấu trúc mã căn cước DeviceNet**,visual_reviewed_numbered_table
+table,table_b01146,194,**Bảng 4.6: Mã căn cước DeviceNet trong giao tiếp chủ/tớ**,visual_reviewed_numbered_table
+table,table_b01149,195,**Bảng 4.7: Các dịch vụ thông báo rõ ràng của DeviceNet (*Explicit Messaging Services*)**,visual_reviewed_numbered_table
+table,table_b01177,200,,visual_reviewed_structured_representation
+table,table_b01182,200,,visual_reviewed_structured_representation
+table,table_b01191,201,,visual_reviewed_structured_representation
+table,table_b01198,202,,visual_reviewed_structured_representation
+table,table_b01212,204,**Bảng 4.8: Các hàm Modbus được các bộ điều khiển Modicon hỗ trợ**,visual_reviewed_numbered_table
+table,table_b01277,214,,visual_reviewed_structured_representation
+table,table_b01330,223,,visual_reviewed_structured_representation
+table,table_b01334,223,,visual_reviewed_structured_representation
+table,table_b01364,228,,visual_reviewed_structured_representation
+table,table_b01371,229,**Bảng 4.9: Các loại cáp điện Foundation Fieldbus**,visual_reviewed_numbered_table
+table,table_b01390,233,,visual_reviewed_structured_representation
+table,table_b01441,240,**Bảng 4.10: Một số loại cáp truyền Ethernet thông dụng**,visual_reviewed_numbered_table
+table,table_b01457,243,,visual_reviewed_structured_representation
+table,table_b01492,248,**Bảng 4.11: Một số loại cáp truyền Fast Ethernet thông dụng**,visual_reviewed_numbered_table
+table,table_b01516,252,**Bảng 4.12: So sánh một số tính năng sản phẩm Industrial Ethernet và Ethernet**,visual_reviewed_numbered_table
+table,table_b01582,262,**Bảng 5.1: Các dịch vụ giao tiếp cho PLC**,visual_reviewed_numbered_table
+table,table_b01584,263,**Bảng 5.2: Các khối chức năng giao tiếp (CFB)**,visual_reviewed_numbered_table
+table,table_b01617,267,,visual_reviewed_structured_representation
+diagram,fig_1_1,18,"Mục: Chương 1: Mở đầu > 1.2 Vai trò của mạng truyền thông công nghiệp
+Nối dây truyền thống (a) và nối mạng công nghiệp (b)",prior_transcription_evidence_only
+diagram,fig_1_2,20,"Mục: Chương 1: Mở đầu > 1.3 Phân loại và đặc trưng các hệ thống MCN
+Mô hình phân cấp chức năng công ty sản xuất công nghiệp",prior_transcription_evidence_only
+diagram,fig_2_1,26,"Mục: Chương 2: Cơ sở kỹ thuật > 2.1 Các khái niệm cơ bản > 2.1.1 Thông tin, dữ liệu và tín hiệu > Thông tin
+Vai trò của thông tin trong các hệ thống kỹ thuật",prior_transcription_evidence_only
+diagram,fig_2_2,29,"Mục: Chương 2: Cơ sở kỹ thuật > 2.1 Các khái niệm cơ bản > 2.1.1 Thông tin, dữ liệu và tín hiệu > Tín hiệu
+Một số dạng tín hiệu thông dụng",prior_transcription_evidence_only
+diagram,fig_2_3,31,"Mục: Chương 2: Cơ sở kỹ thuật > 2.1 Các khái niệm cơ bản > 2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu > Mã hóa/Giải mã
+Nguyên tắc cơ bản của truyền thông",prior_transcription_evidence_only
+diagram,fig_2_4,32,"Mục: Chương 2: Cơ sở kỹ thuật > 2.1 Các khái niệm cơ bản > 2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu > Mã hóa/Giải mã
+Ví dụ mã hóa bit",prior_transcription_evidence_only
+diagram,fig_2_5,36,"Mục: Chương 2: Cơ sở kỹ thuật > 2.2 Chế độ truyền tải > 2.2.1 Truyền bit song song và truyền bit nối tiếp > Truyền bit nối tiếp
+Truyền bit song song (a) và truyền bit nối tiếp (b)",prior_transcription_evidence_only
+diagram,fig_2_6,37,"Mục: Chương 2: Cơ sở kỹ thuật > 2.2 Chế độ truyền tải > 2.2.1 Truyền bit song song và truyền bit nối tiếp > Truyền bit nối tiếp
+Nguyên tắc truyền bit nối tiếp",prior_transcription_evidence_only
+diagram,fig_2_7,38,"Mục: Chương 2: Cơ sở kỹ thuật > 2.2 Chế độ truyền tải > 2.2.3 Truyền một chiều và truyền hai chiều
+Truyền simplex, half-duplex và duplex",prior_transcription_evidence_only
+diagram,fig_2_8,43,"Mục: Chương 2: Cơ sở kỹ thuật > 2.3 Cấu trúc mạng - Topology > 2.3.1 Cấu trúc bus
+Các cấu trúc dạng bus",prior_transcription_evidence_only
+diagram,fig_2_9,45,"Mục: Chương 2: Cơ sở kỹ thuật > 2.3 Cấu trúc mạng - Topology > 2.3.2 Cấu trúc mạch vòng (tích cực)
+Cấu trúc mạch vòng",prior_transcription_evidence_only
+diagram,fig_2_10,46,"Mục: Chương 2: Cơ sở kỹ thuật > 2.3 Cấu trúc mạng - Topology > 2.3.2 Cấu trúc mạch vòng (tích cực)
+Xử lý sự cố trong mạch vòng đúp",prior_transcription_evidence_only
+diagram,fig_2_11,46,"Mục: Chương 2: Cơ sở kỹ thuật > 2.3 Cấu trúc mạng - Topology > 2.3.2 Cấu trúc mạch vòng (tích cực)
+Sử dụng bộ chuyển mạch by-pass trong mạch vòng",prior_transcription_evidence_only
+diagram,fig_2_12,47,"Mục: Chương 2: Cơ sở kỹ thuật > 2.3 Cấu trúc mạng - Topology > 2.3.3 Cấu trúc hình sao
+Cấu trúc hình sao",prior_transcription_evidence_only
+diagram,fig_2_13,48,"Mục: Chương 2: Cơ sở kỹ thuật > 2.3 Cấu trúc mạng - Topology > 2.3.4 Cấu trúc cây
+Cấu trúc cây",prior_transcription_evidence_only
+diagram,fig_2_14,50,"Mục: Chương 2: Cơ sở kỹ thuật > 2.4 Kiến trúc giao thức > 2.4.1 Dịch vụ truyền thông
+Dịch vụ có xác nhận và dịch vụ không xác nhận",prior_transcription_evidence_only
+diagram,fig_2_15,54,"Mục: Chương 2: Cơ sở kỹ thuật > 2.4 Kiến trúc giao thức > 2.4.3 Mô hình lớp
+Xử lý giao thức theo mô hình lớp",prior_transcription_evidence_only
+diagram,fig_2_16,56,"Mục: Chương 2: Cơ sở kỹ thuật > 2.4 Kiến trúc giao thức > 2.4.4 Kiến trúc giao thức OSI
+Mô hình qui chiếu ISO/OSI",prior_transcription_evidence_only
+diagram,fig_2_17,62,"Mục: Chương 2: Cơ sở kỹ thuật > 2.4 Kiến trúc giao thức > 2.4.4 Kiến trúc giao thức OSI > Lớp vật lý (*physical layer*)
+Ví dụ giao tiếp theo mô hình OSI",prior_transcription_evidence_only
+diagram,fig_2_18,64,"Mục: Chương 2: Cơ sở kỹ thuật > 2.4 Kiến trúc giao thức > 2.4.5 Kiến trúc giao thức TCP/IP > Lớp ứng dụng
+So sánh TCP/IP với OSI",prior_transcription_evidence_only
+diagram,fig_2_19,71,"Mục: Chương 2: Cơ sở kỹ thuật > 2.5 Truy nhập bus > 2.5.1 Đặt vấn đề
+Phân loại các phương pháp truy nhập bus",prior_transcription_evidence_only
+diagram,fig_2_20,72,"Mục: Chương 2: Cơ sở kỹ thuật > 2.5 Truy nhập bus > 2.5.2 Chủ/tớ (Master/Slave)
+Phương pháp chủ/tớ",prior_transcription_evidence_only
+diagram,fig_2_21,73,"Mục: Chương 2: Cơ sở kỹ thuật > 2.5 Truy nhập bus > 2.5.2 Chủ/tớ (Master/Slave)
+Cải thiện trao đổi dữ liệu giữa hai trạm tớ",prior_transcription_evidence_only
+diagram,fig_2_22,74,"Mục: Chương 2: Cơ sở kỹ thuật > 2.5 Truy nhập bus > 2.5.3 TDMA
+Phương pháp TDMA",prior_transcription_evidence_only
+diagram,fig_2_23,75,"Mục: Chương 2: Cơ sở kỹ thuật > 2.5 Truy nhập bus > 2.5.4 Token Passing
+Hai dạng của phương pháp Token Passing",prior_transcription_evidence_only
+diagram,fig_2_24,77,"Mục: Chương 2: Cơ sở kỹ thuật > 2.5 Truy nhập bus > 2.5.4 Token Passing
+Truy nhập bus kết hợp nhiều chủ (Multi-Master)",prior_transcription_evidence_only
+diagram,fig_2_25,78,"Mục: Chương 2: Cơ sở kỹ thuật > 2.5 Truy nhập bus > 2.5.5 CSMA/CD > Nguyên tắc làm việc
+Minh họa phương pháp CSMA/CD",prior_transcription_evidence_only
+diagram,fig_2_26,80,"Mục: Chương 2: Cơ sở kỹ thuật > 2.5 Truy nhập bus > 2.5.6 CSMA/CA > Nguyên tắc làm việc
+Minh họa phương pháp CSMA/CA",prior_transcription_evidence_only
+diagram,fig_2_27,93,"Mục: Chương 2: Cơ sở kỹ thuật > 2.7 Mã hóa bit > 2.7.2 NRZ, RZ
+Mã hóa bit NRZ và RZ",prior_transcription_evidence_only
+diagram,fig_2_28,94,"Mục: Chương 2: Cơ sở kỹ thuật > 2.7 Mã hóa bit > 2.7.3 Mã Manchester
+Mã hóa bit Manchester-II và AFP",prior_transcription_evidence_only
+diagram,fig_2_29,95,"Mục: Chương 2: Cơ sở kỹ thuật > 2.7 Mã hóa bit > 2.7.5 FSK
+Mã hóa dịch tần số FSK",prior_transcription_evidence_only
+diagram,fig_2_30,97,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.1 Phương thức truyền dẫn tín hiệu > Truyền dẫn không đối xứng
+Truyền dẫn không đối xứng (3 kênh, 4 dây dẫn)",prior_transcription_evidence_only
+diagram,fig_2_31,98,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.1 Phương thức truyền dẫn tín hiệu > Truyền dẫn chênh lệch đối xứng
+Truyền dẫn chênh lệch đối xứng (3 kênh, 7 dây dẫn)",prior_transcription_evidence_only
+diagram,fig_2_32,99,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.1 Phương thức truyền dẫn tín hiệu > Truyền dẫn chênh lệch đối xứng
+Điện áp chênh lệch đầu ra $V_{OD}$ và điện áp lệch $V_{OS}$",prior_transcription_evidence_only
+diagram,fig_2_33,99,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.1 Phương thức truyền dẫn tín hiệu > Truyền dẫn chênh lệch đối xứng
+Điện áp chế độ chung $V_{CM}$ và chênh lệch điện áp đất $V_{GPD}$",prior_transcription_evidence_only
+diagram,fig_2_34,100,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.2 RS-232
+Giao tiếp giữa hai máy tính thông qua Modem và RS-232",prior_transcription_evidence_only
+diagram,fig_2_35,101,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.2 RS-232 > Đặc tính điện học
+Qui định trạng thái logic của tín hiệu RS-232",prior_transcription_evidence_only
+diagram,fig_2_36,103,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.2 RS-232 > Giao diện cơ học
+Sơ đồ giắc cắm và chiều tín hiệu RS-232 loại DB-9",prior_transcription_evidence_only
+diagram,fig_2_37,104,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.2 RS-232 > Giao diện cơ học
+Sơ đồ giắc cắm RS-232 loại DB-25",prior_transcription_evidence_only
+diagram,fig_2_38,105,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.2 RS-232 > Chế độ làm việc
+Một số ví dụ ghép nối với RS-232",prior_transcription_evidence_only
+diagram,fig_2_39,107,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.4 RS-485 > Đặc tính điện học
+Sơ đồ bộ kích thích (driver) và bộ thu (receiver) RS-485",prior_transcription_evidence_only
+diagram,fig_2_40,108,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.4 RS-485 > Số trạm tham gia
+Qui định trạng thái logic của tín hiệu RS-485",prior_transcription_evidence_only
+diagram,fig_2_41,108,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.4 RS-485 > Số trạm tham gia
+Định nghĩa một tải đơn vị",prior_transcription_evidence_only
+diagram,fig_2_42,109,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.4 RS-485 > Tốc độ truyền tải và chiều dài dây dẫn
+Quan hệ giữa tốc độ truyền và chiều dài dây dẫn tối đa trong RS-422/RS-485 sử dụng đôi dây xoắn AWG 24",prior_transcription_evidence_only
+diagram,fig_2_43,110,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.4 RS-485 > Cấu hình mạng
+Cấu hình mạng RS-485 hai dây",prior_transcription_evidence_only
+diagram,fig_2_44,111,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.4 RS-485 > Trở đầu cuối
+Cấu hình mạng RS-485 sử dụng 4 dây",prior_transcription_evidence_only
+diagram,fig_2_45,112,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.4 RS-485 > Trở đầu cuối
+Các phương pháp chặn đầu cuối RS-485/RS-422",prior_transcription_evidence_only
+diagram,fig_3_1,118,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn
+Dải tần của các phương tiện truyền dẫn tiêu biểu",prior_transcription_evidence_only
+diagram,fig_3_2,119,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn > 3.1.1 Đôi dây xoắn
+Đôi dây xoắn và tác dụng trung hòa trường điện từ",prior_transcription_evidence_only
+diagram,fig_3_3,120,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn > 3.1.1 Đôi dây xoắn
+Hai kiểu cáp đôi dây xoắn - STP và UTP",prior_transcription_evidence_only
+diagram,fig_3_4,121,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn > 3.1.1 Đôi dây xoắn
+Cáp đôi dây xoắn STP (Siemens)",prior_transcription_evidence_only
+diagram,fig_3_5,121,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn > 3.1.2 Cáp đồng trục
+Cấu tạo cáp đồng trục",prior_transcription_evidence_only
+diagram,fig_3_6,122,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn > 3.1.2 Cáp đồng trục
+Suy giảm đường truyền của đôi dây xoắn và cáp đồng trục",prior_transcription_evidence_only
+diagram,fig_3_7,123,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn > 3.1.3 Cáp quang
+Nguyên tắc phản xạ toàn phần ($n_1 > n_2$)",prior_transcription_evidence_only
+diagram,fig_3_8,124,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn > 3.1.3 Cáp quang
+Nguyên tắc làm việc của cáp quang",prior_transcription_evidence_only
+diagram,fig_3_9,125,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn > 3.1.3 Cáp quang
+Ví dụ một sản phẩm cáp sợi thủy tinh",prior_transcription_evidence_only
+diagram,fig_3_10,128,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.2 Giao diện mạng > 3.2.1 Cấu trúc giao diện mạng
+Phạm vi chức năng của các thành phần giao diện mạng",prior_transcription_evidence_only
+diagram,fig_3_11,129,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.2 Giao diện mạng > 3.2.1 Cấu trúc giao diện mạng
+Cấu trúc tiêu biểu một bảng mạch giao diện bus",prior_transcription_evidence_only
+diagram,fig_3_12,131,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.2 Giao diện mạng > 3.2.2 Ghép nối PLC > Module giao diện mạng
+Giao diện bus cho PLC với module truyền thông",prior_transcription_evidence_only
+diagram,fig_3_13,131,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.2 Giao diện mạng > 3.2.2 Ghép nối PLC > Module giao diện mạng
+Ví dụ sơ đồ bề mặt các module giao diện mạng",prior_transcription_evidence_only
+diagram,fig_3_14,132,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.2 Giao diện mạng > 3.2.2 Ghép nối PLC > CPU tích hợp giao diện mạng
+Sử dụng CPU tích hợp giao diện PROFIBUS-DP",prior_transcription_evidence_only
+diagram,fig_3_15,132,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.2 Giao diện mạng > 3.2.2 Ghép nối PLC > CPU tích hợp giao diện mạng
+Ví dụ cấu hình mạng PLC hỗn hợp",prior_transcription_evidence_only
+diagram,fig_3_16,134,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.2 Giao diện mạng > 3.2.3 Ghép nối PC > Card giao diện mạng
+Card giao diện PROFIBUS CP5412 (Siemens)",prior_transcription_evidence_only
+diagram,fig_3_17,135,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.2 Giao diện mạng > 3.2.3 Ghép nối PC > Bộ thích ứng mạng qua cổng nối tiếp/song song
+Ghép nối PC với bus trường qua cổng RS-232",prior_transcription_evidence_only
+diagram,fig_3_18,136,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.2 Giao diện mạng > 3.2.4 Ghép nối vào/ra phân tán
+Ghép nối vào/ra phân tán qua module giao diện DP",prior_transcription_evidence_only
+diagram,fig_3_19,136,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.2 Giao diện mạng > 3.2.5 Ghép nối các thiết bị trường
+Ghép nối thiết bị trường sử dụng DeviceNet module",prior_transcription_evidence_only
+diagram,fig_3_20,137,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.2 Giao diện mạng > 3.2.5 Ghép nối các thiết bị trường
+Ghép nối thiết bị trường tích hợp giao diện DeviceNet",prior_transcription_evidence_only
+diagram,fig_3_21,137,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.2 Giao diện mạng > 3.2.5 Ghép nối các thiết bị trường
+Kích cỡ bản vi mạch giao diện nối bus trường so với đồng 1 Euro (hình ảnh chụp sản phẩm của hãng Bürkert)",prior_transcription_evidence_only
+diagram,fig_3_22,138,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.3 Phần mềm trong hệ thống mạng
+Quan hệ giữa các phần mềm trong hệ thống mạng",prior_transcription_evidence_only
+diagram,fig_3_23,142,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.4 Thiết bị liên kết mạng > 3.4.1 Bộ lặp
+Repeater trong mô hình OSI",prior_transcription_evidence_only
+diagram,fig_3_24,143,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.4 Thiết bị liên kết mạng > 3.4.2 Cầu nối
+Bridge trong mô hình OSI",prior_transcription_evidence_only
+diagram,fig_3_25,144,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.4 Thiết bị liên kết mạng > 3.4.3 Router
+Router trong mô hình OSI",prior_transcription_evidence_only
+diagram,fig_3_26,145,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.4 Thiết bị liên kết mạng > 3.4.4 Gateway
+Gateway trong mô hình OSI",prior_transcription_evidence_only
+diagram,fig_3_27,146,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.5 Các linh kiện mạng khác > Bộ nối (*connector*)
+Một bộ nối PROFIBUS (Sub-D)",prior_transcription_evidence_only
+diagram,fig_3_28,147,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.5 Các linh kiện mạng khác > Bộ chia (*hub*)
+Nguyên tắc làm việc của bộ chia và bộ chuyển mạch",prior_transcription_evidence_only
+diagram,fig_4_1,150,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.1 Kiến trúc giao thức
+Kiến trúc giao thức của PROFIBUS",prior_transcription_evidence_only
+diagram,fig_4_2,154,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.3 Truy nhập bus
+Cấu hình Multi-Master trong PROFIBUS",prior_transcription_evidence_only
+diagram,fig_4_3,156,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.4 Dịch vụ truyền dữ liệu
+Các dịch vụ truyền dữ liệu PROFIBUS",prior_transcription_evidence_only
+diagram,fig_4_4,158,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.5 Cấu trúc bức điện
+Ký tự khung UART sử dụng trong PROFIBUS",prior_transcription_evidence_only
+diagram,fig_4_5,159,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.6 PROFIBUS-FMS
+Kiến trúc FMS trong mô hình OSI",prior_transcription_evidence_only
+diagram,fig_4_6,163,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.6 PROFIBUS-FMS > Quan hệ giao tiếp
+Các kiểu quan hệ giao tiếp PROFIBUS",prior_transcription_evidence_only
+diagram,fig_4_7,169,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.7 PROFIBUS-DP > Trao đổi dữ liệu tuần hoàn
+Nguyên tắc trao đổi dữ liệu tuần hoàn Master/Slave",prior_transcription_evidence_only
+diagram,fig_4_8,171,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.7 PROFIBUS-DP > Giao tiếp trực tiếp giữa các trạm tớ (DXB)
+Giao tiếp trực tiếp giữa các trạm tớ",prior_transcription_evidence_only
+diagram,fig_4_9,173,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.8 PROFIBUS-PA > Kiến trúc giao thức
+Cấu hình ghép nối PROFIBUS-DP/PA",prior_transcription_evidence_only
+diagram,fig_4_10,177,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.2 CAN > 4.2.1 Kiến trúc giao thức
+Phạm vi định nghĩa của CAN trong mô hình OSI",prior_transcription_evidence_only
+diagram,fig_4_11,180,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.2 CAN > 4.2.4 Cấu trúc bức điện > Khung dữ liệu / yêu cầu dữ liệu
+Cấu trúc khung dữ liệu ở CAN",prior_transcription_evidence_only
+diagram,fig_4_12,182,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.2 CAN > 4.2.4 Cấu trúc bức điện > Khung lỗi
+Cấu trúc khung lỗi ở CAN",prior_transcription_evidence_only
+diagram,fig_4_13,183,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.2 CAN > 4.2.4 Cấu trúc bức điện > Khung quá tải
+Cấu trúc khung quá tải ở CAN",prior_transcription_evidence_only
+diagram,fig_4_14,191,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.3 DeviceNet > 4.3.2 Mô hình đối tượng
+Mô hình đối tượng một trạm thiết bị DeviceNet",prior_transcription_evidence_only
+diagram,fig_4_15,192,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.3 DeviceNet > 4.3.3 Mô hình địa chỉ
+Nguyên tắc định địa chỉ thuộc tính và dịch vụ DeviceNet",prior_transcription_evidence_only
+diagram,fig_4_16,199,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.4 Modbus > 4.4.1 Cơ chế giao tiếp > Chu trình yêu cầu-đáp ứng
+Chu trình yêu cầu-đáp ứng Modbus",prior_transcription_evidence_only
+diagram,fig_4_17,201,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.4 Modbus > 4.4.3 Cấu trúc bức điện > Khung ASCII
+Khung thông báo Modbus chế độ ASCII",prior_transcription_evidence_only
+diagram,fig_4_18,202,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.4 Modbus > 4.4.3 Cấu trúc bức điện > Khung RTU
+Khung thông báo Modbus chế độ RTU",prior_transcription_evidence_only
+diagram,fig_4_19,206,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.4 Modbus > 4.4.5 Modbus Plus > Khung Modbus trên mạng Modbus Plus
+Khung thông báo Modbus trên Modbus Plus",prior_transcription_evidence_only
+diagram,fig_4_20,209,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.5 INTERBUS > 4.5.1 Kiến trúc giao thức
+Kiến trúc giao thức INTERBUS",prior_transcription_evidence_only
+diagram,fig_4_21,210,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.5 INTERBUS > 4.5.2 Cấu trúc mạng và kỹ thuật truyền dẫn
+Cấu trúc mạng INTERBUS tiêu biểu",prior_transcription_evidence_only
+diagram,fig_4_22,212,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.5 INTERBUS > 4.5.3 Cơ chế giao tiếp
+Nguyên tắc làm việc của INTERBUS",prior_transcription_evidence_only
+diagram,fig_4_23,213,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.5 INTERBUS > 4.5.3 Cơ chế giao tiếp
+Giao thức truyền INTERBUS",prior_transcription_evidence_only
+diagram,fig_4_24,214,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.5 INTERBUS > 4.5.4 Cấu trúc bức điện
+Cấu trúc khung giao thức INTERBUS (lớp 2)",prior_transcription_evidence_only
+diagram,fig_4_25,215,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.5 INTERBUS > 4.5.4 Cấu trúc bức điện
+Cấu trúc bức điện INTERBUS (lớp 1)",prior_transcription_evidence_only
+diagram,fig_4_26,219,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.6 AS-i
+Ghép nối cảm biến và cơ cấu chấp hành số với AS-i",prior_transcription_evidence_only
+diagram,fig_4_27,220,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.6 AS-i > 4.6.2 Cấu trúc mạng và cáp truyền
+Nguyên tắc ghép nối thiết bị trong một hệ AS-i",prior_transcription_evidence_only
+diagram,fig_4_28,221,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.6 AS-i > 4.6.2 Cấu trúc mạng và cáp truyền
+Ví dụ cấu hình mạng AS-i",prior_transcription_evidence_only
+diagram,fig_4_29,223,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.6 AS-i > 4.6.4 Cấu trúc bức điện
+Cấu trúc bức điện AS-i",prior_transcription_evidence_only
+diagram,fig_4_30,223,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.6 AS-i > 4.6.4 Cấu trúc bức điện
+Cấu trúc các lệnh gọi từ trạm chủ AS-i",prior_transcription_evidence_only
+diagram,fig_4_31,224,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.6 AS-i > 4.6.5 Mã hóa bit
+Mã hóa đường truyền AS-i sử dụng phương pháp APM",prior_transcription_evidence_only
+diagram,fig_4_32,228,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.7 Foundation Fieldbus > 4.7.1 Kiến trúc giao thức
+Kiến trúc giao thức Foundation Fieldbus",prior_transcription_evidence_only
+diagram,fig_4_33,229,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.7 Foundation Fieldbus > 4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn
+Các cấu trúc mạng Foundation Fieldbus",prior_transcription_evidence_only
+diagram,fig_4_34,230,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.7 Foundation Fieldbus > 4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn
+Các tín hiệu trong mạng Foundation Fieldbus",prior_transcription_evidence_only
+diagram,fig_4_35,232,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.7 Foundation Fieldbus > 4.7.3 Cơ chế giao tiếp
+Các cơ chế giao tiếp trong Foundation Fieldbus",prior_transcription_evidence_only
+diagram,fig_4_36,233,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.7 Foundation Fieldbus > 4.7.4 Cấu trúc bức điện
+Cấu trúc bức điện trong Foundation Fieldbus",prior_transcription_evidence_only
+diagram,fig_4_37,233,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.7 Foundation Fieldbus > 4.7.4 Cấu trúc bức điện
+Mã hóa các ô khởi đầu và ngăn cách trong bức điện Foundation Fieldbus",prior_transcription_evidence_only
+diagram,fig_4_38,235,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.7 Foundation Fieldbus > 4.7.5 Dịch vụ giao tiếp > Fieldbus Message Specification (FMS)
+Các thiết bị trường ảo tiêu biểu trong Foundation Fieldbus",prior_transcription_evidence_only
+diagram,fig_4_39,237,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.7 Foundation Fieldbus > 4.7.6 Khối chức năng ứng dụng > Khối biến đổi
+Ví dụ các khối chức năng trong một vòng kín điều khiển",prior_transcription_evidence_only
+diagram,fig_4_40,238,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.7 Foundation Fieldbus > 4.7.6 Khối chức năng ứng dụng > Khối biến đổi
+Mô tả các khối chức năng ứng dụng",prior_transcription_evidence_only
+diagram,fig_4_41,239,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.8 Ethernet > 4.8.1 Kiến trúc giao thức
+Ethernet/IEEE 802.3 trong tập chuẩn IEEE 802",prior_transcription_evidence_only
+diagram,fig_4_42,241,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.8 Ethernet > 4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn
+Ba kiểu mạng Ethernet với cáp đồng trục và đôi dây xoắn",prior_transcription_evidence_only
+diagram,fig_4_43,243,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.8 Ethernet > 4.8.4 Cấu trúc bức điện
+Cấu trúc khung MAC theo IEEE 802.3/Ethernet",prior_transcription_evidence_only
+diagram,fig_4_44,246,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.8 Ethernet > 4.8.6 Hiệu suất đường truyền và tính năng thời gian thực
+Hiệu suất đường truyền Ethernet 10 Mbit/s",prior_transcription_evidence_only
+diagram,fig_4_45,247,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.8 Ethernet > 4.8.7 Mạng LAN 802.3 chuyển mạch
+Sử dụng bộ lặp trong mạng LAN 802.3 chuyển mạch",prior_transcription_evidence_only
+diagram,fig_4_46,250,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.8 Ethernet > 4.8.9 High Speed Ethernet > Cấp phát địa chỉ động
+Kiến trúc giao thức HSE",prior_transcription_evidence_only
+diagram,fig_4_47,251,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.8 Ethernet > 4.8.9 High Speed Ethernet > Khối chức năng linh hoạt
+Một cấu hình dự phòng HSE tiêu biểu",prior_transcription_evidence_only
+diagram,fig_5_1,262,"Mục: Chương 5: Một số vấn đề trong tích hợp hệ thống > 5.3 Một số chuẩn phần mềm tích hợp hệ thống > 5.3.1 Chuẩn IEC 61131-5 > Dịch vụ giao tiếp
+Mô hình giao tiếp mạng theo IEC 61131",prior_transcription_evidence_only
+diagram,fig_5_2,266,"Mục: Chương 5: Một số vấn đề trong tích hợp hệ thống > 5.3 Một số chuẩn phần mềm tích hợp hệ thống > 5.3.2 OPC (OLE for Process Control) > Tổng quan về kiến trúc OPC
+Kiến trúc sơ lược của OPC",prior_transcription_evidence_only
+diagram,fig_5_3,267,"Mục: Chương 5: Một số vấn đề trong tích hợp hệ thống > 5.3 Một số chuẩn phần mềm tích hợp hệ thống > 5.3.2 OPC (OLE for Process Control) > OPC Custom Interfaces
+OPC Custom Interfaces",prior_transcription_evidence_only
+diagram,vis_p051_001,51,"Mục: Chương 2: Cơ sở kỹ thuật > 2.4 Kiến trúc giao thức > 2.4.2 Giao thức > Giao thức HDLC
+HDLC — cấu trúc khung",prior_transcription_evidence_only
+diagram,vis_p052_002,52,"Mục: Chương 2: Cơ sở kỹ thuật > 2.4 Kiến trúc giao thức > 2.4.2 Giao thức > Giao thức HDLC
+HDLC — các định dạng trường điều khiển và chú giải",prior_transcription_evidence_only
+diagram,vis_p052_003,52,"Mục: Chương 2: Cơ sở kỹ thuật > 2.4 Kiến trúc giao thức > 2.4.2 Giao thức > Giao thức UART
+UART — khung ký tự, LSB/MSB",prior_transcription_evidence_only
+diagram,vis_p068_004,68,"Mục: Chương 2: Cơ sở kỹ thuật > 2.4 Kiến trúc giao thức > 2.4.6 Chuẩn MMS
+Bảng 2.1 — nhóm dịch vụ MMS",prior_transcription_evidence_only
+diagram,vis_p083_005,83,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.1 Đặt vấn đề > Thời gian trung bình giữa hai lần lỗi
+Ví dụ quan hệ R và T_MTBF",prior_transcription_evidence_only
+diagram,vis_p086_006,86,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.3 Bit chẵn lẻ 2 chiều
+Parity hai chiều — bảng thứ nhất",prior_transcription_evidence_only
+diagram,vis_p086_007,86,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.3 Bit chẵn lẻ 2 chiều
+Parity hai chiều — bảng thứ hai",prior_transcription_evidence_only
+diagram,vis_p087_008,87,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.3 Bit chẵn lẻ 2 chiều
+Parity hai chiều — bảng thứ ba",prior_transcription_evidence_only
+diagram,vis_p087_009,87,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.3 Bit chẵn lẻ 2 chiều
+Parity hai chiều — bảng thứ tư",prior_transcription_evidence_only
+diagram,vis_p102_010,102,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.2 RS-232 > Đặc tính điện học
+Bảng 2.2 — thông số RS-232",prior_transcription_evidence_only
+diagram,vis_p105_011,105,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.3 RS-422
+Bảng 2.3 — thông số RS-422 và chú thích thời gian bit",prior_transcription_evidence_only
+diagram,vis_p106_012,106,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.4 RS-485 > Đặc tính điện học
+Bảng 2.4 — thông số RS-485",prior_transcription_evidence_only
+diagram,vis_p114_013,114,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.5 MBP (IEC 1158-2)
+Bảng 2.5 — đặc tính MBP",prior_transcription_evidence_only
+diagram,vis_p114_014,114,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.5 MBP (IEC 1158-2)
+Bảng 2.6 — nguồn IEC 1158-2",prior_transcription_evidence_only
+diagram,vis_p115_015,115,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.5 MBP (IEC 1158-2)
+Bảng 2.7 — chiều dài cáp dẫn điện",prior_transcription_evidence_only
+diagram,vis_p120_016,120,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn > 3.1.1 Đôi dây xoắn
+Bảng 3.1 — cáp STP theo AWG",prior_transcription_evidence_only
+diagram,vis_p125_017,125,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn > 3.1.3 Cáp quang
+Bảng 3.2 — các loại sợi thủy tinh, sơ đồ tia sáng",prior_transcription_evidence_only
+diagram,vis_p152_018,152,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.2 Cấu trúc mạng và kỹ thuật truyền dẫn > Truyền dẫn với RS-485
+Bảng 4.1: Chiều dài tối đa của một đoạn mạng PROFIBUS (cáp STP loại A)",prior_transcription_evidence_only
+diagram,vis_p157_019,157,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.5 Cấu trúc bức điện
+PROFIBUS — bốn cấu trúc khung SD1/SD3/SD2/SD4",prior_transcription_evidence_only
+diagram,vis_p157_020,157,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.5 Cấu trúc bức điện
+Bảng 4.2 — ý nghĩa trường FDL",prior_transcription_evidence_only
+diagram,vis_p161_021,161,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.6 PROFIBUS-FMS > Mô tả đối tượng
+PROFIBUS-FMS — cấu trúc mô tả đối tượng",prior_transcription_evidence_only
+diagram,vis_p162_022,162,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.6 PROFIBUS-FMS > Mô tả đối tượng
+Bảng 4.3 — kiểu dữ liệu FMS",prior_transcription_evidence_only
+diagram,vis_p164_023,164,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.6 PROFIBUS-FMS > Dịch vụ truyền thông
+Bảng 4.4 — dịch vụ FMS, phần 1",prior_transcription_evidence_only
+diagram,vis_p165_024,165,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.1 PROFIBUS > 4.1.6 PROFIBUS-FMS > Dịch vụ truyền thông
+Bảng 4.4 — dịch vụ FMS, phần tiếp theo",prior_transcription_evidence_only
+diagram,vis_p193_025,193,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.3 DeviceNet > 4.3.4 Cấu trúc bức điện
+Bảng 4.5 — mã căn cước DeviceNet",prior_transcription_evidence_only
+diagram,vis_p194_026,194,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.3 DeviceNet > 4.3.5 Dịch vụ thông báo
+Bảng 4.6 — mã căn cước DeviceNet trong giao tiếp chủ/tớ",prior_transcription_evidence_only
+diagram,vis_p195_027,195,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.3 DeviceNet > 4.3.5 Dịch vụ thông báo
+Bảng 4.7 — dịch vụ thông báo hiện DeviceNet",prior_transcription_evidence_only
+diagram,vis_p200_028,200,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.4 Modbus > 4.4.2 Chế độ truyền > Chế độ ASCII
+Modbus ASCII — khung ký tự 7 bit",prior_transcription_evidence_only
+diagram,vis_p200_029,200,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.4 Modbus > 4.4.2 Chế độ truyền > Chế độ RTU
+Modbus RTU — khung ký tự 8 bit",prior_transcription_evidence_only
+diagram,vis_p204_030,204,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.4 Modbus > 4.4.3 Cấu trúc bức điện > Dữ liệu
+Bảng 4.8 — mã hàm Modbus được hỗ trợ",prior_transcription_evidence_only
+diagram,vis_p229_031,229,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.7 Foundation Fieldbus > 4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn
+Bảng 4.9 — cáp Foundation Fieldbus",prior_transcription_evidence_only
+diagram,vis_p240_032,240,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.8 Ethernet > 4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn
+Bảng 4.10 — cáp Ethernet thông dụng",prior_transcription_evidence_only
+diagram,vis_p248_033,248,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.8 Ethernet > 4.8.8 Fast Ethernet
+Bảng 4.11 — cáp Fast Ethernet",prior_transcription_evidence_only
+diagram,vis_p252_034,252,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.8 Ethernet > 4.8.11 Ghi chú và tài liệu tham khảo
+Bảng 4.12 — Industrial Ethernet và Ethernet văn phòng",prior_transcription_evidence_only
+diagram,vis_p262_035,262,"Mục: Chương 5: Một số vấn đề trong tích hợp hệ thống > 5.3 Một số chuẩn phần mềm tích hợp hệ thống > 5.3.1 Chuẩn IEC 61131-5 > Dịch vụ giao tiếp
+Bảng 5.1 — dịch vụ giao tiếp cho PLC",prior_transcription_evidence_only
+diagram,vis_p263_036,263,"Mục: Chương 5: Một số vấn đề trong tích hợp hệ thống > 5.3 Một số chuẩn phần mềm tích hợp hệ thống > 5.3.1 Chuẩn IEC 61131-5 > Dịch vụ giao tiếp
+Bảng 5.2 — khối chức năng giao tiếp CFB",prior_transcription_evidence_only
+diagram,vis_p033_037,33,"Mục: Chương 2: Cơ sở kỹ thuật > 2.1 Các khái niệm cơ bản > 2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu > Thời gian bit/Chu kỳ bit
+Chu kỳ bit T_B",prior_transcription_evidence_only
+diagram,vis_p034_038,34,"Mục: Chương 2: Cơ sở kỹ thuật > 2.1 Các khái niệm cơ bản > 2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu > Thời gian lan truyền tín hiệu
+Lan truyền tín hiệu — T_S, k, công thức theo chiều dài",prior_transcription_evidence_only
+diagram,vis_p079_039,79,"Mục: Chương 2: Cơ sở kỹ thuật > 2.5 Truy nhập bus > 2.5.5 CSMA/CD > Điều kiện ràng buộc
+Điều kiện ràng buộc CSMA/CD",prior_transcription_evidence_only
+diagram,vis_p081_040,81,"Mục: Chương 2: Cơ sở kỹ thuật > 2.5 Truy nhập bus > 2.5.6 CSMA/CA > Điều kiện ràng buộc
+Điều kiện thời gian bit CSMA/CA",prior_transcription_evidence_only
+diagram,vis_p083_041,83,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.1 Đặt vấn đề > Thời gian trung bình giữa hai lần lỗi
+MTBF — công thức và định nghĩa biến",prior_transcription_evidence_only
+diagram,vis_p084_042,84,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.1 Đặt vấn đề > Hiệu suất truyền dữ liệu
+Hiệu suất truyền dữ liệu — E, m, n, p",prior_transcription_evidence_only
+diagram,vis_p088_043,88,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.4 CRC > Nguyên tắc cơ bản của phương pháp CRC
+Phép trừ không nhớ trong CRC",prior_transcription_evidence_only
+diagram,vis_p099_044,99,"Mục: Chương 2: Cơ sở kỹ thuật > 2.8 Kỹ thuật truyền dẫn > 2.8.1 Phương thức truyền dẫn tín hiệu > Truyền dẫn chênh lệch đối xứng
+Điện áp chế độ chung V_CM",prior_transcription_evidence_only
+diagram,vis_p117_045,117,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn
+Tốc độ bit tối đa theo băng thông và mức tín hiệu",prior_transcription_evidence_only
+diagram,vis_p118_046,118,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn
+Tốc độ bit tối đa có nhiễu",prior_transcription_evidence_only
+diagram,vis_p123_047,123,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn > 3.1.3 Cáp quang
+Điều kiện góc phản xạ toàn phần",prior_transcription_evidence_only
+diagram,vis_p123_048,123,"Mục: Chương 3: Các thành phần hệ thống mạng > 3.1 Phương tiện truyền dẫn > 3.1.3 Cáp quang
+Điều kiện góc mở của sợi quang",prior_transcription_evidence_only
+diagram,vis_p181_049,181,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.2 CAN > 4.2.4 Cấu trúc bức điện > Khung dữ liệu / yêu cầu dữ liệu
+Đa thức phát CRC của CAN",prior_transcription_evidence_only
+diagram,vis_p226_050,226,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.6 AS-i > 4.6.6 Bảo toàn dữ liệu
+Ba ví dụ thời gian chu kỳ AS-i",prior_transcription_evidence_only
+diagram,vis_p244_051,244,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.8 Ethernet > 4.8.4 Cấu trúc bức điện
+Ràng buộc chiều dài khung Ethernet",prior_transcription_evidence_only
+diagram,vis_p244_052,244,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.8 Ethernet > 4.8.4 Cấu trúc bức điện
+Đa thức CRC-32 của Ethernet",prior_transcription_evidence_only
+diagram,vis_p245_053,245,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.8 Ethernet > 4.8.6 Hiệu suất đường truyền và tính năng thời gian thực
+Hiệu suất tối ưu Ethernet",prior_transcription_evidence_only
+diagram,vis_p085_054,85,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.2 Bit chẵn lẻ (Parity bit)
+Ví dụ parity chẵn — dãy bit nguyên bản và dãy bit gửi",prior_transcription_evidence_only
+diagram,vis_p088_055,88,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.4 CRC
+CRC — ví dụ biểu diễn đa thức, nhị phân và octal",prior_transcription_evidence_only
+diagram,vis_p089_056,89,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.4 CRC > Ví dụ minh họa
+CRC — ví dụ phép chia đa thức nhị phân theo cột và phần dư",prior_transcription_evidence_only
+diagram,vis_p090_057,90,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.5 Nhồi bit (Bit Stuffing)
+Bit stuffing — ví dụ chèn bit (phần đầu)",prior_transcription_evidence_only
+diagram,vis_p091_058,91,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.5 Nhồi bit (Bit Stuffing)
+Bit stuffing — ví dụ phần tiếp theo",prior_transcription_evidence_only
+diagram,vis_p240_059,240,"Mục: Chương 4: Các hệ thống bus tiêu biểu > 4.8 Ethernet > 4.8.2 Cấu trúc mạng và kỹ thuật truyền dẫn
+Sơ đồ giải nghĩa ký hiệu 10BASE5",prior_transcription_evidence_only
+diagram,vis_p033_060,33,"Mục: Chương 2: Cơ sở kỹ thuật > 2.1 Các khái niệm cơ bản > 2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu > Tốc độ truyền và tốc độ bit
+Tốc độ bit v = f × n và ví dụ mã hóa bit",prior_transcription_evidence_only
+diagram,vis_p084_061,84,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.1 Đặt vấn đề > Hiệu suất truyền dữ liệu
+Ví dụ 1–3 hiệu suất truyền dữ liệu (phần đầu)",prior_transcription_evidence_only
+diagram,vis_p085_062,85,"Mục: Chương 2: Cơ sở kỹ thuật > 2.6 Bảo toàn dữ liệu > 2.6.1 Đặt vấn đề > Hiệu suất truyền dữ liệu
+Ví dụ 3 hiệu suất truyền dữ liệu (phần tiếp)",prior_transcription_evidence_only
+rule,bus_deterministic,71,Truy nhập bus,structured_evidence_review_required
+rule,master_slave,72,Master/Slave,structured_evidence_review_required
+rule,polling,"72,73",Master/Slave,structured_evidence_review_required
+rule,tdma,74,TDMA,structured_evidence_review_required
+rule,token,76,Token Passing,structured_evidence_review_required
+rule,nrz,93,NRZ,structured_evidence_review_required
+rule,rz,94,RZ,structured_evidence_review_required
+rule,manchester,94,Manchester,structured_evidence_review_required
+rule,rs485_distance,109,RS-485,structured_evidence_review_required
+rule,rs485_two_wire,"109,110",RS-485,structured_evidence_review_required
+rule,rs485_termination,"108,110,111",RS-485,structured_evidence_review_required
+rule,mbp_supply,113,MBP/FISCO,structured_evidence_review_required
+rule,mbp_fde,114,MBP,structured_evidence_review_required
+rule,driver,138,Giao diện mạng,structured_evidence_review_required
+rule,bridge,143,Bridge,structured_evidence_review_required
+rule,router,144,Router,structured_evidence_review_required
+rule,hub,147,Hub,structured_evidence_review_required
+rule,switch,"147,247",Switch,structured_evidence_review_required
+rule,profibus_topology,"151,152",PROFIBUS RS-485,structured_evidence_review_required
+rule,profibus_access,"154,155",PROFIBUS,structured_evidence_review_required
+rule,can_identifier,"178,183",CAN,structured_evidence_review_required
+rule,can_arbitration,"183,184",CAN,structured_evidence_review_required
+rule,can_stuffing,184,CAN,structured_evidence_review_required
+rule,can_error,184,CAN,structured_evidence_review_required
+rule,devicenet,189,DeviceNet,structured_evidence_review_required
+rule,modbus_ascii,"200,205",Modbus ASCII,structured_evidence_review_required
+rule,modbus_rtu,"202,205",Modbus RTU,structured_evidence_review_required
+rule,modbus_plus,"205,206",Modbus Plus,structured_evidence_review_required
+rule,interbus,"210,211,213",INTERBUS,structured_evidence_review_required
+rule,asi,"222,223",AS-i,structured_evidence_review_required
+rule,asi_layer,"219,225",AS-i,structured_evidence_review_required
+rule,ff_access,231,Foundation Fieldbus,structured_evidence_review_required
+rule,ff_resource,236,Foundation Fieldbus,structured_evidence_review_required
+rule,eth_type,244,Ethernet vs IEEE 802.3,structured_evidence_review_required
+rule,eth_minframe,244,IEEE 802.3,structured_evidence_review_required
+rule,eth_beb,"244,245",Ethernet CSMA/CD,structured_evidence_review_required
+rule,opc_interfaces,"267,268",OPC,structured_evidence_review_required

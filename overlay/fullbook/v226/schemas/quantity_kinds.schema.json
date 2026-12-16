@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai4industry.invalid/knowledge/v3.1/quantity_kinds.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "3.1.0"
+    },
+    "physical_dimension_policy": {
+      "type": "string"
+    },
+    "conventions": {
+      "type": "array"
+    },
+    "forbidden_implicit_equivalences": {
+      "type": "array"
+    },
+    "numeric_policy": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "physical_dimension_policy",
+    "conventions",
+    "forbidden_implicit_equivalences",
+    "numeric_policy"
+  ],
+  "additionalProperties": true
+}

@@ -1,0 +1,1848 @@
+{
+  "schema_version": "3.1.0",
+  "records": [
+    {
+      "id": "frame_plus_propagation",
+      "nodes": [
+        {
+          "id": "n1",
+          "formula_id": "frame_time",
+          "operation_kind": "algebraic",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "payload",
+              "quantity_kind": "bits",
+              "physical_dimension": "dimensionless_information",
+              "unit": "bit",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "overhead",
+              "quantity_kind": "bits",
+              "physical_dimension": "dimensionless_information",
+              "unit": "bit",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "rate",
+              "quantity_kind": "rate",
+              "physical_dimension": "time^-1",
+              "unit": "bit/s",
+              "datatype": "quantity"
+            }
+          ],
+          "output_slot": "tx_seconds",
+          "output_type": {
+            "slot": "result",
+            "unit": "s",
+            "quantity_kind": "time",
+            "datatype": "numeric",
+            "physical_dimension": "time",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "payload": "external:payload",
+            "overhead": "external:overhead",
+            "rate": "external:rate"
+          },
+          "conditions": [
+            "same transmission path; delays sequential; other delay must be explicit"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b00105",
+              "b00106",
+              "b00108",
+              "b00109"
+            ],
+            "pdf_pages": [
+              33
+            ],
+            "heading_paths": [
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.1 Các khái niệm cơ bản",
+                "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+                "Tốc độ truyền và tốc độ bit"
+              ],
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.1 Các khái niệm cơ bản",
+                "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+                "Thời gian bit/Chu kỳ bit"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_33.png"
+            ]
+          }
+        },
+        {
+          "id": "n2",
+          "formula_id": "prop_delay",
+          "operation_kind": "algebraic",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "length",
+              "quantity_kind": "length",
+              "physical_dimension": "length",
+              "unit": "m",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "speed",
+              "quantity_kind": "speed",
+              "physical_dimension": "length*time^-1",
+              "unit": "m/s",
+              "datatype": "quantity"
+            }
+          ],
+          "output_slot": "prop_seconds",
+          "output_type": {
+            "slot": "result",
+            "unit": "s",
+            "quantity_kind": "time",
+            "datatype": "numeric",
+            "physical_dimension": "time",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "length": "external:length",
+            "speed": "external:speed"
+          },
+          "conditions": [
+            "same transmission path; delays sequential; other delay must be explicit"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b00113"
+            ],
+            "pdf_pages": [
+              34
+            ],
+            "heading_paths": [
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.1 Các khái niệm cơ bản",
+                "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+                "Thời gian lan truyền tín hiệu"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_34.png"
+            ]
+          }
+        },
+        {
+          "id": "n3",
+          "formula_id": "total_delay",
+          "operation_kind": "algebraic",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "frame_time",
+              "quantity_kind": "time",
+              "physical_dimension": "time",
+              "unit": "s",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "propagation",
+              "quantity_kind": "time",
+              "physical_dimension": "time",
+              "unit": "s",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "other_delay",
+              "quantity_kind": "time",
+              "physical_dimension": "time",
+              "unit": "s",
+              "datatype": "quantity"
+            }
+          ],
+          "output_slot": "total_seconds",
+          "output_type": {
+            "slot": "result",
+            "unit": "s",
+            "quantity_kind": "time",
+            "datatype": "numeric",
+            "physical_dimension": "time",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "frame_time": "n1.result",
+            "propagation": "n2.result",
+            "other_delay": "external:other_delay"
+          },
+          "conditions": [
+            "same transmission path; delays sequential; other delay must be explicit"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b00108",
+              "b00113"
+            ],
+            "pdf_pages": [
+              33,
+              34
+            ],
+            "heading_paths": [
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.1 Các khái niệm cơ bản",
+                "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+                "Thời gian bit/Chu kỳ bit"
+              ],
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.1 Các khái niệm cơ bản",
+                "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+                "Thời gian lan truyền tín hiệu"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_33.png",
+              "evidence_pages/pdf_34.png"
+            ]
+          }
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "n1",
+          "source_slot": "result",
+          "target_node": "n3",
+          "target_slot": "frame_time",
+          "source_kind": "time",
+          "target_kind": "time",
+          "adapter_id": "identity_exact_kind",
+          "scope_relation": "explicit verified same target or declared relationship"
+        },
+        {
+          "source_node": "n2",
+          "source_slot": "result",
+          "target_node": "n3",
+          "target_slot": "propagation",
+          "source_kind": "time",
+          "target_kind": "time",
+          "adapter_id": "identity_exact_kind",
+          "scope_relation": "explicit verified same target or declared relationship"
+        }
+      ],
+      "conditions": [
+        "same transmission path; delays sequential; other delay must be explicit"
+      ],
+      "status": "template_not_executable_until_external_slots_bound",
+      "automatic_answer_allowed": false,
+      "external_slots": {
+        "payload": {
+          "quantity_kind": "bits",
+          "unit": "bit",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "overhead": {
+          "quantity_kind": "bits",
+          "unit": "bit",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "rate": {
+          "quantity_kind": "rate",
+          "unit": "bit/s",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "length": {
+          "quantity_kind": "length",
+          "unit": "m",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "speed": {
+          "quantity_kind": "speed",
+          "unit": "m/s",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "other_delay": {
+          "quantity_kind": "time",
+          "unit": "s",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        }
+      },
+      "output_nodes": [
+        "n3"
+      ],
+      "notes": "No automatic relation, no implicit zero, no execution authority; nodes without formula_id require Core operation. Separate outputs must not be summed without requested intent."
+    },
+    {
+      "id": "dielectric_propagation",
+      "nodes": [
+        {
+          "id": "n1",
+          "formula_id": "velocity_factor",
+          "operation_kind": "algebraic",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "epsilon",
+              "quantity_kind": "relative_permittivity",
+              "physical_dimension": "dimensionless",
+              "unit": "1",
+              "datatype": "quantity"
+            }
+          ],
+          "output_slot": "k",
+          "output_type": {
+            "slot": "result",
+            "unit": "1",
+            "quantity_kind": "velocity_factor",
+            "datatype": "numeric",
+            "physical_dimension": "dimensionless",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "epsilon": "external:epsilon"
+          },
+          "conditions": [
+            "relative permittivity model; no double application of k"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b00115"
+            ],
+            "pdf_pages": [
+              34
+            ],
+            "heading_paths": [
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.1 Các khái niệm cơ bản",
+                "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+                "Thời gian lan truyền tín hiệu"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_34.png"
+            ]
+          }
+        },
+        {
+          "id": "n2",
+          "formula_id": "prop_dielectric",
+          "operation_kind": "algebraic",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "length",
+              "quantity_kind": "length",
+              "physical_dimension": "length",
+              "unit": "m",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "epsilon",
+              "quantity_kind": "relative_permittivity",
+              "physical_dimension": "dimensionless",
+              "unit": "1",
+              "datatype": "quantity"
+            }
+          ],
+          "output_slot": "delay_seconds",
+          "output_type": {
+            "slot": "result",
+            "unit": "s",
+            "quantity_kind": "time",
+            "datatype": "numeric",
+            "physical_dimension": "time",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "length": "external:length",
+            "epsilon": "external:epsilon"
+          },
+          "conditions": [
+            "relative permittivity model; no double application of k"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b00113",
+              "b00115"
+            ],
+            "pdf_pages": [
+              34
+            ],
+            "heading_paths": [
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.1 Các khái niệm cơ bản",
+                "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+                "Thời gian lan truyền tín hiệu"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_34.png"
+            ]
+          }
+        }
+      ],
+      "edges": [],
+      "conditions": [
+        "relative permittivity model; no double application of k"
+      ],
+      "status": "template_not_executable_until_external_slots_bound",
+      "automatic_answer_allowed": false,
+      "external_slots": {
+        "epsilon": {
+          "quantity_kind": "relative_permittivity",
+          "unit": "1",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "length": {
+          "quantity_kind": "length",
+          "unit": "m",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        }
+      },
+      "output_nodes": [
+        "n1",
+        "n2"
+      ],
+      "notes": "No automatic relation, no implicit zero, no execution authority; nodes without formula_id require Core operation. Separate outputs must not be summed without requested intent."
+    },
+    {
+      "id": "snr_db_capacity",
+      "nodes": [
+        {
+          "id": "n1",
+          "formula_id": "snr_db_to_linear",
+          "operation_kind": "algebraic",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "snr_db",
+              "quantity_kind": "snr_db",
+              "physical_dimension": "logarithmic_ratio",
+              "unit": "dB",
+              "datatype": "quantity"
+            }
+          ],
+          "output_slot": "linear_ratio",
+          "output_type": {
+            "slot": "result",
+            "unit": "1",
+            "quantity_kind": "snr_linear",
+            "datatype": "numeric",
+            "physical_dimension": "dimensionless",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "snr_db": "external:snr_db"
+          },
+          "conditions": [
+            "noisy channel; dB denotes power ratio"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b00655"
+            ],
+            "pdf_pages": [
+              118
+            ],
+            "heading_paths": [
+              [
+                "Chương 3: Các thành phần hệ thống mạng",
+                "3.1 Phương tiện truyền dẫn"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_118.png"
+            ]
+          }
+        },
+        {
+          "id": "n2",
+          "formula_id": "shannon",
+          "operation_kind": "algebraic",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "bandwidth",
+              "quantity_kind": "frequency",
+              "physical_dimension": "time^-1",
+              "unit": "Hz",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "snr_linear",
+              "quantity_kind": "snr_linear",
+              "physical_dimension": "dimensionless",
+              "unit": "1",
+              "datatype": "quantity"
+            }
+          ],
+          "output_slot": "capacity_bps",
+          "output_type": {
+            "slot": "result",
+            "unit": "bit/s",
+            "quantity_kind": "rate",
+            "datatype": "numeric",
+            "physical_dimension": "time^-1",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "snr_linear": "n1.result",
+            "bandwidth": "external:bandwidth"
+          },
+          "conditions": [
+            "noisy channel; dB denotes power ratio"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b00654",
+              "b00655"
+            ],
+            "pdf_pages": [
+              117,
+              118
+            ],
+            "heading_paths": [
+              [
+                "Chương 3: Các thành phần hệ thống mạng",
+                "3.1 Phương tiện truyền dẫn"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_117.png",
+              "evidence_pages/pdf_118.png"
+            ]
+          }
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "n1",
+          "source_slot": "result",
+          "target_node": "n2",
+          "target_slot": "snr_linear",
+          "source_kind": "snr_linear",
+          "target_kind": "snr_linear",
+          "adapter_id": "identity_exact_kind",
+          "scope_relation": "explicit verified same target or declared relationship"
+        }
+      ],
+      "conditions": [
+        "noisy channel; dB denotes power ratio"
+      ],
+      "status": "template_not_executable_until_external_slots_bound",
+      "automatic_answer_allowed": false,
+      "external_slots": {
+        "snr_db": {
+          "quantity_kind": "snr_db",
+          "unit": "dB",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "bandwidth": {
+          "quantity_kind": "frequency",
+          "unit": "Hz",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        }
+      },
+      "output_nodes": [
+        "n2"
+      ],
+      "notes": "No automatic relation, no implicit zero, no execution authority; nodes without formula_id require Core operation. Separate outputs must not be summed without requested intent."
+    },
+    {
+      "id": "modbus_rtu_wire_time",
+      "nodes": [
+        {
+          "id": "n1",
+          "formula_id": "modbus_rtu_bytes",
+          "operation_kind": "discrete_expression",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "data_bytes",
+              "quantity_kind": "byte_count",
+              "physical_dimension": "dimensionless",
+              "unit": null,
+              "datatype": "integer"
+            }
+          ],
+          "output_slot": "frame_bytes",
+          "output_type": {
+            "slot": "result",
+            "unit": "byte",
+            "quantity_kind": "byte_count",
+            "datatype": "numeric",
+            "physical_dimension": "dimensionless",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "data_bytes": "external:data_bytes"
+          },
+          "conditions": [
+            "UART settings explicit; gap not counted twice; sum only if requested"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b01198",
+              "b01221"
+            ],
+            "pdf_pages": [
+              202,
+              205
+            ],
+            "heading_paths": [
+              [
+                "Chương 4: Các hệ thống bus tiêu biểu",
+                "4.4 Modbus",
+                "4.4.3 Cấu trúc bức điện",
+                "Khung RTU"
+              ],
+              [
+                "Chương 4: Các hệ thống bus tiêu biểu",
+                "4.4 Modbus",
+                "4.4.4 Bảo toàn dữ liệu",
+                "Kiểm soát CRC"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_202.png",
+              "evidence_pages/pdf_205.png"
+            ]
+          }
+        },
+        {
+          "id": "n2",
+          "formula_id": "uart_length",
+          "operation_kind": "discrete_expression",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "start",
+              "quantity_kind": "uart_field_bit_count",
+              "physical_dimension": "dimensionless",
+              "unit": null,
+              "datatype": "integer"
+            },
+            {
+              "slot": "data",
+              "quantity_kind": "uart_field_bit_count",
+              "physical_dimension": "dimensionless",
+              "unit": null,
+              "datatype": "integer"
+            },
+            {
+              "slot": "parity",
+              "quantity_kind": "uart_field_bit_count",
+              "physical_dimension": "dimensionless",
+              "unit": null,
+              "datatype": "integer"
+            },
+            {
+              "slot": "stop",
+              "quantity_kind": "uart_field_bit_count",
+              "physical_dimension": "dimensionless",
+              "unit": null,
+              "datatype": "integer"
+            }
+          ],
+          "output_slot": "bits_per_character",
+          "output_type": {
+            "slot": "result",
+            "unit": "bit",
+            "quantity_kind": "bits_per_character",
+            "datatype": "numeric",
+            "physical_dimension": "dimensionless",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "start": "external:start",
+            "data": "external:data",
+            "parity": "external:parity",
+            "stop": "external:stop"
+          },
+          "conditions": [
+            "UART settings explicit; gap not counted twice; sum only if requested"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b00236",
+              "b01179",
+              "b01184"
+            ],
+            "pdf_pages": [
+              52,
+              200
+            ],
+            "heading_paths": [
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.4 Kiến trúc giao thức",
+                "2.4.2 Giao thức",
+                "Giao thức UART"
+              ],
+              [
+                "Chương 4: Các hệ thống bus tiêu biểu",
+                "4.4 Modbus",
+                "4.4.2 Chế độ truyền",
+                "Chế độ ASCII"
+              ],
+              [
+                "Chương 4: Các hệ thống bus tiêu biểu",
+                "4.4 Modbus",
+                "4.4.2 Chế độ truyền",
+                "Chế độ RTU"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_52.png",
+              "evidence_pages/pdf_200.png"
+            ]
+          }
+        },
+        {
+          "id": "n3",
+          "formula_id": null,
+          "operation_kind": "adapter",
+          "operation_description": "multiply explicit frame_bytes by bits_per_character",
+          "input_slots": [
+            {
+              "slot": "byte_count",
+              "quantity_kind": "byte_count"
+            },
+            {
+              "slot": "bits_per_character",
+              "quantity_kind": "bits_per_character"
+            }
+          ],
+          "output_slot": "wire_bits",
+          "output_type": {
+            "quantity_kind": "bits",
+            "unit": "bit",
+            "datatype": "quantity"
+          },
+          "bindings": {
+            "byte_count": "n1.result",
+            "bits_per_character": "n2.result"
+          },
+          "conditions": [
+            "UART settings explicit; gap not counted twice; sum only if requested"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "requires_core_implementation",
+          "source": null,
+          "operation_id": "bytes_and_uart_bits"
+        },
+        {
+          "id": "n4",
+          "formula_id": "frame_time",
+          "operation_kind": "algebraic",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "payload",
+              "quantity_kind": "bits",
+              "physical_dimension": "dimensionless_information",
+              "unit": "bit",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "overhead",
+              "quantity_kind": "bits",
+              "physical_dimension": "dimensionless_information",
+              "unit": "bit",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "rate",
+              "quantity_kind": "rate",
+              "physical_dimension": "time^-1",
+              "unit": "bit/s",
+              "datatype": "quantity"
+            }
+          ],
+          "output_slot": "tx_seconds",
+          "output_type": {
+            "slot": "result",
+            "unit": "s",
+            "quantity_kind": "time",
+            "datatype": "numeric",
+            "physical_dimension": "time",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "payload": "n3.result",
+            "overhead": "external:explicit_zero_overhead",
+            "rate": "external:rate"
+          },
+          "conditions": [
+            "UART settings explicit; gap not counted twice; sum only if requested"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b00105",
+              "b00106",
+              "b00108",
+              "b00109"
+            ],
+            "pdf_pages": [
+              33
+            ],
+            "heading_paths": [
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.1 Các khái niệm cơ bản",
+                "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+                "Tốc độ truyền và tốc độ bit"
+              ],
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.1 Các khái niệm cơ bản",
+                "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+                "Thời gian bit/Chu kỳ bit"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_33.png"
+            ]
+          }
+        },
+        {
+          "id": "n5",
+          "formula_id": "modbus_silence",
+          "operation_kind": "algebraic",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "bits_per_char",
+              "quantity_kind": "bits_per_character",
+              "physical_dimension": "dimensionless",
+              "unit": null,
+              "datatype": "integer"
+            },
+            {
+              "slot": "rate",
+              "quantity_kind": "rate",
+              "physical_dimension": "time^-1",
+              "unit": "bit/s",
+              "datatype": "quantity"
+            }
+          ],
+          "output_slot": "minimum_gap_seconds",
+          "output_type": {
+            "slot": "result",
+            "unit": "s",
+            "quantity_kind": "time",
+            "datatype": "numeric",
+            "physical_dimension": "time",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "bits_per_char": "n2.result",
+            "rate": "external:rate"
+          },
+          "conditions": [
+            "UART settings explicit; gap not counted twice; sum only if requested"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b01197",
+              "b01184"
+            ],
+            "pdf_pages": [
+              200,
+              202
+            ],
+            "heading_paths": [
+              [
+                "Chương 4: Các hệ thống bus tiêu biểu",
+                "4.4 Modbus",
+                "4.4.3 Cấu trúc bức điện",
+                "Khung RTU"
+              ],
+              [
+                "Chương 4: Các hệ thống bus tiêu biểu",
+                "4.4 Modbus",
+                "4.4.2 Chế độ truyền",
+                "Chế độ RTU"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_200.png",
+              "evidence_pages/pdf_202.png"
+            ]
+          }
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "n1",
+          "source_slot": "result",
+          "target_node": "n3",
+          "target_slot": "byte_count",
+          "source_kind": "byte_count",
+          "target_kind": "byte_count",
+          "adapter_id": "identity_exact_kind",
+          "scope_relation": "explicit verified same target or declared relationship"
+        },
+        {
+          "source_node": "n2",
+          "source_slot": "result",
+          "target_node": "n3",
+          "target_slot": "bits_per_character",
+          "source_kind": "bits_per_character",
+          "target_kind": "bits_per_character",
+          "adapter_id": "identity_exact_kind",
+          "scope_relation": "explicit verified same target or declared relationship"
+        },
+        {
+          "source_node": "n3",
+          "source_slot": "result",
+          "target_node": "n4",
+          "target_slot": "payload",
+          "source_kind": "bits",
+          "target_kind": "bits",
+          "adapter_id": "identity_exact_kind",
+          "scope_relation": "explicit verified same target or declared relationship"
+        },
+        {
+          "source_node": "n2",
+          "source_slot": "result",
+          "target_node": "n5",
+          "target_slot": "bits_per_char",
+          "source_kind": "bits_per_character",
+          "target_kind": "bits_per_character",
+          "adapter_id": "identity_exact_kind",
+          "scope_relation": "explicit verified same target or declared relationship"
+        }
+      ],
+      "conditions": [
+        "UART settings explicit; gap not counted twice; sum only if requested"
+      ],
+      "status": "template_not_executable_until_external_slots_bound",
+      "automatic_answer_allowed": false,
+      "external_slots": {
+        "data_bytes": {
+          "quantity_kind": "byte_count",
+          "unit": null,
+          "datatype": "integer",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "start": {
+          "quantity_kind": "uart_field_bit_count",
+          "unit": null,
+          "datatype": "integer",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "data": {
+          "quantity_kind": "uart_field_bit_count",
+          "unit": null,
+          "datatype": "integer",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "parity": {
+          "quantity_kind": "uart_field_bit_count",
+          "unit": null,
+          "datatype": "integer",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "stop": {
+          "quantity_kind": "uart_field_bit_count",
+          "unit": null,
+          "datatype": "integer",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "explicit_zero_overhead": {
+          "quantity_kind": "bits",
+          "unit": "bit",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "rate": {
+          "quantity_kind": "rate",
+          "unit": "bit/s",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        }
+      },
+      "output_nodes": [
+        "n4",
+        "n5"
+      ],
+      "notes": "No automatic relation, no implicit zero, no execution authority; nodes without formula_id require Core operation. Separate outputs must not be summed without requested intent."
+    },
+    {
+      "id": "interbus_wire_time",
+      "nodes": [
+        {
+          "id": "n1",
+          "formula_id": "interbus_l2_bytes",
+          "operation_kind": "discrete_expression",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "payload_bytes",
+              "quantity_kind": "byte_count",
+              "physical_dimension": "dimensionless",
+              "unit": null,
+              "datatype": "integer"
+            }
+          ],
+          "output_slot": "layer2_bytes",
+          "output_type": {
+            "slot": "result",
+            "unit": "byte",
+            "quantity_kind": "byte_count",
+            "datatype": "numeric",
+            "physical_dimension": "dimensionless",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "payload_bytes": "external:payload_bytes"
+          },
+          "conditions": [
+            "frame format as textbook; no extra idle/propagation unless specified"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b01277"
+            ],
+            "pdf_pages": [
+              214
+            ],
+            "heading_paths": [
+              [
+                "Chương 4: Các hệ thống bus tiêu biểu",
+                "4.5 INTERBUS",
+                "4.5.4 Cấu trúc bức điện"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_214.png"
+            ]
+          }
+        },
+        {
+          "id": "n2",
+          "formula_id": "interbus_l1_bits",
+          "operation_kind": "discrete_expression",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "l2_bytes",
+              "quantity_kind": "byte_count",
+              "physical_dimension": "dimensionless",
+              "unit": null,
+              "datatype": "integer"
+            }
+          ],
+          "output_slot": "wire_bits",
+          "output_type": {
+            "slot": "result",
+            "unit": "bit",
+            "quantity_kind": "bit_count",
+            "datatype": "numeric",
+            "physical_dimension": "dimensionless",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "l2_bytes": "n1.result"
+          },
+          "conditions": [
+            "frame format as textbook; no extra idle/propagation unless specified"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b01282"
+            ],
+            "pdf_pages": [
+              214
+            ],
+            "heading_paths": [
+              [
+                "Chương 4: Các hệ thống bus tiêu biểu",
+                "4.5 INTERBUS",
+                "4.5.4 Cấu trúc bức điện"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_214.png"
+            ]
+          }
+        },
+        {
+          "id": "n3",
+          "formula_id": "frame_time",
+          "operation_kind": "algebraic",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "payload",
+              "quantity_kind": "bits",
+              "physical_dimension": "dimensionless_information",
+              "unit": "bit",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "overhead",
+              "quantity_kind": "bits",
+              "physical_dimension": "dimensionless_information",
+              "unit": "bit",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "rate",
+              "quantity_kind": "rate",
+              "physical_dimension": "time^-1",
+              "unit": "bit/s",
+              "datatype": "quantity"
+            }
+          ],
+          "output_slot": "tx_seconds",
+          "output_type": {
+            "slot": "result",
+            "unit": "s",
+            "quantity_kind": "time",
+            "datatype": "numeric",
+            "physical_dimension": "time",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "payload": "n2.result",
+            "overhead": "external:explicit_zero_overhead",
+            "rate": "external:rate"
+          },
+          "conditions": [
+            "frame format as textbook; no extra idle/propagation unless specified"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b00105",
+              "b00106",
+              "b00108",
+              "b00109"
+            ],
+            "pdf_pages": [
+              33
+            ],
+            "heading_paths": [
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.1 Các khái niệm cơ bản",
+                "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+                "Tốc độ truyền và tốc độ bit"
+              ],
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.1 Các khái niệm cơ bản",
+                "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+                "Thời gian bit/Chu kỳ bit"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_33.png"
+            ]
+          }
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "n1",
+          "source_slot": "result",
+          "target_node": "n2",
+          "target_slot": "l2_bytes",
+          "source_kind": "byte_count",
+          "target_kind": "byte_count",
+          "adapter_id": "identity_exact_kind",
+          "scope_relation": "explicit verified same target or declared relationship"
+        },
+        {
+          "source_node": "n2",
+          "source_slot": "result",
+          "target_node": "n3",
+          "target_slot": "payload",
+          "source_kind": "bit_count",
+          "target_kind": "bits",
+          "adapter_id": "bit_count_to_bits",
+          "scope_relation": "explicit verified same target or declared relationship"
+        }
+      ],
+      "conditions": [
+        "frame format as textbook; no extra idle/propagation unless specified"
+      ],
+      "status": "template_not_executable_until_external_slots_bound",
+      "automatic_answer_allowed": false,
+      "external_slots": {
+        "payload_bytes": {
+          "quantity_kind": "byte_count",
+          "unit": null,
+          "datatype": "integer",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "explicit_zero_overhead": {
+          "quantity_kind": "bits",
+          "unit": "bit",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "rate": {
+          "quantity_kind": "rate",
+          "unit": "bit/s",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        }
+      },
+      "output_nodes": [
+        "n3"
+      ],
+      "notes": "No automatic relation, no implicit zero, no execution authority; nodes without formula_id require Core operation. Separate outputs must not be summed without requested intent."
+    },
+    {
+      "id": "ethernet_wire_time",
+      "nodes": [
+        {
+          "id": "n1",
+          "formula_id": "ethernet_frame",
+          "operation_kind": "discrete_expression",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "payload_bytes",
+              "quantity_kind": "byte_count",
+              "physical_dimension": "dimensionless",
+              "unit": null,
+              "datatype": "integer"
+            }
+          ],
+          "output_slot": "mac_bytes",
+          "output_type": {
+            "slot": "result",
+            "unit": "byte",
+            "quantity_kind": "byte_count",
+            "datatype": "numeric",
+            "physical_dimension": "dimensionless",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "payload_bytes": "external:payload_bytes"
+          },
+          "conditions": [
+            "classic untagged Ethernet; distinguish MAC length from on-wire length; IFG separate"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b01457",
+              "b01465"
+            ],
+            "pdf_pages": [
+              243,
+              244
+            ],
+            "heading_paths": [
+              [
+                "Chương 4: Các hệ thống bus tiêu biểu",
+                "4.8 Ethernet",
+                "4.8.4 Cấu trúc bức điện"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_243.png",
+              "evidence_pages/pdf_244.png"
+            ]
+          }
+        },
+        {
+          "id": "n2",
+          "formula_id": "frame_time",
+          "operation_kind": "algebraic",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "payload",
+              "quantity_kind": "bits",
+              "physical_dimension": "dimensionless_information",
+              "unit": "bit",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "overhead",
+              "quantity_kind": "bits",
+              "physical_dimension": "dimensionless_information",
+              "unit": "bit",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "rate",
+              "quantity_kind": "rate",
+              "physical_dimension": "time^-1",
+              "unit": "bit/s",
+              "datatype": "quantity"
+            }
+          ],
+          "output_slot": "tx_seconds",
+          "output_type": {
+            "slot": "result",
+            "unit": "s",
+            "quantity_kind": "time",
+            "datatype": "numeric",
+            "physical_dimension": "time",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "payload": "n1.result",
+            "overhead": "external:explicit_preamble_or_zero",
+            "rate": "external:rate"
+          },
+          "conditions": [
+            "classic untagged Ethernet; distinguish MAC length from on-wire length; IFG separate"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b00105",
+              "b00106",
+              "b00108",
+              "b00109"
+            ],
+            "pdf_pages": [
+              33
+            ],
+            "heading_paths": [
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.1 Các khái niệm cơ bản",
+                "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+                "Tốc độ truyền và tốc độ bit"
+              ],
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.1 Các khái niệm cơ bản",
+                "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+                "Thời gian bit/Chu kỳ bit"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_33.png"
+            ]
+          }
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "n1",
+          "source_slot": "result",
+          "target_node": "n2",
+          "target_slot": "payload",
+          "source_kind": "byte_count",
+          "target_kind": "bits",
+          "adapter_id": "byte_count_to_bits",
+          "scope_relation": "explicit verified same target or declared relationship"
+        }
+      ],
+      "conditions": [
+        "classic untagged Ethernet; distinguish MAC length from on-wire length; IFG separate"
+      ],
+      "status": "template_not_executable_until_external_slots_bound",
+      "automatic_answer_allowed": false,
+      "external_slots": {
+        "payload_bytes": {
+          "quantity_kind": "byte_count",
+          "unit": null,
+          "datatype": "integer",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "explicit_preamble_or_zero": {
+          "quantity_kind": "bits",
+          "unit": "bit",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "rate": {
+          "quantity_kind": "rate",
+          "unit": "bit/s",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        }
+      },
+      "output_nodes": [
+        "n2"
+      ],
+      "notes": "No automatic relation, no implicit zero, no execution authority; nodes without formula_id require Core operation. Separate outputs must not be summed without requested intent."
+    },
+    {
+      "id": "mbp_power_and_length",
+      "nodes": [
+        {
+          "id": "n1",
+          "formula_id": "mbp_current",
+          "operation_kind": "algebraic",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "stations",
+              "quantity_kind": "station_count",
+              "physical_dimension": "dimensionless",
+              "unit": null,
+              "datatype": "integer"
+            },
+            {
+              "slot": "per_station",
+              "quantity_kind": "current",
+              "physical_dimension": "current",
+              "unit": "A",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "reserve",
+              "quantity_kind": "current",
+              "physical_dimension": "current",
+              "unit": "A",
+              "datatype": "quantity"
+            }
+          ],
+          "output_slot": "current_A",
+          "output_type": {
+            "slot": "result",
+            "unit": "A",
+            "quantity_kind": "current",
+            "datatype": "numeric",
+            "physical_dimension": "current",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "stations": "external:stations",
+            "per_station": "external:per_station",
+            "reserve": "external:reserve"
+          },
+          "conditions": [
+            "no interpolation; verify safety, current reserve, power, device count; repeated type IV columns require current"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b00638"
+            ],
+            "pdf_pages": [
+              114
+            ],
+            "heading_paths": [
+              [
+                "Chương 2: Cơ sở kỹ thuật",
+                "2.8 Kỹ thuật truyền dẫn",
+                "2.8.5 MBP (IEC 1158-2)"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_114.png"
+            ]
+          }
+        },
+        {
+          "id": "n2",
+          "formula_id": null,
+          "operation_kind": "core_operation_pending",
+          "operation_description": "select exact supply type and current limit column in table_b00640; select cable cross-section row",
+          "input_slots": [
+            {
+              "slot": "current",
+              "quantity_kind": "current"
+            },
+            {
+              "slot": "table_id",
+              "quantity_kind": "table_id"
+            },
+            {
+              "slot": "supply_type",
+              "quantity_kind": "supply_type"
+            },
+            {
+              "slot": "current_limit_column",
+              "quantity_kind": "column_index"
+            },
+            {
+              "slot": "cable_cross_section",
+              "quantity_kind": "area"
+            }
+          ],
+          "output_slot": "length_evidence",
+          "output_type": {
+            "quantity_kind": "evidence_record",
+            "datatype": "structured",
+            "unit": null
+          },
+          "bindings": {
+            "current": "n1.result",
+            "table_id": "external:table_id",
+            "supply_type": "external:supply_type",
+            "current_limit_column": "external:current_limit_column",
+            "cable_cross_section": "external:cable_cross_section"
+          },
+          "conditions": [
+            "no interpolation; verify safety, current reserve, power, device count; repeated type IV columns require current"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "requires_core_implementation",
+          "source": null,
+          "operation_id": "core_lookup_mbp_table"
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "n1",
+          "source_slot": "result",
+          "target_node": "n2",
+          "target_slot": "current",
+          "source_kind": "current",
+          "target_kind": "current",
+          "adapter_id": "identity_exact_kind",
+          "scope_relation": "explicit verified same target or declared relationship"
+        }
+      ],
+      "conditions": [
+        "no interpolation; verify safety, current reserve, power, device count; repeated type IV columns require current"
+      ],
+      "status": "template_not_executable_until_external_slots_bound",
+      "automatic_answer_allowed": false,
+      "external_slots": {
+        "stations": {
+          "quantity_kind": "station_count",
+          "unit": null,
+          "datatype": "integer",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "per_station": {
+          "quantity_kind": "current",
+          "unit": "A",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "reserve": {
+          "quantity_kind": "current",
+          "unit": "A",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "table_id": {
+          "quantity_kind": "table_id",
+          "unit": null,
+          "datatype": null,
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "supply_type": {
+          "quantity_kind": "supply_type",
+          "unit": null,
+          "datatype": null,
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "current_limit_column": {
+          "quantity_kind": "column_index",
+          "unit": null,
+          "datatype": null,
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "cable_cross_section": {
+          "quantity_kind": "area",
+          "unit": null,
+          "datatype": null,
+          "explicit_required": true,
+          "scope_required": true
+        }
+      },
+      "output_nodes": [
+        "n2"
+      ],
+      "notes": "No automatic relation, no implicit zero, no execution authority; nodes without formula_id require Core operation. Separate outputs must not be summed without requested intent."
+    },
+    {
+      "id": "bus_polling_deadline",
+      "nodes": [
+        {
+          "id": "n1",
+          "formula_id": "poll_cycle",
+          "operation_kind": "algebraic",
+          "operation_description": null,
+          "input_slots": [
+            {
+              "slot": "stations",
+              "quantity_kind": "station_count",
+              "physical_dimension": "dimensionless",
+              "unit": null,
+              "datatype": "integer"
+            },
+            {
+              "slot": "request_time",
+              "quantity_kind": "time",
+              "physical_dimension": "time",
+              "unit": "s",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "response_time",
+              "quantity_kind": "time",
+              "physical_dimension": "time",
+              "unit": "s",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "other_per_station",
+              "quantity_kind": "time",
+              "physical_dimension": "time",
+              "unit": "s",
+              "datatype": "quantity"
+            },
+            {
+              "slot": "fixed_time",
+              "quantity_kind": "time",
+              "physical_dimension": "time",
+              "unit": "s",
+              "datatype": "quantity"
+            }
+          ],
+          "output_slot": "cycle_seconds",
+          "output_type": {
+            "slot": "result",
+            "unit": "s",
+            "quantity_kind": "time",
+            "datatype": "numeric",
+            "physical_dimension": "time",
+            "bound_semantics": null
+          },
+          "bindings": {
+            "stations": "external:stations",
+            "request_time": "external:request_time",
+            "response_time": "external:response_time",
+            "other_per_station": "external:other_per_station",
+            "fixed_time": "external:fixed_time"
+          },
+          "conditions": [
+            "cycle time not automatically worst-case response; include phase/processing/wait times if required"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "typed_template",
+          "source": {
+            "block_ids": [
+              "b00987"
+            ],
+            "pdf_pages": [
+              168,
+              169
+            ],
+            "heading_paths": [
+              [
+                "Chương 4: Các hệ thống bus tiêu biểu",
+                "4.1 PROFIBUS",
+                "4.1.7 PROFIBUS-DP",
+                "Trao đổi dữ liệu tuần hoàn"
+              ]
+            ],
+            "page_mapping": "inherited from KB; check original for disputed spans",
+            "evidence_files": [
+              "evidence_pages/pdf_168.png",
+              "evidence_pages/pdf_169.png"
+            ]
+          }
+        },
+        {
+          "id": "n2",
+          "formula_id": null,
+          "operation_kind": "core_operation_pending",
+          "operation_description": "compare validated worst-case response with each explicit deadline",
+          "input_slots": [
+            {
+              "slot": "cycle_time",
+              "quantity_kind": "time"
+            },
+            {
+              "slot": "worst_case_response",
+              "quantity_kind": "time"
+            },
+            {
+              "slot": "deadline",
+              "quantity_kind": "time"
+            }
+          ],
+          "output_slot": "timing_evidence",
+          "output_type": {
+            "quantity_kind": "evidence_record",
+            "datatype": "structured",
+            "unit": null
+          },
+          "bindings": {
+            "cycle_time": "n1.result",
+            "worst_case_response": "external:validated_worst_case_response",
+            "deadline": "external:deadline"
+          },
+          "conditions": [
+            "cycle time not automatically worst-case response; include phase/processing/wait times if required"
+          ],
+          "scope_policy": "verified_same_scope_or_relation",
+          "status": "requires_core_implementation",
+          "source": null,
+          "operation_id": "core_compare_verified_deadline"
+        }
+      ],
+      "edges": [
+        {
+          "source_node": "n1",
+          "source_slot": "result",
+          "target_node": "n2",
+          "target_slot": "cycle_time",
+          "source_kind": "time",
+          "target_kind": "time",
+          "adapter_id": "identity_exact_kind",
+          "scope_relation": "explicit verified same target or declared relationship"
+        }
+      ],
+      "conditions": [
+        "cycle time not automatically worst-case response; include phase/processing/wait times if required"
+      ],
+      "status": "template_not_executable_until_external_slots_bound",
+      "automatic_answer_allowed": false,
+      "external_slots": {
+        "stations": {
+          "quantity_kind": "station_count",
+          "unit": null,
+          "datatype": "integer",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "request_time": {
+          "quantity_kind": "time",
+          "unit": "s",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "response_time": {
+          "quantity_kind": "time",
+          "unit": "s",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "other_per_station": {
+          "quantity_kind": "time",
+          "unit": "s",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "fixed_time": {
+          "quantity_kind": "time",
+          "unit": "s",
+          "datatype": "quantity",
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "validated_worst_case_response": {
+          "quantity_kind": "time",
+          "unit": null,
+          "datatype": null,
+          "explicit_required": true,
+          "scope_required": true
+        },
+        "deadline": {
+          "quantity_kind": "time",
+          "unit": null,
+          "datatype": null,
+          "explicit_required": true,
+          "scope_required": true
+        }
+      },
+      "output_nodes": [
+        "n2"
+      ],
+      "notes": "No automatic relation, no implicit zero, no execution authority; nodes without formula_id require Core operation. Separate outputs must not be summed without requested intent."
+    }
+  ]
+}

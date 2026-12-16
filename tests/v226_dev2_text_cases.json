@@ -1,0 +1,135 @@
+[
+  {
+    "id": "dev2-text-01",
+    "group": "dev2_text",
+    "kind": "single_choice",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTrong cấu hình RS-485 dùng hai dây dẫn tín hiệu như giáo trình mô tả, chế độ truyền thông nào được sử dụng?\nA. Full-duplex\nB. Half-duplex\nC. Chỉ truyền một chiều cố định\nD. Không có truyền hai chiều",
+    "answer": "B",
+    "source_blocks": [
+      "b00608"
+    ]
+  },
+  {
+    "id": "dev2-text-02",
+    "group": "dev2_text",
+    "kind": "multi_answer",
+    "raw": "Câu 2. (Chọn nhiều đáp án)\nTrong mạng Modbus chuẩn, các nhận định nào về hai chế độ truyền ASCII và RTU là đúng?\nA. ASCII biểu diễn một byte thông báo thành hai ký tự hex\nB. RTU biểu diễn một byte bằng một ký tự 8 bit dữ liệu\nC. Các thiết bị trong cùng mạng bắt buộc xen kẽ ASCII và RTU\nD. Các thiết bị trong cùng mạng phải dùng chế độ truyền thống nhất",
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "source_blocks": [
+      "b01174",
+      "b01176",
+      "b01181"
+    ]
+  },
+  {
+    "id": "dev2-text-03",
+    "group": "dev2_text",
+    "kind": "true_false",
+    "raw": "Câu 3. (Đúng/sai)\nTrong CAN, mã căn cước IDENTIFIER của thông báo biểu thị địa chỉ đích cố định của thông báo.\nA. Đúng\nB. Sai",
+    "answer": false,
+    "source_blocks": [
+      "b01047"
+    ]
+  },
+  {
+    "id": "dev2-text-04",
+    "group": "dev2_text",
+    "kind": "single_choice",
+    "raw": "Câu 4. (Chọn 1 đáp án)\nTrong OPC COM theo giáo trình, các OPC Item được tổ chức thành cấu trúc nào trong OPC Server?\nA. OPC Group\nB. Từng khung CAN\nC. Khe thời gian TDMA\nD. Các cổng RS-485",
+    "answer": "A",
+    "source_blocks": [
+      "b01609"
+    ]
+  },
+  {
+    "id": "dev2-text-05",
+    "group": "dev2_text",
+    "kind": "true_false",
+    "raw": "Câu 5. (Đúng/sai)\nTrong mã Manchester, thông tin bit được thể hiện qua sự chuyển mức ở giữa chu kỳ bit.\nA. Đúng\nB. Sai",
+    "answer": true,
+    "source_blocks": [
+      "b00501"
+    ]
+  },
+  {
+    "id": "dev2-text-06",
+    "group": "dev2_text",
+    "kind": "multi_answer",
+    "raw": "Câu 6. (Chọn nhiều đáp án)\nTheo mô tả phương pháp TDMA, các nhận định nào đúng?\nA. Mỗi trạm được phân khe thời gian truy nhập nhất định\nB. Các trạm có thể trao đổi thông tin trực tiếp trong khe được phép\nC. Mọi trạm phải đợi va chạm rồi mới phát\nD. Bắt buộc mọi thông báo đều được truyền qua một master",
+    "answer": [
+      "A",
+      "B"
+    ],
+    "source_blocks": [
+      "b00359"
+    ]
+  },
+  {
+    "id": "dev2-text-07",
+    "group": "dev2_text",
+    "kind": "single_choice",
+    "raw": "Câu 7. (Chọn 1 đáp án)\nKhi đưa mã CRC 16 bit của Modbus RTU vào khung truyền, thứ tự hai byte theo giáo trình là gì?\nA. Byte cao trước byte thấp\nB. Hai byte phát đồng thời\nC. Byte thấp trước byte cao\nD. Thứ tự thay đổi theo giá trị CRC",
+    "answer": "C",
+    "source_blocks": [
+      "b01221"
+    ]
+  },
+  {
+    "id": "dev2-text-08",
+    "group": "dev2_text",
+    "kind": "true_false",
+    "raw": "Câu 8. (Đúng/sai)\nTrong cơ chế chủ/tớ, một trạm tớ được phép tự phát tín hiệu lên bus mà không có yêu cầu của trạm chủ.\nA. Đúng\nB. Sai",
+    "answer": false,
+    "source_blocks": [
+      "b00347"
+    ]
+  },
+  {
+    "id": "dev2-text-09",
+    "group": "dev2_text",
+    "kind": "single_choice",
+    "raw": "Câu 9. (Chọn 1 đáp án)\nGiới hạn 32 tải đơn vị của RS-485 được hiểu đúng nhất như thế nào?\nA. Luôn giới hạn đúng 32 thiết bị không phụ thuộc tải\nB. Là giới hạn tổng tải đơn vị, không nhất thiết bằng số thiết bị\nC. Là số bit địa chỉ tối đa\nD. Là tốc độ bit tối đa",
+    "answer": "B",
+    "source_blocks": [
+      "b00597"
+    ]
+  },
+  {
+    "id": "dev2-text-10",
+    "group": "dev2_text",
+    "kind": "true_false",
+    "raw": "Câu 10. (Đúng/sai)\nTrong Foundation Fieldbus theo giáo trình, mỗi thiết bị có một khối tài nguyên duy nhất và khối này không liên kết với các khối khác.\nA. Đúng\nB. Sai",
+    "answer": true,
+    "source_blocks": [
+      "b01410"
+    ]
+  },
+  {
+    "id": "dev2-text-11",
+    "group": "dev2_text",
+    "kind": "single_choice",
+    "raw": "Câu 11. (Chọn 1 đáp án)\nTheo Bảng 4.1 của giáo trình về PROFIBUS truyền dẫn RS-485, tại tốc độ 187,5 kbit/s, chiều dài tối đa được ghi là bao nhiêu?\nA. 100 m\nB. 200 m\nC. 400 m\nD. 1000 m",
+    "answer": "D",
+    "source_blocks": [
+      "b00876"
+    ]
+  },
+  {
+    "id": "dev2-text-12",
+    "group": "dev2_text",
+    "kind": "multi_answer",
+    "raw": "Câu 12. (Chọn nhiều đáp án)\nVới phương pháp bit chẵn lẻ một chiều, nhận định nào đúng khi xét các bit bị đảo?\nA. Một bit lỗi chắc chắn được phát hiện\nB. Ba bit lỗi chắc chắn được phát hiện\nC. Hai bit lỗi chắc chắn được phát hiện\nD. Có thể có lỗi số bit chẵn không bị phát hiện",
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "source_blocks": [
+      "b00441"
+    ]
+  }
+]

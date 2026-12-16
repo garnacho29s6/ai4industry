@@ -1,0 +1,13 @@
+test_anchor_and_visual (__main__.Tests.test_anchor_and_visual) ... ok
+test_logic (__main__.Tests.test_logic) ... ok
+test_malformed (__main__.Tests.test_malformed) ... ok
+test_permutation (__main__.Tests.test_permutation) ... ok
+test_source_sweep (__main__.Tests.test_source_sweep) ... ok
+test_table (__main__.Tests.test_table) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.870s
+
+OK
+DEV21_SOURCE_SWEEP {"eligible": 44, "legacy_top4": 44, "contrastive_top4": 44, "miss": [], "p50_ms": 6.633520999457687, "p95_ms": 11.766878997150343, "scope": "source-led retrieval fixture only"}
+DEV21_TABLE_COORDINATE_SWEEP 705

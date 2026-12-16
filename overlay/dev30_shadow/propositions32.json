@@ -1,0 +1,555 @@
+[
+  {
+    "atom": "r002a",
+    "record": "edge_rule_002",
+    "block": "b00356",
+    "record_sha": "a23379d1fa9638fd619a709586f6246a1abd4eae3a49230780f826a821c7ace3",
+    "block_sha": "e77d2a3ac785a45c72add422f90ef680291bcf5d4c998a1cf332c3cb969a96b7",
+    "witness": "độ tin cậy của hệ thống truyền thông phụ thuộc hoàn toàn vào một trạm chủ duy nhất",
+    "positive": [
+      "trong hệ chủ/tớ chỉ có một master không dự phòng, độ tin cậy phụ thuộc vào trạm chủ"
+    ],
+    "negative": [
+      "trong hệ chủ/tớ chỉ có một master không dự phòng, độ tin cậy không phụ thuộc vào trạm chủ"
+    ]
+  },
+  {
+    "atom": "r002b",
+    "record": "edge_rule_002",
+    "block": "b00356",
+    "record_sha": "a23379d1fa9638fd619a709586f6246a1abd4eae3a49230780f826a821c7ace3",
+    "block_sha": "e77d2a3ac785a45c72add422f90ef680291bcf5d4c998a1cf332c3cb969a96b7",
+    "witness": "toàn bộ hệ thống truyền thông ngừng làm việc",
+    "positive": [
+      "với cơ chế chủ/tớ một master không dự phòng, khi trạm chủ hỏng toàn hệ thống truyền thông ngừng làm việc"
+    ],
+    "negative": []
+  },
+  {
+    "atom": "r006",
+    "record": "edge_rule_006",
+    "block": "b00362",
+    "record_sha": "4b9f33061411efbee9e4bd85bc585ca0c187eb0aa71e8bd1112ccc95b598e39c",
+    "block_sha": "228cb6ac803ada9b523340f6ad79c3134f0606494a32c3549c9e95fbca851855",
+    "witness": "thường còn có một khoảng dự trữ dành cho việc trao đổi dữ liệu bất thường theo yêu cầu",
+    "positive": [
+      "trong ví dụ chu kỳ tdma, thường có khoảng dự trữ cho dữ liệu bất thường",
+      "theo mô tả tdma, thường dành khoảng dự trữ để trao đổi dữ liệu theo yêu cầu"
+    ],
+    "negative": []
+  },
+  {
+    "atom": "r007",
+    "record": "edge_rule_007",
+    "block": "b00371",
+    "record_sha": "179a626e0fafc5196db8cb0b46f549333eb532052027335169450f6a3ecf3714",
+    "block_sha": "1589e6ece20be7e0e78f765ad22143a3c4048f812958f86ae0cbd5fb2c348954",
+    "witness": "cần phải thông báo xóa các token cũ và tạo một token mới",
+    "positive": [
+      "trong token passing, khi token bị mất hoặc gia bội cần xóa token cũ và tạo token mới",
+      "khi token bị mất hoặc gia bội, cơ chế token passing cần xóa token cũ và tạo token mới"
+    ],
+    "negative": [
+      "trong token passing, khi token bị mất hoặc gia bội không cần xóa token cũ và tạo token mới"
+    ]
+  },
+  {
+    "atom": "r008a",
+    "record": "edge_rule_008",
+    "block": "b00371",
+    "record_sha": "fffe59db24b66e3e4bda3760153ab696d22ea94a4b3634c22551ad5a16aaf0fd",
+    "block_sha": "1589e6ece20be7e0e78f765ad22143a3c4048f812958f86ae0cbd5fb2c348954",
+    "witness": "phải được bổ sung vào mạch vòng logic để có quyền nhận token",
+    "positive": [
+      "trong token passing, trạm mới phải được bổ sung vào vòng logic để nhận token"
+    ],
+    "negative": [
+      "trong token passing, trạm mới không cần được bổ sung vào vòng logic để nhận token"
+    ]
+  },
+  {
+    "atom": "r008b",
+    "record": "edge_rule_008",
+    "block": "b00371",
+    "record_sha": "fffe59db24b66e3e4bda3760153ab696d22ea94a4b3634c22551ad5a16aaf0fd",
+    "block_sha": "1589e6ece20be7e0e78f765ad22143a3c4048f812958f86ae0cbd5fb2c348954",
+    "witness": "phải được bổ sung vào mạch vòng logic để có quyền nhận token",
+    "positive": [
+      "trong token passing, trạm quay lại phải được đưa vào mạch vòng logic để có quyền nhận token"
+    ],
+    "negative": []
+  },
+  {
+    "atom": "r009a",
+    "record": "edge_rule_009",
+    "block": "b00441",
+    "record_sha": "c9fa5e1141beeb82adfcc535896c0b04a42557b7edefaaee82fceb71dc5c7b14",
+    "block_sha": "2af8c2635816233ac7688b71c37bc50efbeb310b774667a7693ccbac07e59da4",
+    "witness": "Giả sử chỉ một hoặc ba bit trong bức điện gửi đi bị đảo, bên nhận sẽ so sánh và phát hiện được.",
+    "positive": [
+      "bit chẵn lẻ một chiều phát hiện được một bit bị đảo",
+      "bit chẵn lẻ một chiều phát hiện chắc chắn một bit bị đảo"
+    ],
+    "negative": [
+      "phương pháp parity một chiều không phát hiện được một bit bị đảo",
+      "bit chẵn lẻ một chiều không phát hiện chắc chắn một bit bị đảo"
+    ]
+  },
+  {
+    "atom": "r009b",
+    "record": "edge_rule_009",
+    "block": "b00441",
+    "record_sha": "c9fa5e1141beeb82adfcc535896c0b04a42557b7edefaaee82fceb71dc5c7b14",
+    "block_sha": "2af8c2635816233ac7688b71c37bc50efbeb310b774667a7693ccbac07e59da4",
+    "witness": "chỉ cần hai bit trong một bức điện bị lỗi, thì bên nhận sẽ không phát hiện được nhờ bit chẵn lẻ",
+    "positive": [
+      "phương pháp parity một chiều không phát hiện được hai bit bị đảo",
+      "bit chẵn lẻ một chiều không phát hiện được hai bit bị đảo"
+    ],
+    "negative": [
+      "bit chẵn lẻ một chiều phát hiện được hai bit bị đảo",
+      "bit chẵn lẻ một chiều phát hiện chắc chắn hai bit bị đảo"
+    ]
+  },
+  {
+    "atom": "r011a",
+    "record": "edge_rule_011",
+    "block": "b00496",
+    "record_sha": "dc292b5e6f1bc53b0711a406d990ca0ed5d07f166fec1e9d4d3baea828c945d3",
+    "block_sha": "afc0389dd939333c26f4862bb900c3caa3f186fe28c6cb8107e1439f60a7f76a",
+    "witness": "Phương pháp này không thích hợp cho việc đồng bộ hóa",
+    "positive": [
+      "mã nrz không thích hợp để đồng bộ hóa trên dãy bit không đổi"
+    ],
+    "negative": []
+  },
+  {
+    "atom": "r011b",
+    "record": "edge_rule_011",
+    "block": "b00496",
+    "record_sha": "dc292b5e6f1bc53b0711a406d990ca0ed5d07f166fec1e9d4d3baea828c945d3",
+    "block_sha": "afc0389dd939333c26f4862bb900c3caa3f186fe28c6cb8107e1439f60a7f76a",
+    "witness": "một dãy bit 0 hoặc 1 liên tục không làm thay đổi mức tín hiệu",
+    "positive": [
+      "trong mã nrz, một dãy bit giống nhau liên tục không làm đổi mức tín hiệu"
+    ],
+    "negative": [
+      "trong mã nrz, một dãy bit giống nhau liên tục luôn làm đổi mức tín hiệu"
+    ]
+  },
+  {
+    "atom": "r012",
+    "record": "edge_rule_012",
+    "block": "b00496",
+    "record_sha": "d2406c09b69a6031dbc6d82319863ce45968faacbe9f3952a730d9b9de1848d3",
+    "block_sha": "afc0389dd939333c26f4862bb900c3caa3f186fe28c6cb8107e1439f60a7f76a",
+    "witness": "Tín hiệu không được triệt tiêu dòng một chiều, ngay cả khi sử dụng tín hiệu lưỡng cực",
+    "positive": [
+      "mã nrz lưỡng cực không triệt tiêu dòng một chiều",
+      "theo giáo trình, nrz không triệt tiêu dòng một chiều ngay cả với tín hiệu lưỡng cực"
+    ],
+    "negative": [
+      "mã nrz lưỡng cực triệt tiêu dòng một chiều"
+    ]
+  },
+  {
+    "atom": "r014",
+    "record": "edge_rule_014",
+    "block": "b00506",
+    "record_sha": "73a8cf8e7661fd58422a5eff1768d6cf6b2fade8f6a529af9cf1371e50ee5076",
+    "block_sha": "3d1fbe55ab0dd229a0b3c41b011cf4c097a2145c1fda8e22aa8c878fb9e7e258",
+    "witness": "mỗi sự thay đổi trạng thái logic được đánh dấu bằng một xung có cực thay đổi luân phiên",
+    "positive": [
+      "trong mã afp, mỗi thay đổi trạng thái logic được đánh dấu bằng xung có cực luân phiên",
+      "mã afp đánh dấu sự thay đổi trạng thái logic bằng xung xoay chiều"
+    ],
+    "negative": [
+      "mã afp không đánh dấu sự thay đổi trạng thái logic bằng xung xoay chiều"
+    ]
+  },
+  {
+    "atom": "r016",
+    "record": "edge_rule_016",
+    "block": "b00615",
+    "record_sha": "3fb59c612e91a35271f0d28e02e3678596aa36415110bbe5bf971cd00bac7b5f",
+    "block_sha": "da5ca85e8dad6c0a60f913136c1adb9ec516264d4aad9a80acbbdc1c6ca85acd",
+    "witness": "Một sai lầm thường gây tác hại nghiêm trọng trong thực tế là dùng trở đầu cuối tại mỗi trạm.",
+    "positive": [
+      "trong cấu hình bus rs-485 cần trở đầu cuối, đặt trở ở hai đầu dây chứ không đặt tại mỗi trạm",
+      "với bus rs-485 có termination, trở đầu cuối được đặt tại hai đầu dây"
+    ],
+    "negative": [
+      "trong cấu hình bus rs-485 cần trở đầu cuối, phải đặt trở tại mỗi trạm"
+    ]
+  },
+  {
+    "atom": "r021",
+    "record": "edge_rule_021",
+    "block": "b00787",
+    "record_sha": "7d7494fd69c8d6520c148babfc4e673ac800bc53e455c58c12c2d83d1fb578a9",
+    "block_sha": "64aede90a1afe11e2787f61e4d92a0abd87158957d96ed0e3612d013d870bff9",
+    "witness": "Trình điều khiển có vai trò liên kết phần cứng giao diện mạng (ví dụ một card PCI) với hệ điều hành.",
+    "positive": [
+      "trình điều khiển liên kết phần cứng giao diện mạng với hệ điều hành",
+      "driver mạng kết nối phần cứng giao diện mạng với hệ điều hành"
+    ],
+    "negative": [
+      "trình điều khiển không liên kết phần cứng giao diện mạng với hệ điều hành"
+    ]
+  },
+  {
+    "atom": "r022a",
+    "record": "edge_rule_022",
+    "block": "b01094",
+    "record_sha": "cd1c39fba87d03cbb6d47edc66048b708990e27a39a11cf8155ef731c50709ce",
+    "block_sha": "1379b319469fcfc16a4f2bc1a08ae2d62fb036c31a3e1524d03e3fa46856a117",
+    "witness": "CAN không quy định các giao thức và dịch vụ thuộc lớp ứng dụng",
+    "positive": [
+      "can cơ sở không quy định giao thức lớp ứng dụng"
+    ],
+    "negative": [
+      "can cơ sở quy định giao thức lớp ứng dụng"
+    ]
+  },
+  {
+    "atom": "r022b",
+    "record": "edge_rule_022",
+    "block": "b01094",
+    "record_sha": "cd1c39fba87d03cbb6d47edc66048b708990e27a39a11cf8155ef731c50709ce",
+    "block_sha": "1379b319469fcfc16a4f2bc1a08ae2d62fb036c31a3e1524d03e3fa46856a117",
+    "witness": "CAN không quy định các giao thức và dịch vụ thuộc lớp ứng dụng",
+    "positive": [
+      "theo giáo trình, can không quy định các dịch vụ thuộc lớp ứng dụng"
+    ],
+    "negative": [
+      "theo giáo trình, can quy định các dịch vụ thuộc lớp ứng dụng"
+    ]
+  },
+  {
+    "atom": "r023",
+    "record": "edge_rule_023",
+    "block": "b01048",
+    "record_sha": "d326cc4bd2882ea06e518b66219cdfec01ea8f3935bfdd7f86d1e9ec607c1196",
+    "block_sha": "43e9bfe302b01e2ba2a4ac488e66f86c109650ee2cc0395ae868ce83af609350",
+    "witness": "Một trạm có thể yêu cầu một trạm khác gửi dữ liệu bằng cách gửi một khung `REMOTE FRAME`.",
+    "positive": [
+      "trong can cổ điển, remote frame dùng để yêu cầu dữ liệu",
+      "trong can cổ điển, trạm có thể yêu cầu dữ liệu bằng khung remote frame"
+    ],
+    "negative": [
+      "trong can cổ điển, remote frame không dùng để yêu cầu dữ liệu"
+    ]
+  },
+  {
+    "atom": "r024",
+    "record": "edge_rule_024",
+    "block": "b01043",
+    "record_sha": "4a6358a0623f69e712c126929c3c721e911da5fdfba4c34b74888d14253d0c80",
+    "block_sha": "377fd59537fb38bb21b9ea79948646ebee367c5a38987c98651c808e77253348",
+    "witness": "phải thống nhất và cố định trong toàn bộ mạng",
+    "positive": [
+      "trong mạng can, tốc độ truyền phải thống nhất và cố định toàn mạng",
+      "theo giáo trình, tốc độ truyền của can phải thống nhất trong toàn mạng"
+    ],
+    "negative": [
+      "trong mạng can, tốc độ truyền không cần thống nhất toàn mạng"
+    ]
+  },
+  {
+    "atom": "r026",
+    "record": "edge_rule_026",
+    "block": "b01055",
+    "record_sha": "c260ea323360e38b5f3db63caca142dca6022e305882888624855db06b269554",
+    "block_sha": "1f91c7990306173bb85c1b86f6fe823741a7f2bd3e947c289c3507389168f574",
+    "witness": "Các khung dữ liệu và yêu cầu dữ liệu có thể sử dụng ở cả dạng khung chuẩn và dạng khung mở rộng.",
+    "positive": [
+      "trong can cổ điển, data frame và remote frame có cả dạng chuẩn và mở rộng",
+      "khung dữ liệu và khung yêu cầu dữ liệu của can cổ điển có thể dùng dạng khung chuẩn hoặc mở rộng"
+    ],
+    "negative": [
+      "trong can cổ điển, data frame và remote frame chỉ có dạng chuẩn"
+    ]
+  },
+  {
+    "atom": "r027a",
+    "record": "edge_rule_027",
+    "block": "b01092",
+    "record_sha": "4d470c3606b8b94b13de618baa7350990f28d0116081c8f7d3e9c8bd4499f84f",
+    "block_sha": "79ea1fbe91113d621c0dfaed16636c10571c060ba26c6e42b797e1b53178f46f",
+    "witness": "Dãy bit đầu vào cần nhồi bao gồm bit khởi đầu khung, ô phân xử, ô điều khiển, dữ liệu và dãy CRC.",
+    "positive": [
+      "trong can cổ điển, nhồi bit áp dụng từ bit khởi đầu khung đến hết dãy crc"
+    ],
+    "negative": []
+  },
+  {
+    "atom": "r027b",
+    "record": "edge_rule_027",
+    "block": "b01092",
+    "record_sha": "4d470c3606b8b94b13de618baa7350990f28d0116081c8f7d3e9c8bd4499f84f",
+    "block_sha": "79ea1fbe91113d621c0dfaed16636c10571c060ba26c6e42b797e1b53178f46f",
+    "witness": "Việc nhồi bit không được thực hiện với các phần còn lại của khung dữ liệu và khung yêu cầu dữ liệu",
+    "positive": [
+      "trong khung dữ liệu can cổ điển, crc delimiter không thuộc vùng nhồi bit"
+    ],
+    "negative": [
+      "trong khung dữ liệu can cổ điển, crc delimiter thuộc vùng nhồi bit"
+    ]
+  },
+  {
+    "atom": "r028",
+    "record": "edge_rule_028",
+    "block": "b01090",
+    "record_sha": "dc7cf2cd1dcbf0e1a34f8c8dbb5cc40f89bacea4695c25e72da1454e7404f64a",
+    "block_sha": "719755cdc3a1cb78c09a4d559a1c7e1f925a150f8d4fc1a93b92839e865a9cfd",
+    "witness": "Các trạm CAN có khả năng phân biệt giữa nhiễu nhất thời với lỗi kéo dài",
+    "positive": [
+      "cơ chế xử lý lỗi can phân biệt nhiễu nhất thời và lỗi kéo dài",
+      "trạm can có khả năng phân biệt lỗi nhất thời với lỗi kéo dài"
+    ],
+    "negative": [
+      "cơ chế xử lý lỗi can không phân biệt nhiễu nhất thời và lỗi kéo dài"
+    ]
+  },
+  {
+    "atom": "r042a",
+    "record": "edge_rule_042",
+    "block": "b01381",
+    "record_sha": "5c2a21a65b0890776ab30526432949af3a85f7c50d1bdc5d56968ce81c0a405e",
+    "block_sha": "3d7c46497c4dfb8c7a11c53dbc51475c1118f406510810578d517eba86895a08",
+    "witness": "Chỉ các trạm chủ liên kết mới có khả năng trở thành bộ LAS",
+    "positive": [
+      "trong foundation fieldbus, chỉ link master mới có khả năng trở thành las"
+    ],
+    "negative": []
+  },
+  {
+    "atom": "r042b",
+    "record": "edge_rule_042",
+    "block": "b01381",
+    "record_sha": "5c2a21a65b0890776ab30526432949af3a85f7c50d1bdc5d56968ce81c0a405e",
+    "block_sha": "3d7c46497c4dfb8c7a11c53dbc51475c1118f406510810578d517eba86895a08",
+    "witness": "Chỉ các trạm chủ liên kết mới có khả năng trở thành bộ LAS",
+    "positive": [
+      "trong foundation fieldbus, basic device không có khả năng trở thành las"
+    ],
+    "negative": [
+      "trong foundation fieldbus, basic device có khả năng trở thành las"
+    ]
+  },
+  {
+    "atom": "r043",
+    "record": "edge_rule_043",
+    "block": "b01381",
+    "record_sha": "17bd1ce53398f95e323913c9b275964a367986e420a1601292d89c58f9c5f34f",
+    "block_sha": "3d7c46497c4dfb8c7a11c53dbc51475c1118f406510810578d517eba86895a08",
+    "witness": "bộ LAS không nhất thiết tham gia vào các hoạt động giao tiếp, trao đổi dữ liệu trong mạng",
+    "positive": [
+      "trong foundation fieldbus, las không nhất thiết tham gia trao đổi dữ liệu",
+      "las của foundation fieldbus không bắt buộc tham gia trao đổi dữ liệu"
+    ],
+    "negative": [
+      "trong foundation fieldbus, las bắt buộc tham gia trao đổi dữ liệu"
+    ]
+  },
+  {
+    "atom": "r049a",
+    "record": "edge_rule_049",
+    "block": "b01576",
+    "record_sha": "dd483212eaa65944ec023bb6ec88c6f1dd3107f91fb2cfdec6d59693e4b1d780",
+    "block_sha": "6582ad3cb5a64cf59843ad5584828dcd544c2c792a1aba8cfd1eec3fbaf44269",
+    "witness": "Dữ liệu trạng thái cũng không cung cấp thông tin về quá trình được điều khiển cũng như chương trình ứng dụng trên PLC.",
+    "positive": [
+      "theo iec 61131-5 trong sách, status không cung cấp dữ liệu quá trình"
+    ],
+    "negative": [
+      "theo iec 61131-5 trong sách, status cung cấp dữ liệu quá trình"
+    ]
+  },
+  {
+    "atom": "r049b",
+    "record": "edge_rule_049",
+    "block": "b01576",
+    "record_sha": "dd483212eaa65944ec023bb6ec88c6f1dd3107f91fb2cfdec6d59693e4b1d780",
+    "block_sha": "6582ad3cb5a64cf59843ad5584828dcd544c2c792a1aba8cfd1eec3fbaf44269",
+    "witness": "không quan tâm tới thông tin cấu hình",
+    "positive": [
+      "dịch vụ status của iec 61131-5 theo sách không cung cấp thông tin cấu hình"
+    ],
+    "negative": []
+  },
+  {
+    "atom": "r050",
+    "record": "edge_rule_050",
+    "block": "b01580",
+    "record_sha": "8a7028d84da6d47fcf150110ad33ed615ed8b73f89346bdfc1987fd1217e7591",
+    "block_sha": "f619e67b9a248b20a9ae226619ff52c70ce420cc12d4e4ea90e8b4ff0790ca23",
+    "witness": "một PLC không bắt buộc phải cung cấp tất cả các dịch vụ này",
+    "positive": [
+      "theo iec 61131-5 trong sách, plc không bắt buộc cung cấp tất cả dịch vụ trong bảng 5.1",
+      "plc không bắt buộc hỗ trợ toàn bộ dịch vụ iec 61131-5 liệt kê trong bảng 5.1"
+    ],
+    "negative": [
+      "theo iec 61131-5 trong sách, plc bắt buộc cung cấp tất cả dịch vụ trong bảng 5.1"
+    ]
+  },
+  {
+    "atom": "r051",
+    "record": "edge_rule_051",
+    "block": "b01585",
+    "record_sha": "035c9b43647e40e88442cf76ae1de196e12ee660bcc294c6d41fdfd5bba6e425",
+    "block_sha": "e941c7147cd5e5054c0a042e7fb2271df4632e24aca31a1ee07ed7ef4059bb1a",
+    "witness": "Các khối chức năng UXXX thể hiện các dịch vụ không cần yêu cầu",
+    "positive": [
+      "theo iec 61131-5 trong sách, uxxx thể hiện dịch vụ không cần yêu cầu",
+      "khối chức năng uxxx của iec 61131-5 thể hiện dịch vụ unsolicited"
+    ],
+    "negative": [
+      "theo iec 61131-5 trong sách, uxxx chỉ thể hiện dịch vụ cần yêu cầu"
+    ]
+  },
+  {
+    "atom": "r052",
+    "record": "edge_rule_052",
+    "block": "b01590",
+    "record_sha": "8f8c4e099ed4cc53d39826df6d8d9788227077de406efc4e8c8661c3d970c316",
+    "block_sha": "c71d5847b8e3b317576a0868ea1f8cac1e1c43899dd753766bbbe1ded97ef2ac",
+    "witness": "PLC sử dụng khối chức năng `READ` để đọc giá trị của một hoặc nhiều biến",
+    "positive": [
+      "theo iec 61131-5 trong sách, khối read được dùng để đọc biến theo hỏi tuần tự",
+      "khối read của iec 61131-5 dùng để đọc biến theo cơ chế hỏi tuần tự"
+    ],
+    "negative": [
+      "khối read của iec 61131-5 không dùng để đọc biến theo cơ chế hỏi tuần tự"
+    ]
+  },
+  {
+    "atom": "r053",
+    "record": "edge_rule_053",
+    "block": "b01593",
+    "record_sha": "e3910dee6da1c8d069841e5e0e9a7f82f8193c4f738ed39bd50f25b7f752077b",
+    "block_sha": "ea2287b96968673c0e0cbf375da361e71c896efecd9648e83ede7de3a2f2c7ea",
+    "witness": "PLC sử dụng khối `WRITE` để thực hiện hoạt động này",
+    "positive": [
+      "theo iec 61131-5 trong sách, khối write dùng để điều khiển tham số",
+      "khối write của iec 61131-5 hỗ trợ điều khiển bằng cách thay đổi tham số"
+    ],
+    "negative": [
+      "theo iec 61131-5 trong sách, khối write không dùng để điều khiển tham số"
+    ]
+  },
+  {
+    "atom": "r054",
+    "record": "edge_rule_054",
+    "block": "b01609",
+    "record_sha": "2937ba359d5a3dd2acc8dd6325a9bb49b9001e52a001bfa6f929a3b19d6a43a5",
+    "block_sha": "ed2c5d786dffc4c39b7866b74b40f3ac4d027c11a29339405d8efcc1a0414868",
+    "witness": "các mục dữ liệu (*OPC-Item*) được tổ chức thành các nhóm (*OPC-Group*)",
+    "positive": [
+      "trong mô hình opc com theo sách, opc server chứa opc group",
+      "opc server trong mô hình opc com chứa các nhóm opc group"
+    ],
+    "negative": [
+      "trong mô hình opc com theo sách, opc server không chứa opc group"
+    ]
+  },
+  {
+    "atom": "r055",
+    "record": "edge_rule_055",
+    "block": "b01609",
+    "record_sha": "a397315623da1cb86e26618a69e44c59c0416fa9a4af554109c79371089d9efc",
+    "block_sha": "ed2c5d786dffc4c39b7866b74b40f3ac4d027c11a29339405d8efcc1a0414868",
+    "witness": "các mục dữ liệu (*OPC-Item*) được tổ chức thành các nhóm (*OPC-Group*)",
+    "positive": [
+      "trong mô hình opc com theo sách, opc group chứa opc item",
+      "opc group trong mô hình opc com tổ chức các opc item",
+      "trong opc com theo sách, opc group chứa opc item"
+    ],
+    "negative": [
+      "trong mô hình opc com theo sách, opc group không chứa opc item"
+    ]
+  },
+  {
+    "atom": "r056a",
+    "record": "edge_rule_056",
+    "block": "b01614",
+    "record_sha": "00d2542a140e4b8cab45b4a4729fed790c78be924c339a0d94489a86f0d8ce1b",
+    "block_sha": "bcf4f0dd1313c08a85b00aea95d4bc6164c147ffdc1522c8dcbd2fc30ee3a34f",
+    "witness": "Kiểu thứ nhất bao gồm một số giao diện theo mô hình COM thuần túy, còn kiểu thứ hai dựa trên công nghệ mở rộng OLE-Automation.",
+    "positive": [
+      "trong opc theo giáo trình, custom interfaces dựa trên com thuần túy"
+    ],
+    "negative": [
+      "trong opc theo giáo trình, custom interfaces dựa trên ole-automation"
+    ]
+  },
+  {
+    "atom": "r056b",
+    "record": "edge_rule_056",
+    "block": "b01614",
+    "record_sha": "00d2542a140e4b8cab45b4a4729fed790c78be924c339a0d94489a86f0d8ce1b",
+    "block_sha": "bcf4f0dd1313c08a85b00aea95d4bc6164c147ffdc1522c8dcbd2fc30ee3a34f",
+    "witness": "Kiểu thứ nhất bao gồm một số giao diện theo mô hình COM thuần túy, còn kiểu thứ hai dựa trên công nghệ mở rộng OLE-Automation.",
+    "positive": [
+      "trong opc theo giáo trình, automation interface dựa trên ole-automation"
+    ],
+    "negative": []
+  },
+  {
+    "atom": "r057",
+    "record": "edge_rule_057",
+    "block": "b01624",
+    "record_sha": "1312fe435714962a065bd1134ee150f25d5df0fb27c94549c03b8fa874363df2",
+    "block_sha": "05b83f99abc46dad30626a39fcb7298522012a258e8be6acce369dc0bc7beaeb",
+    "witness": "sự hạn chế trong phạm vi chức năng, hiệu suất sử dụng và tốc độ trao đổi dữ liệu",
+    "positive": [
+      "trong opc theo giáo trình, automation interface bị hạn chế về phạm vi chức năng và hiệu suất so với custom interfaces"
+    ],
+    "negative": [
+      "trong opc theo giáo trình, automation interface không bị hạn chế về phạm vi chức năng và hiệu suất so với custom interfaces"
+    ]
+  },
+  {
+    "atom": "r009c",
+    "record": "edge_rule_009",
+    "block": "b00441",
+    "record_sha": "c9fa5e1141beeb82adfcc535896c0b04a42557b7edefaaee82fceb71dc5c7b14",
+    "block_sha": "2af8c2635816233ac7688b71c37bc50efbeb310b774667a7693ccbac07e59da4",
+    "witness": "Giả sử chỉ một hoặc ba bit trong bức điện gửi đi bị đảo, bên nhận sẽ so sánh và phát hiện được.",
+    "positive": [
+      "bit chẵn lẻ một chiều phát hiện chắc chắn ba bit bị đảo"
+    ],
+    "negative": [
+      "bit chẵn lẻ một chiều không phát hiện chắc chắn ba bit bị đảo"
+    ]
+  },
+  {
+    "atom": "r009d",
+    "record": "edge_rule_009",
+    "block": "b00441",
+    "record_sha": "c9fa5e1141beeb82adfcc535896c0b04a42557b7edefaaee82fceb71dc5c7b14",
+    "block_sha": "2af8c2635816233ac7688b71c37bc50efbeb310b774667a7693ccbac07e59da4",
+    "witness": "chỉ cần hai bit trong một bức điện bị lỗi, thì bên nhận sẽ không phát hiện được nhờ bit chẵn lẻ",
+    "positive": [
+      "bit chẵn lẻ một chiều có thể bỏ sót lỗi số bit chẵn"
+    ],
+    "negative": [
+      "bit chẵn lẻ một chiều không thể bỏ sót lỗi số bit chẵn"
+    ]
+  },
+  {
+    "atom": "r003",
+    "record": "edge_rule_003",
+    "block": "b00351",
+    "record_sha": "afe207eaa58b9c1d402ec3567403cd22c1b4817364cbf6504a0ffce9021cb88a",
+    "block_sha": "cb57e40a3e0ebbb58de012e7c19b8e8dfcb5008253dce77f49e82f12e55a3c9c",
+    "witness": "thời gian cần cho trạm chủ hoàn thành việc hỏi tuần tự một vòng cũng chính là thời gian tối thiểu của chu kỳ bus.",
+    "positive": [
+      "trong polling chỉ có một trạm chủ, thời gian hỏi tuần tự một vòng là thời gian tối thiểu của chu kỳ bus",
+      "với polling một master, thời gian một vòng hỏi tuần tự là cận dưới của chu kỳ bus"
+    ],
+    "negative": [
+      "trong polling chỉ có một trạm chủ, thời gian hỏi tuần tự một vòng không phải thời gian tối thiểu của chu kỳ bus"
+    ]
+  }
+]

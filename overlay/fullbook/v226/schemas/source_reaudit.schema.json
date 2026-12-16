@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai4industry.invalid/knowledge/v3.1/source_reaudit.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "3.1.0"
+    },
+    "pdf_pages": {
+      "type": "integer"
+    },
+    "pdf_sha256": {
+      "type": "string"
+    },
+    "ledger_records_checked": {
+      "type": "integer"
+    },
+    "prior_numeric_reference_count": {
+      "type": "integer"
+    },
+    "prior_second_review_count": {
+      "type": "integer"
+    },
+    "status_counts": {
+      "type": "object"
+    },
+    "new_direct_visual_review": {
+      "type": "array"
+    },
+    "limitations": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "pdf_pages",
+    "pdf_sha256",
+    "ledger_records_checked",
+    "prior_numeric_reference_count",
+    "prior_second_review_count",
+    "status_counts",
+    "new_direct_visual_review",
+    "limitations"
+  ],
+  "additionalProperties": true
+}

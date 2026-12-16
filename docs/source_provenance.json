@@ -1,0 +1,36 @@
+{
+  "merge_order": [
+    {
+      "file": "AI4Industry_v225_Source_9010(1).zip",
+      "sha256": "90776e3ecdd0e896369a441474c69c46a20649a9a8f5d533e61e92bb1b431c70",
+      "entries": 104
+    },
+    {
+      "file": "AI4Industry_v2252_Metadata_Patch.zip",
+      "sha256": "30072eb2a36675675da63ee4082515c17ac6f0592cbd8b92d6cbd6b55a960b13",
+      "entries": 2
+    },
+    {
+      "file": "AI4Industry_v226_DEV2_1_Release_Build_Kit.zip",
+      "sha256": "9ee8b1da6589a6b6e4d81739df5b585f3755a232d37020089043d123cf814277",
+      "entries": 166
+    }
+  ],
+  "release_files_byte_identical": false,
+  "new_files": "README/docs, root compose copy, gitignore, source verification and optional runtime source export only",
+  "evidence_pages": "materialized and checked, shipped as three original shards to avoid duplication",
+  "ftready_source_included": false,
+  "weights_included": false,
+  "dev211_changes": {
+    "base_submission_sha256": "bdfd94d7e710014a879d6fd7d2b6af089eb325d9a4f71c3757edd9cb06fbf7c5",
+    "modified_production_old_hashes": {
+      "fullbook/compiler/text_reasoning.py": "7b20529efdb3e119db61a48f1bdeca6e6a1ddffda8d7320446be7dcd67a18b9d",
+      "fullbook/compiler/text_semantic.py": "a7ddd1040b88383226d2180e9bc16b7eb8e3b66fba71e1d0201d62812af3a376"
+    },
+    "modified_production_new_hashes": {
+      "fullbook/compiler/text_reasoning.py": "9790ac08175341a68a62669b4fe2bbcab1280bfb3aa5879ff328f785a8290f0c",
+      "fullbook/compiler/text_semantic.py": "82f8b3ddc86c0851eaf14e097658166d5018ecae51432db8029181e65d0a88a5"
+    },
+    "weights_included": false
+  }
+}

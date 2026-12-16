@@ -1,0 +1,7 @@
+# Development bounds. Preserve pre-installed baseline package versions; lock actual versions after CI.
+sympy>=1.13,<2
+pint>=0.24,<0.26
+z3-solver>=4.13,<5
+networkx>=3.3,<4
+pydantic>=2.8,<3
+rapidfuzz>=3.9,<4

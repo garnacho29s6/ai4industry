@@ -1,0 +1,7 @@
+# v222 — Explicit sample format + native TII policy
+
+Root cause from real FTReady: `parse_with_tii` calls the patched detailed parser, then independently calls `inspect(raw, default, model)`. Guard rejects any boundary/intent/bounds disagreement or abstention. The older v3.0 notebook evaluated original format after parser-only format repair, not all official multiline layouts.
+
+For an explicit `Câu n. (Chọn 1 đáp án|Chọn nhiều đáp án|Đúng/sai)` header and consecutive nonempty A.–F. options, the deterministic grammar is authoritative. Native TII runs once in shadow mode, preserving the original report, status and agreement; result logs record requested guard, effective shadow, and the explicit policy decision. This is an intentional policy change, NOT a claim that strict TII guard agreed. Malformed explicit layouts still fail closed. Quick Mode and unrecognized/legacy layouts retain the original native guard; unexpected runtime/TII failures propagate. No answer keys used in parsing. Real engine CPU probe stops at `predict_with_trace`, before GPU inference. No change to FTReady files, solver, vision, adapter, or Docker port 9010.
+
+Validation requires real FTReady on Colab. Local tests reproduce the native control flow from the provided traceback using mock parser/TII proposals, including disagreements and abstention. The full runtime/weights are not bundled. If organizer mandates strict TII guard for all inputs, this policy requires review before submission; do not present advisory accepts as guard passes.

@@ -1,0 +1,357 @@
+{
+  "schema_version": "3.1.0",
+  "default": "shadow",
+  "automatic_answer_allowed": false,
+  "formula_review_gate": [
+    "optical_critical_printed",
+    "optical_acceptance_printed",
+    "modbus_crc_polynomial",
+    "ethernet_collision_probability",
+    "optical_critical_snell",
+    "optical_acceptance_general",
+    "can_crc15_remainder",
+    "crc_reflected_bytes",
+    "crc_ft2_check_byte",
+    "ff_physical_bytes"
+  ],
+  "all_formulas_require_core_e2e": [
+    "bit_rate",
+    "bit_time",
+    "frame_time",
+    "prop_delay",
+    "velocity_factor",
+    "prop_dielectric",
+    "prop_approx",
+    "total_delay",
+    "nyquist",
+    "shannon",
+    "snr_db_to_linear",
+    "csma_cd",
+    "csma_ca",
+    "ber",
+    "residual_error",
+    "mtbf",
+    "efficiency",
+    "hamming_distance",
+    "detectable_errors",
+    "parity_even",
+    "parity_odd",
+    "parity_2d",
+    "parity_2d_size",
+    "crc_gf2",
+    "crc_check",
+    "stuff_ones",
+    "stuff_can",
+    "lrc_modbus",
+    "common_mode",
+    "rs485_load",
+    "parallel_termination",
+    "mbp_current",
+    "uart_length",
+    "modbus_ascii_chars",
+    "modbus_rtu_bytes",
+    "modbus_silence",
+    "asi_cycle_example",
+    "poll_cycle",
+    "ethernet_efficiency",
+    "ethernet_backoff_max",
+    "ethernet_padding",
+    "ethernet_frame",
+    "address_space",
+    "encoding_4b5b",
+    "can_frame_unstuffed",
+    "interbus_l2_bytes",
+    "interbus_l1_bits",
+    "ff_dll_bytes",
+    "asi_exchange",
+    "bus_utilization",
+    "optical_critical_printed",
+    "optical_acceptance_printed",
+    "can_crc_polynomial",
+    "modbus_crc_polynomial",
+    "ethernet_crc_polynomial",
+    "crc_code_8i",
+    "ethernet_collision_probability",
+    "optical_critical_snell",
+    "optical_acceptance_general",
+    "can_crc15_remainder",
+    "crc_reflected_bytes",
+    "crc_ft2_check_byte",
+    "ethernet_collision_beb_capped",
+    "profibus_fdl_bytes",
+    "ff_physical_bytes",
+    "csma_cd_min_bits",
+    "csma_cd_max_length_bound",
+    "csma_ca_max_length_bound",
+    "modbus_ascii_wire_bits",
+    "modbus_rtu_wire_bits",
+    "parity_2d_syndrome",
+    "rs485_max_devices",
+    "mbp_station_current_bound",
+    "common_mode_average",
+    "differential_voltage",
+    "termination_current",
+    "router_addresses",
+    "hdlc_frame_unstuffed",
+    "destuff_ones",
+    "destuff_can",
+    "minimum_bits_for_symbols",
+    "book_information_bits"
+  ],
+  "table_review_flags": [
+    "table_b00231:0:0",
+    "table_b00231:0:1",
+    "table_b00231:0:2",
+    "table_b00231:0:3",
+    "table_b00231:0:4",
+    "table_b00231:1:2",
+    "table_b00231:2:2",
+    "table_b00231:3:2",
+    "table_b00257:0:0",
+    "table_b00257:0:1",
+    "table_b00257:0:2",
+    "table_b00303:2:1",
+    "table_b00303:3:1",
+    "table_b00453:2:6",
+    "table_b00622:0:0",
+    "table_b00622:2:0",
+    "table_b00634:0:0",
+    "table_b00634:0:1",
+    "table_b00709:0:0",
+    "table_b00709:1:1",
+    "table_b00709:1:2",
+    "table_b00709:1:3",
+    "table_b00709:2:1",
+    "table_b00709:2:2",
+    "table_b00709:2:3",
+    "table_b00709:6:2",
+    "table_b00709:7:2",
+    "table_b00709:8:2",
+    "table_b00864:0:0",
+    "table_b00864:2:2",
+    "table_b00864:2:3",
+    "table_b00864:3:0",
+    "table_b00864:3:1",
+    "table_b00864:3:2",
+    "table_b00864:3:3",
+    "table_b00910:0:4",
+    "table_b01058:0:0",
+    "table_b01058:0:1",
+    "table_b01058:8:1",
+    "table_b01069:0:0",
+    "table_b01069:0:1",
+    "table_b01069:3:1",
+    "table_b01077:0:0",
+    "table_b01077:0:1",
+    "table_b01077:3:1",
+    "table_b01139:0:0",
+    "table_b01139:1:0",
+    "table_b01139:2:0",
+    "table_b01139:3:0",
+    "table_b01139:4:0",
+    "table_b01139:4:2",
+    "table_b01139:5:0",
+    "table_b01191:0:4",
+    "table_b01191:1:3",
+    "table_b01198:1:3",
+    "table_b01330:0:0",
+    "table_b01330:0:1",
+    "table_b01330:1:1",
+    "table_b01330:2:1",
+    "table_b01330:3:1",
+    "table_b01334:0:0",
+    "table_b01334:0:1",
+    "table_b01334:0:2",
+    "table_b01364:0:0",
+    "table_b01364:0:1",
+    "table_b01364:1:1",
+    "table_b01364:3:0",
+    "table_b01364:3:1",
+    "table_b01390:0:0",
+    "table_b01390:0:1",
+    "table_b01390:0:2",
+    "table_b01390:5:1",
+    "table_b01390:5:2",
+    "table_b01457:0:0",
+    "table_b01457:0:1",
+    "table_b01516:0:0",
+    "table_b01516:0:1",
+    "table_b01516:0:2",
+    "table_b01516:0:3",
+    "table_b01516:0:4",
+    "table_b01516:5:3",
+    "table_b01516:6:3",
+    "table_b01617:8:1"
+  ],
+  "all_relationships_evidence_only": true,
+  "source_issues": [
+    {
+      "id": "optical",
+      "pdf_pages": [
+        123,
+        124
+      ],
+      "issue": "Printed critical-angle equation uses arctan(n1/n2), not the usual Snell-law asin(n2/n1). Preserve original and flag; no automatic substitution."
+    },
+    {
+      "id": "fiber",
+      "pdf_pages": [
+        125
+      ],
+      "issue": "Table 3.2 blank/merged cells; do not fill missing inner diameter or conflate core and cladding. Read figure/table directly."
+    },
+    {
+      "id": "mbp",
+      "pdf_pages": [
+        113,
+        114,
+        115
+      ],
+      "issue": "Repeated type IV columns differ in total current. Match both current and cable cross-section. Reserve FDE 9 mA. Do not derive station count using power alone."
+    },
+    {
+      "id": "csma",
+      "pdf_pages": [
+        79,
+        81,
+        244
+      ],
+      "issue": "Strict inequalities; book 0.66/0.67 approximations; use exact given propagation speed and account for repeater delay; do not infer universal 100000000 coefficient."
+    },
+    {
+      "id": "crc",
+      "pdf_pages": [
+        88,
+        89,
+        90,
+        181,
+        205,
+        244
+      ],
+      "issue": "Generic polynomial division vs protocol-specific CRC parameterization. Require init/reflection/xorout and covered fields; Modbus LRC is two’s complement byte sum, not polynomial division."
+    },
+    {
+      "id": "parity",
+      "pdf_pages": [
+        86,
+        87
+      ],
+      "issue": "Matrix and corner parity; printed examples may have inconsistent OCR bits. Do not promise multi-error correction."
+    },
+    {
+      "id": "asi",
+      "pdf_pages": [
+        222,
+        223,
+        225,
+        226
+      ],
+      "issue": "14+7 bits plus variable gap; 25-bit exchange in worked example, not universal. Count two parameter messages and explicit retries when appropriate."
+    },
+    {
+      "id": "ethernet",
+      "pdf_pages": [
+        240,
+        243,
+        244,
+        245,
+        246,
+        248
+      ],
+      "issue": "MAC frame vs wire time/preamble/SFD/IFG; shared half-duplex vs switched/full-duplex; ideal efficiency vs measured; no graph interpolation without axes/conditions."
+    },
+    {
+      "id": "formula_context",
+      "pdf_pages": [
+        33,
+        34,
+        83,
+        84,
+        117,
+        118
+      ],
+      "issue": "Keep payload/overhead, bit vs baud, BER vs residual error, noiseless vs noisy channels; do not combine incompatible data from distractor channels."
+    },
+    {
+      "id": "ff_physical",
+      "pdf_pages": [
+        232,
+        233
+      ],
+      "issue": "Physical frame label/length transcription needs original Fig 4.36 review; DLL formula only, no automatic physical frame length."
+    },
+    {
+      "id": "supply_power",
+      "pdf_pages": [
+        114,
+        115
+      ],
+      "issue": "Table 2.6 printed power values are not simply U times max I; preserve table values and conditions, not recompute silently."
+    },
+    {
+      "id": "devicenet_range",
+      "pdf_pages": [
+        193
+      ],
+      "issue": "Printed group 4 range 70C–7EF conflicts with prefix; keep both text and flag, never silently correct."
+    },
+    {
+      "id": "parity_printed_example",
+      "pdf_pages": [
+        87
+      ],
+      "issue": "The two matrices appear identical (four changes vs original), prose describes three in first example; flag."
+    },
+    {
+      "id": "modbus_984",
+      "pdf_pages": [
+        204
+      ],
+      "issue": "(1) means only 984-785 supports these three functions."
+    },
+    {
+      "id": "ff_physical_length_conflict",
+      "pdf_pages": [
+        233
+      ],
+      "issue": "Fig 4.36 physical field marked FAS PDU 8..273; upper-layer DLL composition gives 12..263. Use explicit DLL length only."
+    },
+    {
+      "id": "ie_product_scope",
+      "pdf_pages": [
+        252
+      ],
+      "issue": "Table compares Synergetic products, not mandatory industrial Ethernet properties."
+    },
+    {
+      "id": "hdlc_address_printed",
+      "pdf_pages": [
+        51
+      ],
+      "issue": "Prose says 4 or 8 bit addresses correspond to 32 or 256 addresses; 2^4=16. Keep wording as printed; do not derive address count from contradictory 32."
+    },
+    {
+      "id": "bit_units_conventions",
+      "pdf_pages": [
+        27,
+        28,
+        33
+      ],
+      "issue": "Book states 1024 multiples for information amount, not a universal SI line rate; separate book_information_bits from rate units."
+    },
+    {
+      "id": "lcr_printed_label",
+      "pdf_pages": [
+        201
+      ],
+      "issue": "The ASCII frame figure uses LCR in one printed label; do not interpret as a separate algorithm or silently replace the printed text. Use the LRC prose section for meaning."
+    },
+    {
+      "id": "asic_drawn_region",
+      "pdf_pages": [
+        129
+      ],
+      "issue": "Figure 3.11: distinguish the dashed ASIC boundary in this drawing from the wider board. Timer/Watchdog is drawn to the right of the dashed boundary. Treat the relation as drawing-specific visual evidence; no generic ASIC exclusion or automatic answer."
+    }
+  ]
+}

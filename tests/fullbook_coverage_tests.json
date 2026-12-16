@@ -1,0 +1,1380 @@
+{
+  "valid_cases": [
+    {
+      "formula_id": "bit_rate",
+      "inputs": {
+        "baud": [
+          12,
+          "kHz"
+        ],
+        "bits_per_symbol": 3
+      },
+      "expected": 36000
+    },
+    {
+      "formula_id": "bit_time",
+      "inputs": {
+        "rate": [
+          4,
+          "Mbit/s"
+        ]
+      },
+      "expected": 2.5e-07
+    },
+    {
+      "formula_id": "frame_time",
+      "inputs": {
+        "payload": [
+          37,
+          "byte"
+        ],
+        "overhead": [
+          13,
+          "byte"
+        ],
+        "rate": [
+          500,
+          "kbit/s"
+        ]
+      },
+      "expected": 0.0008
+    },
+    {
+      "formula_id": "prop_delay",
+      "inputs": {
+        "length": [
+          2,
+          "km"
+        ],
+        "speed": [
+          200000000.0,
+          "m/s"
+        ]
+      },
+      "expected": 1e-05
+    },
+    {
+      "formula_id": "velocity_factor",
+      "inputs": {
+        "epsilon": [
+          4,
+          "1"
+        ]
+      },
+      "expected": 0.5
+    },
+    {
+      "formula_id": "prop_dielectric",
+      "inputs": {
+        "length": [
+          300,
+          "m"
+        ],
+        "epsilon": [
+          4,
+          "1"
+        ]
+      },
+      "expected": 2e-06
+    },
+    {
+      "formula_id": "prop_approx",
+      "inputs": {
+        "length": [
+          600,
+          "m"
+        ]
+      },
+      "expected": 3e-06
+    },
+    {
+      "formula_id": "total_delay",
+      "inputs": {
+        "frame_time": [
+          100,
+          "us"
+        ],
+        "propagation": [
+          2,
+          "us"
+        ],
+        "other_delay": [
+          1,
+          "ms"
+        ]
+      },
+      "expected": 0.001102
+    },
+    {
+      "formula_id": "nyquist",
+      "inputs": {
+        "bandwidth": [
+          25,
+          "kHz"
+        ],
+        "levels": 16
+      },
+      "expected": 200000
+    },
+    {
+      "formula_id": "shannon",
+      "inputs": {
+        "bandwidth": [
+          50,
+          "kHz"
+        ],
+        "snr_linear": [
+          15,
+          "1"
+        ]
+      },
+      "expected": 200000
+    },
+    {
+      "formula_id": "snr_db_to_linear",
+      "inputs": {
+        "snr_db": [
+          20,
+          "dB"
+        ]
+      },
+      "expected": 100
+    },
+    {
+      "formula_id": "csma_cd",
+      "inputs": {
+        "frame": [
+          200,
+          "bit"
+        ],
+        "rate": [
+          100,
+          "Mbit/s"
+        ],
+        "length": [
+          100,
+          "m"
+        ],
+        "speed": [
+          200000000.0,
+          "m/s"
+        ]
+      },
+      "expected": true
+    },
+    {
+      "formula_id": "csma_ca",
+      "inputs": {
+        "rate": [
+          1,
+          "Mbit/s"
+        ],
+        "length": [
+          100,
+          "m"
+        ],
+        "speed": [
+          200000000.0,
+          "m/s"
+        ]
+      },
+      "expected": false
+    },
+    {
+      "formula_id": "ber",
+      "inputs": {
+        "errors": 5,
+        "total_bits": 100000
+      },
+      "expected": 5e-05
+    },
+    {
+      "formula_id": "residual_error",
+      "inputs": {
+        "undetected_frames": 2,
+        "total_frames": 1000000
+      },
+      "expected": 2e-06
+    },
+    {
+      "formula_id": "mtbf",
+      "inputs": {
+        "frame": [
+          200,
+          "bit"
+        ],
+        "rate": [
+          1,
+          "kbit/s"
+        ],
+        "residual": [
+          1e-05,
+          "1"
+        ]
+      },
+      "expected": 20000
+    },
+    {
+      "formula_id": "efficiency",
+      "inputs": {
+        "payload_bits": 8,
+        "frame_bits": 10,
+        "ber": [
+          0.1,
+          "1"
+        ]
+      },
+      "expected": 0.27894275208
+    },
+    {
+      "formula_id": "hamming_distance",
+      "inputs": {
+        "a": "00101",
+        "b": "10110"
+      },
+      "expected": 3
+    },
+    {
+      "formula_id": "detectable_errors",
+      "inputs": {
+        "distance": 5
+      },
+      "expected": 4
+    },
+    {
+      "formula_id": "parity_even",
+      "inputs": {
+        "data": "00101"
+      },
+      "expected": 0
+    },
+    {
+      "formula_id": "parity_odd",
+      "inputs": {
+        "data": "00101"
+      },
+      "expected": 1
+    },
+    {
+      "formula_id": "parity_2d",
+      "inputs": {
+        "rows": [
+          "10",
+          "11"
+        ]
+      },
+      "expected": [
+        "101",
+        "110",
+        "011"
+      ]
+    },
+    {
+      "formula_id": "parity_2d_size",
+      "inputs": {
+        "rows": 3,
+        "cols": 5
+      },
+      "expected": 24
+    },
+    {
+      "formula_id": "crc_gf2",
+      "inputs": {
+        "data": "0011",
+        "generator": "1011"
+      },
+      "expected": "101"
+    },
+    {
+      "formula_id": "crc_check",
+      "inputs": {
+        "data": "0011101",
+        "generator": "1011"
+      },
+      "expected": true
+    },
+    {
+      "formula_id": "stuff_ones",
+      "inputs": {
+        "data": "0111111",
+        "threshold": 5
+      },
+      "expected": "01111101"
+    },
+    {
+      "formula_id": "stuff_can",
+      "inputs": {
+        "data": "000000"
+      },
+      "expected": "0000010"
+    },
+    {
+      "formula_id": "lrc_modbus",
+      "inputs": {
+        "data": [
+          18,
+          52,
+          5
+        ]
+      },
+      "expected": "B5"
+    },
+    {
+      "formula_id": "common_mode",
+      "inputs": {
+        "offset": [
+          1,
+          "V"
+        ],
+        "noise": [
+          300,
+          "mV"
+        ],
+        "ground_diff": [
+          -0.2,
+          "V"
+        ]
+      },
+      "expected": 1.1
+    },
+    {
+      "formula_id": "rs485_load",
+      "inputs": {
+        "devices": 48,
+        "per_device": [
+          0.25,
+          "UL"
+        ]
+      },
+      "expected": 12
+    },
+    {
+      "formula_id": "parallel_termination",
+      "inputs": {
+        "resistance": [
+          120,
+          "Ω"
+        ],
+        "count": 2
+      },
+      "expected": 60
+    },
+    {
+      "formula_id": "mbp_current",
+      "inputs": {
+        "stations": 7,
+        "per_station": [
+          11,
+          "mA"
+        ],
+        "reserve": [
+          9,
+          "mA"
+        ]
+      },
+      "expected": 0.086
+    },
+    {
+      "formula_id": "uart_length",
+      "inputs": {
+        "start": 1,
+        "data": 8,
+        "parity": 1,
+        "stop": 1
+      },
+      "expected": 11
+    },
+    {
+      "formula_id": "modbus_ascii_chars",
+      "inputs": {
+        "data_bytes": 7
+      },
+      "expected": 23
+    },
+    {
+      "formula_id": "modbus_rtu_bytes",
+      "inputs": {
+        "data_bytes": 7
+      },
+      "expected": 11
+    },
+    {
+      "formula_id": "modbus_silence",
+      "inputs": {
+        "bits_per_char": 11,
+        "rate": [
+          19200,
+          "bit/s"
+        ]
+      },
+      "expected": 0.0020052083333333332
+    },
+    {
+      "formula_id": "asi_cycle_example",
+      "inputs": {
+        "exchanges": 15,
+        "bits_per_exchange": 25,
+        "bit_time": [
+          6,
+          "us"
+        ]
+      },
+      "expected": 0.00225
+    },
+    {
+      "formula_id": "poll_cycle",
+      "inputs": {
+        "stations": 5,
+        "request_time": [
+          100,
+          "us"
+        ],
+        "response_time": [
+          200,
+          "us"
+        ],
+        "other_per_station": [
+          20,
+          "us"
+        ],
+        "fixed_time": [
+          50,
+          "us"
+        ]
+      },
+      "expected": 0.00165
+    },
+    {
+      "formula_id": "ethernet_efficiency",
+      "inputs": {
+        "contention": [
+          2,
+          "1"
+        ],
+        "rate": [
+          10,
+          "Mbit/s"
+        ],
+        "length": [
+          100,
+          "m"
+        ],
+        "speed": [
+          200000000.0,
+          "m/s"
+        ],
+        "frame": [
+          1000,
+          "bit"
+        ]
+      },
+      "expected": 0.9803921568627451
+    },
+    {
+      "formula_id": "ethernet_backoff_max",
+      "inputs": {
+        "collisions": 11
+      },
+      "expected": 1023
+    },
+    {
+      "formula_id": "ethernet_padding",
+      "inputs": {
+        "payload_bytes": 25
+      },
+      "expected": 21
+    },
+    {
+      "formula_id": "ethernet_frame",
+      "inputs": {
+        "payload_bytes": 70
+      },
+      "expected": 88
+    },
+    {
+      "formula_id": "can_frame_unstuffed",
+      "inputs": {
+        "payload_bytes": 3,
+        "arbitration_bits": 12
+      },
+      "expected": 68
+    },
+    {
+      "formula_id": "interbus_l2_bytes",
+      "inputs": {
+        "payload_bytes": 20
+      },
+      "expected": 26
+    },
+    {
+      "formula_id": "interbus_l1_bits",
+      "inputs": {
+        "l2_bytes": 26
+      },
+      "expected": 338
+    },
+    {
+      "formula_id": "ff_dll_bytes",
+      "inputs": {
+        "user_bytes": 20
+      },
+      "expected": 32
+    },
+    {
+      "formula_id": "asi_exchange",
+      "inputs": {
+        "gap_bits": 5,
+        "bit_time": [
+          6,
+          "us"
+        ]
+      },
+      "expected": 0.000156
+    },
+    {
+      "formula_id": "bus_utilization",
+      "inputs": {
+        "useful_time": [
+          3,
+          "ms"
+        ],
+        "total_time": [
+          4,
+          "ms"
+        ]
+      },
+      "expected": 0.75
+    },
+    {
+      "formula_id": "address_space",
+      "inputs": {
+        "bits": 12
+      },
+      "expected": 4096
+    },
+    {
+      "formula_id": "encoding_4b5b",
+      "inputs": {
+        "data_bits": 24
+      },
+      "expected": 30
+    },
+    {
+      "formula_id": "optical_critical_printed",
+      "inputs": {
+        "n1": [
+          1.5,
+          "1"
+        ],
+        "n2": [
+          1.2,
+          "1"
+        ],
+        "acknowledge_printed_conflict": true
+      },
+      "expected": 0.8960553845713439
+    },
+    {
+      "formula_id": "optical_critical_snell",
+      "inputs": {
+        "n1": [
+          1.5,
+          "1"
+        ],
+        "n2": [
+          1.2,
+          "1"
+        ]
+      },
+      "expected": 0.9272952180016123
+    },
+    {
+      "formula_id": "optical_acceptance_printed",
+      "inputs": {
+        "n1": [
+          1.5,
+          "1"
+        ],
+        "n2": [
+          1.4,
+          "1"
+        ],
+        "external_index": [
+          1,
+          "1"
+        ]
+      },
+      "expected": 0.5686755033625053
+    },
+    {
+      "formula_id": "optical_acceptance_general",
+      "inputs": {
+        "n1": [
+          1.5,
+          "1"
+        ],
+        "n2": [
+          1.4,
+          "1"
+        ],
+        "external_index": [
+          1.2,
+          "1"
+        ]
+      },
+      "expected": 0.4653814688865644
+    },
+    {
+      "formula_id": "can_crc_polynomial",
+      "inputs": {},
+      "expected": "1100010110011001"
+    },
+    {
+      "formula_id": "modbus_crc_polynomial",
+      "inputs": {},
+      "expected": "1010000000000001"
+    },
+    {
+      "formula_id": "ethernet_crc_polynomial",
+      "inputs": {},
+      "expected": "100000100110000010001110110110111"
+    },
+    {
+      "formula_id": "crc_code_8i",
+      "inputs": {
+        "data_bytes": 15
+      },
+      "expected": [
+        128,
+        120
+      ]
+    },
+    {
+      "formula_id": "ethernet_collision_probability",
+      "inputs": {
+        "collision_number": 4
+      },
+      "expected": 0.015625
+    },
+    {
+      "formula_id": "ethernet_collision_beb_capped",
+      "inputs": {
+        "collision_number": 12
+      },
+      "expected": 2.710505431213761e-20
+    },
+    {
+      "formula_id": "can_crc15_remainder",
+      "inputs": {
+        "data": "1"
+      },
+      "expected": "100010110011001"
+    },
+    {
+      "formula_id": "crc_reflected_bytes",
+      "inputs": {
+        "data": [
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57
+        ],
+        "width": 16,
+        "mask": 40961,
+        "initial": 65535,
+        "xorout": 0
+      },
+      "expected": "4B37"
+    },
+    {
+      "formula_id": "crc_reflected_bytes",
+      "inputs": {
+        "data": [
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57
+        ],
+        "width": 32,
+        "mask": 3988292384,
+        "initial": 4294967295,
+        "xorout": 4294967295
+      },
+      "expected": "CBF43926"
+    },
+    {
+      "formula_id": "crc_ft2_check_byte",
+      "inputs": {
+        "data": "00000001",
+        "parity_last": true
+      },
+      "expected": "00110101"
+    },
+    {
+      "formula_id": "profibus_fdl_bytes",
+      "inputs": {
+        "sd": 1,
+        "payload_bytes": 0
+      },
+      "expected": 6
+    },
+    {
+      "formula_id": "profibus_fdl_bytes",
+      "inputs": {
+        "sd": 2,
+        "payload_bytes": 246
+      },
+      "expected": 255
+    },
+    {
+      "formula_id": "profibus_fdl_bytes",
+      "inputs": {
+        "sd": 3,
+        "payload_bytes": 8
+      },
+      "expected": 14
+    },
+    {
+      "formula_id": "profibus_fdl_bytes",
+      "inputs": {
+        "sd": 4,
+        "payload_bytes": 0
+      },
+      "expected": 3
+    },
+    {
+      "formula_id": "ff_physical_bytes",
+      "inputs": {
+        "dll_bytes": 32,
+        "preamble_bytes": 2
+      },
+      "expected": 36
+    },
+    {
+      "formula_id": "csma_cd_min_bits",
+      "inputs": {
+        "rate": [
+          100,
+          "Mbit/s"
+        ],
+        "length": [
+          100,
+          "m"
+        ],
+        "speed": [
+          200000000.0,
+          "m/s"
+        ]
+      },
+      "expected": 101
+    },
+    {
+      "formula_id": "csma_cd_max_length_bound",
+      "inputs": {
+        "frame": [
+          100,
+          "bit"
+        ],
+        "rate": [
+          100,
+          "Mbit/s"
+        ],
+        "speed": [
+          200000000.0,
+          "m/s"
+        ]
+      },
+      "expected": 100.0
+    },
+    {
+      "formula_id": "csma_ca_max_length_bound",
+      "inputs": {
+        "rate": [
+          1,
+          "Mbit/s"
+        ],
+        "speed": [
+          200000000.0,
+          "m/s"
+        ]
+      },
+      "expected": 100.0
+    },
+    {
+      "formula_id": "modbus_ascii_wire_bits",
+      "inputs": {
+        "data_bytes": 7
+      },
+      "expected": 230
+    },
+    {
+      "formula_id": "modbus_rtu_wire_bits",
+      "inputs": {
+        "data_bytes": 7
+      },
+      "expected": 121
+    },
+    {
+      "formula_id": "parity_2d_syndrome",
+      "inputs": {
+        "rows": [
+          "001",
+          "110",
+          "011"
+        ]
+      },
+      "expected": {
+        "odd_rows": [
+          0
+        ],
+        "odd_columns": [
+          0
+        ]
+      }
+    },
+    {
+      "formula_id": "rs485_max_devices",
+      "inputs": {
+        "limit": [
+          32,
+          "UL"
+        ],
+        "per_device": [
+          0.5,
+          "UL"
+        ]
+      },
+      "expected": 64
+    },
+    {
+      "formula_id": "mbp_station_current_bound",
+      "inputs": {
+        "limit": [
+          110,
+          "mA"
+        ],
+        "reserve": [
+          9,
+          "mA"
+        ],
+        "per_station": [
+          10,
+          "mA"
+        ]
+      },
+      "expected": 10
+    },
+    {
+      "formula_id": "common_mode_average",
+      "inputs": {
+        "va": [
+          3,
+          "V"
+        ],
+        "vb": [
+          -1,
+          "V"
+        ]
+      },
+      "expected": 1.0
+    },
+    {
+      "formula_id": "differential_voltage",
+      "inputs": {
+        "va": [
+          3,
+          "V"
+        ],
+        "vb": [
+          -1,
+          "V"
+        ]
+      },
+      "expected": 4.0
+    },
+    {
+      "formula_id": "termination_current",
+      "inputs": {
+        "voltage": [
+          1.5,
+          "V"
+        ],
+        "resistance": [
+          60,
+          "ohm"
+        ]
+      },
+      "expected": 0.025
+    },
+    {
+      "formula_id": "router_addresses",
+      "inputs": {
+        "networks": 7
+      },
+      "expected": 7
+    },
+    {
+      "formula_id": "hdlc_frame_unstuffed",
+      "inputs": {
+        "address_bits": 8,
+        "data_bits": 80,
+        "fcs_bits": 16
+      },
+      "expected": 128
+    },
+    {
+      "formula_id": "destuff_ones",
+      "inputs": {
+        "data": "01111101",
+        "threshold": 5
+      },
+      "expected": "0111111"
+    },
+    {
+      "formula_id": "destuff_can",
+      "inputs": {
+        "data": "0000010"
+      },
+      "expected": "000000"
+    },
+    {
+      "formula_id": "minimum_bits_for_symbols",
+      "inputs": {
+        "symbols": 257
+      },
+      "expected": 9
+    },
+    {
+      "formula_id": "book_information_bits",
+      "inputs": {
+        "quantity": [
+          2,
+          "1"
+        ],
+        "power": 1
+      },
+      "expected": 2048.0
+    }
+  ],
+  "invalid_cases": [
+    {
+      "formula_id": "frame_time",
+      "inputs": {
+        "payload": [
+          37,
+          "byte"
+        ],
+        "overhead": [
+          13,
+          "byte"
+        ],
+        "rate": [
+          0,
+          "bit/s"
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "frame_time",
+      "inputs": {
+        "payload": [
+          37,
+          "byte"
+        ],
+        "overhead": [
+          13,
+          "byte"
+        ],
+        "rate": [
+          1,
+          "Hz"
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "frame_time",
+      "inputs": {
+        "payload": [
+          37,
+          "byte"
+        ],
+        "overhead": [
+          13,
+          "byte"
+        ],
+        "rate": [
+          "1,000",
+          "bit/s"
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "frame_time",
+      "inputs": {
+        "payload": [
+          37,
+          "byte"
+        ],
+        "overhead": [
+          13,
+          "byte"
+        ],
+        "rate": [
+          1,
+          "mb/s"
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "nyquist",
+      "inputs": {
+        "bandwidth": [
+          25,
+          "kHz"
+        ],
+        "levels": 1
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "nyquist",
+      "inputs": {
+        "bandwidth": [
+          25,
+          "kHz"
+        ],
+        "levels": 16,
+        "snr": [
+          15,
+          "1"
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "shannon",
+      "inputs": {
+        "bandwidth": [
+          50,
+          "kHz"
+        ],
+        "snr_linear": [
+          15,
+          "dB"
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "mtbf",
+      "inputs": {
+        "frame": [
+          200,
+          "bit"
+        ],
+        "rate": [
+          1,
+          "kbit/s"
+        ],
+        "residual": [
+          0,
+          "1"
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "efficiency",
+      "inputs": {
+        "payload_bits": 11,
+        "frame_bits": 10,
+        "ber": [
+          0.1,
+          "1"
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "hamming_distance",
+      "inputs": {
+        "a": "001",
+        "b": "1"
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "crc_gf2",
+      "inputs": {
+        "data": "0011",
+        "generator": "100"
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "parity_2d",
+      "inputs": {
+        "rows": [
+          "1",
+          "00"
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "lrc_modbus",
+      "inputs": {
+        "data": [
+          256
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "ethernet_backoff_max",
+      "inputs": {
+        "collisions": 16
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "ethernet_frame",
+      "inputs": {
+        "payload_bytes": 1501
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "encoding_4b5b",
+      "inputs": {
+        "data_bits": 7
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "optical_critical_printed",
+      "inputs": {
+        "n1": [
+          1.5,
+          "1"
+        ],
+        "n2": [
+          1.4,
+          "1"
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "optical_critical_printed",
+      "inputs": {
+        "n1": [
+          1.5,
+          "1"
+        ],
+        "n2": [
+          1.2,
+          "1"
+        ],
+        "acknowledge_printed_conflict": false
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "optical_acceptance_printed",
+      "inputs": {
+        "n1": [
+          1.5,
+          "1"
+        ],
+        "n2": [
+          1.4,
+          "1"
+        ],
+        "external_index": [
+          1.2,
+          "1"
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "optical_acceptance_general",
+      "inputs": {
+        "n1": [
+          2,
+          "1"
+        ],
+        "n2": [
+          1,
+          "1"
+        ],
+        "external_index": [
+          1,
+          "1"
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "optical_critical_snell",
+      "inputs": {
+        "n1": [
+          1.4,
+          "1"
+        ],
+        "n2": [
+          1.5,
+          "1"
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "crc_code_8i",
+      "inputs": {
+        "data_bytes": 16
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "crc_ft2_check_byte",
+      "inputs": {
+        "data": "1",
+        "parity_last": true
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "crc_reflected_bytes",
+      "inputs": {
+        "data": [
+          256
+        ],
+        "width": 16,
+        "mask": 40961,
+        "initial": 65535,
+        "xorout": 0
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "crc_reflected_bytes",
+      "inputs": {
+        "data": [
+          1
+        ],
+        "width": 16,
+        "mask": 65536,
+        "initial": 65535,
+        "xorout": 0
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "ethernet_collision_probability",
+      "inputs": {
+        "collision_number": 12
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "ethernet_collision_beb_capped",
+      "inputs": {
+        "collision_number": 17
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "profibus_fdl_bytes",
+      "inputs": {
+        "sd": 3,
+        "payload_bytes": 7
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "profibus_fdl_bytes",
+      "inputs": {
+        "sd": 2,
+        "payload_bytes": 247
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "ff_physical_bytes",
+      "inputs": {
+        "dll_bytes": 32,
+        "preamble_bytes": 0
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "mbp_station_current_bound",
+      "inputs": {
+        "limit": [
+          5,
+          "mA"
+        ],
+        "reserve": [
+          9,
+          "mA"
+        ],
+        "per_station": [
+          10,
+          "mA"
+        ]
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "destuff_can",
+      "inputs": {
+        "data": "000000"
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "destuff_ones",
+      "inputs": {
+        "data": "11111",
+        "threshold": 5
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "hdlc_frame_unstuffed",
+      "inputs": {
+        "address_bits": 12,
+        "data_bits": 8,
+        "fcs_bits": 16
+      },
+      "expected": "ValueError"
+    },
+    {
+      "formula_id": "book_information_bits",
+      "inputs": {
+        "quantity": [
+          0.1,
+          "1"
+        ],
+        "power": 0
+      },
+      "expected": "ValueError"
+    }
+  ]
+}

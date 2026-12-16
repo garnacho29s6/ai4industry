@@ -1,0 +1,6099 @@
+[
+  {
+    "pdf_page": 1,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "604886d31fb0107a78b240b0e62a38a63c6e083b87ba5d1d2cf4200469afa9fc",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 2,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "5bfb36377a51c31c480fae7e86776fb8da50547b34671c35259d8cf71c968d2f",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 3,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "16c85b2fb45176e68410e71c5038128f0bcb8604e08cc5485de2f03dcc37b1e7",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 4,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "d0596e536c900b58d8a9b93afda9198bae58b8ea5009e1801a4501e8df64e4a9",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 5,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "0e80a6359db912b3c6f01a929f5c07d49fa17e691243b75d6a8b25f9a0ea8383",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 6,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "020b461e0be287d6fb5559917444ae526c25922c4faf4ae84df5384cc794f880",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 7,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "76f2bbf81a6febf3f79f23c8d2130011d830826a7289e4a32e05ce6745dcf51d",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 8,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "96897b9597ad4a96407466aa4d6c13876aed5d555ac316e97eb9e8b1b3d2dad3",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 9,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "95c9660c2b95ae0ac3b17f3677e7bf7d81182b0f2e293f352771ccb9b64fb76d",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 10,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "fe81949feabbe20a2eb30055cb06c45f9437196a6ec87ee585d38ad23845d0b8",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 11,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "a7487ba7fd6e28d76a9bb595c8266e91afadd10f7e31da4613aef9f10c263e0f",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 12,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "7677ee2fc948a1c23ff634db378d41fd2d5743bf358b390d4406897ff05da6e2",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 13,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "cd6a85378428a09752584b7015dbf34ec6bd1d8a863f88b46bc4e9dd6e7ea9f4",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 14,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "2c30bda42991b00def99dba21f18ea591516c7193da4120c879d18d5caa4bab8",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 15,
+    "printed_page": null,
+    "role": "front_matter",
+    "render_ok": true,
+    "thumbnail_sha256": "b3231e1b4f50694960726af5c98b8b362596bafd21fd41434fb8ad05e634f42a",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 16,
+    "printed_page": 1,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "e9fa35b127aecbda7f1a18b1765b8af714dcfa2c38109fff9b3e2796a23ba3f3",
+    "block_ids": [
+      "b00001",
+      "b00002",
+      "b00003",
+      "b00004",
+      "b00005"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 17,
+    "printed_page": 2,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "99c6f5d503f6b37cba87fb8706fb212145641e29904388420807afc08dd8f8e0",
+    "block_ids": [
+      "b00006",
+      "b00007",
+      "b00008",
+      "b00009",
+      "b00010"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 18,
+    "printed_page": 3,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "ecfe7907810900e5f4f408546fabea2b36b623a289803fb7f565111decd25011",
+    "block_ids": [
+      "b00010",
+      "b00011",
+      "b00012",
+      "b00013",
+      "b00014"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_1_1"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 19,
+    "printed_page": 4,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "631bc435317cd7ac4eca16d48a6d7152e5acb0530cacbd31f8e5d1ba4f9c0c1d",
+    "block_ids": [
+      "b00014",
+      "b00015",
+      "b00016",
+      "b00017"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 20,
+    "printed_page": 5,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "38e71df99eb7ca7d293386bf503077f69559a0e5d08b77a6d7e4397d0c1d23a6",
+    "block_ids": [
+      "b00018",
+      "b00019",
+      "b00020",
+      "b00021",
+      "b00022"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_1_2"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 21,
+    "printed_page": 6,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "60e8d406de33ff3427c7844feabc8351ebcdb53ade02fbb135798ef7e0388e5d",
+    "block_ids": [
+      "b00023",
+      "b00024",
+      "b00025",
+      "b00026",
+      "b00027"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 22,
+    "printed_page": 7,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "0b2de95e09f5b57f46370f29c0b0c5e65ff4c0352d951e09bec454fbf740bac4",
+    "block_ids": [
+      "b00028",
+      "b00029",
+      "b00030",
+      "b00031",
+      "b00032",
+      "b00033",
+      "b00034"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 23,
+    "printed_page": 8,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "a097c7fd5cf6358a0bde83f262ee8a0b8645db6eef52559bb1cf132bc67dba5e",
+    "block_ids": [
+      "b00033",
+      "b00035",
+      "b00036",
+      "b00037",
+      "b00038",
+      "b00039",
+      "b00040"
+    ],
+    "formula_candidates": [
+      "fc_b00036"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 24,
+    "printed_page": 9,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "af0886a6d7f134140c29e5676920713c78e59c789c36689b48267e69cd2f3946",
+    "block_ids": [
+      "b00041",
+      "b00042",
+      "b00043",
+      "b00044",
+      "b00045",
+      "b00046",
+      "b00047",
+      "b00048"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 25,
+    "printed_page": 10,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "e2eabc36153f4ac7ebe0a12dbdfcca4d45bb3b3080404cae0851c71e41d8c0a5",
+    "block_ids": [
+      "b00048",
+      "b00049",
+      "b00050",
+      "b00051",
+      "b00052",
+      "b00053"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 26,
+    "printed_page": 11,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "5df57c158b90d438750294974a98935e3da0c669cbe7025a1c6d5aabba0bfa63",
+    "block_ids": [
+      "b00054",
+      "b00055",
+      "b00056",
+      "b00057",
+      "b00058",
+      "b00059",
+      "b00060",
+      "b00061",
+      "b00062"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_1"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 27,
+    "printed_page": 12,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "1f44c990d6b5212bcec76b0707b4c10dcaecd54e36b7662c71efc0282c0907db",
+    "block_ids": [
+      "b00063",
+      "b00064",
+      "b00065",
+      "b00066",
+      "b00067",
+      "b00068",
+      "b00069"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 28,
+    "printed_page": 13,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "04bb453f67842d48344536d5535181da3322fbd6c975b81c013410f4aad9181d",
+    "block_ids": [
+      "b00069",
+      "b00070",
+      "b00071",
+      "b00072",
+      "b00073",
+      "b00074",
+      "b00075",
+      "b00076"
+    ],
+    "formula_candidates": [
+      "fc_b00073"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 29,
+    "printed_page": 14,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "14d942bdcbd70b218540ea34ecbc54086a82657770bc41bc09e67ef560652bd9",
+    "block_ids": [
+      "b00077",
+      "b00078",
+      "b00079",
+      "b00080"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_2"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 30,
+    "printed_page": 15,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "185252bbc82af341d0528d01083c3f70db9cc548a96d1af4f2639fbb41ea2a88",
+    "block_ids": [
+      "b00081",
+      "b00082",
+      "b00083",
+      "b00084",
+      "b00085",
+      "b00086",
+      "b00087",
+      "b00088"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 31,
+    "printed_page": 16,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "55fb56951595592ea4c47f14ff9af657e4da1ed436b36576b06495384c2bdfe0",
+    "block_ids": [
+      "b00088",
+      "b00089",
+      "b00090",
+      "b00091",
+      "b00092",
+      "b00093",
+      "b00094",
+      "b00095"
+    ],
+    "formula_candidates": [
+      "fc_b00091",
+      "fc_b00094"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_3"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 32,
+    "printed_page": 17,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "e83539e3aaceeb6cb77250d34a1affa5e7fffd4627b79e8cb63d7e78cbb2807f",
+    "block_ids": [
+      "b00095",
+      "b00096",
+      "b00097",
+      "b00098",
+      "b00099",
+      "b00100",
+      "b00101",
+      "b00102"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_4"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 33,
+    "printed_page": 18,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "59ef3cb43d86986780ab5ee42680ab75d7a35359eb51a5923e8314c591d931ed",
+    "block_ids": [
+      "b00102",
+      "b00103",
+      "b00104",
+      "b00105",
+      "b00106",
+      "b00107",
+      "b00108",
+      "b00109",
+      "b00110"
+    ],
+    "formula_candidates": [
+      "fc_b00105",
+      "fc_b00108",
+      "fc_b00109",
+      "fc_b00110"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p033_037",
+      "vis_p033_060"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 34,
+    "printed_page": 19,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "ddf98504d9edc7f59b904552d496616e26add141d0c02e931c6d9252ee42d3a0",
+    "block_ids": [
+      "b00111",
+      "b00112",
+      "b00113",
+      "b00114",
+      "b00115",
+      "b00116",
+      "b00117",
+      "b00118",
+      "b00119",
+      "b00120",
+      "b00121"
+    ],
+    "formula_candidates": [
+      "fc_b00112",
+      "fc_b00113",
+      "fc_b00114",
+      "fc_b00115",
+      "fc_b00116",
+      "fc_b00117",
+      "fc_b00118",
+      "fc_b00119"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p034_038"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 35,
+    "printed_page": 20,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "aceee987ac73725ed907af82a796dafd7be78ed76ec3e53918f7570be5553393",
+    "block_ids": [
+      "b00121",
+      "b00122",
+      "b00123",
+      "b00124",
+      "b00125",
+      "b00126",
+      "b00127"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 36,
+    "printed_page": 21,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "95e62edf8a1670c2cb35254310b75119c562fc89788cb508a8bfee97ffea1a15",
+    "block_ids": [
+      "b00128",
+      "b00129",
+      "b00130",
+      "b00131",
+      "b00132",
+      "b00133",
+      "b00134",
+      "b00135"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_5"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 37,
+    "printed_page": 22,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "448fab678282abf505fe96df0828f243e09b3a2a4c01ac0a0d148d45aadab8f2",
+    "block_ids": [
+      "b00136",
+      "b00137",
+      "b00138",
+      "b00139",
+      "b00140",
+      "b00141"
+    ],
+    "formula_candidates": [
+      "fc_b00141"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_6"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 38,
+    "printed_page": 23,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "bd53537c087c4a8952ffcae8a915cc01ccf70ba09741e0ee34a78f9d34ebe584",
+    "block_ids": [
+      "b00142",
+      "b00143",
+      "b00144",
+      "b00145",
+      "b00146",
+      "b00147"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_7"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 39,
+    "printed_page": 24,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "f5fc0c05821e6dc5d0523a108aacdedc325eed3cb8bcba99ad66011219411b35",
+    "block_ids": [
+      "b00147",
+      "b00148",
+      "b00149",
+      "b00150",
+      "b00151",
+      "b00152",
+      "b00153"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 40,
+    "printed_page": 25,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "005769eccabf08a1bc29b432831d7c164698e0568cafdd062c8a95cb196eac5b",
+    "block_ids": [
+      "b00153",
+      "b00154",
+      "b00155",
+      "b00156",
+      "b00157"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 41,
+    "printed_page": 26,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "61ebce66ac9e792bba068d8adc1b6eb012a43663a0f039d2f248279117fdd0ba",
+    "block_ids": [
+      "b00158",
+      "b00159",
+      "b00160",
+      "b00161",
+      "b00162",
+      "b00163",
+      "b00164"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 42,
+    "printed_page": 27,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "028894bcc74fcf63d0c2a428ad5e4403c6aa232bdba452b1aec6a377620c09c4",
+    "block_ids": [
+      "b00164",
+      "b00165",
+      "b00166",
+      "b00167",
+      "b00168",
+      "b00169",
+      "b00170",
+      "b00171",
+      "b00172"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 43,
+    "printed_page": 28,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "2454233eac1b4a5d164243f40a457393adb0a4ae17af56770abdabaf5f53f1f0",
+    "block_ids": [
+      "b00172",
+      "b00173",
+      "b00174",
+      "b00175",
+      "b00176"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_8"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 44,
+    "printed_page": 29,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "bdc5f9c23d52a786b63c35538216d1c91b74e2e095f9e4c64b7246772e4fbcf8",
+    "block_ids": [
+      "b00177",
+      "b00178",
+      "b00179",
+      "b00180",
+      "b00181",
+      "b00182"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 45,
+    "printed_page": 30,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "6c51c4321814a22dc9a05764a1873b7c1d1821809393b0f495f56dfec8f02f39",
+    "block_ids": [
+      "b00182",
+      "b00183",
+      "b00184",
+      "b00185",
+      "b00186",
+      "b00187",
+      "b00188",
+      "b00189"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_9"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 46,
+    "printed_page": 31,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "b39f8fabb0eb8334eaf8a6af2527b231dcdc45bf1857b860f386a2e5615150b3",
+    "block_ids": [
+      "b00190",
+      "b00191",
+      "b00192",
+      "b00193",
+      "b00194",
+      "b00195",
+      "b00196",
+      "b00197"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_10",
+      "fig_2_11"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 47,
+    "printed_page": 32,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "bbb63890aa62279be6fcceb3f5e2048cf85bc91ba45191dedd8d824755d5cc8c",
+    "block_ids": [
+      "b00197",
+      "b00198",
+      "b00199",
+      "b00200",
+      "b00201",
+      "b00202",
+      "b00203"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_12"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 48,
+    "printed_page": 33,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "8dfe4ed87bc9b92dbae871f8c8dc7b2ee3d4a3d267af78ebc172f0331eb33dca",
+    "block_ids": [
+      "b00203",
+      "b00204",
+      "b00205",
+      "b00206",
+      "b00207",
+      "b00208",
+      "b00209"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_13"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 49,
+    "printed_page": 34,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "609e0f503958280149d70253f4edfb25e0b11036686320e7868c733f617e1d9a",
+    "block_ids": [
+      "b00209",
+      "b00210",
+      "b00211",
+      "b00212",
+      "b00213",
+      "b00214"
+    ],
+    "formula_candidates": [
+      "fc_b00211"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 50,
+    "printed_page": 35,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "1d4521dc901d6c1e79a3159dc5f2e27ad98cbadbf161cfdd8c49d7bcaf6ba04a",
+    "block_ids": [
+      "b00215",
+      "b00216",
+      "b00217",
+      "b00218",
+      "b00219",
+      "b00220",
+      "b00221"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_14"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 51,
+    "printed_page": 36,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "8ca6b40ecb0c41a3de21533f8ef330d2ef77ef7426aa738820b370481ed1e910",
+    "block_ids": [
+      "b00222",
+      "b00223",
+      "b00224",
+      "b00225",
+      "b00226",
+      "b00227",
+      "b00228",
+      "b00229"
+    ],
+    "formula_candidates": [
+      "fc_b00227"
+    ],
+    "table_ids": [
+      "table_b00226"
+    ],
+    "visual_ids": [
+      "vis_p051_001"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 52,
+    "printed_page": 37,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "cb77c972a5d32ef54d1b3fd5e29270027b7e4dd3fbc39edeca01de8d763fa6a5",
+    "block_ids": [
+      "b00230",
+      "b00231",
+      "b00232",
+      "b00233",
+      "b00234",
+      "b00235",
+      "b00236",
+      "b00237",
+      "b00238",
+      "b00239"
+    ],
+    "formula_candidates": [
+      "fc_b00235",
+      "fc_b00237",
+      "fc_b00238"
+    ],
+    "table_ids": [
+      "table_b00231",
+      "table_b00236"
+    ],
+    "visual_ids": [
+      "vis_p052_002",
+      "vis_p052_003"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 53,
+    "printed_page": 38,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "b63805e93babb8f75679ec664eab7ec075ebbba49ca71cd96df3ba370b5b3dbb",
+    "block_ids": [
+      "b00240",
+      "b00241",
+      "b00242",
+      "b00243",
+      "b00244",
+      "b00245"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 54,
+    "printed_page": 39,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "02d02ad5be79ae57ed00d3f3aa84e417d1bbb67a73ff3954cf477a43a8b13278",
+    "block_ids": [
+      "b00245",
+      "b00246",
+      "b00247",
+      "b00248",
+      "b00249",
+      "b00250",
+      "b00251"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_15"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 55,
+    "printed_page": 40,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "4c2ed566960604f5921ceebc145e817965e27a83b001a7254d6bd1e5a824af3a",
+    "block_ids": [
+      "b00252",
+      "b00253",
+      "b00254",
+      "b00255",
+      "b00256"
+    ],
+    "formula_candidates": [
+      "fc_b00254"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 56,
+    "printed_page": 41,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "4eb17981f5c3240fc3ed816e3ba72e160136538554ba88d317156cdfb80063aa",
+    "block_ids": [
+      "b00257",
+      "b00258",
+      "b00259",
+      "b00260",
+      "b00261"
+    ],
+    "formula_candidates": [],
+    "table_ids": [
+      "table_b00257"
+    ],
+    "visual_ids": [
+      "fig_2_16"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 57,
+    "printed_page": 42,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "cf27ec88c83193640d91024df0ec381f25a2d420fb9b9c120f7d82d36235344e",
+    "block_ids": [
+      "b00261",
+      "b00262",
+      "b00263",
+      "b00264",
+      "b00265",
+      "b00266",
+      "b00296"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 58,
+    "printed_page": 43,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "2c67082d47dd7fcdefca98382af867d5870b526e57dc5ac35f8b6677f0e764ad",
+    "block_ids": [
+      "b00266",
+      "b00267",
+      "b00268",
+      "b00269",
+      "b00270",
+      "b00271"
+    ],
+    "formula_candidates": [
+      "fc_b00268",
+      "fc_b00270",
+      "fc_b00271"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 59,
+    "printed_page": 44,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "2cd1679e0de426de3252d7c47106945957307043e7580d5f25dba295abc8630b",
+    "block_ids": [
+      "b00271",
+      "b00272",
+      "b00273",
+      "b00274",
+      "b00275",
+      "b00276",
+      "b00277",
+      "b00278",
+      "b00279"
+    ],
+    "formula_candidates": [
+      "fc_b00271",
+      "fc_b00277"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 60,
+    "printed_page": 45,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "a66b2fd9f74969b3d8a26fa6040f6ae5d9bf6f4f598d89a614e63643bd394469",
+    "block_ids": [
+      "b00279",
+      "b00280",
+      "b00281",
+      "b00282",
+      "b00283"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 61,
+    "printed_page": 46,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "33f7d09a64802581fa8e1cf46ad65bbbeb96b0edc2794fff0885744eeebceea7",
+    "block_ids": [
+      "b00284",
+      "b00285",
+      "b00286",
+      "b00287",
+      "b00288",
+      "b00289",
+      "b00290"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 62,
+    "printed_page": 47,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "7677d0f736e7c2101a52bb1dcfba1160af189d09692b7ca432bd7aefdb50fbfe",
+    "block_ids": [
+      "b00291",
+      "b00292",
+      "b00293",
+      "b00294",
+      "b00295"
+    ],
+    "formula_candidates": [
+      "fc_b00293"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_17"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 63,
+    "printed_page": 48,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "c84253436d3dde3ad64fa71b4c5198b1e606786d4c987223d18684bc69ff29d3",
+    "block_ids": [
+      "b00295",
+      "b00297",
+      "b00298",
+      "b00299",
+      "b00300",
+      "b00301",
+      "b00302"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 64,
+    "printed_page": 49,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "f84aa8194fda8c4b92b865b1c84af02d4a9d6fb7813ad5f000b8c04fe72491b1",
+    "block_ids": [
+      "b00303",
+      "b00304",
+      "b00305",
+      "b00306",
+      "b00307",
+      "b00308",
+      "b00309",
+      "b00310"
+    ],
+    "formula_candidates": [
+      "fc_b00308"
+    ],
+    "table_ids": [
+      "table_b00303"
+    ],
+    "visual_ids": [
+      "fig_2_18"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 65,
+    "printed_page": 50,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "e8917ca3892184a937065a4347db92822d022e8ad2d9b2a35e332c4cbf3ff0ac",
+    "block_ids": [
+      "b00310",
+      "b00311",
+      "b00312",
+      "b00313",
+      "b00314",
+      "b00315",
+      "b00316",
+      "b00317",
+      "b00318"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 66,
+    "printed_page": 51,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "1c8e21ffe5e2372c420dea1fd9b66616a64eb68758f33eb73991a0de62aea0ce",
+    "block_ids": [
+      "b00318",
+      "b00319",
+      "b00320",
+      "b00321",
+      "b00322",
+      "b00323",
+      "b00324"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 67,
+    "printed_page": 52,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "e482ba354da69802ec0a97f63017a2a839ca9d9cc4b54c63d7dc055522368757",
+    "block_ids": [
+      "b00324",
+      "b00325",
+      "b00326"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 68,
+    "printed_page": 53,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "83233041a8d7e886dde3f85c7aafd75132328810d7cafa74da452809318962f2",
+    "block_ids": [
+      "b00327",
+      "b00328",
+      "b00329"
+    ],
+    "formula_candidates": [],
+    "table_ids": [
+      "table_b00329"
+    ],
+    "visual_ids": [
+      "vis_p068_004"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 69,
+    "printed_page": 54,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "de54e5509cd9be9b79e74ac9af3a2772e269c78d73b184738db44e34b8906c83",
+    "block_ids": [
+      "b00330",
+      "b00331",
+      "b00332",
+      "b00333",
+      "b00334",
+      "b00335",
+      "b00336"
+    ],
+    "formula_candidates": [
+      "fc_b00336"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 70,
+    "printed_page": 55,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "dda1b8ff215841c2dfe7901b9d463a6205d67f06c9cca23879d3ae40085016f5",
+    "block_ids": [
+      "b00336",
+      "b00337",
+      "b00338",
+      "b00339",
+      "b00340",
+      "b00341"
+    ],
+    "formula_candidates": [
+      "fc_b00336",
+      "fc_b00341"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 71,
+    "printed_page": 56,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "eca2dcab83a99435fa0204e336675ef0d9387e3ab9bd3fcbc0e8f6ff9d006845",
+    "block_ids": [
+      "b00341",
+      "b00342",
+      "b00343",
+      "b00344",
+      "b00345"
+    ],
+    "formula_candidates": [
+      "fc_b00341",
+      "fc_b00342"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_19"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 72,
+    "printed_page": 57,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "cc037173923c39ceebc229448c1ecee901afefbea5752e71978dc76ddb338f72",
+    "block_ids": [
+      "b00345",
+      "b00346",
+      "b00347",
+      "b00348",
+      "b00349",
+      "b00350",
+      "b00351"
+    ],
+    "formula_candidates": [
+      "fc_b00351"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_20"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 73,
+    "printed_page": 58,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "0f7df27be5a7cc1a06a73f150772026905c1ec9c26fcc8558cd592dc6b0f2d8d",
+    "block_ids": [
+      "b00351",
+      "b00352",
+      "b00353",
+      "b00354",
+      "b00355"
+    ],
+    "formula_candidates": [
+      "fc_b00351",
+      "fc_b00353"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_21"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 74,
+    "printed_page": 59,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "0bbdfe253993f86e493ab46e8b65fd5183e142313009ae26735861006b122b2b",
+    "block_ids": [
+      "b00356",
+      "b00357",
+      "b00358",
+      "b00359",
+      "b00360",
+      "b00361",
+      "b00362"
+    ],
+    "formula_candidates": [
+      "fc_b00359"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_22"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 75,
+    "printed_page": 60,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "7b4c2e4b68fc3f3422b2179f40785beebc749bb41bca68d350b821827fff4b5b",
+    "block_ids": [
+      "b00363",
+      "b00364",
+      "b00365",
+      "b00366",
+      "b00367",
+      "b00368"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_23"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 76,
+    "printed_page": 61,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "da5b5a93067ea2791c46d0c1a6b3186e3016a3d1ef6751e3121fd66cee2a7a87",
+    "block_ids": [
+      "b00369",
+      "b00370",
+      "b00371",
+      "b00372"
+    ],
+    "formula_candidates": [
+      "fc_b00369"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 77,
+    "printed_page": 62,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "2644e5cb9132d5f2fdf1303c55d781f62432d277ca73ce16f7f22062e2c445c0",
+    "block_ids": [
+      "b00373",
+      "b00374",
+      "b00375",
+      "b00376",
+      "b00377",
+      "b00378",
+      "b00379"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_24"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 78,
+    "printed_page": 63,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "1c2640b27adf5580e70d4ef26bd90069831733fd17a4ae22a39576afd964f2ca",
+    "block_ids": [
+      "b00380",
+      "b00381",
+      "b00382",
+      "b00383"
+    ],
+    "formula_candidates": [
+      "fc_b00382"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_25"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 79,
+    "printed_page": 64,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "d7492cfbd8a7ef0f3d01106b8b4e766ac01919113d3ea7af256999a04c486aff",
+    "block_ids": [
+      "b00384",
+      "b00385",
+      "b00386",
+      "b00387",
+      "b00388",
+      "b00389",
+      "b00390",
+      "b00391"
+    ],
+    "formula_candidates": [
+      "fc_b00384",
+      "fc_b00387",
+      "fc_b00388",
+      "fc_b00389",
+      "fc_b00390",
+      "fc_b00391"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p079_039"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 80,
+    "printed_page": 65,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "6198bb295a2b3e478c68e75afdfa56179cb6bfc329755620473873a316892a2d",
+    "block_ids": [
+      "b00392",
+      "b00393",
+      "b00394",
+      "b00395",
+      "b00396",
+      "b00397",
+      "b00398",
+      "b00399"
+    ],
+    "formula_candidates": [
+      "fc_b00394",
+      "fc_b00399"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_26"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 81,
+    "printed_page": 66,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "b9ad13a8173e611e1bc75e619da7498ac9d69171791f1b64b482fadb5ba254e6",
+    "block_ids": [
+      "b00400",
+      "b00401",
+      "b00402",
+      "b00403",
+      "b00404",
+      "b00405",
+      "b00406",
+      "b00407",
+      "b00408",
+      "b00409"
+    ],
+    "formula_candidates": [
+      "fc_b00400",
+      "fc_b00401",
+      "fc_b00402",
+      "fc_b00403",
+      "fc_b00406"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p081_040"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 82,
+    "printed_page": 67,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "8927bd54769d7f32b95cd67c509e0f091f15716905963107930e9e4959274103",
+    "block_ids": [
+      "b00410",
+      "b00411",
+      "b00412",
+      "b00413",
+      "b00414",
+      "b00415",
+      "b00416",
+      "b00417",
+      "b00418"
+    ],
+    "formula_candidates": [
+      "fc_b00413",
+      "fc_b00415",
+      "fc_b00418"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 83,
+    "printed_page": 68,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "d926c52c948c4605f998b7cf4dcc55474cfe938fe493aa435bd52e90c25449c2",
+    "block_ids": [
+      "b00418",
+      "b00419",
+      "b00420",
+      "b00421",
+      "b00422",
+      "b00423",
+      "b00424",
+      "b00425",
+      "b00426",
+      "b00427"
+    ],
+    "formula_candidates": [
+      "fc_b00418",
+      "fc_b00420",
+      "fc_b00422",
+      "fc_b00423",
+      "fc_b00424",
+      "fc_b00425",
+      "fc_b00427"
+    ],
+    "table_ids": [
+      "table_b00425"
+    ],
+    "visual_ids": [
+      "vis_p083_005",
+      "vis_p083_041"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 84,
+    "printed_page": 69,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "11780decb80495d3da0bfb1cdcff77032bb0faad5ca257215c370e62681560e7",
+    "block_ids": [
+      "b00427",
+      "b00428",
+      "b00429",
+      "b00430",
+      "b00431",
+      "b00432",
+      "b00433",
+      "b00434",
+      "b00435"
+    ],
+    "formula_candidates": [
+      "fc_b00427",
+      "fc_b00430",
+      "fc_b00431",
+      "fc_b00432",
+      "fc_b00433",
+      "fc_b00434",
+      "fc_b00435"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p084_042",
+      "vis_p084_061"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 85,
+    "printed_page": 70,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "6aa2d414103c30d4129c48e40f6739f317b065fca68c24115f629df0bdd19143",
+    "block_ids": [
+      "b00435",
+      "b00436",
+      "b00437",
+      "b00438",
+      "b00439",
+      "b00440",
+      "b00441",
+      "b00442"
+    ],
+    "formula_candidates": [
+      "fc_b00435",
+      "fc_b00436",
+      "fc_b00438",
+      "fc_b00439",
+      "fc_b00440",
+      "fc_b00441",
+      "fc_b00442"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p085_054",
+      "vis_p085_062"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 86,
+    "printed_page": 71,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "e478cafad9039a82e0f8aed316641ca569b134078ea44e861713e7dfdb25e579",
+    "block_ids": [
+      "b00443",
+      "b00444",
+      "b00445",
+      "b00446",
+      "b00447",
+      "b00448"
+    ],
+    "formula_candidates": [
+      "fc_b00444",
+      "fc_b00445"
+    ],
+    "table_ids": [
+      "table_b00446",
+      "table_b00448"
+    ],
+    "visual_ids": [
+      "vis_p086_006",
+      "vis_p086_007"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 87,
+    "printed_page": 72,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "9d4bbc583347ff7714b5415d5b748995eeb6a8c1fefc9c10b749fe9e303abad3",
+    "block_ids": [
+      "b00449",
+      "b00450",
+      "b00451",
+      "b00452",
+      "b00453"
+    ],
+    "formula_candidates": [
+      "fc_b00450",
+      "fc_b00452"
+    ],
+    "table_ids": [
+      "table_b00451",
+      "table_b00453"
+    ],
+    "visual_ids": [
+      "vis_p087_008",
+      "vis_p087_009"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 88,
+    "printed_page": 73,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "1c5e34648b205e967df4232e7d5a223b21abb2f53ec149a175d34f19ca9dbca1",
+    "block_ids": [
+      "b00454",
+      "b00455",
+      "b00456",
+      "b00457",
+      "b00458",
+      "b00459",
+      "b00460",
+      "b00461",
+      "b00462"
+    ],
+    "formula_candidates": [
+      "fc_b00455",
+      "fc_b00456",
+      "fc_b00457",
+      "fc_b00459",
+      "fc_b00460",
+      "fc_b00461",
+      "fc_b00462"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p088_043",
+      "vis_p088_055"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 89,
+    "printed_page": 74,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "038a853b975fd816ea5deeac742f58535b3409560ef354402f2de423a3880fc9",
+    "block_ids": [
+      "b00462",
+      "b00463",
+      "b00464",
+      "b00465",
+      "b00466"
+    ],
+    "formula_candidates": [
+      "fc_b00462",
+      "fc_b00464",
+      "fc_b00465",
+      "fc_b00466"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p089_056"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 90,
+    "printed_page": 75,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "ecc4d6c5256bed2ea4eda68ddfa6bd0415956b9ae6005f07356025884285ed70",
+    "block_ids": [
+      "b00467",
+      "b00468",
+      "b00469",
+      "b00470",
+      "b00471",
+      "b00472",
+      "b00473",
+      "b00474"
+    ],
+    "formula_candidates": [
+      "fc_b00467",
+      "fc_b00468",
+      "fc_b00470",
+      "fc_b00471",
+      "fc_b00472",
+      "fc_b00473",
+      "fc_b00474"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p090_057"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 91,
+    "printed_page": 76,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "2d409b5db4da78b62d1a82adff62ee9eb06c0322b6191895bc012e4284006cce",
+    "block_ids": [
+      "b00474",
+      "b00475",
+      "b00476",
+      "b00477",
+      "b00478",
+      "b00479",
+      "b00480",
+      "b00481",
+      "b00482"
+    ],
+    "formula_candidates": [
+      "fc_b00474",
+      "fc_b00475",
+      "fc_b00482"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p091_058"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 92,
+    "printed_page": 77,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "890fbae11c2643a1c1ecd1f1d0a4ff3950550a0c66f3348e4a74cad4dd4c6e5e",
+    "block_ids": [
+      "b00482",
+      "b00483",
+      "b00484",
+      "b00485",
+      "b00486",
+      "b00487",
+      "b00488",
+      "b00489"
+    ],
+    "formula_candidates": [
+      "fc_b00482"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 93,
+    "printed_page": 78,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "4d01298e010e4a629a9649fb3b3966a35db8d9d2a4d963810d6afd529c256d1c",
+    "block_ids": [
+      "b00490",
+      "b00491",
+      "b00492",
+      "b00493",
+      "b00494",
+      "b00495",
+      "b00496",
+      "b00497",
+      "b00498"
+    ],
+    "formula_candidates": [
+      "fc_b00494",
+      "fc_b00495"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_27"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 94,
+    "printed_page": 79,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "07d2aeea78205156f7537785e20a28f196c55750de10cd74a75b0ed5364cd759",
+    "block_ids": [
+      "b00499",
+      "b00500",
+      "b00501",
+      "b00502",
+      "b00503",
+      "b00504",
+      "b00505",
+      "b00506"
+    ],
+    "formula_candidates": [
+      "fc_b00499",
+      "fc_b00501"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_28"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 95,
+    "printed_page": 80,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "efd9f9f61ea5ec28e456d212eb8972fdb10b75027f24db027747acf82e0b5b88",
+    "block_ids": [
+      "b00507",
+      "b00508",
+      "b00509",
+      "b00510",
+      "b00511",
+      "b00512",
+      "b00513",
+      "b00514",
+      "b00515"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_29"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 96,
+    "printed_page": 81,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "57c925f813203b370262d032ac89a6f4826100af7cd2402e93e3b7b706949917",
+    "block_ids": [
+      "b00516",
+      "b00517",
+      "b00518",
+      "b00519",
+      "b00520",
+      "b00521"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 97,
+    "printed_page": 82,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "341244aa632470676da366c15c87a8e53546057a8dd09bf093b488dd91cfb613",
+    "block_ids": [
+      "b00522",
+      "b00523",
+      "b00524",
+      "b00525",
+      "b00526",
+      "b00527",
+      "b00528",
+      "b00529"
+    ],
+    "formula_candidates": [
+      "fc_b00526"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_30"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 98,
+    "printed_page": 83,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "06f35f1d1bc54fc279d718657cc3fc2c8b7f70ff4772e822cf403cbbf8037023",
+    "block_ids": [
+      "b00530",
+      "b00531",
+      "b00532",
+      "b00533",
+      "b00534",
+      "b00535"
+    ],
+    "formula_candidates": [
+      "fc_b00530",
+      "fc_b00532",
+      "fc_b00533"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_31"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 99,
+    "printed_page": 84,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "9885ea594b8fc6a6175598eef46559a894214b4f30cf0a8708e1d433a40c5f08",
+    "block_ids": [
+      "b00536",
+      "b00537",
+      "b00538",
+      "b00539",
+      "b00540",
+      "b00541",
+      "b00542"
+    ],
+    "formula_candidates": [
+      "fc_b00541",
+      "fc_b00542"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_32",
+      "fig_2_33",
+      "vis_p099_044"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 100,
+    "printed_page": 85,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "abc4e6918f3f79eed2624a3c2c9a2bb8c552d458855456c0502e4ccf766367c3",
+    "block_ids": [
+      "b00543",
+      "b00544",
+      "b00545",
+      "b00546",
+      "b00547",
+      "b00548",
+      "b00549",
+      "b00550"
+    ],
+    "formula_candidates": [
+      "fc_b00543",
+      "fc_b00545"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_34"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 101,
+    "printed_page": 86,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "dc09555cec66d599c5e3781934115cfdc59b6a91df02e33e60b1797fa5d1eed2",
+    "block_ids": [
+      "b00550",
+      "b00551",
+      "b00552",
+      "b00553",
+      "b00554",
+      "b00555",
+      "b00556"
+    ],
+    "formula_candidates": [
+      "fc_b00552"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_35"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 102,
+    "printed_page": 87,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "733e9a5fb2ae9ba5a0573e8431f2bb1c56c0d752fcc353ceb3730842d461998f",
+    "block_ids": [
+      "b00557",
+      "b00558",
+      "b00559",
+      "b00560",
+      "b00561",
+      "b00562",
+      "b00563"
+    ],
+    "formula_candidates": [
+      "fc_b00557",
+      "fc_b00559"
+    ],
+    "table_ids": [
+      "table_b00559"
+    ],
+    "visual_ids": [
+      "vis_p102_010"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 103,
+    "printed_page": 88,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "e4513c41b4fc09e852d23ca1aac37a5a39a8ce0e8a579748808c852247986a3a",
+    "block_ids": [
+      "b00564",
+      "b00565",
+      "b00566"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_36"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 104,
+    "printed_page": 89,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "1711495711a4914ca97018881b66200c9a43419f03be58bf61d5a83caa407177",
+    "block_ids": [
+      "b00567",
+      "b00568",
+      "b00569",
+      "b00570",
+      "b00571"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_37"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 105,
+    "printed_page": 90,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "aa9735dc5bf46da50365770ee2b2fbcdfe055719841984ff895e2a8ccc9f0917",
+    "block_ids": [
+      "b00572",
+      "b00573",
+      "b00574",
+      "b00575",
+      "b00576",
+      "b00577",
+      "b00578",
+      "b00579",
+      "b00587"
+    ],
+    "formula_candidates": [
+      "fc_b00575",
+      "fc_b00577",
+      "fc_b00578",
+      "fc_b00587"
+    ],
+    "table_ids": [
+      "table_b00577"
+    ],
+    "visual_ids": [
+      "fig_2_38",
+      "vis_p105_011"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 106,
+    "printed_page": 91,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "532e786b280dbbe6f735b35443625ae569021c72bf384c050bbdae84d624ed1b",
+    "block_ids": [
+      "b00579",
+      "b00580",
+      "b00581",
+      "b00582",
+      "b00583",
+      "b00584",
+      "b00585",
+      "b00586"
+    ],
+    "formula_candidates": [
+      "fc_b00581",
+      "fc_b00584",
+      "fc_b00586"
+    ],
+    "table_ids": [
+      "table_b00586"
+    ],
+    "visual_ids": [
+      "vis_p106_012"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 107,
+    "printed_page": 92,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "f6851d1d0993952bf4030e2fe73d880e794dc6bd1a72648e9d5043e5e5c2a430",
+    "block_ids": [
+      "b00588",
+      "b00589",
+      "b00590",
+      "b00591",
+      "b00592",
+      "b00593",
+      "b00594"
+    ],
+    "formula_candidates": [
+      "fc_b00589",
+      "fc_b00594"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_39"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 108,
+    "printed_page": 93,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "cc4e0f6c5466c06ffc3bc89dba472a51ea11b4ed8e0c387f35d3681156d62220",
+    "block_ids": [
+      "b00594",
+      "b00595",
+      "b00596",
+      "b00597",
+      "b00598",
+      "b00599",
+      "b00600"
+    ],
+    "formula_candidates": [
+      "fc_b00594",
+      "fc_b00597",
+      "fc_b00598"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_40",
+      "fig_2_41"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 109,
+    "printed_page": 94,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "51ce2262ca0c8f27c8363469710d78f1ba59e6455692575faa02d52e822c0e85",
+    "block_ids": [
+      "b00601",
+      "b00602",
+      "b00603",
+      "b00604",
+      "b00605",
+      "b00606",
+      "b00607",
+      "b00608"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_42"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 110,
+    "printed_page": 95,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "64123e301cd4bc681374c9406f2975b4dd1f65289099572bae6e72fd88ac7455",
+    "block_ids": [
+      "b00608",
+      "b00609",
+      "b00610",
+      "b00611",
+      "b00612",
+      "b00613",
+      "b00614",
+      "b00615"
+    ],
+    "formula_candidates": [
+      "fc_b00615"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_43"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 111,
+    "printed_page": 96,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "441a237327e8d56eb41109f37c1d5dfc1926bb599a89c005d444dcbbcfd914e2",
+    "block_ids": [
+      "b00615",
+      "b00616",
+      "b00617",
+      "b00618",
+      "b00619"
+    ],
+    "formula_candidates": [
+      "fc_b00615",
+      "fc_b00618",
+      "fc_b00619"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_2_44"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 112,
+    "printed_page": 97,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "e33ec6555df857651ff60e47402d65672f9f84d64ec3aa9e8032f35d02b2de1d",
+    "block_ids": [
+      "b00620",
+      "b00621",
+      "b00622",
+      "b00623",
+      "b00624",
+      "b00625",
+      "b00626"
+    ],
+    "formula_candidates": [
+      "fc_b00623",
+      "fc_b00626"
+    ],
+    "table_ids": [
+      "table_b00622"
+    ],
+    "visual_ids": [
+      "fig_2_45"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 113,
+    "printed_page": 98,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "df76e62e7cd05e49801611c908213c080e14aa308ab332e563d82d13d57b6777",
+    "block_ids": [
+      "b00626",
+      "b00627",
+      "b00628",
+      "b00629",
+      "b00630",
+      "b00631",
+      "b00632",
+      "b00633"
+    ],
+    "formula_candidates": [
+      "fc_b00626",
+      "fc_b00629",
+      "fc_b00631"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 114,
+    "printed_page": 99,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "f0d0c4569de1a85b102f92ade2ed9fa5aecbb57abf885a7e5918cca22ee7f5cc",
+    "block_ids": [
+      "b00633",
+      "b00634",
+      "b00635",
+      "b00636",
+      "b00637",
+      "b00638",
+      "b00639"
+    ],
+    "formula_candidates": [
+      "fc_b00638"
+    ],
+    "table_ids": [
+      "table_b00634",
+      "table_b00637"
+    ],
+    "visual_ids": [
+      "vis_p114_013",
+      "vis_p114_014"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 115,
+    "printed_page": 100,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "40484d5ea72d17d3bd02b3efc9b53b798185959c404df8c74862501d972c6c7d",
+    "block_ids": [
+      "b00639",
+      "b00640",
+      "b00641",
+      "b00642",
+      "b00643",
+      "b00644",
+      "b00645",
+      "b00646"
+    ],
+    "formula_candidates": [
+      "fc_b00640"
+    ],
+    "table_ids": [
+      "table_b00640"
+    ],
+    "visual_ids": [
+      "vis_p115_015"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 116,
+    "printed_page": 101,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "49b64c39da68decd787bb25df20ed938f522d673ae24383783a5e9ac6d372d2a",
+    "block_ids": [
+      "b00646"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 117,
+    "printed_page": 102,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "1b6a4b5643c18111044cead368541a7eb044c68c3e4f005334a119cb3c2da086",
+    "block_ids": [
+      "b00647",
+      "b00648",
+      "b00649",
+      "b00650",
+      "b00651",
+      "b00652",
+      "b00653",
+      "b00654"
+    ],
+    "formula_candidates": [
+      "fc_b00652",
+      "fc_b00653",
+      "fc_b00654"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p117_045"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 118,
+    "printed_page": 103,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "9c8a7a24d30cb46b911e51c849f47ffe65de6ffa026426d514ccbb96b65f9bff",
+    "block_ids": [
+      "b00654",
+      "b00655",
+      "b00656",
+      "b00657",
+      "b00658",
+      "b00659",
+      "b00660",
+      "b00661",
+      "b00662"
+    ],
+    "formula_candidates": [
+      "fc_b00654",
+      "fc_b00655",
+      "fc_b00656"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_1",
+      "vis_p118_046"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 119,
+    "printed_page": 104,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "38194d8b7be66cce350810042bab038ca03a69a1ae49d64aba08a1e6ebaa5d99",
+    "block_ids": [
+      "b00663",
+      "b00664",
+      "b00665",
+      "b00666",
+      "b00667",
+      "b00668"
+    ],
+    "formula_candidates": [
+      "fc_b00664",
+      "fc_b00668"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_2"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 120,
+    "printed_page": 105,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "0df8c6c10bec36b55984518976356be2eeeb59fc08f9eefcd3e6d484db305516",
+    "block_ids": [
+      "b00669",
+      "b00670",
+      "b00671",
+      "b00672",
+      "b00673",
+      "b00674",
+      "b00675",
+      "b00676"
+    ],
+    "formula_candidates": [
+      "fc_b00674"
+    ],
+    "table_ids": [
+      "table_b00674"
+    ],
+    "visual_ids": [
+      "fig_3_3",
+      "vis_p120_016"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 121,
+    "printed_page": 106,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "25054d0cae7ece0e3bba55784a968a3700353c0b5762c239f7f114149e9696d6",
+    "block_ids": [
+      "b00676",
+      "b00677",
+      "b00678",
+      "b00679",
+      "b00680",
+      "b00681",
+      "b00682",
+      "b00683",
+      "b00684"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_4",
+      "fig_3_5"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 122,
+    "printed_page": 107,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "bab544c97fcff9e021c59806960ff4207e102441ab2d19c413cad0d0d6e1fc78",
+    "block_ids": [
+      "b00685",
+      "b00686",
+      "b00687",
+      "b00688",
+      "b00689",
+      "b00690",
+      "b00691"
+    ],
+    "formula_candidates": [
+      "fc_b00686",
+      "fc_b00689",
+      "fc_b00691"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_6"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 123,
+    "printed_page": 108,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "eed9e18c3f76b95ef0e31c3b347c20e976444f39bb95bf7ef4919a687f9e7089",
+    "block_ids": [
+      "b00691",
+      "b00692",
+      "b00693",
+      "b00694",
+      "b00695",
+      "b00696",
+      "b00697",
+      "b00698",
+      "b00699",
+      "b00700"
+    ],
+    "formula_candidates": [
+      "fc_b00691",
+      "fc_b00693",
+      "fc_b00694",
+      "fc_b00695",
+      "fc_b00698",
+      "fc_b00699"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_7",
+      "vis_p123_047",
+      "vis_p123_048"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 124,
+    "printed_page": 109,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "66694812b906aded8e9678d589c0054a7caca6bb974a23b6115ed547df5a2c69",
+    "block_ids": [
+      "b00701",
+      "b00702",
+      "b00703",
+      "b00704",
+      "b00705",
+      "b00706",
+      "b00707"
+    ],
+    "formula_candidates": [
+      "fc_b00703",
+      "fc_b00704"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_8"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 125,
+    "printed_page": 110,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "8ec4ac136c6e868ff56277615e078eb39371b7e6c3748a9fed9adfae1cd3f65a",
+    "block_ids": [
+      "b00708",
+      "b00709",
+      "b00710",
+      "b00711",
+      "b00712"
+    ],
+    "formula_candidates": [
+      "fc_b00709"
+    ],
+    "table_ids": [
+      "table_b00709"
+    ],
+    "visual_ids": [
+      "fig_3_9",
+      "vis_p125_017"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 126,
+    "printed_page": 111,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "adc41494b2e268ec1bb54b679e3895e21d131eb414724f11135b6294fcdbe82d",
+    "block_ids": [
+      "b00713",
+      "b00714",
+      "b00715",
+      "b00716",
+      "b00717",
+      "b00718",
+      "b00719"
+    ],
+    "formula_candidates": [
+      "fc_b00718"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 127,
+    "printed_page": 112,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "d7bc1be68d326e07bd6331b1a872bc0faf28efed5b4f581d99429deba4d67cd4",
+    "block_ids": [
+      "b00719",
+      "b00720",
+      "b00721",
+      "b00722",
+      "b00723",
+      "b00724"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 128,
+    "printed_page": 113,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "76e3d0b75e0be0f330d6b80927767aa99265c0beab5f8468035bf86327d9302d",
+    "block_ids": [
+      "b00725",
+      "b00726",
+      "b00727",
+      "b00728",
+      "b00729"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_10"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 129,
+    "printed_page": 114,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "8a218839c77ae383124e8ca4fa9fa777c44c459f4e0f0098c922596fe5294740",
+    "block_ids": [
+      "b00729",
+      "b00730",
+      "b00731",
+      "b00732",
+      "b00733"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_11"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 130,
+    "printed_page": 115,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "c9da8339587cd804c5bc14f0789e09eef0d5128fd6479600a5f9a4341aa0ffb2",
+    "block_ids": [
+      "b00733",
+      "b00734",
+      "b00735",
+      "b00736",
+      "b00737",
+      "b00738",
+      "b00739"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 131,
+    "printed_page": 116,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "886da4f921baa8c8c347d4830d1e8d88312b4b78acba5a28d01d9dc940f6be3b",
+    "block_ids": [
+      "b00740",
+      "b00741",
+      "b00742",
+      "b00743",
+      "b00744",
+      "b00745"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_12",
+      "fig_3_13"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 132,
+    "printed_page": 117,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "081871d59b987a654fa1257967ebfc1cee0944d0aa88c1d6989df883bec5ce85",
+    "block_ids": [
+      "b00746",
+      "b00747",
+      "b00748",
+      "b00749",
+      "b00750",
+      "b00751"
+    ],
+    "formula_candidates": [
+      "fc_b00751"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_14",
+      "fig_3_15"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 133,
+    "printed_page": 118,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "69ec4736ac3f30724b56cb3d35f2239543d82ea5794d0135ef7abf72c23dca73",
+    "block_ids": [
+      "b00751",
+      "b00752",
+      "b00753",
+      "b00754",
+      "b00755",
+      "b00756",
+      "b00757",
+      "b00758"
+    ],
+    "formula_candidates": [
+      "fc_b00751"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 134,
+    "printed_page": 119,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "6e4e1f76e68649eabbc3c131c93237f3092a2e0a46f94c121b06b4eb2258c454",
+    "block_ids": [
+      "b00759",
+      "b00760",
+      "b00761",
+      "b00762",
+      "b00763",
+      "b00764",
+      "b00765"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_16"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 135,
+    "printed_page": 120,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "67a78df5ce700f695857a98a7a48a8ed6b7266b07d07c1331f752533d813abcc",
+    "block_ids": [
+      "b00766",
+      "b00767",
+      "b00768",
+      "b00769",
+      "b00770",
+      "b00771",
+      "b00772",
+      "b00773"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_17"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 136,
+    "printed_page": 121,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "b7579421f0162766e4cb0e5d7f1bfdf8fb41c2cfd4a5e5bb2458a9ad2b38feeb",
+    "block_ids": [
+      "b00774",
+      "b00775",
+      "b00776",
+      "b00777",
+      "b00778",
+      "b00779",
+      "b00780"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_18",
+      "fig_3_19"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 137,
+    "printed_page": 122,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "dfeedb3dfe16a03faf2ed7d0b79a5789102516136566e31b392c4990d75a6637",
+    "block_ids": [
+      "b00781",
+      "b00782",
+      "b00783",
+      "b00784",
+      "b00785"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_20",
+      "fig_3_21"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 138,
+    "printed_page": 123,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "901928c0a851434b1ce1aac2a9e5cb58fe46d3bda2ee751d113a150302773d61",
+    "block_ids": [
+      "b00786",
+      "b00787",
+      "b00788",
+      "b00789",
+      "b00790",
+      "b00791"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_22"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 139,
+    "printed_page": 124,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "c750285f603f5036fc6631cf2888a1a4c81f2caa2a2a98c07702dad741c93357",
+    "block_ids": [
+      "b00791",
+      "b00792",
+      "b00793",
+      "b00794",
+      "b00795",
+      "b00796",
+      "b00797",
+      "b00798"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 140,
+    "printed_page": 125,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "a00efba9d9b5f28abc3e48ab4f5fb4b1a9517b34c4a829bd748949e1c007c2a2",
+    "block_ids": [
+      "b00798",
+      "b00799",
+      "b00800",
+      "b00801",
+      "b00802",
+      "b00803",
+      "b00804",
+      "b00805"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 141,
+    "printed_page": 126,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "c18d48b4f1d950b9073fd3026ae7b93e6a32501b9a4f64b01b6c63bdece438a5",
+    "block_ids": [
+      "b00806",
+      "b00807",
+      "b00808",
+      "b00809",
+      "b00810",
+      "b00811"
+    ],
+    "formula_candidates": [
+      "fc_b00811"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 142,
+    "printed_page": 127,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "7555909df60231701e2073a59e135a0368423091e66a77c546d161a10359490c",
+    "block_ids": [
+      "b00811",
+      "b00812",
+      "b00813",
+      "b00814",
+      "b00815",
+      "b00816"
+    ],
+    "formula_candidates": [
+      "fc_b00811",
+      "fc_b00816"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_23"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 143,
+    "printed_page": 128,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "f9c1a825e0d24e6890582f6a49829b849eed677143036de0ee91a819baf39a20",
+    "block_ids": [
+      "b00816",
+      "b00817",
+      "b00818",
+      "b00819",
+      "b00820",
+      "b00821"
+    ],
+    "formula_candidates": [
+      "fc_b00816"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_24"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 144,
+    "printed_page": 129,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "ffd83873d649519e1c3b192df0962414db7f07fadfe876d04b504de481e5c3ce",
+    "block_ids": [
+      "b00822",
+      "b00823",
+      "b00824",
+      "b00825",
+      "b00826",
+      "b00827"
+    ],
+    "formula_candidates": [
+      "fc_b00823"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_25"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 145,
+    "printed_page": 130,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "ceb1863a8fe42695483af933bf88a774a4bcaec4dd6e3aeedb79d6657f865438",
+    "block_ids": [
+      "b00827",
+      "b00828",
+      "b00829",
+      "b00830",
+      "b00831",
+      "b00832",
+      "b00833",
+      "b00834"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_26"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 146,
+    "printed_page": 131,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "c059eaa442b36308c40625c73f05a76724aa752bf1c97cf16b8f83a23f3f0cc8",
+    "block_ids": [
+      "b00834",
+      "b00835",
+      "b00836",
+      "b00837",
+      "b00838",
+      "b00839",
+      "b00840",
+      "b00841",
+      "b00842"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_27"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 147,
+    "printed_page": 132,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "02fa984320b11e124f9af36857f6c4dfda7cf5ebfb15709439af55a02db3562e",
+    "block_ids": [
+      "b00843",
+      "b00844",
+      "b00845",
+      "b00846",
+      "b00847",
+      "b00848",
+      "b00849",
+      "b00850"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_3_28"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 148,
+    "printed_page": 133,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "79c6c11f76900c6a42fa7651decf4e502442023a355efde6c2b821ef216f7c07",
+    "block_ids": [
+      "b00851",
+      "b00852",
+      "b00853",
+      "b00854",
+      "b00855",
+      "b00856"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 149,
+    "printed_page": 134,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "15e1107f6c0d19943f6fca3daff85032617841a23ee855d8f85c2db4e0d4d74d",
+    "block_ids": [
+      "b00856",
+      "b00857",
+      "b00858",
+      "b00859",
+      "b00860",
+      "b00861"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 150,
+    "printed_page": 135,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "b8ebe3d7bdedd98c196cb36c5140c3cecb742d8350a25afc951075781b141300",
+    "block_ids": [
+      "b00861",
+      "b00862",
+      "b00863",
+      "b00864",
+      "b00865",
+      "b00866",
+      "b00867"
+    ],
+    "formula_candidates": [],
+    "table_ids": [
+      "table_b00864"
+    ],
+    "visual_ids": [
+      "fig_4_1"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 151,
+    "printed_page": 136,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "943c6999d47a8eb98a906808fd01b29fd705bd5ce46d561555f03419d8983e9d",
+    "block_ids": [
+      "b00867",
+      "b00868",
+      "b00869",
+      "b00870",
+      "b00871",
+      "b00872",
+      "b00873",
+      "b00874"
+    ],
+    "formula_candidates": [
+      "fc_b00874"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 152,
+    "printed_page": 137,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "4eba5fb31ed27575a3caa461d2f7d77498830f201d3513c0d8e051496c576edb",
+    "block_ids": [
+      "b00874",
+      "b00875",
+      "b00876",
+      "b00877",
+      "b00878",
+      "b00879",
+      "b00880"
+    ],
+    "formula_candidates": [
+      "fc_b00874",
+      "fc_b00880"
+    ],
+    "table_ids": [
+      "table_b00876"
+    ],
+    "visual_ids": [
+      "vis_p152_018"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 153,
+    "printed_page": 138,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "7fda00eb4c608c41a3e03c5e6a34c26ff46711d35cc593b94a8643259f8837b1",
+    "block_ids": [
+      "b00880",
+      "b00881",
+      "b00882",
+      "b00883",
+      "b00884",
+      "b00885",
+      "b00886",
+      "b00887",
+      "b00888"
+    ],
+    "formula_candidates": [
+      "fc_b00880",
+      "fc_b00886"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 154,
+    "printed_page": 139,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "62dc84a863ffbdd969d62bb861342e72ab0887ba1ccf7394d424fd72db4fd7cd",
+    "block_ids": [
+      "b00888",
+      "b00889",
+      "b00890",
+      "b00891",
+      "b00892",
+      "b00893"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_2"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 155,
+    "printed_page": 140,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "3b93ad3137ea0bd64c5980441f94103566abb7e925eb66f584437c58ea84a10f",
+    "block_ids": [
+      "b00894",
+      "b00895",
+      "b00896",
+      "b00897",
+      "b00898",
+      "b00899",
+      "b00900"
+    ],
+    "formula_candidates": [
+      "fc_b00894",
+      "fc_b00900"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 156,
+    "printed_page": 141,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "3dd669865630e5059079ebd5d52226253a8d8c40042d3d42a202754193c3dd8a",
+    "block_ids": [
+      "b00900",
+      "b00901",
+      "b00902",
+      "b00903"
+    ],
+    "formula_candidates": [
+      "fc_b00900"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_3"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 157,
+    "printed_page": 142,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "8682f560383b48748ceb62b19868df9b6c04c98b4c99551e3ae82665e31fe587",
+    "block_ids": [
+      "b00904",
+      "b00905",
+      "b00906",
+      "b00907",
+      "b00908",
+      "b00909",
+      "b00910",
+      "b00911",
+      "b00912",
+      "b00913",
+      "b00914",
+      "b00915",
+      "b00916",
+      "b00917"
+    ],
+    "formula_candidates": [
+      "fc_b00906"
+    ],
+    "table_ids": [
+      "table_b00908",
+      "table_b00910",
+      "table_b00912",
+      "table_b00914",
+      "table_b00917"
+    ],
+    "visual_ids": [
+      "vis_p157_019",
+      "vis_p157_020"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 158,
+    "printed_page": 143,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "5f12902f38496131af1da7c93b9ce3df3df27ec567397d2c291cf86b914bb97f",
+    "block_ids": [
+      "b00918",
+      "b00919",
+      "b00920",
+      "b00921",
+      "b00922",
+      "b00923",
+      "b00924"
+    ],
+    "formula_candidates": [
+      "fc_b00919",
+      "fc_b00923"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_4"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 159,
+    "printed_page": 144,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "12594afcf4395acfaacedfdbcecf4e6ccb976ae5e217ef077992bbc88dd7da17",
+    "block_ids": [
+      "b00925",
+      "b00926",
+      "b00927",
+      "b00928",
+      "b00929",
+      "b00930"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_5"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 160,
+    "printed_page": 145,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "7c77eeb14a7c3d00b1330b0638b5a5617ccfb09232bc7e852055d8c773639392",
+    "block_ids": [
+      "b00930",
+      "b00931",
+      "b00932",
+      "b00933",
+      "b00934",
+      "b00935",
+      "b00936",
+      "b00937"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 161,
+    "printed_page": 146,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "a6afe79f38dd78f2502a89aa3ac5811bfcd09c8b92d7af36d1aaf15281c4a2ba",
+    "block_ids": [
+      "b00938",
+      "b00939",
+      "b00940",
+      "b00941",
+      "b00942",
+      "b00943",
+      "b00944",
+      "b00945",
+      "b00946"
+    ],
+    "formula_candidates": [],
+    "table_ids": [
+      "table_b00940"
+    ],
+    "visual_ids": [
+      "vis_p161_021"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 162,
+    "printed_page": 147,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "2074f002d768ce63a21b4ec95a2bca3ae61d08d374beceeac988c7577336d274",
+    "block_ids": [
+      "b00946",
+      "b00947",
+      "b00948",
+      "b00949",
+      "b00950"
+    ],
+    "formula_candidates": [],
+    "table_ids": [
+      "table_b00947"
+    ],
+    "visual_ids": [
+      "vis_p162_022"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 163,
+    "printed_page": 148,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "41c40bdcefec7a78b560c3de4f1ca74a52901d233116cd440b60013b06a58347",
+    "block_ids": [
+      "b00951",
+      "b00952",
+      "b00953",
+      "b00954",
+      "b00955",
+      "b00956",
+      "b00957",
+      "b00958"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_6"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 164,
+    "printed_page": 149,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "19533f8c59071d9bd4f03762718dd5e2165f275c1a0f7a5fa4e883c3cbe275a6",
+    "block_ids": [
+      "b00958",
+      "b00959"
+    ],
+    "formula_candidates": [],
+    "table_ids": [
+      "table_b00959"
+    ],
+    "visual_ids": [
+      "vis_p164_023"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 165,
+    "printed_page": 150,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "b07f2c51c403b990848d68ce7f12786d01d8812db7024369b5f0c9e6c430f609",
+    "block_ids": [
+      "b00959",
+      "b00960",
+      "b00961",
+      "b00962",
+      "b00963",
+      "b00964",
+      "b00965"
+    ],
+    "formula_candidates": [
+      "fc_b00964"
+    ],
+    "table_ids": [
+      "table_b00959"
+    ],
+    "visual_ids": [
+      "vis_p165_024"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 166,
+    "printed_page": 151,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "197ba57cce65b82b59758b6de538b21342a1f1758545322dd564853bb2b021a1",
+    "block_ids": [
+      "b00965",
+      "b00966",
+      "b00967",
+      "b00968",
+      "b00969",
+      "b00970",
+      "b00971",
+      "b00972",
+      "b00973",
+      "b00974"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 167,
+    "printed_page": 152,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "7742e4b95be7feba2c157908c476f02df5abdae92fe3fb0514351aaaa71ed947",
+    "block_ids": [
+      "b00975",
+      "b00976",
+      "b00977",
+      "b00978",
+      "b00979",
+      "b00980",
+      "b00981"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 168,
+    "printed_page": 153,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "ee9a7fc209069caf0a6ab5cae703e4dabe99711a5b341848f471da37071daa78",
+    "block_ids": [
+      "b00981",
+      "b00982",
+      "b00983",
+      "b00984",
+      "b00985",
+      "b00986",
+      "b00987"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 169,
+    "printed_page": 154,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "0274cc50d8d910a93e55b8c3004fee8a2c8dbb36894403f30eb6167bcf254213",
+    "block_ids": [
+      "b00987",
+      "b00988",
+      "b00989",
+      "b00990",
+      "b00991",
+      "b00992"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_7"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 170,
+    "printed_page": 155,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "d16cebd0651ec0c84b93c371b475c2eb2a46add2350c5c73089c355898adc413",
+    "block_ids": [
+      "b00992",
+      "b00993",
+      "b00994",
+      "b00995",
+      "b00996",
+      "b00997",
+      "b00998"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 171,
+    "printed_page": 156,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "87e0639d3ab4c71171f08f6551a9b1d365425c7ac95b5fa94e829400a0e9a0db",
+    "block_ids": [
+      "b00998",
+      "b00999",
+      "b01000",
+      "b01001",
+      "b01002",
+      "b01003",
+      "b01004",
+      "b01005"
+    ],
+    "formula_candidates": [
+      "fc_b01002",
+      "fc_b01003"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_8"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 172,
+    "printed_page": 157,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "924f5f4524ed2c97741de523a9aacfa228bc2b713c71f23aef504f0871d14034",
+    "block_ids": [
+      "b01006",
+      "b01007",
+      "b01008",
+      "b01009",
+      "b01010"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 173,
+    "printed_page": 158,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "ea35278b5e15f962afc406e05d972c07873e5814cdee17f49b04f5264bd8d2e9",
+    "block_ids": [
+      "b01010",
+      "b01011",
+      "b01012",
+      "b01013",
+      "b01014",
+      "b01015",
+      "b01016",
+      "b01017"
+    ],
+    "formula_candidates": [
+      "fc_b01017"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_9"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 174,
+    "printed_page": 159,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "f465903ad9f1eeea4539a14f1e96891bcd1beddb2e3d9a7bf46e7cb3654c5276",
+    "block_ids": [
+      "b01017",
+      "b01018",
+      "b01019",
+      "b01020",
+      "b01021",
+      "b01022",
+      "b01023",
+      "b01024",
+      "b01025"
+    ],
+    "formula_candidates": [
+      "fc_b01017"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 175,
+    "printed_page": 160,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "e649e9862611162ad5089b046d1d4f5f26d7e455f641b7d25f503d243db6c1fe",
+    "block_ids": [
+      "b01025",
+      "b01026",
+      "b01027",
+      "b01028",
+      "b01029",
+      "b01030",
+      "b01031"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 176,
+    "printed_page": 161,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "fea049de7b0331b15a0130a3299b63b6160d6bc3972e24a2d1c534d56d02fd6c",
+    "block_ids": [
+      "b01032",
+      "b01033",
+      "b01034",
+      "b01035",
+      "b01036",
+      "b01037"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 177,
+    "printed_page": 162,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "ccca5db7d3a833674c95bcd90c6033e4f93cd09154789d872b76cc58583e43aa",
+    "block_ids": [
+      "b01037",
+      "b01038",
+      "b01039",
+      "b01040",
+      "b01041",
+      "b01042",
+      "b01043"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_10"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 178,
+    "printed_page": 163,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "b7ba44d9dd3390eaf9a2374c1de6607e16762e3cea937c3062f673aa77b98ae0",
+    "block_ids": [
+      "b01043",
+      "b01044",
+      "b01045",
+      "b01046",
+      "b01047",
+      "b01048",
+      "b01049"
+    ],
+    "formula_candidates": [
+      "fc_b01044"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 179,
+    "printed_page": 164,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "8df1ef1f737430d32928aaa07fcc0ab5a837b282adbc47fe2a006741092b3a0e",
+    "block_ids": [
+      "b01049",
+      "b01050",
+      "b01051",
+      "b01052",
+      "b01053",
+      "b01054",
+      "b01055"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 180,
+    "printed_page": 165,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "0e96b4b6e8ad79fc417a97d969d78a5c464096eda1774a10d49732ad60b6c641",
+    "block_ids": [
+      "b01055",
+      "b01056",
+      "b01057",
+      "b01058",
+      "b01059",
+      "b01060",
+      "b01061",
+      "b01062"
+    ],
+    "formula_candidates": [
+      "fc_b01058",
+      "fc_b01062"
+    ],
+    "table_ids": [
+      "table_b01058"
+    ],
+    "visual_ids": [
+      "fig_4_11"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 181,
+    "printed_page": 166,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "23d4bf4586268de38bea7ef682082776b7e5d1c5c1275c72dbf976b8ae223162",
+    "block_ids": [
+      "b01062",
+      "b01063",
+      "b01064",
+      "b01065",
+      "b01066",
+      "b01067",
+      "b01068"
+    ],
+    "formula_candidates": [
+      "fc_b01062",
+      "fc_b01063",
+      "fc_b01068"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p181_049"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 182,
+    "printed_page": 167,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "df562e5f6d9a4bed59869d0819ae6b4e141172331310850b58c5861a17c16680",
+    "block_ids": [
+      "b01069",
+      "b01070",
+      "b01071",
+      "b01072",
+      "b01073",
+      "b01074",
+      "b01075",
+      "b01076"
+    ],
+    "formula_candidates": [
+      "fc_b01069",
+      "fc_b01072"
+    ],
+    "table_ids": [
+      "table_b01069"
+    ],
+    "visual_ids": [
+      "fig_4_12"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 183,
+    "printed_page": 168,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "17583e43e6bd6615a9f2c0040c0f80f2a591ea9a411de6a55ec437caec080b85",
+    "block_ids": [
+      "b01077",
+      "b01078",
+      "b01079",
+      "b01080",
+      "b01081",
+      "b01082",
+      "b01083"
+    ],
+    "formula_candidates": [
+      "fc_b01077"
+    ],
+    "table_ids": [
+      "table_b01077"
+    ],
+    "visual_ids": [
+      "fig_4_13"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 184,
+    "printed_page": 169,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "61af14cc8d00259af4dbf5815649335651f725c39c4ced13fb83b0a4e7682b52",
+    "block_ids": [
+      "b01083",
+      "b01084",
+      "b01085",
+      "b01086",
+      "b01087",
+      "b01088",
+      "b01089",
+      "b01090"
+    ],
+    "formula_candidates": [
+      "fc_b01086",
+      "fc_b01088",
+      "fc_b01089"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 185,
+    "printed_page": 170,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "f3a8cbb99eafbedbc4f1c3d4caa66f90f691da0e3c594b9e31f4e348ca0c9d44",
+    "block_ids": [
+      "b01091",
+      "b01092",
+      "b01093",
+      "b01094",
+      "b01095",
+      "b01096",
+      "b01097",
+      "b01098"
+    ],
+    "formula_candidates": [
+      "fc_b01092",
+      "fc_b01098"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 186,
+    "printed_page": 171,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "7faabe684a819567bb4b458c5e9394cb045c4e8f6457a7fb386700aabce0322e",
+    "block_ids": [
+      "b01099",
+      "b01100",
+      "b01101",
+      "b01102",
+      "b01103",
+      "b01104"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 187,
+    "printed_page": 172,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "8fbb50ef6c70b16e87a218fabcf6ecdce6ef7510e110c8ed5d20b2eae456ee03",
+    "block_ids": [
+      "b01105",
+      "b01106",
+      "b01107",
+      "b01108",
+      "b01109",
+      "b01110"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 188,
+    "printed_page": 173,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "b39b4bc0f6054b54721ab72d98b10fb9464cbe251694f3dfb94d70ec006dd346",
+    "block_ids": [
+      "b01111",
+      "b01112",
+      "b01113",
+      "b01114"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 189,
+    "printed_page": 174,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "0f3467c7183ded93e1e8e519cdff3870abd43a865bf46c1afacced630d6f5943",
+    "block_ids": [
+      "b01115",
+      "b01116",
+      "b01117",
+      "b01118",
+      "b01119",
+      "b01120",
+      "b01121",
+      "b01122"
+    ],
+    "formula_candidates": [
+      "fc_b01122"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 190,
+    "printed_page": 175,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "847cd655fd876999a2c950b2ffe2dc82fabf9e0f013b4cb8482504794a749a21",
+    "block_ids": [
+      "b01122",
+      "b01123",
+      "b01124",
+      "b01125",
+      "b01126",
+      "b01127"
+    ],
+    "formula_candidates": [
+      "fc_b01122"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 191,
+    "printed_page": 176,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "55fd048cd6c1db74f7a253fbd1a1132141003610440aada6f9972af6dc9221a8",
+    "block_ids": [
+      "b01127",
+      "b01128",
+      "b01129",
+      "b01130",
+      "b01131"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_14"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 192,
+    "printed_page": 177,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "c4f1475d2f60df2a5e08720ce53595f4bc6cc62148d76aec9a1613d79f2b31ae",
+    "block_ids": [
+      "b01132",
+      "b01133",
+      "b01134",
+      "b01135",
+      "b01136",
+      "b01137"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_15"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 193,
+    "printed_page": 178,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "dbf80272e3a53ecc03d1d890973c5e57684d39d430b7480fe4f7a9282ec0d882",
+    "block_ids": [
+      "b01138",
+      "b01139",
+      "b01140",
+      "b01141",
+      "b01142",
+      "b01143"
+    ],
+    "formula_candidates": [
+      "fc_b01143"
+    ],
+    "table_ids": [
+      "table_b01139"
+    ],
+    "visual_ids": [
+      "vis_p193_025"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 194,
+    "printed_page": 179,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "4dcdc8d4154f29764f6e3b0352fb2cc0a1a2e444c994a673c8ebad3ed7d61b4e",
+    "block_ids": [
+      "b01143",
+      "b01144",
+      "b01145",
+      "b01146"
+    ],
+    "formula_candidates": [
+      "fc_b01143"
+    ],
+    "table_ids": [
+      "table_b01146"
+    ],
+    "visual_ids": [
+      "vis_p194_026"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 195,
+    "printed_page": 180,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "d1701122970ea83d47d4bad9ec0daa052b856a519963e5550a356183f8d1bf0a",
+    "block_ids": [
+      "b01147",
+      "b01148",
+      "b01149"
+    ],
+    "formula_candidates": [],
+    "table_ids": [
+      "table_b01149"
+    ],
+    "visual_ids": [
+      "vis_p195_027"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 196,
+    "printed_page": 181,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "7ec7c1638a93e465f0f828bacae012d265cdf0ad68352aae42ddc4985ee2867a",
+    "block_ids": [
+      "b01150",
+      "b01151",
+      "b01152",
+      "b01153"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 197,
+    "printed_page": 182,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "a4c5354318ad729fdd919a8356baa1e7eab0fbab78e85da7455d4f1e6b4c9c94",
+    "block_ids": [
+      "b01154",
+      "b01155",
+      "b01156",
+      "b01157",
+      "b01158",
+      "b01159",
+      "b01160"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 198,
+    "printed_page": 183,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "8b1d2a0fa5a17031184a78dcacbb9547d0de390e54a02af60d281c8aede5c3eb",
+    "block_ids": [
+      "b01161",
+      "b01162",
+      "b01163",
+      "b01164",
+      "b01165",
+      "b01166",
+      "b01167",
+      "b01168"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 199,
+    "printed_page": 184,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "fa57768fca60a463877b97cb38f1c3ebecc0ec3262dad3e5066ddd3e4ab9e9d9",
+    "block_ids": [
+      "b01169",
+      "b01170",
+      "b01171",
+      "b01172",
+      "b01173",
+      "b01174"
+    ],
+    "formula_candidates": [
+      "fc_b01174"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_16"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 200,
+    "printed_page": 185,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "bd03b98986fe945dad0fa6057036b0cd2bc43e6fd91e060a642babfe1cce4871",
+    "block_ids": [
+      "b01174",
+      "b01175",
+      "b01176",
+      "b01177",
+      "b01178",
+      "b01179",
+      "b01180",
+      "b01181",
+      "b01182",
+      "b01183",
+      "b01184"
+    ],
+    "formula_candidates": [
+      "fc_b01174",
+      "fc_b01179",
+      "fc_b01181",
+      "fc_b01184"
+    ],
+    "table_ids": [
+      "table_b01177",
+      "table_b01182"
+    ],
+    "visual_ids": [
+      "vis_p200_028",
+      "vis_p200_029"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 201,
+    "printed_page": 186,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "cb182e51efe8008de972b202dc347a28b8b93c8c1b5baaefa036170fe03c54da",
+    "block_ids": [
+      "b01185",
+      "b01186",
+      "b01187",
+      "b01188",
+      "b01189",
+      "b01190",
+      "b01191",
+      "b01192",
+      "b01193",
+      "b01194"
+    ],
+    "formula_candidates": [
+      "fc_b01191"
+    ],
+    "table_ids": [
+      "table_b01191"
+    ],
+    "visual_ids": [
+      "fig_4_17"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 202,
+    "printed_page": 187,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "5c83aca39adf66108b7013c1ba0f5bd5b0e0218e79b05a0c5e2506bd7d70c1a8",
+    "block_ids": [
+      "b01194",
+      "b01195",
+      "b01196",
+      "b01197",
+      "b01198",
+      "b01199",
+      "b01200",
+      "b01201",
+      "b01202",
+      "b01203"
+    ],
+    "formula_candidates": [
+      "fc_b01197",
+      "fc_b01198",
+      "fc_b01201"
+    ],
+    "table_ids": [
+      "table_b01198"
+    ],
+    "visual_ids": [
+      "fig_4_18"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 203,
+    "printed_page": 188,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "0fdeec19db560643cd005c81471392b72ffcf02f5cf017b8a9c91e45d3264098",
+    "block_ids": [
+      "b01204",
+      "b01205",
+      "b01206",
+      "b01207",
+      "b01208",
+      "b01209",
+      "b01210",
+      "b01211"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 204,
+    "printed_page": 189,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "6d9ac258ff87c29faa6defd7a497698eccb455dbf2da9e8ed3a2cd0f0214711c",
+    "block_ids": [
+      "b01211",
+      "b01212",
+      "b01213",
+      "b01214",
+      "b01215"
+    ],
+    "formula_candidates": [
+      "fc_b01215"
+    ],
+    "table_ids": [
+      "table_b01212"
+    ],
+    "visual_ids": [
+      "vis_p204_030"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 205,
+    "printed_page": 190,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "554458a3deb45502f337985e0d0b5b37ed27958001a7aa9c4f9ee4d805d9bac8",
+    "block_ids": [
+      "b01216",
+      "b01217",
+      "b01218",
+      "b01219",
+      "b01220",
+      "b01221",
+      "b01222",
+      "b01223",
+      "b01224"
+    ],
+    "formula_candidates": [
+      "fc_b01219",
+      "fc_b01221"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 206,
+    "printed_page": 191,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "d177a487a58bc00083e14e00760cf049cf6f32c04212ea45d5d387b48d0c7d87",
+    "block_ids": [
+      "b01224",
+      "b01225",
+      "b01226",
+      "b01227",
+      "b01228",
+      "b01229",
+      "b01230"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_19"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 207,
+    "printed_page": 192,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "17b6c68dbe85cf5635e7b81157a8b1b6012be08e3dae65bcf730183a9753ed93",
+    "block_ids": [
+      "b01230",
+      "b01231",
+      "b01232",
+      "b01233",
+      "b01234",
+      "b01235"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 208,
+    "printed_page": 193,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "bead289152f686c976348e9dc3311625a79ae2b3cab323ee015228324cf46b8c",
+    "block_ids": [
+      "b01236",
+      "b01237",
+      "b01238",
+      "b01239",
+      "b01240",
+      "b01241",
+      "b01242",
+      "b01243"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 209,
+    "printed_page": 194,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "d269d075791b74565417f4c87f20619c84ba19e5eb349491c1c6fe278fd4593b",
+    "block_ids": [
+      "b01244",
+      "b01245",
+      "b01246",
+      "b01247",
+      "b01248",
+      "b01249",
+      "b01250",
+      "b01251"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_20"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 210,
+    "printed_page": 195,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "52712ca658443774f0f83722df3dcfee7324babaa168879299374f73607daf9f",
+    "block_ids": [
+      "b01251",
+      "b01252",
+      "b01253",
+      "b01254",
+      "b01255",
+      "b01256"
+    ],
+    "formula_candidates": [
+      "fc_b01256"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_21"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 211,
+    "printed_page": 196,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "1023ab8d76d0e09e537fd57c578ef0cba7143f8b0aa255149a8724d9f1923934",
+    "block_ids": [
+      "b01256",
+      "b01257",
+      "b01258",
+      "b01259",
+      "b01260"
+    ],
+    "formula_candidates": [
+      "fc_b01256"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 212,
+    "printed_page": 197,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "eb34fad7c01f456ed6d9980a029e0feb35abfa75877cb70f9ab1294f2e90a631",
+    "block_ids": [
+      "b01260",
+      "b01261",
+      "b01262",
+      "b01263",
+      "b01264",
+      "b01265",
+      "b01266"
+    ],
+    "formula_candidates": [
+      "fc_b01261"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_22"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 213,
+    "printed_page": 198,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "a94de8fa452baa352aa38437125471735ae9df089a689238139629d5b2b3e112",
+    "block_ids": [
+      "b01267",
+      "b01268",
+      "b01269",
+      "b01270",
+      "b01271",
+      "b01272",
+      "b01273"
+    ],
+    "formula_candidates": [
+      "fc_b01267",
+      "fc_b01269",
+      "fc_b01270",
+      "fc_b01273"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_23"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 214,
+    "printed_page": 199,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "2b2bf896671732e5d567641b95fdfbe730b826821658f5b6c3042fe5750a933e",
+    "block_ids": [
+      "b01274",
+      "b01275",
+      "b01276",
+      "b01277",
+      "b01278",
+      "b01279",
+      "b01280",
+      "b01281",
+      "b01282"
+    ],
+    "formula_candidates": [],
+    "table_ids": [
+      "table_b01277"
+    ],
+    "visual_ids": [
+      "fig_4_24"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 215,
+    "printed_page": 200,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "b3c12575e63d0a6ae44c1661ab7a904be3552f159cb3ba2dafac082f8171ed79",
+    "block_ids": [
+      "b01283",
+      "b01284",
+      "b01285",
+      "b01286",
+      "b01287",
+      "b01288",
+      "b01289",
+      "b01290",
+      "b01291"
+    ],
+    "formula_candidates": [
+      "fc_b01289"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_25"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 216,
+    "printed_page": 201,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "6883f34d8cdf478f9d9a0e9c6b6900166aee1d1767e06c33d2a6fe74661490ac",
+    "block_ids": [
+      "b01291",
+      "b01292",
+      "b01293",
+      "b01294",
+      "b01295",
+      "b01296",
+      "b01297",
+      "b01298",
+      "b01299"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 217,
+    "printed_page": 202,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "bc59255d56cbad99b37479ee6d1ede602b6956ee5e7891a2413ed37425905dad",
+    "block_ids": [
+      "b01299",
+      "b01300",
+      "b01301",
+      "b01302"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 218,
+    "printed_page": 203,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "e87cc8bb60bdba13656c2c9d1dda87ad02b6f7d240c53b5a198b9289e01a65f0",
+    "block_ids": [
+      "b01303",
+      "b01304",
+      "b01305",
+      "b01306",
+      "b01307",
+      "b01308"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 219,
+    "printed_page": 204,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "30d0c07988269e00614977783d56faa0d1eeb51c7b1cc7a1640955c2e7a2ffca",
+    "block_ids": [
+      "b01309",
+      "b01310",
+      "b01311",
+      "b01312",
+      "b01313"
+    ],
+    "formula_candidates": [
+      "fc_b01312",
+      "fc_b01313"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_26"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 220,
+    "printed_page": 205,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "3bd67ce86134d1c5dc620405efdf1befeea3c11276d97a67d78751fa3a5abd91",
+    "block_ids": [
+      "b01314",
+      "b01315",
+      "b01316",
+      "b01317",
+      "b01318"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_27"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 221,
+    "printed_page": 206,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "acc71d770b8f257d977500b1916c3e59b664c19a9e51d07055e3108fd735c0ca",
+    "block_ids": [
+      "b01319",
+      "b01320",
+      "b01321",
+      "b01322",
+      "b01323"
+    ],
+    "formula_candidates": [
+      "fc_b01319"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_28"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 222,
+    "printed_page": 207,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "24ad8d8ecdbc4c2d9b07367fe9f35b8ab0ed6ae89e2fc240aa2ece0ddecc18ce",
+    "block_ids": [
+      "b01323",
+      "b01324",
+      "b01325",
+      "b01326",
+      "b01327",
+      "b01328",
+      "b01329"
+    ],
+    "formula_candidates": [
+      "fc_b01327",
+      "fc_b01329"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 223,
+    "printed_page": 208,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "16bf7b8923720403bda2a2530824911708366edff2945b9847b581e1aef8076d",
+    "block_ids": [
+      "b01330",
+      "b01331",
+      "b01332",
+      "b01333",
+      "b01334",
+      "b01335",
+      "b01336",
+      "b01337",
+      "b01338"
+    ],
+    "formula_candidates": [
+      "fc_b01330",
+      "fc_b01333",
+      "fc_b01338"
+    ],
+    "table_ids": [
+      "table_b01330",
+      "table_b01334"
+    ],
+    "visual_ids": [
+      "fig_4_29",
+      "fig_4_30"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 224,
+    "printed_page": 209,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "ac488b65b865f5a2c63dc26bf53cbc0a854f633d91aabc93214803f6ffb6ff8c",
+    "block_ids": [
+      "b01338",
+      "b01339",
+      "b01340",
+      "b01341",
+      "b01342"
+    ],
+    "formula_candidates": [
+      "fc_b01338",
+      "fc_b01342"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_31"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 225,
+    "printed_page": 210,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "0897507703a0b34df111a4c017e675329871064eee38a9a2c6aabc6a3a344417",
+    "block_ids": [
+      "b01343",
+      "b01344",
+      "b01345",
+      "b01346",
+      "b01347"
+    ],
+    "formula_candidates": [
+      "fc_b01343",
+      "fc_b01345",
+      "fc_b01346",
+      "fc_b01347"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 226,
+    "printed_page": 211,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "3438a4ebb1893829848df0c1d8d8d69743e033bfe8c8e2f63a3d3c07c8ed9ea0",
+    "block_ids": [
+      "b01348",
+      "b01349",
+      "b01350",
+      "b01351",
+      "b01352",
+      "b01353",
+      "b01354",
+      "b01355",
+      "b01356",
+      "b01357"
+    ],
+    "formula_candidates": [
+      "fc_b01348",
+      "fc_b01350",
+      "fc_b01351",
+      "fc_b01352"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p226_050"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 227,
+    "printed_page": 212,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "3cdcc9caf79913b75a6d5e2c91a18cb671a6b176f40dd53d433f52919de65f87",
+    "block_ids": [
+      "b01357",
+      "b01358",
+      "b01359",
+      "b01360",
+      "b01361",
+      "b01362"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 228,
+    "printed_page": 213,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "6eaa9c1138e2db1ff81957c1863c3e9b4de2a1096ec063fffbce99246cb7903d",
+    "block_ids": [
+      "b01363",
+      "b01364",
+      "b01365",
+      "b01366",
+      "b01367",
+      "b01368",
+      "b01369",
+      "b01370"
+    ],
+    "formula_candidates": [],
+    "table_ids": [
+      "table_b01364"
+    ],
+    "visual_ids": [
+      "fig_4_32"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 229,
+    "printed_page": 214,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "e045b34efebfc0925ccd35f8cd338706f0a71d63b63045c6379c9eb37316a46c",
+    "block_ids": [
+      "b01370",
+      "b01371",
+      "b01372",
+      "b01373",
+      "b01374",
+      "b01375"
+    ],
+    "formula_candidates": [
+      "fc_b01371"
+    ],
+    "table_ids": [
+      "table_b01371"
+    ],
+    "visual_ids": [
+      "fig_4_33",
+      "vis_p229_031"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 230,
+    "printed_page": 215,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "4497e10dca9a2f2fb30ad2b8ee007c04d070aa2e1d57f54a8f6a9de89207bf8d",
+    "block_ids": [
+      "b01375",
+      "b01376",
+      "b01377",
+      "b01378",
+      "b01379"
+    ],
+    "formula_candidates": [
+      "fc_b01377"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_34"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 231,
+    "printed_page": 216,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "20657955a613eb77ceb8d0bd49af17bc500b114c525fc6722f06e9204bc5bed4",
+    "block_ids": [
+      "b01380",
+      "b01381",
+      "b01382",
+      "b01383",
+      "b01384"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 232,
+    "printed_page": 217,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "749135ddcc48e820855ee111fa2bf55b940efc28968fbbcc744be540ff2527eb",
+    "block_ids": [
+      "b01385",
+      "b01386",
+      "b01387",
+      "b01388",
+      "b01389"
+    ],
+    "formula_candidates": [
+      "fc_b01388"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_35"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 233,
+    "printed_page": 218,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "b9bc4f3546bbf9f1299ca42682afd7093358ce3f3687b5f081e4a64b797323b2",
+    "block_ids": [
+      "b01389",
+      "b01390",
+      "b01391",
+      "b01392",
+      "b01393",
+      "b01394",
+      "b01395"
+    ],
+    "formula_candidates": [],
+    "table_ids": [
+      "table_b01390"
+    ],
+    "visual_ids": [
+      "fig_4_36",
+      "fig_4_37"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 234,
+    "printed_page": 219,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "f07620a53f665a5fe3c45a2e650c9d60bbfaa302017d3fa3d0b41bb534d2c52f",
+    "block_ids": [
+      "b01396",
+      "b01397",
+      "b01398",
+      "b01399",
+      "b01400",
+      "b01401",
+      "b01402"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 235,
+    "printed_page": 220,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "aad82b4202eab9162d57eb03a6ed95ac4480e6ceffeab1b0ff5bdfbb25076b74",
+    "block_ids": [
+      "b01403",
+      "b01404",
+      "b01405",
+      "b01406",
+      "b01407",
+      "b01408"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_38"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 236,
+    "printed_page": 221,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "989860f2d69a22d41d95efc17ffd52f4df42402bdadce1b3ce46ef33257b0cb7",
+    "block_ids": [
+      "b01409",
+      "b01410",
+      "b01411",
+      "b01412",
+      "b01413",
+      "b01414",
+      "b01415",
+      "b01416"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 237,
+    "printed_page": 222,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "89812f27f92ec65ba99b098307b14eb63048eceacb50eb7f53c4ca69619baf28",
+    "block_ids": [
+      "b01416",
+      "b01417",
+      "b01418",
+      "b01419",
+      "b01420",
+      "b01421"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_39"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 238,
+    "printed_page": 223,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "b2f6b9b1dec0b0ece8d4cea35702967af99f2768853ffa93f03f7ff0cea3b927",
+    "block_ids": [
+      "b01422",
+      "b01423",
+      "b01424",
+      "b01425",
+      "b01426",
+      "b01427"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_40"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 239,
+    "printed_page": 224,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "479c161e10e8103f585f24de11ce03ef8343bff1c74b1aed05997a62c29c386b",
+    "block_ids": [
+      "b01428",
+      "b01429",
+      "b01430",
+      "b01431",
+      "b01432",
+      "b01433",
+      "b01434",
+      "b01435"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_41"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 240,
+    "printed_page": 225,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "b22f407170065fd78c2203f7552e6a361a8560680a6ad13f7b7b76ce0a45155f",
+    "block_ids": [
+      "b01435",
+      "b01436",
+      "b01437",
+      "b01438",
+      "b01439",
+      "b01440",
+      "b01441",
+      "b01442"
+    ],
+    "formula_candidates": [
+      "fc_b01437"
+    ],
+    "table_ids": [
+      "table_b01441"
+    ],
+    "visual_ids": [
+      "vis_p240_032",
+      "vis_p240_059"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 241,
+    "printed_page": 226,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "5d0942089dc148860d762bcfec873de1aae1362c10c18093a782e1001322f5a8",
+    "block_ids": [
+      "b01442",
+      "b01443",
+      "b01444",
+      "b01445",
+      "b01446",
+      "b01447"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_42"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 242,
+    "printed_page": 227,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "87dc11732ea9d87c284d64f8c2daaff30c8507af31d193a446ec3c1783f3daca",
+    "block_ids": [
+      "b01447",
+      "b01448",
+      "b01449",
+      "b01450",
+      "b01451",
+      "b01452",
+      "b01453"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 243,
+    "printed_page": 228,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "8744148217168ae95aeeb3829c4f67aaec83283cbc7f1204bf4a3b03ae917457",
+    "block_ids": [
+      "b01453",
+      "b01454",
+      "b01455",
+      "b01456",
+      "b01457",
+      "b01458",
+      "b01459",
+      "b01460",
+      "b01461",
+      "b01462"
+    ],
+    "formula_candidates": [
+      "fc_b01462"
+    ],
+    "table_ids": [
+      "table_b01457"
+    ],
+    "visual_ids": [
+      "fig_4_43"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 244,
+    "printed_page": 229,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "57bb6f0a009e0ebec7b538a88b44abdf73ed6a414e505d0f5ad9edc7e1959399",
+    "block_ids": [
+      "b01462",
+      "b01463",
+      "b01464",
+      "b01465",
+      "b01466",
+      "b01467",
+      "b01468",
+      "b01469",
+      "b01470",
+      "b01471"
+    ],
+    "formula_candidates": [
+      "fc_b01462",
+      "fc_b01463",
+      "fc_b01464",
+      "fc_b01466",
+      "fc_b01467",
+      "fc_b01470",
+      "fc_b01471"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p244_051",
+      "vis_p244_052"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 245,
+    "printed_page": 230,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "3c82cf78bcea029a1b4f78540cab28ffdda67f1e542e240feab7dee4561568a8",
+    "block_ids": [
+      "b01471",
+      "b01472",
+      "b01473",
+      "b01474",
+      "b01475",
+      "b01476"
+    ],
+    "formula_candidates": [
+      "fc_b01471",
+      "fc_b01473",
+      "fc_b01474",
+      "fc_b01475",
+      "fc_b01476"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "vis_p245_053"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 246,
+    "printed_page": 231,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "5dcdf881936b66fe88e54b65b434eb275f516d78a160d6ab5130deba9d84cf65",
+    "block_ids": [
+      "b01476",
+      "b01477",
+      "b01478",
+      "b01479",
+      "b01480",
+      "b01481"
+    ],
+    "formula_candidates": [
+      "fc_b01476",
+      "fc_b01481"
+    ],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_44"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 247,
+    "printed_page": 232,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "bec564d6742caa4f67771c60598674a914b09d892bd38ffc43d3ea32a967e820",
+    "block_ids": [
+      "b01482",
+      "b01483",
+      "b01484",
+      "b01485",
+      "b01486",
+      "b01487",
+      "b01488",
+      "b01489"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_45"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 248,
+    "printed_page": 233,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "d88f26729786f44f9b117243ae795162e569a12a6ad3804482383b59b7dad53e",
+    "block_ids": [
+      "b01490",
+      "b01491",
+      "b01492",
+      "b01493",
+      "b01494",
+      "b01495"
+    ],
+    "formula_candidates": [
+      "fc_b01490",
+      "fc_b01495"
+    ],
+    "table_ids": [
+      "table_b01492"
+    ],
+    "visual_ids": [
+      "vis_p248_033"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 249,
+    "printed_page": 234,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "428d3b05a9ca5d55dd0da776ce35c6311077d7517a9f42fc70d29b8dfeceb842",
+    "block_ids": [
+      "b01496",
+      "b01497",
+      "b01498",
+      "b01499",
+      "b01500",
+      "b01501",
+      "b01502"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 250,
+    "printed_page": 235,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "dc44f6869410350bc81d8b5962a4140a0a250564b7fe5057985ba6789ebb3a19",
+    "block_ids": [
+      "b01503",
+      "b01504",
+      "b01505",
+      "b01506",
+      "b01507",
+      "b01508"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_46"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 251,
+    "printed_page": 236,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "3b86317e702b1d6a5cca4437285e51251979f49760b318c6f9e9aba776b00ebe",
+    "block_ids": [
+      "b01509",
+      "b01510",
+      "b01511",
+      "b01512",
+      "b01513",
+      "b01514"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_4_47"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 252,
+    "printed_page": 237,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "f4866355fafb18168787694b98fdf015228cb3f685c2a62eb306bc5bf03f7fbf",
+    "block_ids": [
+      "b01515",
+      "b01516",
+      "b01517",
+      "b01518",
+      "b01519"
+    ],
+    "formula_candidates": [
+      "fc_b01516"
+    ],
+    "table_ids": [
+      "table_b01516"
+    ],
+    "visual_ids": [
+      "vis_p252_034"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 253,
+    "printed_page": 238,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "843b4ba32b7708e9d09aab793d112b66249454212b6daf9d98836216b4292ef7",
+    "block_ids": [
+      "b01520",
+      "b01521",
+      "b01522",
+      "b01523",
+      "b01524",
+      "b01525",
+      "b01526",
+      "b01527",
+      "b01528"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 254,
+    "printed_page": 239,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "040b14d831075988b6a837a4e90780f30dea5e1d1c1dbb5fa55abf9176901a57",
+    "block_ids": [
+      "b01528",
+      "b01529",
+      "b01530",
+      "b01531",
+      "b01532",
+      "b01533",
+      "b01534",
+      "b01535"
+    ],
+    "formula_candidates": [
+      "fc_b01535"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 255,
+    "printed_page": 240,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "98cc622a007446ae4b919ea414e7b913786a75c7bba44ca1473cdd283db1fb6c",
+    "block_ids": [
+      "b01535"
+    ],
+    "formula_candidates": [
+      "fc_b01535"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 256,
+    "printed_page": 241,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "5b38ab5dd12c61c76e088bd9d530c1734ae748a724bf94f8c63becb30df4549f",
+    "block_ids": [
+      "b01536",
+      "b01537",
+      "b01538",
+      "b01539",
+      "b01540",
+      "b01541"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 257,
+    "printed_page": 242,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "480c071055910665ac78ef1a41eed69c67aa11bc8237f68dbb1131e52eca2eaa",
+    "block_ids": [
+      "b01541",
+      "b01542",
+      "b01543",
+      "b01544",
+      "b01545",
+      "b01546",
+      "b01547",
+      "b01548"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 258,
+    "printed_page": 243,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "81ebb6639f59e85273f3fae67831606997f1db83a2c7b090d110818ed916d58a",
+    "block_ids": [
+      "b01548",
+      "b01549",
+      "b01550",
+      "b01551",
+      "b01552",
+      "b01553",
+      "b01554",
+      "b01555"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 259,
+    "printed_page": 244,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "1f9a5704931e1c531df89067ac34210393cad4f5f63fb84ff972f4dd66e6336c",
+    "block_ids": [
+      "b01555",
+      "b01556",
+      "b01557",
+      "b01558",
+      "b01559",
+      "b01560",
+      "b01561",
+      "b01562"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 260,
+    "printed_page": 245,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "2bd5878687de588ac95718342466e04793806d28c7aada828d6363e79ed4eeb3",
+    "block_ids": [
+      "b01562",
+      "b01563",
+      "b01564",
+      "b01565",
+      "b01566",
+      "b01567"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 261,
+    "printed_page": 246,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "da6f839af5c82be0ea47ebb5fccb330071df45436800687015042454e9780d2a",
+    "block_ids": [
+      "b01567",
+      "b01568",
+      "b01569",
+      "b01570",
+      "b01571",
+      "b01572",
+      "b01573",
+      "b01574",
+      "b01575",
+      "b01576"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 262,
+    "printed_page": 247,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "d8dd592627b171878dc339b6f3099fdf4d6ec6cabefd6d3b15e98116912edff9",
+    "block_ids": [
+      "b01576",
+      "b01577",
+      "b01578",
+      "b01579",
+      "b01580",
+      "b01581",
+      "b01582",
+      "b01583"
+    ],
+    "formula_candidates": [],
+    "table_ids": [
+      "table_b01582"
+    ],
+    "visual_ids": [
+      "fig_5_1",
+      "vis_p262_035"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 263,
+    "printed_page": 248,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "50f31a6a7f1679ad0e425133626d7238c0fba8bd57661957484d3c1bda82aa2f",
+    "block_ids": [
+      "b01583",
+      "b01584",
+      "b01585",
+      "b01586",
+      "b01587",
+      "b01588",
+      "b01589",
+      "b01590",
+      "b01591",
+      "b01592",
+      "b01593"
+    ],
+    "formula_candidates": [],
+    "table_ids": [
+      "table_b01584"
+    ],
+    "visual_ids": [
+      "vis_p263_036"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 264,
+    "printed_page": 249,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "cb6db4737a52f00198ea418b2b3d2d4d845ac1ea2dafdd60aac5ac04ec8dc8d4",
+    "block_ids": [
+      "b01593",
+      "b01594",
+      "b01595",
+      "b01596",
+      "b01597",
+      "b01598",
+      "b01599",
+      "b01600",
+      "b01601"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 265,
+    "printed_page": 250,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "7a4bd6e79f0de74a0f6bde4a9d75fc1e6ec33319596438321d2ca8c8fa0db04f",
+    "block_ids": [
+      "b01601",
+      "b01602",
+      "b01603",
+      "b01604",
+      "b01605",
+      "b01606"
+    ],
+    "formula_candidates": [
+      "fc_b01606"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 266,
+    "printed_page": 251,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "6299cdc2e82cb32f475dc840c8234597303f8effa6a402962a40496cdf820f0d",
+    "block_ids": [
+      "b01607",
+      "b01608",
+      "b01609",
+      "b01610",
+      "b01611",
+      "b01612",
+      "b01613"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [
+      "fig_5_2"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 267,
+    "printed_page": 252,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "e31a3d3b6adc2c8cc007dbfdb24bfcf34750910389682eeed077afef1b7ad6af",
+    "block_ids": [
+      "b01614",
+      "b01615",
+      "b01616",
+      "b01617",
+      "b01618",
+      "b01619",
+      "b01620",
+      "b01621"
+    ],
+    "formula_candidates": [
+      "fc_b01614",
+      "fc_b01620"
+    ],
+    "table_ids": [
+      "table_b01617"
+    ],
+    "visual_ids": [
+      "fig_5_3"
+    ],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 268,
+    "printed_page": 253,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "d1342632ed0705637c2d5a00eefc176e932b1bf4e7f24252ee74673b26bea9a9",
+    "block_ids": [
+      "b01620",
+      "b01622",
+      "b01623",
+      "b01624",
+      "b01625",
+      "b01626",
+      "b01627",
+      "b01628"
+    ],
+    "formula_candidates": [
+      "fc_b01620",
+      "fc_b01624"
+    ],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 269,
+    "printed_page": 254,
+    "role": "main",
+    "render_ok": true,
+    "thumbnail_sha256": "2babdaf0efb24904af485e9d29c7570f40cf6720746e66d194af817c2bc9aba3",
+    "block_ids": [
+      "b01628",
+      "b01629",
+      "b01630"
+    ],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "indexed_not_exhaustive_symbol_review"
+  },
+  {
+    "pdf_page": 270,
+    "printed_page": 255,
+    "role": "glossary",
+    "render_ok": true,
+    "thumbnail_sha256": "31fff7b8b46bbbd9b2a5b7f3b0bd5a04aab659a5bbdc779490cf5b55051e8662",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  },
+  {
+    "pdf_page": 271,
+    "printed_page": 256,
+    "role": "glossary",
+    "render_ok": true,
+    "thumbnail_sha256": "cc27517a28d9eef035b7bb3101b094da13ea04bee4ba469635111e028dc881a1",
+    "block_ids": [],
+    "formula_candidates": [],
+    "table_ids": [],
+    "visual_ids": [],
+    "status": "original_pdf_only"
+  }
+]

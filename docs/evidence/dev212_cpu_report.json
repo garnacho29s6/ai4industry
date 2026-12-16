@@ -1,0 +1,19 @@
+{
+  "scope": "local CPU source-led development comparison; not GPU accuracy",
+  "cases": 95,
+  "identical_cases": 95,
+  "target_before_ms": 21.722,
+  "target_after_ms": 0.854,
+  "median_before_ms": 6.528,
+  "median_after_ms": 0.829,
+  "target_default_budget_repeats": 10,
+  "target_default_budget_p50_ms": 0.9195,
+  "target_default_budget_max_ms": 2.351,
+  "text_unit_tests_pass": 28,
+  "guard_tests_pass": 4,
+  "guard_mutations": 450,
+  "guard_wrong": 0,
+  "manifest_verified": 264,
+  "property_test": "skipped locally: hypothesis unavailable; GPU runner requires pass",
+  "gpu_verified": false
+}

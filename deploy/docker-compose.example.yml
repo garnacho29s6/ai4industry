@@ -1,0 +1,19 @@
+services:
+  ai4industry:
+    image: "your-dockerhub-user/ai4industry:v225-ft3e2"
+    platform: linux/amd64
+    restart: unless-stopped
+    ports:
+      - "9010:8000"
+    environment:
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      HF_DATASETS_OFFLINE: "1"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    shm_size: "2gb"

@@ -1,0 +1,5545 @@
+{
+  "source_pdf_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+  "scope": "visual source review; no independent human review; advisory only",
+  "entries": [
+    {
+      "id": "b00674_r1_c1",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire cross section",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "28"
+      },
+      "dimension": "area_mm2",
+      "value": "0.08",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "79e93834ee44dbe2cfc203f1d34dcd1568f656cccf0872a2f47366eed83a8f6c",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00674_r1_c2",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire cross section",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "26"
+      },
+      "dimension": "area_mm2",
+      "value": "0.13",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "1a1293ef2b01fbf425626a6410585137c5ead5eb09fcb18a4f9b56be168540a7",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00674_r1_c3",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire cross section",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "24"
+      },
+      "dimension": "area_mm2",
+      "value": "0.2",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "c5140cb011f7e4f1643d691c701328b5398c290c6d83e77f8d652c3ac6bfe1ad",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00674_r1_c4",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire cross section",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "22"
+      },
+      "dimension": "area_mm2",
+      "value": "0.32",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "6a28daa0bb600df028c8bebc20382970d747e856487ad133a444a2c7e01e2747",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00674_r1_c5",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire cross section",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "20"
+      },
+      "dimension": "area_mm2",
+      "value": "0.50",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "7fa471d6b9c7e24e79efc76dcbca002fa2b795f29f8e4a0556c72e04fbed0285",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00674_r2_c1",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire diameter",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "28"
+      },
+      "dimension": "diameter_mm",
+      "value": "0.32",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "d9ad19fe11acaa07484e4f8cdceb557b9f3b0b844835632e5b58dd9e187fde46",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00674_r2_c2",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire diameter",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "26"
+      },
+      "dimension": "diameter_mm",
+      "value": "0.40",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "2086677f07115358b54c1575dc7044f901dd4f4728a225f8b3043dfed0173cf4",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00674_r2_c3",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire diameter",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "24"
+      },
+      "dimension": "diameter_mm",
+      "value": "0.51",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "42add5d213cdb13be986aee37fe50d9886c220ae66d5a2f721b6977cad530c19",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00674_r2_c4",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire diameter",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "22"
+      },
+      "dimension": "diameter_mm",
+      "value": "0.64",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "cb978053f17728fcacedc0e742807a412a81d9dc79b6841373dc42f4c1a312de",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00674_r2_c5",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire diameter",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "20"
+      },
+      "dimension": "diameter_mm",
+      "value": "0.80",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "476e61be138990e984a07364ae45bd0026271c3d79f8b30ef31856822f6ddc21",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00674_r3_c1",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire resistance per length",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "28"
+      },
+      "dimension": "resistance_ohm_per_m",
+      "value": "0.436",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "6378caab267c77af45e059e799219d081e3efd48bd2db81c4c88f23d3276603c",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00674_r3_c2",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire resistance per length",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "26"
+      },
+      "dimension": "resistance_ohm_per_m",
+      "value": "0.280",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "4e76786728b5ba24672b2132507d33b060594156b42f228b4e618573d37fdc7c",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00674_r3_c3",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire resistance per length",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "24"
+      },
+      "dimension": "resistance_ohm_per_m",
+      "value": "0.178",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "ab382d4f57a2cf67a7bd8fcb169882364f747f276542c60bc3a4d6665c133f31",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00674_r3_c4",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire resistance per length",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "22"
+      },
+      "dimension": "resistance_ohm_per_m",
+      "value": "0.106",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "6ac4dc465642c7c525b402af4a8122fc79dc752eb2458323e80ae4615a9367a7",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00674_r3_c5",
+      "kind": "facts",
+      "entity": "STP",
+      "attribute": "wire resistance per length",
+      "scope": "table 3.1",
+      "context": {
+        "awg": "20"
+      },
+      "dimension": "resistance_ohm_per_m",
+      "value": "0.070",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Thông số ví dụ cáp STP, không tổng quát cho mọi dây AWG.",
+      "record_sha256": "03e4d6b1360d535cffcab0b00ec77660705d69a536eb7bfe2773457be73272e4",
+      "source": {
+        "block_ids": [
+          "b00674"
+        ],
+        "pdf_pages": [
+          120
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.1 Đôi dây xoắn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_120.png"
+        ]
+      },
+      "block_hashes": {
+        "b00674": "1db40eef58a117f4029ee579924c97ec66fd1b47bd4354c3ec014ba2691f3c9a"
+      },
+      "page_hashes": {
+        "120": "3d57f932361379be760908df3ada20b0323cc743b2225a130b2b086b53f6faf3"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00876_r1_c1",
+      "kind": "facts",
+      "entity": "PROFIBUS",
+      "attribute": "segment length limit",
+      "scope": "table 4.1",
+      "context": {
+        "cable": "STP A",
+        "rate_kbit_s": "9.6"
+      },
+      "dimension": "distance_m",
+      "value": "1200",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chiều dài tối đa một đoạn theo đúng tốc độ được liệt kê; không nội suy.",
+      "record_sha256": "27caa1700691949e429d816eb4163e22c513c79ddd28298b0adf5cd29231ebe8",
+      "source": {
+        "block_ids": [
+          "b00876"
+        ],
+        "pdf_pages": [
+          152
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.2 Cấu trúc mạng và kỹ thuật truyền dẫn",
+            "Truyền dẫn với RS-485"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_152.png"
+        ]
+      },
+      "block_hashes": {
+        "b00876": "b181430d710d5544ecb2d159ffbbccd97b8e62314ad142e8f344268754209c30"
+      },
+      "page_hashes": {
+        "152": "1579cef552b3cedcc92f141ce15ce58fda796966d34cc1afe6a9ef4e6a0e3277"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00876_r1_c1",
+      "kind": "facts",
+      "entity": "PROFIBUS",
+      "attribute": "segment length limit",
+      "scope": "table 4.1",
+      "context": {
+        "cable": "STP A",
+        "rate_kbit_s": "19.2"
+      },
+      "dimension": "distance_m",
+      "value": "1200",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chiều dài tối đa một đoạn theo đúng tốc độ được liệt kê; không nội suy.",
+      "record_sha256": "27caa1700691949e429d816eb4163e22c513c79ddd28298b0adf5cd29231ebe8",
+      "source": {
+        "block_ids": [
+          "b00876"
+        ],
+        "pdf_pages": [
+          152
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.2 Cấu trúc mạng và kỹ thuật truyền dẫn",
+            "Truyền dẫn với RS-485"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_152.png"
+        ]
+      },
+      "block_hashes": {
+        "b00876": "b181430d710d5544ecb2d159ffbbccd97b8e62314ad142e8f344268754209c30"
+      },
+      "page_hashes": {
+        "152": "1579cef552b3cedcc92f141ce15ce58fda796966d34cc1afe6a9ef4e6a0e3277"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00876_r1_c1",
+      "kind": "facts",
+      "entity": "PROFIBUS",
+      "attribute": "segment length limit",
+      "scope": "table 4.1",
+      "context": {
+        "cable": "STP A",
+        "rate_kbit_s": "45.45"
+      },
+      "dimension": "distance_m",
+      "value": "1200",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chiều dài tối đa một đoạn theo đúng tốc độ được liệt kê; không nội suy.",
+      "record_sha256": "27caa1700691949e429d816eb4163e22c513c79ddd28298b0adf5cd29231ebe8",
+      "source": {
+        "block_ids": [
+          "b00876"
+        ],
+        "pdf_pages": [
+          152
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.2 Cấu trúc mạng và kỹ thuật truyền dẫn",
+            "Truyền dẫn với RS-485"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_152.png"
+        ]
+      },
+      "block_hashes": {
+        "b00876": "b181430d710d5544ecb2d159ffbbccd97b8e62314ad142e8f344268754209c30"
+      },
+      "page_hashes": {
+        "152": "1579cef552b3cedcc92f141ce15ce58fda796966d34cc1afe6a9ef4e6a0e3277"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00876_r1_c1",
+      "kind": "facts",
+      "entity": "PROFIBUS",
+      "attribute": "segment length limit",
+      "scope": "table 4.1",
+      "context": {
+        "cable": "STP A",
+        "rate_kbit_s": "93.75"
+      },
+      "dimension": "distance_m",
+      "value": "1200",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chiều dài tối đa một đoạn theo đúng tốc độ được liệt kê; không nội suy.",
+      "record_sha256": "27caa1700691949e429d816eb4163e22c513c79ddd28298b0adf5cd29231ebe8",
+      "source": {
+        "block_ids": [
+          "b00876"
+        ],
+        "pdf_pages": [
+          152
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.2 Cấu trúc mạng và kỹ thuật truyền dẫn",
+            "Truyền dẫn với RS-485"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_152.png"
+        ]
+      },
+      "block_hashes": {
+        "b00876": "b181430d710d5544ecb2d159ffbbccd97b8e62314ad142e8f344268754209c30"
+      },
+      "page_hashes": {
+        "152": "1579cef552b3cedcc92f141ce15ce58fda796966d34cc1afe6a9ef4e6a0e3277"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00876_r1_c2",
+      "kind": "facts",
+      "entity": "PROFIBUS",
+      "attribute": "segment length limit",
+      "scope": "table 4.1",
+      "context": {
+        "cable": "STP A",
+        "rate_kbit_s": "187.5"
+      },
+      "dimension": "distance_m",
+      "value": "1000",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chiều dài tối đa một đoạn theo đúng tốc độ được liệt kê; không nội suy.",
+      "record_sha256": "c23305bf164fc67691ec3de418e3ce8b67da597ca0ced8985e0a7bdc69117a6c",
+      "source": {
+        "block_ids": [
+          "b00876"
+        ],
+        "pdf_pages": [
+          152
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.2 Cấu trúc mạng và kỹ thuật truyền dẫn",
+            "Truyền dẫn với RS-485"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_152.png"
+        ]
+      },
+      "block_hashes": {
+        "b00876": "b181430d710d5544ecb2d159ffbbccd97b8e62314ad142e8f344268754209c30"
+      },
+      "page_hashes": {
+        "152": "1579cef552b3cedcc92f141ce15ce58fda796966d34cc1afe6a9ef4e6a0e3277"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00876_r1_c3",
+      "kind": "facts",
+      "entity": "PROFIBUS",
+      "attribute": "segment length limit",
+      "scope": "table 4.1",
+      "context": {
+        "cable": "STP A",
+        "rate_kbit_s": "500"
+      },
+      "dimension": "distance_m",
+      "value": "400",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chiều dài tối đa một đoạn theo đúng tốc độ được liệt kê; không nội suy.",
+      "record_sha256": "6030f3f932f2586598b477f591399516a506b1288ca7f56cedbe0ee768fa3462",
+      "source": {
+        "block_ids": [
+          "b00876"
+        ],
+        "pdf_pages": [
+          152
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.2 Cấu trúc mạng và kỹ thuật truyền dẫn",
+            "Truyền dẫn với RS-485"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_152.png"
+        ]
+      },
+      "block_hashes": {
+        "b00876": "b181430d710d5544ecb2d159ffbbccd97b8e62314ad142e8f344268754209c30"
+      },
+      "page_hashes": {
+        "152": "1579cef552b3cedcc92f141ce15ce58fda796966d34cc1afe6a9ef4e6a0e3277"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00876_r1_c4",
+      "kind": "facts",
+      "entity": "PROFIBUS",
+      "attribute": "segment length limit",
+      "scope": "table 4.1",
+      "context": {
+        "cable": "STP A",
+        "rate_kbit_s": "1500"
+      },
+      "dimension": "distance_m",
+      "value": "200",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chiều dài tối đa một đoạn theo đúng tốc độ được liệt kê; không nội suy.",
+      "record_sha256": "b4733e030374f515445c7c2bdb5a718a60be01edc3d8cd450616cafe0309bcb0",
+      "source": {
+        "block_ids": [
+          "b00876"
+        ],
+        "pdf_pages": [
+          152
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.2 Cấu trúc mạng và kỹ thuật truyền dẫn",
+            "Truyền dẫn với RS-485"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_152.png"
+        ]
+      },
+      "block_hashes": {
+        "b00876": "b181430d710d5544ecb2d159ffbbccd97b8e62314ad142e8f344268754209c30"
+      },
+      "page_hashes": {
+        "152": "1579cef552b3cedcc92f141ce15ce58fda796966d34cc1afe6a9ef4e6a0e3277"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00876_r1_c5",
+      "kind": "facts",
+      "entity": "PROFIBUS",
+      "attribute": "segment length limit",
+      "scope": "table 4.1",
+      "context": {
+        "cable": "STP A",
+        "rate_kbit_s": "3000"
+      },
+      "dimension": "distance_m",
+      "value": "100",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chiều dài tối đa một đoạn theo đúng tốc độ được liệt kê; không nội suy.",
+      "record_sha256": "0e64f1ed57adcccd2f60f520e30d96d96376b3f441c7baabf7a84395e1a34c74",
+      "source": {
+        "block_ids": [
+          "b00876"
+        ],
+        "pdf_pages": [
+          152
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.2 Cấu trúc mạng và kỹ thuật truyền dẫn",
+            "Truyền dẫn với RS-485"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_152.png"
+        ]
+      },
+      "block_hashes": {
+        "b00876": "b181430d710d5544ecb2d159ffbbccd97b8e62314ad142e8f344268754209c30"
+      },
+      "page_hashes": {
+        "152": "1579cef552b3cedcc92f141ce15ce58fda796966d34cc1afe6a9ef4e6a0e3277"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00876_r1_c5",
+      "kind": "facts",
+      "entity": "PROFIBUS",
+      "attribute": "segment length limit",
+      "scope": "table 4.1",
+      "context": {
+        "cable": "STP A",
+        "rate_kbit_s": "6000"
+      },
+      "dimension": "distance_m",
+      "value": "100",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chiều dài tối đa một đoạn theo đúng tốc độ được liệt kê; không nội suy.",
+      "record_sha256": "0e64f1ed57adcccd2f60f520e30d96d96376b3f441c7baabf7a84395e1a34c74",
+      "source": {
+        "block_ids": [
+          "b00876"
+        ],
+        "pdf_pages": [
+          152
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.2 Cấu trúc mạng và kỹ thuật truyền dẫn",
+            "Truyền dẫn với RS-485"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_152.png"
+        ]
+      },
+      "block_hashes": {
+        "b00876": "b181430d710d5544ecb2d159ffbbccd97b8e62314ad142e8f344268754209c30"
+      },
+      "page_hashes": {
+        "152": "1579cef552b3cedcc92f141ce15ce58fda796966d34cc1afe6a9ef4e6a0e3277"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00876_r1_c5",
+      "kind": "facts",
+      "entity": "PROFIBUS",
+      "attribute": "segment length limit",
+      "scope": "table 4.1",
+      "context": {
+        "cable": "STP A",
+        "rate_kbit_s": "12000"
+      },
+      "dimension": "distance_m",
+      "value": "100",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chiều dài tối đa một đoạn theo đúng tốc độ được liệt kê; không nội suy.",
+      "record_sha256": "0e64f1ed57adcccd2f60f520e30d96d96376b3f441c7baabf7a84395e1a34c74",
+      "source": {
+        "block_ids": [
+          "b00876"
+        ],
+        "pdf_pages": [
+          152
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.2 Cấu trúc mạng và kỹ thuật truyền dẫn",
+            "Truyền dẫn với RS-485"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_152.png"
+        ]
+      },
+      "block_hashes": {
+        "b00876": "b181430d710d5544ecb2d159ffbbccd97b8e62314ad142e8f344268754209c30"
+      },
+      "page_hashes": {
+        "152": "1579cef552b3cedcc92f141ce15ce58fda796966d34cc1afe6a9ef4e6a0e3277"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r1_c1",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "cable description",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "A"
+      },
+      "dimension": "literal",
+      "value": "Đôi dây xoắn STP",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "2aa30d5e3db8182ee32b84bf8cb886a565dabe11ebb8c74959896394b98f16e3",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r1_c2",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "wire gauge",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "A"
+      },
+      "dimension": "count",
+      "value": "18",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "d1f488959b1bb88fbb9ee3190ee77b0b01ca2c7a8ab324163d45e7e45c61c6e7",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r1_c2",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "wire cross section",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "A"
+      },
+      "dimension": "area_mm2",
+      "value": "0.8",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "d1f488959b1bb88fbb9ee3190ee77b0b01ca2c7a8ab324163d45e7e45c61c6e7",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r1_c3",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "cable length limit",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "A"
+      },
+      "dimension": "distance_m",
+      "value": "1900",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "b343521f59504fa890e73d10cb61ec372c11453621329b771e3c4b573441c7e2",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r2_c1",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "cable description",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "B"
+      },
+      "dimension": "literal",
+      "value": "Đôi dây xoắn nhiều lõi có bọc lót",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "e026fa944dbb5c08ba1a2dc10fc0af0674bd9fda3063fcefec8cec8a2b491c76",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r2_c2",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "wire gauge",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "B"
+      },
+      "dimension": "count",
+      "value": "22",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "2036da7fbf44015d85e54721a495d51d1377e576b0980e7c87ad92d02823d742",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r2_c2",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "wire cross section",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "B"
+      },
+      "dimension": "area_mm2",
+      "value": "0.32",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "2036da7fbf44015d85e54721a495d51d1377e576b0980e7c87ad92d02823d742",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r2_c3",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "cable length limit",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "B"
+      },
+      "dimension": "distance_m",
+      "value": "1200",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "1287ea8dd2b4d17142ded1c982e47968ae5975a05afb99032188ef8d2b8abcec",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r3_c1",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "cable description",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "C"
+      },
+      "dimension": "literal",
+      "value": "Đôi dây xoắn nhiều lõi không bọc lót",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "c613ce979fc161a6f96488a151ff155c683e497e54aa4eb38f2d529e786de115",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r3_c2",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "wire gauge",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "C"
+      },
+      "dimension": "count",
+      "value": "26",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "8a999ecf4eae82608d99f1bc86d7d08d86ae9207c7d70d0ad9a7b832bbfcf585",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r3_c2",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "wire cross section",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "C"
+      },
+      "dimension": "area_mm2",
+      "value": "0.13",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "8a999ecf4eae82608d99f1bc86d7d08d86ae9207c7d70d0ad9a7b832bbfcf585",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r3_c3",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "cable length limit",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "C"
+      },
+      "dimension": "distance_m",
+      "value": "400",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "c85815922ae9e0470526f362caf125793ef656c73b135d6d1979a17e112f5829",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r4_c1",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "cable description",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "D"
+      },
+      "dimension": "literal",
+      "value": "Cáp trơn nhiều lõi, một lớp bọc lót",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "17d86c4ae0f6965720c4471a0b0b5545c44e225f228130e1a7e8b807b0eddc4d",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r4_c2",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "wire gauge",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "D"
+      },
+      "dimension": "count",
+      "value": "16",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "f5f48da70ceb09c4b359a76267e89ddbaf18bc5b373c917eb8702ece2d20228c",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r4_c2",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "wire cross section",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "D"
+      },
+      "dimension": "area_mm2",
+      "value": "1.25",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "f5f48da70ceb09c4b359a76267e89ddbaf18bc5b373c917eb8702ece2d20228c",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b01371_r4_c3",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "cable length limit",
+      "scope": "table 4.9",
+      "context": {
+        "cable_type": "D"
+      },
+      "dimension": "distance_m",
+      "value": "200",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "eeb47281b6a53ce7357152c93e31235794960e2ebf0af46a6bf4a5e5dda2c69c",
+      "source": {
+        "block_ids": [
+          "b01371"
+        ],
+        "pdf_pages": [
+          229
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_229.png"
+        ]
+      },
+      "block_hashes": {
+        "b01371": "94aef2a464df52d1cb4cb5076b8a1bfdb8a9d53c2f16061fc064577947c3300e"
+      },
+      "page_hashes": {
+        "229": "25a9629604dfefb205f1c72dcdda9dd35e0203b1c26292ea08638f9566657eba"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00559_r5_c3",
+      "kind": "facts",
+      "entity": "RS-232",
+      "attribute": "load capacitance limit",
+      "scope": "table 2.2",
+      "context": {},
+      "dimension": "capacitance_pf",
+      "value": "2500",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Cột tối đa; không phải điện dung thực tế.",
+      "record_sha256": "38a92b5168e77cb7afbd90395621793499087959aaba2e4c9953c278c0b1ee8b",
+      "source": {
+        "block_ids": [
+          "b00559"
+        ],
+        "pdf_pages": [
+          102
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.2 RS-232",
+            "Đặc tính điện học"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_102.png"
+        ]
+      },
+      "block_hashes": {
+        "b00559": "758b37305a011d2f9001c7034b1d944c8636c37a8d557e218a1a687724339417"
+      },
+      "page_hashes": {
+        "102": "e55c77405252b35b11f059daf314c1f9212c03ac576469004e8e735e66e4981c"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00559_r8_c2",
+      "kind": "facts",
+      "entity": "RS-232",
+      "attribute": "logic 1 threshold printed minimum",
+      "scope": "table 2.2",
+      "context": {},
+      "dimension": "voltage_v",
+      "value": "-3",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chỉ giá trị ghi cột tối thiểu. Không suy ra miền điện áp logic 1 từ nhãn cột.",
+      "record_sha256": "a0d7d7c8fb1b002cb5be99b2c43d14201ff2f1c4f105a512ebd817d6c7342477",
+      "source": {
+        "block_ids": [
+          "b00559"
+        ],
+        "pdf_pages": [
+          102
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.2 RS-232",
+            "Đặc tính điện học"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_102.png"
+        ]
+      },
+      "block_hashes": {
+        "b00559": "758b37305a011d2f9001c7034b1d944c8636c37a8d557e218a1a687724339417"
+      },
+      "page_hashes": {
+        "102": "e55c77405252b35b11f059daf314c1f9212c03ac576469004e8e735e66e4981c"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00577_r1_c3",
+      "kind": "facts",
+      "entity": "RS-422",
+      "attribute": "open circuit output voltage printed maximum",
+      "scope": "table 2.3",
+      "context": {},
+      "dimension": "bipolar_voltage_v",
+      "value": "10",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chỉ kiểm chứng ký hiệu và cột in; không suy ra miền liên tục, cực trị đạt được hay điện áp logic.",
+      "record_sha256": "623058441f2528ddf6bb979ea05bf4dc960ed1dd8a1c4ed2bdad918d253511e6",
+      "source": {
+        "block_ids": [
+          "b00577"
+        ],
+        "pdf_pages": [
+          105
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.3 RS-422"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_105.png"
+        ]
+      },
+      "block_hashes": {
+        "b00577": "3b5d9baa78d74c35e0123d344907094fdc4a808b07f752a7ee61dc1f21150a62"
+      },
+      "page_hashes": {
+        "105": "cb18dc4a7e384069cbbe84ed1bc5041a1522f8fdbd47c0b0949ef99078743cb4"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00577_r2_c2",
+      "kind": "facts",
+      "entity": "RS-422",
+      "attribute": "loaded output voltage printed minimum",
+      "scope": "table 2.3",
+      "context": {
+        "R_T_ohm": "100"
+      },
+      "dimension": "bipolar_voltage_v",
+      "value": "2",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chỉ kiểm chứng ký hiệu và cột in; không suy ra miền liên tục, cực trị đạt được hay điện áp logic.",
+      "record_sha256": "e06306851ffc03f130227bfe24f0f1c3d0fe8a6ccc0d6388d69037ab43d76a7e",
+      "source": {
+        "block_ids": [
+          "b00577"
+        ],
+        "pdf_pages": [
+          105
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.3 RS-422"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_105.png"
+        ]
+      },
+      "block_hashes": {
+        "b00577": "3b5d9baa78d74c35e0123d344907094fdc4a808b07f752a7ee61dc1f21150a62"
+      },
+      "page_hashes": {
+        "105": "cb18dc4a7e384069cbbe84ed1bc5041a1522f8fdbd47c0b0949ef99078743cb4"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00577_r4_c3",
+      "kind": "facts",
+      "entity": "RS-422",
+      "attribute": "short circuit output current printed maximum",
+      "scope": "table 2.3",
+      "context": {},
+      "dimension": "bipolar_current_ma",
+      "value": "150",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chỉ kiểm chứng ký hiệu và cột in; không suy ra miền liên tục, cực trị đạt được hay điện áp logic.",
+      "record_sha256": "80b3f500b78ed521110a236bacacb215c4f05f503986ba8e13106d81f73662db",
+      "source": {
+        "block_ids": [
+          "b00577"
+        ],
+        "pdf_pages": [
+          105
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.3 RS-422"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_105.png"
+        ]
+      },
+      "block_hashes": {
+        "b00577": "3b5d9baa78d74c35e0123d344907094fdc4a808b07f752a7ee61dc1f21150a62"
+      },
+      "page_hashes": {
+        "105": "cb18dc4a7e384069cbbe84ed1bc5041a1522f8fdbd47c0b0949ef99078743cb4"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00577_r5_c3",
+      "kind": "facts",
+      "entity": "RS-422",
+      "attribute": "output transition time printed maximum",
+      "scope": "table 2.3",
+      "context": {
+        "R_T_ohm": "100"
+      },
+      "dimension": "bit_time_ratio",
+      "value": "0.1",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chỉ kiểm chứng ký hiệu và cột in; không suy ra miền liên tục, cực trị đạt được hay điện áp logic.",
+      "record_sha256": "b34fec0d6ff9844bd495f3b5080e43b526ce210962a46bb26838b39cf7f7e13e",
+      "source": {
+        "block_ids": [
+          "b00577"
+        ],
+        "pdf_pages": [
+          105
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.3 RS-422"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_105.png"
+        ]
+      },
+      "block_hashes": {
+        "b00577": "3b5d9baa78d74c35e0123d344907094fdc4a808b07f752a7ee61dc1f21150a62"
+      },
+      "page_hashes": {
+        "105": "cb18dc4a7e384069cbbe84ed1bc5041a1522f8fdbd47c0b0949ef99078743cb4"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00577_r6_c3",
+      "kind": "facts",
+      "entity": "RS-422",
+      "attribute": "output common mode voltage printed maximum",
+      "scope": "table 2.3",
+      "context": {
+        "R_T_ohm": "100"
+      },
+      "dimension": "bipolar_voltage_v",
+      "value": "3",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chỉ kiểm chứng ký hiệu và cột in; không suy ra miền liên tục, cực trị đạt được hay điện áp logic.",
+      "record_sha256": "0d190c60ed4523bfdcdf756565a8fbbf4123b98d3bfa0e0a8af8229ecaa96b16",
+      "source": {
+        "block_ids": [
+          "b00577"
+        ],
+        "pdf_pages": [
+          105
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.3 RS-422"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_105.png"
+        ]
+      },
+      "block_hashes": {
+        "b00577": "3b5d9baa78d74c35e0123d344907094fdc4a808b07f752a7ee61dc1f21150a62"
+      },
+      "page_hashes": {
+        "105": "cb18dc4a7e384069cbbe84ed1bc5041a1522f8fdbd47c0b0949ef99078743cb4"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00577_r7_c3",
+      "kind": "facts",
+      "entity": "RS-422",
+      "attribute": "input sensitivity printed maximum",
+      "scope": "table 2.3",
+      "context": {
+        "VCM_range_v": "-7..7"
+      },
+      "dimension": "bipolar_voltage_v",
+      "value": "0.2",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chỉ kiểm chứng ký hiệu và cột in; không suy ra miền liên tục, cực trị đạt được hay điện áp logic.",
+      "record_sha256": "e85780c28aba05527f90e561b8ec2f2e52ccb68acf80507a2a7267a09a8d5484",
+      "source": {
+        "block_ids": [
+          "b00577"
+        ],
+        "pdf_pages": [
+          105
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.3 RS-422"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_105.png"
+        ]
+      },
+      "block_hashes": {
+        "b00577": "3b5d9baa78d74c35e0123d344907094fdc4a808b07f752a7ee61dc1f21150a62"
+      },
+      "page_hashes": {
+        "105": "cb18dc4a7e384069cbbe84ed1bc5041a1522f8fdbd47c0b0949ef99078743cb4"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00586_r1_c2",
+      "kind": "facts",
+      "entity": "RS-485",
+      "attribute": "open circuit output voltage printed minimum",
+      "scope": "table 2.4",
+      "context": {},
+      "dimension": "bipolar_voltage_v",
+      "value": "1.5",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chỉ kiểm chứng ký hiệu và cột in; không suy ra miền liên tục, cực trị đạt được hay điện áp logic.",
+      "record_sha256": "76b76d0417a762896c37d2d74073e9f2d0ab0a825de38a7b31e921888cc44ace",
+      "source": {
+        "block_ids": [
+          "b00586"
+        ],
+        "pdf_pages": [
+          106
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Đặc tính điện học"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_106.png"
+        ]
+      },
+      "block_hashes": {
+        "b00586": "bffcf666c1c3c5c0e20cddb865e57f497ce27ec8511ed9e7a715cecdbf9f67b5"
+      },
+      "page_hashes": {
+        "106": "61188caf224b0be376e0e228264cdf4d2367af279f4c9d0796f4408e56f06fef"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00586_r1_c3",
+      "kind": "facts",
+      "entity": "RS-485",
+      "attribute": "open circuit output voltage printed maximum",
+      "scope": "table 2.4",
+      "context": {},
+      "dimension": "bipolar_voltage_v",
+      "value": "6",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chỉ kiểm chứng ký hiệu và cột in; không suy ra miền liên tục, cực trị đạt được hay điện áp logic.",
+      "record_sha256": "22a3e5a11828c57e14a7156be5dd0abe204a7a831f74a22d1fdb7ac390b9e9e6",
+      "source": {
+        "block_ids": [
+          "b00586"
+        ],
+        "pdf_pages": [
+          106
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Đặc tính điện học"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_106.png"
+        ]
+      },
+      "block_hashes": {
+        "b00586": "bffcf666c1c3c5c0e20cddb865e57f497ce27ec8511ed9e7a715cecdbf9f67b5"
+      },
+      "page_hashes": {
+        "106": "61188caf224b0be376e0e228264cdf4d2367af279f4c9d0796f4408e56f06fef"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00586_r2_c2",
+      "kind": "facts",
+      "entity": "RS-485",
+      "attribute": "loaded output voltage printed minimum",
+      "scope": "table 2.4",
+      "context": {
+        "R_LOAD_ohm": "54"
+      },
+      "dimension": "bipolar_voltage_v",
+      "value": "1.5",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chỉ kiểm chứng ký hiệu và cột in; không suy ra miền liên tục, cực trị đạt được hay điện áp logic.",
+      "record_sha256": "d079b9923686f4dc06120ff46e08df21188c4e24ad597c9438ea90bfd3bd7b46",
+      "source": {
+        "block_ids": [
+          "b00586"
+        ],
+        "pdf_pages": [
+          106
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Đặc tính điện học"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_106.png"
+        ]
+      },
+      "block_hashes": {
+        "b00586": "bffcf666c1c3c5c0e20cddb865e57f497ce27ec8511ed9e7a715cecdbf9f67b5"
+      },
+      "page_hashes": {
+        "106": "61188caf224b0be376e0e228264cdf4d2367af279f4c9d0796f4408e56f06fef"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00586_r2_c3",
+      "kind": "facts",
+      "entity": "RS-485",
+      "attribute": "loaded output voltage printed maximum",
+      "scope": "table 2.4",
+      "context": {
+        "R_LOAD_ohm": "54"
+      },
+      "dimension": "bipolar_voltage_v",
+      "value": "5",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chỉ kiểm chứng ký hiệu và cột in; không suy ra miền liên tục, cực trị đạt được hay điện áp logic.",
+      "record_sha256": "46b31dc4bf4bc34a0b9dcd1163005491cb40905ddc84945e170e88aa14ecdce8",
+      "source": {
+        "block_ids": [
+          "b00586"
+        ],
+        "pdf_pages": [
+          106
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Đặc tính điện học"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_106.png"
+        ]
+      },
+      "block_hashes": {
+        "b00586": "bffcf666c1c3c5c0e20cddb865e57f497ce27ec8511ed9e7a715cecdbf9f67b5"
+      },
+      "page_hashes": {
+        "106": "61188caf224b0be376e0e228264cdf4d2367af279f4c9d0796f4408e56f06fef"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00586_r3_c3",
+      "kind": "facts",
+      "entity": "RS-485",
+      "attribute": "short circuit output current printed maximum",
+      "scope": "table 2.4",
+      "context": {},
+      "dimension": "bipolar_current_ma",
+      "value": "250",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chỉ kiểm chứng ký hiệu và cột in; không suy ra miền liên tục, cực trị đạt được hay điện áp logic.",
+      "record_sha256": "6c2a119e65b7bd21348443cb69a1b4d7fe76d3a3847ad0913057fd23ee3723de",
+      "source": {
+        "block_ids": [
+          "b00586"
+        ],
+        "pdf_pages": [
+          106
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Đặc tính điện học"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_106.png"
+        ]
+      },
+      "block_hashes": {
+        "b00586": "bffcf666c1c3c5c0e20cddb865e57f497ce27ec8511ed9e7a715cecdbf9f67b5"
+      },
+      "page_hashes": {
+        "106": "61188caf224b0be376e0e228264cdf4d2367af279f4c9d0796f4408e56f06fef"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00586_r4_c3",
+      "kind": "facts",
+      "entity": "RS-485",
+      "attribute": "output transition time printed maximum",
+      "scope": "table 2.4",
+      "context": {
+        "R_LOAD_ohm": "54",
+        "C_LOAD_pf": "54"
+      },
+      "dimension": "bit_time_ratio",
+      "value": "0.3",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chỉ kiểm chứng ký hiệu và cột in; không suy ra miền liên tục, cực trị đạt được hay điện áp logic.",
+      "record_sha256": "81396cd0825d11f54da4306ebfea00a912cfa139c5a7ca07cc50fb52942fafc0",
+      "source": {
+        "block_ids": [
+          "b00586"
+        ],
+        "pdf_pages": [
+          106
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Đặc tính điện học"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_106.png"
+        ]
+      },
+      "block_hashes": {
+        "b00586": "bffcf666c1c3c5c0e20cddb865e57f497ce27ec8511ed9e7a715cecdbf9f67b5"
+      },
+      "page_hashes": {
+        "106": "61188caf224b0be376e0e228264cdf4d2367af279f4c9d0796f4408e56f06fef"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00586_r6_c3",
+      "kind": "facts",
+      "entity": "RS-485",
+      "attribute": "input sensitivity printed maximum",
+      "scope": "table 2.4",
+      "context": {
+        "VCM_range_v": "-7..12"
+      },
+      "dimension": "bipolar_voltage_v",
+      "value": "0.2",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Chỉ kiểm chứng ký hiệu và cột in; không suy ra miền liên tục, cực trị đạt được hay điện áp logic.",
+      "record_sha256": "0af26871040bac2d6b0c8897566b014cc2b5b6715b9654fb3cc2a21a7929a791",
+      "source": {
+        "block_ids": [
+          "b00586"
+        ],
+        "pdf_pages": [
+          106
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Đặc tính điện học"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_106.png"
+        ]
+      },
+      "block_hashes": {
+        "b00586": "bffcf666c1c3c5c0e20cddb865e57f497ce27ec8511ed9e7a715cecdbf9f67b5"
+      },
+      "page_hashes": {
+        "106": "61188caf224b0be376e0e228264cdf4d2367af279f4c9d0796f4408e56f06fef"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "b00634_r1_c1",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "printed transmission mode",
+      "scope": "table 2.5",
+      "context": {},
+      "dimension": "literal",
+      "value": "Đồng bộ",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "beef58c2682671683b0fe24e7e5c0037753a69492df64745e8cc013fe6ae3f06",
+      "source": {
+        "block_ids": [
+          "b00634"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00634": "6082a103a54570eda27d61886321cf5b3a0cd6039e38688536df9949e81eb151"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00634:1:1",
+        "cell_sha256": "5c8a7282285c3572b758e98cff467ebb9c768c0198188f2fc05e2e0c2c6316bd",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00634_r2_c1",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "printed encoding",
+      "scope": "table 2.5",
+      "context": {},
+      "dimension": "literal",
+      "value": "Manchester code",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "19b7e0c342689679726b04a4208df629b53facb2abe589bdc9e8039d3cf57df8",
+      "source": {
+        "block_ids": [
+          "b00634"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00634": "6082a103a54570eda27d61886321cf5b3a0cd6039e38688536df9949e81eb151"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00634:2:1",
+        "cell_sha256": "21bb086dd7a8c8f3501391813b5d4989ccf8dcb6b30b63efb24a623d99294b08",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00634_r3_c1",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "printed bit rate",
+      "scope": "table 2.5",
+      "context": {},
+      "dimension": "rate_kbit_s",
+      "value": "31.25",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "66db3307832e008d010134123032c59cde118cfa522d624330384e0dd80a6b12",
+      "source": {
+        "block_ids": [
+          "b00634"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00634": "6082a103a54570eda27d61886321cf5b3a0cd6039e38688536df9949e81eb151"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00634:3:1",
+        "cell_sha256": "944cf5ec3a967f74b5f4f3d664a484c4d2792736b8690e1e203340a9c29a9cc4",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00634_r4_c1",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "printed cable description",
+      "scope": "table 2.5",
+      "context": {},
+      "dimension": "literal",
+      "value": "Hai đôi dây xoắn STP",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "e8bde33f36b3e743613230bffd052a25d03e1d0f8c3c32d7d0db2b3babe06a26",
+      "source": {
+        "block_ids": [
+          "b00634"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00634": "6082a103a54570eda27d61886321cf5b3a0cd6039e38688536df9949e81eb151"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00634:4:1",
+        "cell_sha256": "31c0e34d08ee05366b56de50196c8d13272d3d4e33315c30e43b9913615a43e0",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00634_r5_c1",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "printed remote power",
+      "scope": "table 2.5",
+      "context": {},
+      "dimension": "literal",
+      "value": "Tùy chọn, sử dụng đường dây tải dữ liệu",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "ffd69e4a5dbf5d3b20e9094d0d23049f1a6c9307e705706aaec7e5020812856e",
+      "source": {
+        "block_ids": [
+          "b00634"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00634": "6082a103a54570eda27d61886321cf5b3a0cd6039e38688536df9949e81eb151"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00634:5:1",
+        "cell_sha256": "c0b1bf78be30b1f44aa95f2b7a343aaaa9db421438f242b610600701430048d1",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00634_r6_c1",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "printed explosion protection",
+      "scope": "table 2.5",
+      "context": {},
+      "dimension": "literal",
+      "value": "EEx ia/ib và EEx d/m/p/q",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "48ef65ea3b00d7303fd2e041095a4ef648103e0b8c511e08c520556b0ccc4e03",
+      "source": {
+        "block_ids": [
+          "b00634"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00634": "6082a103a54570eda27d61886321cf5b3a0cd6039e38688536df9949e81eb151"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00634:6:1",
+        "cell_sha256": "a281dfc88ff545d7ee26e5f6f791fe344742f9bee2828261a7a0e6a4c2ca48e5",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00634_r7_c1",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "printed topology",
+      "scope": "table 2.5",
+      "context": {},
+      "dimension": "literal",
+      "value": "Đường thẳng, cây, hình sao hoặc phối hợp",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "178e43a4105f9c31e26113736784626b3c6c2fb3db0552fcb3d84350e3280204",
+      "source": {
+        "block_ids": [
+          "b00634"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00634": "6082a103a54570eda27d61886321cf5b3a0cd6039e38688536df9949e81eb151"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00634:7:1",
+        "cell_sha256": "978c7b8ad457b6467d777ddf878e66200af65bef0626bd660ab004cf394cbe77",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00634_r8_c1",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "printed segment station limit",
+      "scope": "table 2.5",
+      "context": {},
+      "dimension": "count",
+      "value": "32",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Giới hạn in, không đảm bảo số trạm thực tế khi thiếu nguồn.",
+      "record_sha256": "583c799dd22cf41cc4d4ba980017fdf9888cf110a7e23810fe443160911bc629",
+      "source": {
+        "block_ids": [
+          "b00634"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00634": "6082a103a54570eda27d61886321cf5b3a0cd6039e38688536df9949e81eb151"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00634:8:1",
+        "cell_sha256": "5d48331b60ba1c34592ad95320c5d4998b51175febfcc987d442120432a40c16",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00634_r8_c1",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "printed network station limit",
+      "scope": "table 2.5",
+      "context": {},
+      "dimension": "count",
+      "value": "126",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Giới hạn in, không đảm bảo số trạm thực tế khi thiếu nguồn.",
+      "record_sha256": "583c799dd22cf41cc4d4ba980017fdf9888cf110a7e23810fe443160911bc629",
+      "source": {
+        "block_ids": [
+          "b00634"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00634": "6082a103a54570eda27d61886321cf5b3a0cd6039e38688536df9949e81eb151"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00634:8:1",
+        "cell_sha256": "5d48331b60ba1c34592ad95320c5d4998b51175febfcc987d442120432a40c16",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00634_r9_c1",
+      "kind": "facts",
+      "entity": "MBP",
+      "attribute": "printed repeater limit",
+      "scope": "table 2.5",
+      "context": {},
+      "dimension": "count",
+      "value": "4",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "",
+      "record_sha256": "0ebc936112a7e2ce00e1b11b9978eb284a34fb438748bc00f018beb1a4c53a82",
+      "source": {
+        "block_ids": [
+          "b00634"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00634": "6082a103a54570eda27d61886321cf5b3a0cd6039e38688536df9949e81eb151"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00634:9:1",
+        "cell_sha256": "c79d9e1eb07516a6a9cc7d655b842d9a2ed134bedbd4c429cf9bdc14e8af7c09",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r1_c1",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "intrinsic safety marking",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "I",
+        "station_current_ma": "10"
+      },
+      "dimension": "literal",
+      "value": "EEx ia/ib IIC",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "3956261815cecf2a9468a5b60b073aee5d80eb33455bf368dfa7e9bf000493f2",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:1:1",
+        "cell_sha256": "078558c358034962ee91d11d53c1a833f49d8591f852f26f22f3276fc794f711",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r1_c2",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "supply voltage",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "I",
+        "station_current_ma": "10"
+      },
+      "dimension": "voltage_v",
+      "value": "13,5",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "c08fec5339b8155a5b0047e66578cf50f2b90a44f78070b8ddca9f58fc27709e",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:1:2",
+        "cell_sha256": "4b558edc45ac8bebe0b91a5a002646d001668521201e1fb709be3947233430dc",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r1_c3",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "current limit",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "I",
+        "station_current_ma": "10"
+      },
+      "dimension": "current_ma",
+      "value": "110",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "8e23e5893aa69835797f588d53de7a966235f4101c3824e25278a699f2f899d0",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:1:3",
+        "cell_sha256": "36ba8f2a6e5d9c7135fb28cda1dd5c6b3cb85258f2acaeea4cd3d3553b9d9b11",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r1_c4",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "printed power",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "I",
+        "station_current_ma": "10"
+      },
+      "dimension": "power_w",
+      "value": "1,8",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "57e3bc84b1532c2e24edb47b62c1fbbaf010fd4c5a2ad6651cf92cd202d2d5c3",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:1:4",
+        "cell_sha256": "0bcaae63d08d874d408f3e5ed3b4c3c4f09a1d3974154bab50634db8408de98d",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r1_c5",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "printed station count",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "I",
+        "station_current_ma": "10"
+      },
+      "dimension": "count",
+      "value": "9",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "113f636e4a0584747b525b1f699769c5724784523b62a1091e342d32efd7463c",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:1:5",
+        "cell_sha256": "8a7fd5133ecac46ee750e83973f8f789e938fca92052499e1b476e61979fd9e9",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r2_c1",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "intrinsic safety marking",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "II",
+        "station_current_ma": "10"
+      },
+      "dimension": "literal",
+      "value": "EEx ib IIC",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "8f7e618100bb40c09e7a2ec15845fbb9216c18690c489090e3a132044335b289",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:2:1",
+        "cell_sha256": "93e22bb81d8992c733282a42367c3416c43e2115f733a111e1c1738a1141ecec",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r2_c2",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "supply voltage",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "II",
+        "station_current_ma": "10"
+      },
+      "dimension": "voltage_v",
+      "value": "13,5",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "a3689c4cc682fd647b3fae6846f0f55f8845740cecf932d2b64b71675ac9bc2d",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:2:2",
+        "cell_sha256": "4e0d51ffab37ec64c971177c9f56abdf000e703d2a44da5087983e5ff3898fb0",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r2_c3",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "current limit",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "II",
+        "station_current_ma": "10"
+      },
+      "dimension": "current_ma",
+      "value": "110",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "b6a28caff2bc258c481ee995c63605fa633aabfddb59427bd9aa5827c56cb0eb",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:2:3",
+        "cell_sha256": "cf31b4b65e4f838202919810a83769061cd6d7ce1a03ff7b1c29250d6b2588e4",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r2_c4",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "printed power",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "II",
+        "station_current_ma": "10"
+      },
+      "dimension": "power_w",
+      "value": "1,8",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "ccdcee0c136cdf19973d47fc8071888f51a0c7d833ff95127c001fd4d41319cd",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:2:4",
+        "cell_sha256": "0d3735dfbc1cb4d52b895a5f057959be1127b127637e144100b369b14bb37628",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r2_c5",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "printed station count",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "II",
+        "station_current_ma": "10"
+      },
+      "dimension": "count",
+      "value": "9",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "343ccd2a13610469aa0180e2fd05631c5506d1511163d04a345b36bde81e181e",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:2:5",
+        "cell_sha256": "e3e114b83d464c99e2ea1ff87f16339a676bf551e18028aa229dca5baaa3e0ee",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r3_c1",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "intrinsic safety marking",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "III",
+        "station_current_ma": "10"
+      },
+      "dimension": "literal",
+      "value": "EEx ib IIB",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "157c4f6cfbb455ae7ae2b2438b8351384d5016a5883f2291a39808b9fa577765",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:3:1",
+        "cell_sha256": "0ff0e944f3c3242769e3646f9320f6f31525c4b39adbcd0864fb124c79d9a548",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r3_c2",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "supply voltage",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "III",
+        "station_current_ma": "10"
+      },
+      "dimension": "voltage_v",
+      "value": "13,5",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "0a4db112fa4a0a4d01c291133838c4e60d39e4400e03f8f5dfea7995d5e456fd",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:3:2",
+        "cell_sha256": "0f818742a80f4b49cda2355d1dcc4a1a60040d25fcdd149410b335c143ca2ce7",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r3_c3",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "current limit",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "III",
+        "station_current_ma": "10"
+      },
+      "dimension": "current_ma",
+      "value": "250",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "658b52926638a574231a845ec66e24544b52f24f29494aaefd1730e1d2dbaabf",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:3:3",
+        "cell_sha256": "341cd3c28707f3199b9929f58e039db49fadd5f265d783ed6dc4bd5780ab6d20",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r3_c4",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "printed power",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "III",
+        "station_current_ma": "10"
+      },
+      "dimension": "power_w",
+      "value": "4,2",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "47ba0cf07f78d6ce6bd405e6425a967aba63d01d57111f18b022f3f04bacfcac",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:3:4",
+        "cell_sha256": "7385fe510479d5fa3db0c128408aa9839557a5229331bf2c33334c3926fcb0a0",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r3_c5",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "printed station count",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "III",
+        "station_current_ma": "10"
+      },
+      "dimension": "count",
+      "value": "22",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "72bcbf54b2c9b988509eccba3b432ae9a68a9f7ac2bd837ae64d7cb90522f20f",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:3:5",
+        "cell_sha256": "eff9c24a2d68344ab1c3e032fdbc9ab5d5e4414e54e66a2acfea82cdfb3c3ef7",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r4_c1",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "intrinsic safety marking",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "IV",
+        "station_current_ma": "10"
+      },
+      "dimension": "literal",
+      "value": "Không",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "1e8fac028e8c33dcc4e15c95e7139ac71b93baf3e13976560ac0238908bc192d",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:4:1",
+        "cell_sha256": "db3b0bd8102f17f5e97f44c2ae4c80a18d26520e794d950a43a87099e952a4cf",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r4_c2",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "supply voltage",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "IV",
+        "station_current_ma": "10"
+      },
+      "dimension": "voltage_v",
+      "value": "24",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "d8702f5f917b38858f59ad8c308d171a188aa277226626051ba3cdf74751fa45",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:4:2",
+        "cell_sha256": "c13a579e9b4d82bec255b195bed00ac7c4a1ff61bd61013f71859f9180129437",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r4_c3",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "current limit",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "IV",
+        "station_current_ma": "10"
+      },
+      "dimension": "current_ma",
+      "value": "500",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "636a310906dd749ae122c433e40c453921cea0f8ecf80774a2de26520127629b",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:4:3",
+        "cell_sha256": "3b9cd895ec9199cb75abcbc7f3b9ba912f901bf3f4f721c19ea4050d25f74fb3",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r4_c4",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "printed power",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "IV",
+        "station_current_ma": "10"
+      },
+      "dimension": "power_w",
+      "value": "12",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "89b241887e5b9b1ac7f804e7ff741fa34509ad463bdd858a11e154f47fdb0d94",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:4:4",
+        "cell_sha256": "1382af9dfb207b5490bfc9b2fe429a2df16764ea9fa927c7386f62151f44acf8",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00637_r4_c5",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "printed station count",
+      "scope": "table 2.6",
+      "context": {
+        "supply_type": "IV",
+        "station_current_ma": "10"
+      },
+      "dimension": "count",
+      "value": "32",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Điều kiện sách: 10 mA/trạm. Công suất là giá trị in, không tính lại U×I.",
+      "record_sha256": "252f355dd4a9310093a6abae18aaa0c959029be560f748c8ebd141975ada177a",
+      "source": {
+        "block_ids": [
+          "b00637"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "block_hashes": {
+        "b00637": "d7d4234caf48a911ecc641329b351616551e3df7bedfda37646bf581bcabe780"
+      },
+      "page_hashes": {
+        "114": "3b94555aea4009717ff8e3f683e78ec35b44af32e2ec8b83788185f92d57e48b"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00637:4:5",
+        "cell_sha256": "4847cd2d1a6627286554105316fa8554e4ab16afdc89cf2f23edf923f26a4c56",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r1_c1",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "supply voltage",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "I",
+        "total_current_ma": "110"
+      },
+      "dimension": "voltage_v",
+      "value": "13,5",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "0b9a8f315f478a3546de3ed75dd57e44ddef3f3387b54ca283af40a0f256a66c",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:1:1",
+        "cell_sha256": "4a1495fcef23621ec630537d92dbb648c50aaee1087c10ea4584c6cbe40e03c4",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r2_c1",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "total current limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "I",
+        "total_current_ma": "110"
+      },
+      "dimension": "current_ma",
+      "value": "110",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "d741f4aee2ca7009852434a2da876daf32f0a167e7866a1e9bfe8d6e489037b4",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:2:1",
+        "cell_sha256": "8b89ee8698f81c794b2f42aad1ba924fcd7a46e1bfa858e7a54488b0a92f4670",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r3_c1",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "cable length limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "I",
+        "total_current_ma": "110",
+        "area_mm2": "0.8"
+      },
+      "dimension": "distance_m",
+      "value": "900",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "0459b279829daf8e56bd7a05f90cce81ca1547ea52b1be0366311f4f26506f04",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:3:1",
+        "cell_sha256": "170e84629804b9c397b76311fdc701b1b652d3e59251316e8fe9dbcde52ce7a6",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r4_c1",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "cable length limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "I",
+        "total_current_ma": "110",
+        "area_mm2": "1.5"
+      },
+      "dimension": "distance_m",
+      "value": "1000",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "0f0a60524eae369c1bc695f3c38750a6bee9a2f765fdecc28f5e326ef3944b3d",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:4:1",
+        "cell_sha256": "1f9300415faf9b9ba44d86b6861de16d6e9b3afc1edbd4da7fba110fe97e7a6f",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r1_c2",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "supply voltage",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "II",
+        "total_current_ma": "110"
+      },
+      "dimension": "voltage_v",
+      "value": "13,5",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "b0d389764e99ac904b8752d236ab8b98eca0911d234095f3c075c7cf9e7bbee4",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:1:2",
+        "cell_sha256": "e4554dc8037a00f89716cc19f3e8702e66286ce7704e9a136cdc4cb462556f7a",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r2_c2",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "total current limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "II",
+        "total_current_ma": "110"
+      },
+      "dimension": "current_ma",
+      "value": "110",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "56b93ea821e52556348b62e21ec7d85948f632dd0de00ba7796cc25bae6395fb",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:2:2",
+        "cell_sha256": "a3c380dd2ef2f03a79cebf4943fc2704b31e42f9218e9e47d821faa56cfed6f8",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r3_c2",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "cable length limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "II",
+        "total_current_ma": "110",
+        "area_mm2": "0.8"
+      },
+      "dimension": "distance_m",
+      "value": "900",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "959004643c85675f12fe1b2bb48c1a8ace2a3e0c11667b64d90a1ed1e8d21647",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:3:2",
+        "cell_sha256": "aff7a5c859e38ec874790eb3fedcc24ee25fe215fafca9d900775b4931167427",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r4_c2",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "cable length limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "II",
+        "total_current_ma": "110",
+        "area_mm2": "1.5"
+      },
+      "dimension": "distance_m",
+      "value": "1500",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "00fa73cc3d48969b023587133eddc80f6d332811dd0252058efe5efbe8e70013",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:4:2",
+        "cell_sha256": "11e8c6daf93874dc94f7ec5104ee9dec23c04998f01935ab571fcfe8736378e0",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r1_c3",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "supply voltage",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "III",
+        "total_current_ma": "250"
+      },
+      "dimension": "voltage_v",
+      "value": "13,5",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "2ec273bbe113963d4b0475c1e2d65da3c9a2aaabaccefce8f3b6d9e070388c53",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:1:3",
+        "cell_sha256": "2fca728cb2892f7183b2fe2d0cadddb6a34bdf95127b597ae7c62cc8b0e8da1c",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r2_c3",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "total current limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "III",
+        "total_current_ma": "250"
+      },
+      "dimension": "current_ma",
+      "value": "250",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "f1a5f6d59962c36fc00fe2cbabe35fdb8f2168609d356db39fdd844a4e7533c2",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:2:3",
+        "cell_sha256": "913a991e0b17129c40545b012495a1aff0e515c6fa04ecf145353f98a358b92b",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r3_c3",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "cable length limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "III",
+        "total_current_ma": "250",
+        "area_mm2": "0.8"
+      },
+      "dimension": "distance_m",
+      "value": "400",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "fad457d1268e05251ac42e62ee3a4a0edc840077bc9b9c0b0fdc2a9d203cfde8",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:3:3",
+        "cell_sha256": "ae4c8510550ce44c1d5361a8af9455814a1e1c7be96804f43aa4e8cf6384d3c1",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r4_c3",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "cable length limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "III",
+        "total_current_ma": "250",
+        "area_mm2": "1.5"
+      },
+      "dimension": "distance_m",
+      "value": "500",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "7501c9e6e7d18dcfa384cbf16ff3a016a3ae789bdde5c542e99e39c0743d1b39",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:4:3",
+        "cell_sha256": "2bf27cee96765568fe3bd1f913742776e6bfbd04dfb9f47d349ea13e6a7826d6",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r1_c4",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "supply voltage",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "IV",
+        "total_current_ma": "110"
+      },
+      "dimension": "voltage_v",
+      "value": "24",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "26ec5c6c51f161ccb6ef77c4adce1668562c7345299a6c1f9683e98cac6cec00",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:1:4",
+        "cell_sha256": "24ec6edb120325736146f81e52e7bdb264246f04ab4d609914dc4afe79009ef1",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r2_c4",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "total current limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "IV",
+        "total_current_ma": "110"
+      },
+      "dimension": "current_ma",
+      "value": "110",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "01886279e9b1bbf9e3fed765ae47abdc0658a3a0d34ed123afda5e24211932c1",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:2:4",
+        "cell_sha256": "ee92e65f2ff28b249270256fdee89efe8d4f83e51824d2e04ad3e49a2a569003",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r3_c4",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "cable length limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "IV",
+        "total_current_ma": "110",
+        "area_mm2": "0.8"
+      },
+      "dimension": "distance_m",
+      "value": "1900",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "86ee8737f2ce2490c42c039564325d7bb00299b0287afad5bd614919d45e818a",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:3:4",
+        "cell_sha256": "2f6ef718d789fb023ef1074b47ca31deda7203a261a228c0323b18552e5f02a0",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r4_c4",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "cable length limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "IV",
+        "total_current_ma": "110",
+        "area_mm2": "1.5"
+      },
+      "dimension": "distance_m",
+      "value": "1900",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "eb812c91095717d7f94c615c1713eeef46dbdca1a8b2dab292349b3b0ee212a5",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:4:4",
+        "cell_sha256": "e97ed235e80a4f3b068c9791721a31a1dd0060ec02d58a69c6a9acd927fcd6ad",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r1_c5",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "supply voltage",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "IV",
+        "total_current_ma": "250"
+      },
+      "dimension": "voltage_v",
+      "value": "24",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "af6893923be116fdc0fa2bb2aec019002d1ad878822c5553d0c9257f7b9c3e00",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:1:5",
+        "cell_sha256": "45d1838a36d52584160b78835bd61f277eff36f5cde37b76800762522b7c7248",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r2_c5",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "total current limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "IV",
+        "total_current_ma": "250"
+      },
+      "dimension": "current_ma",
+      "value": "250",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "e5e09937860ab5b7a3e770b1ca8fecbe1de057ba4be08f24fa5ff0f5fb6e4128",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:2:5",
+        "cell_sha256": "e14b0d6cc04efc2d052ad6c27f50b8b247cc143aae0a47a89f144ae36164ee92",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r3_c5",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "cable length limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "IV",
+        "total_current_ma": "250",
+        "area_mm2": "0.8"
+      },
+      "dimension": "distance_m",
+      "value": "1300",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "06ae98e06e6daf88c7f23385ee0b87531727c768707effc67e3b3b5adf30d61c",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:3:5",
+        "cell_sha256": "b9b973c56be8e3fc7973039ed7c6bc8399562c7e40a0d5a3dff12363b3381a16",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r4_c5",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "cable length limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "IV",
+        "total_current_ma": "250",
+        "area_mm2": "1.5"
+      },
+      "dimension": "distance_m",
+      "value": "1900",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "5eaf168f7ede97b792f97ee6336f6d4af3673d58524da5fb6ca97cc5e13c6468",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:4:5",
+        "cell_sha256": "5842865d263e890ef9460339e5c9580965b048efe6317a3d7e6c19c279c65bd8",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r1_c6",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "supply voltage",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "IV",
+        "total_current_ma": "500"
+      },
+      "dimension": "voltage_v",
+      "value": "24",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "a93c85f3163fd0c1acc80490785ed660a04bf4f7a7405bb9f7077eea764d3c75",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:1:6",
+        "cell_sha256": "05fd866b392e0ebf3f466d1f45ad333e9843e82b38d0986b2ff8db61c2a920d0",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r2_c6",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "total current limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "IV",
+        "total_current_ma": "500"
+      },
+      "dimension": "current_ma",
+      "value": "500",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "cb2b657239813feba5aa739395f58e065e5a345c5b9752148bf0a4244700c8df",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:2:6",
+        "cell_sha256": "65f2be6acb2deff1c03a49dc9e7b68f7d39538dcc57f8579e1d93d7d0acfff7a",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r3_c6",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "cable length limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "IV",
+        "total_current_ma": "500",
+        "area_mm2": "0.8"
+      },
+      "dimension": "distance_m",
+      "value": "650",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "4490625b937c1e3abf12f13273af3ab8d195ab921a619e0a0f10c4728455a1a1",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:3:6",
+        "cell_sha256": "612dfbdce22d6180c0415c32139ea04bc46c29244fdf25c1443b38d777d50f1b",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "b00640_r4_c6",
+      "kind": "facts",
+      "entity": "IEC 1158-2",
+      "attribute": "cable length limit",
+      "scope": "table 2.7",
+      "context": {
+        "supply_type": "IV",
+        "total_current_ma": "500",
+        "area_mm2": "1.5"
+      },
+      "dimension": "distance_m",
+      "value": "1900",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tra đúng cột kiểu nguồn VÀ dòng tổng, hàng tiết diện. Không nội suy; không suy ra từ riêng công suất.",
+      "record_sha256": "7e40a275a872214ebd4131a8603d3d7d14fd502f12e669c29e3f282bb78bffff",
+      "source": {
+        "block_ids": [
+          "b00640"
+        ],
+        "pdf_pages": [
+          115
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_115.png"
+        ]
+      },
+      "block_hashes": {
+        "b00640": "0c6930726bd710b5eb247d435a828993a02197c95845f939235ba30e6e7b6d9c"
+      },
+      "page_hashes": {
+        "115": "399e1e48f9e9cfd363b423605d08cdb8994f844cd9a3b56e66b8efcaa629b6e1"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": {
+        "cell_id": "table_b00640:4:6",
+        "cell_sha256": "b65140692d521aa1de34a6450404bde16cf83042958831b91c72bacae1ae6d6a",
+        "policy": "reported_only_not_page_release"
+      }
+    },
+    {
+      "id": "rs485_ul",
+      "kind": "facts",
+      "entity": "RS-485",
+      "attribute": "segment unit load",
+      "scope": "book multipoint",
+      "context": {
+        "load_kind": "unit load"
+      },
+      "dimension": "load_ul",
+      "value": "32",
+      "mode": "bound",
+      "relation": "le",
+      "note": "Không đồng nhất UL với số thiết bị.",
+      "record_sha256": "8fc1c28c17e4b9296b7a54c173a1205fb28d81b02f3f3a7ef981f25139720bb3",
+      "source": {
+        "block_ids": [
+          "b00597",
+          "b00598"
+        ],
+        "pdf_pages": [
+          108
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Số trạm tham gia"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "block_hashes": {
+        "b00597": "68288e607c182f9bac746b83732acfe75c7e44e968781714f42403b2ca88b9ef",
+        "b00598": "dcd0f5234125f23d56fb3de8b6be56b9778e47b32e86a0d48f88269b2fe2d2ac"
+      },
+      "page_hashes": {
+        "108": "e1f10f71dfbac5f0aa0200ca499d63dabab7227009fbb32af12aadf91844bd06"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "devnet_stations",
+      "kind": "facts",
+      "entity": "DeviceNet",
+      "attribute": "network station count",
+      "scope": "book network",
+      "context": {},
+      "dimension": "count",
+      "value": "64",
+      "mode": "bound",
+      "relation": "le",
+      "note": "Toàn mạng, không phải đoạn.",
+      "record_sha256": "3db1e3d878e7a5fee51d5eeb89b909bce3414679a0386a38ee4ae1eb76e44862",
+      "source": {
+        "block_ids": [
+          "b01118"
+        ],
+        "pdf_pages": [
+          189
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.3 DeviceNet"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "block_hashes": {
+        "b01118": "8b14c52a38ec7b5ab40803685a2f7ea33ea448bb140c460ffc4739dba1f82ab0"
+      },
+      "page_hashes": {
+        "189": "0ee91e1e6978767fd146005faf261b920b75a898c8923cf264d86d103ca9f10d"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "devnet_branch",
+      "kind": "facts",
+      "entity": "DeviceNet",
+      "attribute": "drop line length",
+      "scope": "book trunk/drop",
+      "context": {},
+      "dimension": "distance_m",
+      "value": "6",
+      "mode": "bound",
+      "relation": "lt",
+      "note": "Dưới 6 m; không suy ra 6 m khả thi.",
+      "record_sha256": "8d1c64194b513be7419f32b0e96fdc4cac73fdab22273439aa1c193204e70fb3",
+      "source": {
+        "block_ids": [
+          "b01117"
+        ],
+        "pdf_pages": [
+          189
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.3 DeviceNet"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "block_hashes": {
+        "b01117": "dbbae614f25c3e6c35326b649b4c14567f359e7abe40aa847ba41fba51769985"
+      },
+      "page_hashes": {
+        "189": "0ee91e1e6978767fd146005faf261b920b75a898c8923cf264d86d103ca9f10d"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "interbus_rate",
+      "kind": "facts",
+      "entity": "INTERBUS",
+      "attribute": "referenced bit rate",
+      "scope": "book twisted pair example",
+      "context": {
+        "medium": "twisted pair RS-485"
+      },
+      "dimension": "rate_kbit_s",
+      "value": "500",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Ngữ cảnh tốc độ của ví dụ; không khẳng định mọi môi trường.",
+      "record_sha256": "4e9593e435d25c4c263be93c19eff58ee2cec57dee60c55a3a96e134ada586eb",
+      "source": {
+        "block_ids": [
+          "b01256"
+        ],
+        "pdf_pages": [
+          210,
+          211
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.5 INTERBUS",
+            "4.5.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "block_hashes": {
+        "b01256": "5f43c4a6a013a58a2212b81ca105960b7a7bea99e47c73557ab2303e81ead5f0"
+      },
+      "page_hashes": {
+        "210": "b4739979d38a19224cfc62dfc084e66aa1b60b50918e7c4d78d1770d5c28ffa8",
+        "211": "4a78f0ad31cc360443f137c2ea0df758ca1b0d123179feb36274c5a1009e03b6"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "interbus_distance",
+      "kind": "facts",
+      "entity": "INTERBUS",
+      "attribute": "device separation",
+      "scope": "book twisted pair example",
+      "context": {
+        "medium": "twisted pair RS-485",
+        "rate_kbit_s": "500"
+      },
+      "dimension": "distance_m",
+      "value": "400",
+      "mode": "bound",
+      "relation": "le",
+      "note": "Khoảng cách giữa hai thiết bị.",
+      "record_sha256": "2cb56a879b1d7ff870de4d2181a19a237b11d6f7602c2004f5889b26a0b0ac12",
+      "source": {
+        "block_ids": [
+          "b01256"
+        ],
+        "pdf_pages": [
+          210,
+          211
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.5 INTERBUS",
+            "4.5.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "block_hashes": {
+        "b01256": "5f43c4a6a013a58a2212b81ca105960b7a7bea99e47c73557ab2303e81ead5f0"
+      },
+      "page_hashes": {
+        "210": "b4739979d38a19224cfc62dfc084e66aa1b60b50918e7c4d78d1770d5c28ffa8",
+        "211": "4a78f0ad31cc360443f137c2ea0df758ca1b0d123179feb36274c5a1009e03b6"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "interbus_total",
+      "kind": "facts",
+      "entity": "INTERBUS",
+      "attribute": "network length",
+      "scope": "book twisted pair ring",
+      "context": {
+        "medium": "twisted pair RS-485",
+        "rate_kbit_s": "500",
+        "repeaters": "each device"
+      },
+      "dimension": "distance_m",
+      "value": "13000",
+      "mode": "bound",
+      "relation": "le",
+      "note": "Giới hạn tổng chiều dài khi từng thiết bị lặp tín hiệu.",
+      "record_sha256": "8bf36597e640179b5b3bbd8a06e62d2432906764a28e077a64259166f9dbea03",
+      "source": {
+        "block_ids": [
+          "b01256"
+        ],
+        "pdf_pages": [
+          210,
+          211
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.5 INTERBUS",
+            "4.5.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "block_hashes": {
+        "b01256": "5f43c4a6a013a58a2212b81ca105960b7a7bea99e47c73557ab2303e81ead5f0"
+      },
+      "page_hashes": {
+        "210": "b4739979d38a19224cfc62dfc084e66aa1b60b50918e7c4d78d1770d5c28ffa8",
+        "211": "4a78f0ad31cc360443f137c2ea0df758ca1b0d123179feb36274c5a1009e03b6"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "interbus_nodes",
+      "kind": "facts",
+      "entity": "INTERBUS",
+      "attribute": "network station count",
+      "scope": "book network",
+      "context": {},
+      "dimension": "count",
+      "value": "256",
+      "mode": "bound",
+      "relation": "le",
+      "note": "Giới hạn mô tả sách.",
+      "record_sha256": "90dbb4c1fcccfd294e7f4bada0fd64f58ad4dfcbee7ae2e9fdb422ab7a89713e",
+      "source": {
+        "block_ids": [
+          "b01256"
+        ],
+        "pdf_pages": [
+          210,
+          211
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.5 INTERBUS",
+            "4.5.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "block_hashes": {
+        "b01256": "5f43c4a6a013a58a2212b81ca105960b7a7bea99e47c73557ab2303e81ead5f0"
+      },
+      "page_hashes": {
+        "210": "b4739979d38a19224cfc62dfc084e66aa1b60b50918e7c4d78d1770d5c28ffa8",
+        "211": "4a78f0ad31cc360443f137c2ea0df758ca1b0d123179feb36274c5a1009e03b6"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "asi_nodes",
+      "kind": "facts",
+      "entity": "AS-i",
+      "attribute": "slave count",
+      "scope": "book classic AS-i",
+      "context": {},
+      "dimension": "count",
+      "value": "31",
+      "mode": "bound",
+      "relation": "le",
+      "note": "Số trạm tớ, không phải số thiết bị.",
+      "record_sha256": "f21bfb77fc2f39d5d46fa052069cc12519ddd8e01577ecdc7b54a4e2c2d60686",
+      "source": {
+        "block_ids": [
+          "b01319"
+        ],
+        "pdf_pages": [
+          221
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.6 AS-i",
+            "4.6.2 Cấu trúc mạng và cáp truyền"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "block_hashes": {
+        "b01319": "0ac8183e3b371954137ac5d72c61bb34bb342b4ab4f80ea109d5560000d432dd"
+      },
+      "page_hashes": {
+        "221": "3920f7c54cd71173de2cf3b37a59793f7a36f3a8eb834bae61a210a35bfdb22c"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "asi_rate",
+      "kind": "facts",
+      "entity": "AS-i",
+      "attribute": "nominal rate",
+      "scope": "book classic AS-i",
+      "context": {},
+      "dimension": "rate_kbit_s",
+      "value": "167",
+      "mode": "reported",
+      "relation": "eq",
+      "note": "Tốc độ danh định làm tròn, không dùng như hằng số chính xác để suy ra thời gian bit.",
+      "record_sha256": "9aaf32cf372f62e322d7a6f79adad57cca98b0340d00cd4009962aa21e2bdacf",
+      "source": {
+        "block_ids": [
+          "b01319"
+        ],
+        "pdf_pages": [
+          221
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.6 AS-i",
+            "4.6.2 Cấu trúc mạng và cáp truyền"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "block_hashes": {
+        "b01319": "0ac8183e3b371954137ac5d72c61bb34bb342b4ab4f80ea109d5560000d432dd"
+      },
+      "page_hashes": {
+        "221": "3920f7c54cd71173de2cf3b37a59793f7a36f3a8eb834bae61a210a35bfdb22c"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "modbus_gap",
+      "kind": "facts",
+      "entity": "Modbus RTU",
+      "attribute": "interframe silence",
+      "scope": "book RTU",
+      "context": {},
+      "dimension": "character_time_ratio",
+      "value": "3.5",
+      "mode": "bound",
+      "relation": "ge",
+      "note": "Hai biên khung có thể dùng chung khoảng lặng.",
+      "record_sha256": "fab34d636f32b926f88c0aa1e5a017c6fbb657f9d27e188bbb15f8bc62d3a764",
+      "source": {
+        "block_ids": [
+          "b01197"
+        ],
+        "pdf_pages": [
+          202
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.3 Cấu trúc bức điện",
+            "Khung RTU"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "block_hashes": {
+        "b01197": "ba71f4de232558b960b7ce36fae40402390b1383527eaf39d3a5db06d2ed6826"
+      },
+      "page_hashes": {
+        "202": "8828d5c375f1678517a4338a35cc26d28428241ff4b6877fe68070a5d99dfb60"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "ff_seg",
+      "kind": "facts",
+      "entity": "Foundation Fieldbus",
+      "attribute": "segment station count",
+      "scope": "book segment without repeater",
+      "context": {
+        "repeater": "none"
+      },
+      "dimension": "count",
+      "value": "32",
+      "mode": "bound",
+      "relation": "le",
+      "note": "Còn phụ thuộc công suất nguồn, tiêu hao thiết bị và cáp; không đảm bảo đạt 32.",
+      "record_sha256": "845677c7ad4f7b45555f0bbbc08589a3cddc44145a2fce5ad840324629ac1f1f",
+      "source": {
+        "block_ids": [
+          "b01376"
+        ],
+        "pdf_pages": [
+          230
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.2 Cấu trúc mạng và kỹ thuật truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans"
+      },
+      "block_hashes": {
+        "b01376": "65ac09e7e02c6b9999ca9eaa92f6d36a6161602ea9f216caa3a72066b53959bb"
+      },
+      "page_hashes": {
+        "230": "bedacc42316514ced89b9f3c30a207408920a922ac5a4b7a2d9ae4973b094a2c"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "edge_rule_029",
+      "kind": "relationships",
+      "entity": "DeviceNet",
+      "attribute": "supports",
+      "scope": "DeviceNet trong sách",
+      "context": {
+        "condition:0": "Nhiều trạm dùng cùng dữ liệu nguồn."
+      },
+      "dimension": "literal",
+      "value": "mô hình producer/consumer",
+      "mode": "edge",
+      "relation": "eq",
+      "note": "Direct positive relationship, no inverse/closure.",
+      "record_sha256": "35cc6b2671014bfd7051ca3a96d900fc058242d0677a526251f493f616b38a27",
+      "source": {
+        "block_ids": [
+          "b01120"
+        ],
+        "pdf_pages": [
+          189
+        ]
+      },
+      "block_hashes": {
+        "b01120": "927254c735a939c17cf159b260ceba41c27a073ae9ca5741100f1c750988f2d7"
+      },
+      "page_hashes": {
+        "189": "0ee91e1e6978767fd146005faf261b920b75a898c8923cf264d86d103ca9f10d"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "edge_rule_038",
+      "kind": "relationships",
+      "entity": "INTERBUS",
+      "attribute": "supports",
+      "scope": "mạch vòng INTERBUS",
+      "context": {
+        "condition:0": "500 kbit/s, 400 m giữa hai thiết bị với cáp đôi xoắn trong ví dụ."
+      },
+      "dimension": "literal",
+      "value": "điểm-điểm và lặp tín hiệu từng thiết bị",
+      "mode": "edge",
+      "relation": "eq",
+      "note": "Direct positive relationship, no inverse/closure.",
+      "record_sha256": "a3ab601fba73c3023569edfe02a358c4e8959c5f8343de17c20aad22d31bd9e8",
+      "source": {
+        "block_ids": [
+          "b01256"
+        ],
+        "pdf_pages": [
+          210,
+          211
+        ]
+      },
+      "block_hashes": {
+        "b01256": "5f43c4a6a013a58a2212b81ca105960b7a7bea99e47c73557ab2303e81ead5f0"
+      },
+      "page_hashes": {
+        "210": "b4739979d38a19224cfc62dfc084e66aa1b60b50918e7c4d78d1770d5c28ffa8",
+        "211": "4a78f0ad31cc360443f137c2ea0df758ca1b0d123179feb36274c5a1009e03b6"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    },
+    {
+      "id": "edge_rule_039",
+      "kind": "relationships",
+      "entity": "INTERBUS",
+      "attribute": "limited_by",
+      "scope": "mô tả sách",
+      "context": {
+        "condition:0": "Không khẳng định chuẩn đời mới."
+      },
+      "dimension": "literal",
+      "value": "256 trạm",
+      "mode": "edge",
+      "relation": "eq",
+      "note": "Direct positive relationship, no inverse/closure.",
+      "record_sha256": "a5058214224e2bd3288ef4cd6d006730f9362a45e6e37cc9d7dffeb9ce495e86",
+      "source": {
+        "block_ids": [
+          "b01256"
+        ],
+        "pdf_pages": [
+          210,
+          211
+        ]
+      },
+      "block_hashes": {
+        "b01256": "5f43c4a6a013a58a2212b81ca105960b7a7bea99e47c73557ab2303e81ead5f0"
+      },
+      "page_hashes": {
+        "210": "b4739979d38a19224cfc62dfc084e66aa1b60b50918e7c4d78d1770d5c28ffa8",
+        "211": "4a78f0ad31cc360443f137c2ea0df758ca1b0d123179feb36274c5a1009e03b6"
+      },
+      "automatic_answer_allowed": false,
+      "local_table_review": null
+    }
+  ]
+}

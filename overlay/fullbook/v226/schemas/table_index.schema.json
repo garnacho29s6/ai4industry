@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai4industry.invalid/knowledge/v3.1/table_index.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "3.1.0"
+    },
+    "indexes": {
+      "type": "object"
+    },
+    "policy": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "indexes",
+    "policy"
+  ],
+  "additionalProperties": true
+}

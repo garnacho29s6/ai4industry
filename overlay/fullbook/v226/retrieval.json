@@ -1,0 +1,5674 @@
+{
+  "schema_version": "3.1.0",
+  "records": [
+    {
+      "id": "bit_rate",
+      "intent": "bit_rate",
+      "positive_aliases": {
+        "vi": [
+          "tốc độ bit",
+          "tốc độ truyền từ tốc độ baud"
+        ],
+        "en": [
+          "bit rate from symbol rate"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "thời gian bit",
+          "thời gian phát khung",
+          "thời gian lan truyền gần đúng cáp PE",
+          "thời gian lan truyền một chiều",
+          "thời gian lan truyền qua điện môi",
+          "thời gian đầu cuối"
+        ],
+        "en": [
+          "bit duration",
+          "complete frame transmission time",
+          "approximate propagation delay",
+          "one-way signal propagation delay",
+          "propagation delay through dielectric",
+          "end-to-end total delay"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "baud",
+        "bits_per_symbol"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "bit_time",
+        "frame_time",
+        "prop_approx",
+        "prop_delay",
+        "prop_dielectric",
+        "total_delay"
+      ],
+      "disambiguation_conditions": [
+        "n integer bits per symbol; applies to specified constant encoding"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00105"
+        ],
+        "pdf_pages": [
+          33
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.1 Các khái niệm cơ bản",
+            "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+            "Tốc độ truyền và tốc độ bit"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_33.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "bit_time",
+      "intent": "bit_time",
+      "positive_aliases": {
+        "vi": [
+          "thời gian bit",
+          "chu kỳ bit"
+        ],
+        "en": [
+          "bit duration"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tốc độ bit",
+          "thời gian phát khung",
+          "thời gian lan truyền gần đúng cáp PE",
+          "thời gian lan truyền một chiều",
+          "thời gian lan truyền qua điện môi",
+          "thời gian đầu cuối"
+        ],
+        "en": [
+          "bit rate from symbol rate",
+          "complete frame transmission time",
+          "approximate propagation delay",
+          "one-way signal propagation delay",
+          "propagation delay through dielectric",
+          "end-to-end total delay"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "rate"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "bit_rate",
+        "frame_time",
+        "prop_approx",
+        "prop_delay",
+        "prop_dielectric",
+        "total_delay"
+      ],
+      "disambiguation_conditions": [
+        "rate is bit rate, not baud unless n=1"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00109",
+          "b00110"
+        ],
+        "pdf_pages": [
+          33
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.1 Các khái niệm cơ bản",
+            "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+            "Thời gian bit/Chu kỳ bit"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_33.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "frame_time",
+      "intent": "frame_time",
+      "positive_aliases": {
+        "vi": [
+          "thời gian phát khung",
+          "thời gian đưa toàn bộ bit lên bus",
+          "thời gian gửi cả dữ liệu và phụ trợ",
+          "thời gian đưa toàn bộ bit của khung lên bus",
+          "thời gian gửi dữ liệu và phần phụ trợ",
+          "thời gian phát hết bản tin trên đường truyền"
+        ],
+        "en": [
+          "complete frame transmission time"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tốc độ bit",
+          "thời gian bit",
+          "thời gian lan truyền gần đúng cáp PE",
+          "thời gian lan truyền một chiều",
+          "thời gian lan truyền qua điện môi",
+          "thời gian đầu cuối"
+        ],
+        "en": [
+          "bit rate from symbol rate",
+          "bit duration",
+          "approximate propagation delay",
+          "one-way signal propagation delay",
+          "propagation delay through dielectric",
+          "end-to-end total delay"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "payload",
+        "overhead",
+        "rate"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "bit_rate",
+        "bit_time",
+        "prop_approx",
+        "prop_delay",
+        "prop_dielectric",
+        "total_delay"
+      ],
+      "disambiguation_conditions": [
+        "complete frame; no gaps/retries unless included in explicit separate delay",
+        "do not use useful throughput as line rate"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00105",
+          "b00106",
+          "b00108",
+          "b00109"
+        ],
+        "pdf_pages": [
+          33
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.1 Các khái niệm cơ bản",
+            "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+            "Tốc độ truyền và tốc độ bit"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.1 Các khái niệm cơ bản",
+            "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+            "Thời gian bit/Chu kỳ bit"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_33.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "prop_delay",
+      "intent": "prop_delay",
+      "positive_aliases": {
+        "vi": [
+          "thời gian lan truyền một chiều",
+          "thời gian tín hiệu đi hết cáp",
+          "thời gian tín hiệu đi từ đầu này tới đầu kia",
+          "độ trễ do khoảng cách"
+        ],
+        "en": [
+          "one-way signal propagation delay"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tốc độ bit",
+          "thời gian bit",
+          "thời gian phát khung",
+          "thời gian lan truyền gần đúng cáp PE",
+          "thời gian lan truyền qua điện môi",
+          "thời gian đầu cuối"
+        ],
+        "en": [
+          "bit rate from symbol rate",
+          "bit duration",
+          "complete frame transmission time",
+          "approximate propagation delay",
+          "propagation delay through dielectric",
+          "end-to-end total delay"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "length",
+        "speed"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "bit_rate",
+        "bit_time",
+        "frame_time",
+        "prop_approx",
+        "prop_dielectric",
+        "total_delay"
+      ],
+      "disambiguation_conditions": [
+        "one-way signal speed supplied; not bit rate"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00113"
+        ],
+        "pdf_pages": [
+          34
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.1 Các khái niệm cơ bản",
+            "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+            "Thời gian lan truyền tín hiệu"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_34.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "velocity_factor",
+      "intent": "velocity_factor",
+      "positive_aliases": {
+        "vi": [
+          "hệ số giảm tốc độ",
+          "hệ số vận tốc điện môi"
+        ],
+        "en": [
+          "velocity factor"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "thời gian lan truyền gần đúng cáp PE",
+          "thời gian lan truyền qua điện môi"
+        ],
+        "en": [
+          "approximate propagation delay",
+          "propagation delay through dielectric"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "epsilon"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "prop_approx",
+        "prop_dielectric"
+      ],
+      "disambiguation_conditions": [
+        "relative permittivity model, epsilon>=1"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00115"
+        ],
+        "pdf_pages": [
+          34
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.1 Các khái niệm cơ bản",
+            "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+            "Thời gian lan truyền tín hiệu"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_34.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "prop_dielectric",
+      "intent": "prop_dielectric",
+      "positive_aliases": {
+        "vi": [
+          "thời gian lan truyền qua điện môi"
+        ],
+        "en": [
+          "propagation delay through dielectric"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tốc độ bit",
+          "thời gian bit",
+          "thời gian phát khung",
+          "thời gian lan truyền gần đúng cáp PE",
+          "thời gian lan truyền một chiều",
+          "thời gian đầu cuối",
+          "hệ số giảm tốc độ"
+        ],
+        "en": [
+          "bit rate from symbol rate",
+          "bit duration",
+          "complete frame transmission time",
+          "approximate propagation delay",
+          "one-way signal propagation delay",
+          "end-to-end total delay",
+          "velocity factor"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "length",
+        "epsilon"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "bit_rate",
+        "bit_time",
+        "frame_time",
+        "prop_approx",
+        "prop_delay",
+        "total_delay",
+        "velocity_factor"
+      ],
+      "disambiguation_conditions": [
+        "one-way; c=3e8 m/s"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00113",
+          "b00115"
+        ],
+        "pdf_pages": [
+          34
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.1 Các khái niệm cơ bản",
+            "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+            "Thời gian lan truyền tín hiệu"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_34.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "prop_approx",
+      "intent": "prop_approx",
+      "positive_aliases": {
+        "vi": [
+          "thời gian lan truyền gần đúng cáp PE"
+        ],
+        "en": [
+          "approximate propagation delay"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tốc độ bit",
+          "thời gian bit",
+          "thời gian phát khung",
+          "thời gian lan truyền một chiều",
+          "thời gian lan truyền qua điện môi",
+          "thời gian đầu cuối",
+          "hệ số giảm tốc độ"
+        ],
+        "en": [
+          "bit rate from symbol rate",
+          "bit duration",
+          "complete frame transmission time",
+          "one-way signal propagation delay",
+          "propagation delay through dielectric",
+          "end-to-end total delay",
+          "velocity factor"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "length"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "bit_rate",
+        "bit_time",
+        "frame_time",
+        "prop_delay",
+        "prop_dielectric",
+        "total_delay",
+        "velocity_factor"
+      ],
+      "disambiguation_conditions": [
+        "approximation only; explicit assumption for common PE cable or same stated speed"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00117",
+          "b00118"
+        ],
+        "pdf_pages": [
+          34
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.1 Các khái niệm cơ bản",
+            "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+            "Thời gian lan truyền tín hiệu"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_34.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "total_delay",
+      "intent": "total_delay",
+      "positive_aliases": {
+        "vi": [
+          "thời gian đầu cuối",
+          "tổng thời gian phát và lan truyền",
+          "từ lúc phát bit đầu đến khi nhận bit cuối",
+          "tổng trễ phát lan truyền và xử lý"
+        ],
+        "en": [
+          "end-to-end total delay"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tốc độ bit",
+          "thời gian bit",
+          "thời gian phát khung",
+          "thời gian lan truyền gần đúng cáp PE",
+          "thời gian lan truyền một chiều",
+          "thời gian lan truyền qua điện môi"
+        ],
+        "en": [
+          "bit rate from symbol rate",
+          "bit duration",
+          "complete frame transmission time",
+          "approximate propagation delay",
+          "one-way signal propagation delay",
+          "propagation delay through dielectric"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "frame_time",
+        "propagation",
+        "other_delay"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "bit_rate",
+        "bit_time",
+        "frame_time",
+        "prop_approx",
+        "prop_delay",
+        "prop_dielectric"
+      ],
+      "disambiguation_conditions": [
+        "sum only specified serial components; no overlapping delays; other=0 only when explicitly justified"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00108",
+          "b00113"
+        ],
+        "pdf_pages": [
+          33,
+          34
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.1 Các khái niệm cơ bản",
+            "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+            "Thời gian bit/Chu kỳ bit"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.1 Các khái niệm cơ bản",
+            "2.1.2 Truyền thông, truyền dữ liệu và truyền tín hiệu",
+            "Thời gian lan truyền tín hiệu"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_33.png",
+          "evidence_pages/pdf_34.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "nyquist",
+      "intent": "nyquist",
+      "positive_aliases": {
+        "vi": [
+          "tốc độ bit tối đa kênh không nhiễu",
+          "giới hạn Nyquist",
+          "tốc độ cực đại của kênh lý tưởng với số mức tín hiệu"
+        ],
+        "en": [
+          "Nyquist noiseless channel capacity"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "dung lượng kênh có nhiễu",
+          "đổi SNR dB sang tỷ số tuyến tính"
+        ],
+        "en": [
+          "Shannon noisy channel capacity",
+          "convert power SNR dB to linear"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "bandwidth",
+        "levels"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "shannon",
+        "snr_db_to_linear"
+      ],
+      "disambiguation_conditions": [
+        "noiseless ideal channel; ignore unrelated noisy-channel data"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00652",
+          "b00653"
+        ],
+        "pdf_pages": [
+          117
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_117.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "shannon",
+      "intent": "shannon",
+      "positive_aliases": {
+        "vi": [
+          "dung lượng kênh có nhiễu",
+          "giới hạn Shannon",
+          "dung lượng kênh nhiễu theo tỷ số công suất tín hiệu trên nhiễu"
+        ],
+        "en": [
+          "Shannon noisy channel capacity"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tốc độ bit tối đa kênh không nhiễu",
+          "đổi SNR dB sang tỷ số tuyến tính"
+        ],
+        "en": [
+          "Nyquist noiseless channel capacity",
+          "convert power SNR dB to linear"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "bandwidth",
+        "snr_linear"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "nyquist",
+        "snr_db_to_linear"
+      ],
+      "disambiguation_conditions": [
+        "noisy channel; S/N linear power ratio, not dB"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00654",
+          "b00655"
+        ],
+        "pdf_pages": [
+          117,
+          118
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_117.png",
+          "evidence_pages/pdf_118.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "snr_db_to_linear",
+      "intent": "snr_db_to_linear",
+      "positive_aliases": {
+        "vi": [
+          "đổi SNR dB sang tỷ số tuyến tính"
+        ],
+        "en": [
+          "convert power SNR dB to linear"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tốc độ bit tối đa kênh không nhiễu",
+          "dung lượng kênh có nhiễu"
+        ],
+        "en": [
+          "Nyquist noiseless channel capacity",
+          "Shannon noisy channel capacity"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "snr_db"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "nyquist",
+        "shannon"
+      ],
+      "disambiguation_conditions": [
+        "derived unit conversion, not printed equation; power ratio only"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00655"
+        ],
+        "pdf_pages": [
+          118
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_118.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "csma_cd",
+      "intent": "csma_cd",
+      "positive_aliases": {
+        "vi": [
+          "kiểm tra phát hiện xung đột",
+          "ràng buộc CSMA/CD"
+        ],
+        "en": [
+          "CSMA/CD collision detection condition"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "kiểm tra tránh xung đột từng bit",
+          "cận chiều dài CSMA/CA từng bit",
+          "cận chiều dài CSMA/CD",
+          "số bit khung tối thiểu CSMA/CD"
+        ],
+        "en": [
+          "textbook bitwise CSMA/CA timing condition",
+          "exclusive bitwise CSMA/CA distance bound",
+          "exclusive CSMA/CD distance bound",
+          "strict minimum CSMA/CD frame bits"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "frame",
+        "rate",
+        "length",
+        "speed"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "csma_ca",
+        "csma_ca_max_length_bound",
+        "csma_cd_max_length_bound",
+        "csma_cd_min_bits"
+      ],
+      "disambiguation_conditions": [
+        "shared collision domain; strict inequality as printed; include repeater delays separately; no full-duplex switch assumption"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00388",
+          "b00390",
+          "b01464"
+        ],
+        "pdf_pages": [
+          79,
+          244
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.5 Truy nhập bus",
+            "2.5.5 CSMA/CD",
+            "Điều kiện ràng buộc"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.4 Cấu trúc bức điện"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_79.png",
+          "evidence_pages/pdf_244.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "csma_ca",
+      "intent": "csma_ca",
+      "positive_aliases": {
+        "vi": [
+          "kiểm tra tránh xung đột từng bit",
+          "ràng buộc CSMA/CA"
+        ],
+        "en": [
+          "textbook bitwise CSMA/CA timing condition"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "cận chiều dài CSMA/CA từng bit",
+          "kiểm tra phát hiện xung đột",
+          "cận chiều dài CSMA/CD",
+          "số bit khung tối thiểu CSMA/CD"
+        ],
+        "en": [
+          "exclusive bitwise CSMA/CA distance bound",
+          "CSMA/CD collision detection condition",
+          "exclusive CSMA/CD distance bound",
+          "strict minimum CSMA/CD frame bits"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "rate",
+        "length",
+        "speed"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "csma_ca_max_length_bound",
+        "csma_cd",
+        "csma_cd_max_length_bound",
+        "csma_cd_min_bits"
+      ],
+      "disambiguation_conditions": [
+        "book bitwise collision avoidance model; not generic Wi-Fi; strict inequality"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00400",
+          "b00401",
+          "b00402"
+        ],
+        "pdf_pages": [
+          81
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.5 Truy nhập bus",
+            "2.5.6 CSMA/CA",
+            "Điều kiện ràng buộc"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_81.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ber",
+      "intent": "ber",
+      "positive_aliases": {
+        "vi": [
+          "tỷ lệ bit lỗi",
+          "BER"
+        ],
+        "en": [
+          "bit error rate"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "hiệu suất sử dụng bus",
+          "hiệu suất truyền dữ liệu có lỗi bit",
+          "hiệu suất tối ưu Ethernet",
+          "thời gian trung bình giữa hai lần lỗi",
+          "tỷ lệ lỗi còn lại"
+        ],
+        "en": [
+          "bus time utilization",
+          "payload transmission efficiency with bit errors",
+          "shared Ethernet efficiency",
+          "mean time between undetected failures",
+          "undetected frame error probability"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "errors",
+        "total_bits"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "bus_utilization",
+        "efficiency",
+        "ethernet_efficiency",
+        "mtbf",
+        "residual_error"
+      ],
+      "disambiguation_conditions": [
+        "observed bit errors, not residual frame error"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00418"
+        ],
+        "pdf_pages": [
+          82,
+          83
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.1 Đặt vấn đề",
+            "Tỉ lệ bit lỗi"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_82.png",
+          "evidence_pages/pdf_83.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "residual_error",
+      "intent": "residual_error",
+      "positive_aliases": {
+        "vi": [
+          "tỷ lệ lỗi còn lại",
+          "lỗi khung không phát hiện"
+        ],
+        "en": [
+          "undetected frame error probability"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tỷ lệ bit lỗi",
+          "hiệu suất sử dụng bus",
+          "hiệu suất truyền dữ liệu có lỗi bit",
+          "hiệu suất tối ưu Ethernet",
+          "thời gian trung bình giữa hai lần lỗi"
+        ],
+        "en": [
+          "bit error rate",
+          "bus time utilization",
+          "payload transmission efficiency with bit errors",
+          "shared Ethernet efficiency",
+          "mean time between undetected failures"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "undetected_frames",
+        "total_frames"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "ber",
+        "bus_utilization",
+        "efficiency",
+        "ethernet_efficiency",
+        "mtbf"
+      ],
+      "disambiguation_conditions": [
+        "frame-level residual probability; not BER"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00423",
+          "b00424"
+        ],
+        "pdf_pages": [
+          83
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.1 Đặt vấn đề",
+            "Thời gian trung bình giữa hai lần lỗi"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_83.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "mtbf",
+      "intent": "mtbf",
+      "positive_aliases": {
+        "vi": [
+          "thời gian trung bình giữa hai lần lỗi",
+          "MTBF"
+        ],
+        "en": [
+          "mean time between undetected failures"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tỷ lệ bit lỗi",
+          "hiệu suất sử dụng bus",
+          "hiệu suất truyền dữ liệu có lỗi bit",
+          "hiệu suất tối ưu Ethernet",
+          "tỷ lệ lỗi còn lại"
+        ],
+        "en": [
+          "bit error rate",
+          "bus time utilization",
+          "payload transmission efficiency with bit errors",
+          "shared Ethernet efficiency",
+          "undetected frame error probability"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "frame",
+        "rate",
+        "residual"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "ber",
+        "bus_utilization",
+        "efficiency",
+        "ethernet_efficiency",
+        "residual_error"
+      ],
+      "disambiguation_conditions": [
+        "continuous fixed frame length and residual error R>0; do not substitute BER"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00423",
+          "b00424"
+        ],
+        "pdf_pages": [
+          83
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.1 Đặt vấn đề",
+            "Thời gian trung bình giữa hai lần lỗi"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_83.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "efficiency",
+      "intent": "efficiency",
+      "positive_aliases": {
+        "vi": [
+          "hiệu suất truyền dữ liệu có lỗi bit"
+        ],
+        "en": [
+          "payload transmission efficiency with bit errors"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tỷ lệ bit lỗi",
+          "hiệu suất sử dụng bus",
+          "hiệu suất tối ưu Ethernet",
+          "thời gian trung bình giữa hai lần lỗi",
+          "tỷ lệ lỗi còn lại"
+        ],
+        "en": [
+          "bit error rate",
+          "bus time utilization",
+          "shared Ethernet efficiency",
+          "mean time between undetected failures",
+          "undetected frame error probability"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "payload_bits",
+        "frame_bits",
+        "ber"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "ber",
+        "bus_utilization",
+        "ethernet_efficiency",
+        "mtbf",
+        "residual_error"
+      ],
+      "disambiguation_conditions": [
+        "independent bit errors model as printed; m<=n"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00431"
+        ],
+        "pdf_pages": [
+          84
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.1 Đặt vấn đề",
+            "Hiệu suất truyền dữ liệu"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_84.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "hamming_distance",
+      "intent": "hamming_distance",
+      "positive_aliases": {
+        "vi": [
+          "khoảng cách Hamming hai từ mã"
+        ],
+        "en": [
+          "Hamming distance of equal length words"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số lỗi chắc chắn phát hiện",
+          "lập ma trận parity hai chiều",
+          "số bit khối parity hai chiều",
+          "hàng cột parity sai",
+          "bit chẵn lẻ chẵn",
+          "bit chẵn lẻ lẻ"
+        ],
+        "en": [
+          "guaranteed detectable errors",
+          "two-dimensional even parity encoding",
+          "two-dimensional parity block size",
+          "two-dimensional parity syndrome",
+          "even parity bit",
+          "odd parity bit"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "a",
+        "b"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "detectable_errors",
+        "parity_2d",
+        "parity_2d_size",
+        "parity_2d_syndrome",
+        "parity_even",
+        "parity_odd"
+      ],
+      "disambiguation_conditions": [
+        "equal-length words; pairwise distance not code minimum distance"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00427"
+        ],
+        "pdf_pages": [
+          83,
+          84
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.1 Đặt vấn đề",
+            "Khoảng cách Hamming (*Hamming Distance*, HD)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_83.png",
+          "evidence_pages/pdf_84.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "detectable_errors",
+      "intent": "detectable_errors",
+      "positive_aliases": {
+        "vi": [
+          "số lỗi chắc chắn phát hiện",
+          "khả năng phát hiện lỗi"
+        ],
+        "en": [
+          "guaranteed detectable errors"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "khoảng cách Hamming hai từ mã",
+          "lập ma trận parity hai chiều",
+          "số bit khối parity hai chiều",
+          "hàng cột parity sai",
+          "bit chẵn lẻ chẵn",
+          "bit chẵn lẻ lẻ"
+        ],
+        "en": [
+          "Hamming distance of equal length words",
+          "two-dimensional even parity encoding",
+          "two-dimensional parity block size",
+          "two-dimensional parity syndrome",
+          "even parity bit",
+          "odd parity bit"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "distance"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "hamming_distance",
+        "parity_2d",
+        "parity_2d_size",
+        "parity_2d_syndrome",
+        "parity_even",
+        "parity_odd"
+      ],
+      "disambiguation_conditions": [
+        "HD is minimum distance of entire code; guaranteed detection only"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00427"
+        ],
+        "pdf_pages": [
+          83,
+          84
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.1 Đặt vấn đề",
+            "Khoảng cách Hamming (*Hamming Distance*, HD)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_83.png",
+          "evidence_pages/pdf_84.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "parity_even",
+      "intent": "parity_even",
+      "positive_aliases": {
+        "vi": [
+          "bit chẵn lẻ chẵn",
+          "even parity"
+        ],
+        "en": [
+          "even parity bit"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số lỗi chắc chắn phát hiện",
+          "khoảng cách Hamming hai từ mã",
+          "lập ma trận parity hai chiều",
+          "số bit khối parity hai chiều",
+          "hàng cột parity sai",
+          "bit chẵn lẻ lẻ"
+        ],
+        "en": [
+          "guaranteed detectable errors",
+          "Hamming distance of equal length words",
+          "two-dimensional even parity encoding",
+          "two-dimensional parity block size",
+          "two-dimensional parity syndrome",
+          "odd parity bit"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "detectable_errors",
+        "hamming_distance",
+        "parity_2d",
+        "parity_2d_size",
+        "parity_2d_syndrome",
+        "parity_odd"
+      ],
+      "disambiguation_conditions": [
+        "even parity, leading zeros preserved"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00438"
+        ],
+        "pdf_pages": [
+          85
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.2 Bit chẵn lẻ (Parity bit)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_85.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "parity_odd",
+      "intent": "parity_odd",
+      "positive_aliases": {
+        "vi": [
+          "bit chẵn lẻ lẻ",
+          "odd parity"
+        ],
+        "en": [
+          "odd parity bit"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số lỗi chắc chắn phát hiện",
+          "khoảng cách Hamming hai từ mã",
+          "lập ma trận parity hai chiều",
+          "số bit khối parity hai chiều",
+          "hàng cột parity sai",
+          "bit chẵn lẻ chẵn"
+        ],
+        "en": [
+          "guaranteed detectable errors",
+          "Hamming distance of equal length words",
+          "two-dimensional even parity encoding",
+          "two-dimensional parity block size",
+          "two-dimensional parity syndrome",
+          "even parity bit"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "detectable_errors",
+        "hamming_distance",
+        "parity_2d",
+        "parity_2d_size",
+        "parity_2d_syndrome",
+        "parity_even"
+      ],
+      "disambiguation_conditions": [
+        "odd parity"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00438"
+        ],
+        "pdf_pages": [
+          85
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.2 Bit chẵn lẻ (Parity bit)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_85.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "parity_2d",
+      "intent": "parity_2d",
+      "positive_aliases": {
+        "vi": [
+          "lập ma trận parity hai chiều"
+        ],
+        "en": [
+          "two-dimensional even parity encoding"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số lỗi chắc chắn phát hiện",
+          "khoảng cách Hamming hai từ mã",
+          "số bit khối parity hai chiều",
+          "hàng cột parity sai",
+          "bit chẵn lẻ chẵn",
+          "bit chẵn lẻ lẻ"
+        ],
+        "en": [
+          "guaranteed detectable errors",
+          "Hamming distance of equal length words",
+          "two-dimensional parity block size",
+          "two-dimensional parity syndrome",
+          "even parity bit",
+          "odd parity bit"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "rows"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "detectable_errors",
+        "hamming_distance",
+        "parity_2d_size",
+        "parity_2d_syndrome",
+        "parity_even",
+        "parity_odd"
+      ],
+      "disambiguation_conditions": [
+        "rectangular binary matrix; even parity; do not infer multiple-error correction"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00445",
+          "b00446"
+        ],
+        "pdf_pages": [
+          86
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.3 Bit chẵn lẻ 2 chiều"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_86.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "parity_2d_size",
+      "intent": "parity_2d_size",
+      "positive_aliases": {
+        "vi": [
+          "số bit khối parity hai chiều"
+        ],
+        "en": [
+          "two-dimensional parity block size"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số lỗi chắc chắn phát hiện",
+          "khoảng cách Hamming hai từ mã",
+          "lập ma trận parity hai chiều",
+          "hàng cột parity sai",
+          "bit chẵn lẻ chẵn",
+          "bit chẵn lẻ lẻ"
+        ],
+        "en": [
+          "guaranteed detectable errors",
+          "Hamming distance of equal length words",
+          "two-dimensional even parity encoding",
+          "two-dimensional parity syndrome",
+          "even parity bit",
+          "odd parity bit"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "rows",
+        "cols"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "detectable_errors",
+        "hamming_distance",
+        "parity_2d",
+        "parity_2d_syndrome",
+        "parity_even",
+        "parity_odd"
+      ],
+      "disambiguation_conditions": [
+        "one parity row and column plus corner"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00445"
+        ],
+        "pdf_pages": [
+          86
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.3 Bit chẵn lẻ 2 chiều"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_86.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "crc_gf2",
+      "intent": "crc_gf2",
+      "positive_aliases": {
+        "vi": [
+          "phần dư CRC",
+          "chia đa thức GF(2)"
+        ],
+        "en": [
+          "GF(2) CRC remainder"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "phần dư CRC15 CAN",
+          "đa thức sinh CRC CAN",
+          "kiểm tra CRC nhận được",
+          "kích thước mã FT2 DIN 19244",
+          "byte kiểm lỗi FT2",
+          "CRC phản chiếu byte",
+          "đa thức sinh CRC Ethernet",
+          "tính LRC Modbus ASCII",
+          "mặt nạ CRC Modbus in trong sách"
+        ],
+        "en": [
+          "CAN CRC15 remainder",
+          "CAN CRC generator polynomial lookup",
+          "check received CRC codeword",
+          "DIN FT2 code length tuple",
+          "DIN FT2 check byte",
+          "parameterized reflected byte CRC",
+          "Ethernet CRC generator polynomial lookup",
+          "Modbus ASCII LRC",
+          "Modbus reflected CRC mask lookup"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data",
+        "generator"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "can_crc15_remainder",
+        "can_crc_polynomial",
+        "crc_check",
+        "crc_code_8i",
+        "crc_ft2_check_byte",
+        "crc_reflected_bytes",
+        "ethernet_crc_polynomial",
+        "lrc_modbus",
+        "modbus_crc_polynomial"
+      ],
+      "disambiguation_conditions": [
+        "generic textbook polynomial long division; no protocol-specific init/reflection/xorout"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00459",
+          "b00461",
+          "b00462",
+          "b00464"
+        ],
+        "pdf_pages": [
+          88,
+          89
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.4 CRC",
+            "Nguyên tắc cơ bản của phương pháp CRC"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.4 CRC",
+            "Ví dụ minh họa"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_88.png",
+          "evidence_pages/pdf_89.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "crc_check",
+      "intent": "crc_check",
+      "positive_aliases": {
+        "vi": [
+          "kiểm tra CRC nhận được",
+          "chia từ mã nhận"
+        ],
+        "en": [
+          "check received CRC codeword"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "phần dư CRC15 CAN",
+          "đa thức sinh CRC CAN",
+          "kích thước mã FT2 DIN 19244",
+          "byte kiểm lỗi FT2",
+          "phần dư CRC",
+          "CRC phản chiếu byte",
+          "đa thức sinh CRC Ethernet",
+          "tính LRC Modbus ASCII",
+          "mặt nạ CRC Modbus in trong sách"
+        ],
+        "en": [
+          "CAN CRC15 remainder",
+          "CAN CRC generator polynomial lookup",
+          "DIN FT2 code length tuple",
+          "DIN FT2 check byte",
+          "GF(2) CRC remainder",
+          "parameterized reflected byte CRC",
+          "Ethernet CRC generator polynomial lookup",
+          "Modbus ASCII LRC",
+          "Modbus reflected CRC mask lookup"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data",
+        "generator"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "can_crc15_remainder",
+        "can_crc_polynomial",
+        "crc_code_8i",
+        "crc_ft2_check_byte",
+        "crc_gf2",
+        "crc_reflected_bytes",
+        "ethernet_crc_polynomial",
+        "lrc_modbus",
+        "modbus_crc_polynomial"
+      ],
+      "disambiguation_conditions": [
+        "zero remainder does not prove no errors"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00462",
+          "b00464"
+        ],
+        "pdf_pages": [
+          88,
+          89
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.4 CRC",
+            "Nguyên tắc cơ bản của phương pháp CRC"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.4 CRC",
+            "Ví dụ minh họa"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_88.png",
+          "evidence_pages/pdf_89.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "stuff_ones",
+      "intent": "stuff_ones",
+      "positive_aliases": {
+        "vi": [
+          "nhồi bit sau chuỗi bit 1"
+        ],
+        "en": [
+          "insert zero after consecutive ones"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số bit khung dữ liệu CAN trước nhồi",
+          "giải nhồi bit CAN",
+          "giải nhồi bit sau dãy 1",
+          "nhồi bit CAN"
+        ],
+        "en": [
+          "classical CAN unstuffed data frame length",
+          "classical CAN bit destuffing",
+          "remove zeros after consecutive ones",
+          "classical CAN bit stuffing"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data",
+        "threshold"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "can_frame_unstuffed",
+        "destuff_can",
+        "destuff_ones",
+        "stuff_can"
+      ],
+      "disambiguation_conditions": [
+        "generic flag-avoidance rule; not full CAN rule"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00473",
+          "b00474"
+        ],
+        "pdf_pages": [
+          90,
+          91
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.5 Nhồi bit (Bit Stuffing)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_90.png",
+          "evidence_pages/pdf_91.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "stuff_can",
+      "intent": "stuff_can",
+      "positive_aliases": {
+        "vi": [
+          "nhồi bit CAN"
+        ],
+        "en": [
+          "classical CAN bit stuffing"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số bit khung dữ liệu CAN trước nhồi",
+          "giải nhồi bit CAN",
+          "giải nhồi bit sau dãy 1",
+          "nhồi bit sau chuỗi bit 1"
+        ],
+        "en": [
+          "classical CAN unstuffed data frame length",
+          "classical CAN bit destuffing",
+          "remove zeros after consecutive ones",
+          "insert zero after consecutive ones"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "can_frame_unstuffed",
+        "destuff_can",
+        "destuff_ones",
+        "stuff_ones"
+      ],
+      "disambiguation_conditions": [
+        "only field region supplied that is subject to classical CAN stuffing; do not stuff delimiter or EOF"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b01086"
+        ],
+        "pdf_pages": [
+          184
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.2 CAN",
+            "4.2.6 Bảo toàn dữ liệu"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_184.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "lrc_modbus",
+      "intent": "lrc_modbus",
+      "positive_aliases": {
+        "vi": [
+          "tính LRC Modbus ASCII"
+        ],
+        "en": [
+          "Modbus ASCII LRC"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "phần dư CRC15 CAN",
+          "đa thức sinh CRC CAN",
+          "kiểm tra CRC nhận được",
+          "kích thước mã FT2 DIN 19244",
+          "byte kiểm lỗi FT2",
+          "phần dư CRC",
+          "CRC phản chiếu byte",
+          "đa thức sinh CRC Ethernet",
+          "mặt nạ CRC Modbus in trong sách"
+        ],
+        "en": [
+          "CAN CRC15 remainder",
+          "CAN CRC generator polynomial lookup",
+          "check received CRC codeword",
+          "DIN FT2 code length tuple",
+          "DIN FT2 check byte",
+          "GF(2) CRC remainder",
+          "parameterized reflected byte CRC",
+          "Ethernet CRC generator polynomial lookup",
+          "Modbus reflected CRC mask lookup"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "can_crc15_remainder",
+        "can_crc_polynomial",
+        "crc_check",
+        "crc_code_8i",
+        "crc_ft2_check_byte",
+        "crc_gf2",
+        "crc_reflected_bytes",
+        "ethernet_crc_polynomial",
+        "modbus_crc_polynomial"
+      ],
+      "disambiguation_conditions": [
+        "bytes=address+function+data; exclude colon, CR/LF and existing LRC; not ASCII character codes"
+      ],
+      "protocol_scope": "Modbus (textbook framing)",
+      "source": {
+        "block_ids": [
+          "b01219"
+        ],
+        "pdf_pages": [
+          205
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.4 Bảo toàn dữ liệu",
+            "Kiểm soát LRC"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_205.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "common_mode",
+      "intent": "common_mode",
+      "positive_aliases": {
+        "vi": [
+          "điện áp chế độ chung từ điện áp lệch"
+        ],
+        "en": [
+          "receiver common-mode voltage from offsets"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "điện áp chung trung bình hai dây",
+          "điện áp vi sai A trừ B",
+          "trở tương đương chặn đầu cuối",
+          "dòng qua điện trở đầu cuối"
+        ],
+        "en": [
+          "mean of two conductor voltages",
+          "signed differential voltage A minus B",
+          "equivalent parallel termination resistance",
+          "current through termination resistance"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "offset",
+        "noise",
+        "ground_diff"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "common_mode_average",
+        "differential_voltage",
+        "parallel_termination",
+        "termination_current"
+      ],
+      "disambiguation_conditions": [
+        "signed voltages and common reference"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00542"
+        ],
+        "pdf_pages": [
+          99
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.1 Phương thức truyền dẫn tín hiệu",
+            "Truyền dẫn chênh lệch đối xứng"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_99.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "rs485_load",
+      "intent": "rs485_load",
+      "positive_aliases": {
+        "vi": [
+          "tổng tải đơn vị RS-485"
+        ],
+        "en": [
+          "total RS-485 unit loads"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tổng dòng tiêu hao đoạn MBP",
+          "số trạm tối đa theo dòng MBP",
+          "số thiết bị tối đa theo tải đơn vị"
+        ],
+        "en": [
+          "MBP segment current budget",
+          "MBP current-only station count bound",
+          "RS-485 load-only maximum device count"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "devices",
+        "per_device"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "mbp_current",
+        "mbp_station_current_bound",
+        "rs485_max_devices"
+      ],
+      "disambiguation_conditions": [
+        "equal unit loads; does not imply speed/distance compliance"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00588",
+          "b00597",
+          "b00598"
+        ],
+        "pdf_pages": [
+          107,
+          108
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Đặc tính điện học"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Số trạm tham gia"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_107.png",
+          "evidence_pages/pdf_108.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "parallel_termination",
+      "intent": "parallel_termination",
+      "positive_aliases": {
+        "vi": [
+          "trở tương đương chặn đầu cuối"
+        ],
+        "en": [
+          "equivalent parallel termination resistance"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "điện áp chế độ chung từ điện áp lệch",
+          "điện áp chung trung bình hai dây",
+          "điện áp vi sai A trừ B",
+          "dòng qua điện trở đầu cuối"
+        ],
+        "en": [
+          "receiver common-mode voltage from offsets",
+          "mean of two conductor voltages",
+          "signed differential voltage A minus B",
+          "current through termination resistance"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "resistance",
+        "count"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "common_mode",
+        "common_mode_average",
+        "differential_voltage",
+        "termination_current"
+      ],
+      "disambiguation_conditions": [
+        "equal parallel resistors; termination at physical ends only"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00598"
+        ],
+        "pdf_pages": [
+          108
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Số trạm tham gia"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_108.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "mbp_current",
+      "intent": "mbp_current",
+      "positive_aliases": {
+        "vi": [
+          "tổng dòng tiêu hao đoạn MBP"
+        ],
+        "en": [
+          "MBP segment current budget"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số trạm tối đa theo dòng MBP",
+          "tổng tải đơn vị RS-485",
+          "số thiết bị tối đa theo tải đơn vị"
+        ],
+        "en": [
+          "MBP current-only station count bound",
+          "total RS-485 unit loads",
+          "RS-485 load-only maximum device count"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "stations",
+        "per_station",
+        "reserve"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "mbp_station_current_bound",
+        "rs485_load",
+        "rs485_max_devices"
+      ],
+      "disambiguation_conditions": [
+        "reserve explicitly supplied; FDE 9 mA per segment as stated; check source type, safety, voltage and cable length independently"
+      ],
+      "protocol_scope": "MBP",
+      "source": {
+        "block_ids": [
+          "b00638"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "uart_length",
+      "intent": "uart_length",
+      "positive_aliases": {
+        "vi": [
+          "số bit ký tự UART",
+          "độ dài ký tự nối tiếp"
+        ],
+        "en": [
+          "UART character length in bits"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số ký tự khung ASCII",
+          "số bit trên dây khung ASCII",
+          "số byte khung RTU",
+          "số bit trên dây khung RTU",
+          "khoảng yên lặng Modbus RTU"
+        ],
+        "en": [
+          "Modbus ASCII message character count",
+          "Modbus ASCII wire bits",
+          "Modbus RTU message byte count",
+          "Modbus RTU wire bits",
+          "Modbus RTU minimum silent interval"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "start",
+        "data",
+        "parity",
+        "stop"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "modbus_ascii_chars",
+        "modbus_ascii_wire_bits",
+        "modbus_rtu_bytes",
+        "modbus_rtu_wire_bits",
+        "modbus_silence"
+      ],
+      "disambiguation_conditions": [
+        "explicit UART framing; no unstated parity or stop bits"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00236",
+          "b01179",
+          "b01184"
+        ],
+        "pdf_pages": [
+          52,
+          200
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.4 Kiến trúc giao thức",
+            "2.4.2 Giao thức",
+            "Giao thức UART"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.2 Chế độ truyền",
+            "Chế độ ASCII"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.2 Chế độ truyền",
+            "Chế độ RTU"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_52.png",
+          "evidence_pages/pdf_200.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "modbus_ascii_chars",
+      "intent": "modbus_ascii_chars",
+      "positive_aliases": {
+        "vi": [
+          "số ký tự khung ASCII"
+        ],
+        "en": [
+          "Modbus ASCII message character count"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số bit trên dây khung ASCII",
+          "số byte khung RTU",
+          "số bit trên dây khung RTU",
+          "khoảng yên lặng Modbus RTU",
+          "số bit ký tự UART"
+        ],
+        "en": [
+          "Modbus ASCII wire bits",
+          "Modbus RTU message byte count",
+          "Modbus RTU wire bits",
+          "Modbus RTU minimum silent interval",
+          "UART character length in bits"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data_bytes"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "modbus_ascii_wire_bits",
+        "modbus_rtu_bytes",
+        "modbus_rtu_wire_bits",
+        "modbus_silence",
+        "uart_length"
+      ],
+      "disambiguation_conditions": [
+        "one address, one function, one LRC byte, colon and CR LF; no UART framing or gap"
+      ],
+      "protocol_scope": "Modbus (textbook framing)",
+      "source": {
+        "block_ids": [
+          "b01191",
+          "b01219"
+        ],
+        "pdf_pages": [
+          201,
+          205
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.3 Cấu trúc bức điện",
+            "Khung ASCII"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.4 Bảo toàn dữ liệu",
+            "Kiểm soát LRC"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_201.png",
+          "evidence_pages/pdf_205.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "modbus_rtu_bytes",
+      "intent": "modbus_rtu_bytes",
+      "positive_aliases": {
+        "vi": [
+          "số byte khung RTU"
+        ],
+        "en": [
+          "Modbus RTU message byte count"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số ký tự khung ASCII",
+          "số bit trên dây khung ASCII",
+          "số bit trên dây khung RTU",
+          "khoảng yên lặng Modbus RTU",
+          "số bit ký tự UART"
+        ],
+        "en": [
+          "Modbus ASCII message character count",
+          "Modbus ASCII wire bits",
+          "Modbus RTU wire bits",
+          "Modbus RTU minimum silent interval",
+          "UART character length in bits"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data_bytes"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "modbus_ascii_chars",
+        "modbus_ascii_wire_bits",
+        "modbus_rtu_wire_bits",
+        "modbus_silence",
+        "uart_length"
+      ],
+      "disambiguation_conditions": [
+        "one address, one function, two CRC bytes; excludes idle intervals"
+      ],
+      "protocol_scope": "Modbus (textbook framing)",
+      "source": {
+        "block_ids": [
+          "b01198",
+          "b01221"
+        ],
+        "pdf_pages": [
+          202,
+          205
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.3 Cấu trúc bức điện",
+            "Khung RTU"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.4 Bảo toàn dữ liệu",
+            "Kiểm soát CRC"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_202.png",
+          "evidence_pages/pdf_205.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "modbus_silence",
+      "intent": "modbus_silence",
+      "positive_aliases": {
+        "vi": [
+          "khoảng yên lặng Modbus RTU",
+          "3,5 thời gian ký tự"
+        ],
+        "en": [
+          "Modbus RTU minimum silent interval"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số ký tự khung ASCII",
+          "số bit trên dây khung ASCII",
+          "số byte khung RTU",
+          "số bit trên dây khung RTU",
+          "số bit ký tự UART"
+        ],
+        "en": [
+          "Modbus ASCII message character count",
+          "Modbus ASCII wire bits",
+          "Modbus RTU message byte count",
+          "Modbus RTU wire bits",
+          "UART character length in bits"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "bits_per_char",
+        "rate"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "modbus_ascii_chars",
+        "modbus_ascii_wire_bits",
+        "modbus_rtu_bytes",
+        "modbus_rtu_wire_bits",
+        "uart_length"
+      ],
+      "disambiguation_conditions": [
+        "minimum silence per textbook; continuous RTU; shared boundary gap counted once; not newer specification fixed high-speed timer"
+      ],
+      "protocol_scope": "Modbus (textbook framing)",
+      "source": {
+        "block_ids": [
+          "b01197",
+          "b01184"
+        ],
+        "pdf_pages": [
+          200,
+          202
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.3 Cấu trúc bức điện",
+            "Khung RTU"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.2 Chế độ truyền",
+            "Chế độ RTU"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_200.png",
+          "evidence_pages/pdf_202.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "asi_cycle_example",
+      "intent": "asi_cycle_example",
+      "positive_aliases": {
+        "vi": [
+          "chu kỳ AS-i theo lượt trao đổi"
+        ],
+        "en": [
+          "AS-i cycle with explicit exchange lengths"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "thời gian lời gọi và trả lời AS-i",
+          "chu kỳ hỏi tuần tự"
+        ],
+        "en": [
+          "AS-i call reply exchange duration",
+          "polling cycle duration"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "exchanges",
+        "bits_per_exchange",
+        "bit_time"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "asi_exchange",
+        "poll_cycle"
+      ],
+      "disambiguation_conditions": [
+        "count all exchanges including overhead/retries; 25 bit example and 6 us only when applicable; not universal 14+7+gap equality"
+      ],
+      "protocol_scope": "AS-i (textbook)",
+      "source": {
+        "block_ids": [
+          "b01347",
+          "b01348",
+          "b01350",
+          "b01352"
+        ],
+        "pdf_pages": [
+          225,
+          226
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.6 AS-i",
+            "4.6.6 Bảo toàn dữ liệu"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_225.png",
+          "evidence_pages/pdf_226.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "poll_cycle",
+      "intent": "poll_cycle",
+      "positive_aliases": {
+        "vi": [
+          "chu kỳ hỏi tuần tự",
+          "thời gian một vòng polling"
+        ],
+        "en": [
+          "polling cycle duration"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "chu kỳ AS-i theo lượt trao đổi",
+          "thời gian lời gọi và trả lời AS-i"
+        ],
+        "en": [
+          "AS-i cycle with explicit exchange lengths",
+          "AS-i call reply exchange duration"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "stations",
+        "request_time",
+        "response_time",
+        "other_per_station",
+        "fixed_time"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "asi_cycle_example",
+        "asi_exchange"
+      ],
+      "disambiguation_conditions": [
+        "equal per-station timing; include all turnaround/propagation/gap terms explicitly; worst-case deadline separately"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00987"
+        ],
+        "pdf_pages": [
+          168,
+          169
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.7 PROFIBUS-DP",
+            "Trao đổi dữ liệu tuần hoàn"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_168.png",
+          "evidence_pages/pdf_169.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_efficiency",
+      "intent": "ethernet_efficiency",
+      "positive_aliases": {
+        "vi": [
+          "hiệu suất tối ưu Ethernet",
+          "công thức hiệu suất đường truyền"
+        ],
+        "en": [
+          "shared Ethernet efficiency"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tỷ lệ bit lỗi",
+          "hiệu suất sử dụng bus",
+          "hiệu suất truyền dữ liệu có lỗi bit",
+          "thời gian trung bình giữa hai lần lỗi",
+          "tỷ lệ lỗi còn lại"
+        ],
+        "en": [
+          "bit error rate",
+          "bus time utilization",
+          "payload transmission efficiency with bit errors",
+          "mean time between undetected failures",
+          "undetected frame error probability"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "contention",
+        "rate",
+        "length",
+        "speed",
+        "frame"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "ber",
+        "bus_utilization",
+        "efficiency",
+        "mtbf",
+        "residual_error"
+      ],
+      "disambiguation_conditions": [
+        "ideal shared Ethernet with relatively large stationary load; e supplied, not silently assumed; not measured utilization"
+      ],
+      "protocol_scope": "Classic Ethernet (textbook)",
+      "source": {
+        "block_ids": [
+          "b01474",
+          "b01475"
+        ],
+        "pdf_pages": [
+          245
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.6 Hiệu suất đường truyền và tính năng thời gian thực"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_245.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_backoff_max",
+      "intent": "ethernet_backoff_max",
+      "positive_aliases": {
+        "vi": [
+          "khe chờ lớn nhất sau va chạm Ethernet"
+        ],
+        "en": [
+          "maximum Ethernet backoff slot index"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "xác suất hai trạm va chạm theo BEB giới hạn",
+          "xác suất xung đột tiếp theo Ethernet theo sách"
+        ],
+        "en": [
+          "capped Ethernet BEB collision probability",
+          "textbook Ethernet repeated collision probability"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "collisions"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "ethernet_collision_beb_capped",
+        "ethernet_collision_probability"
+      ],
+      "disambiguation_conditions": [
+        "classic half-duplex BEB; abort at 16; not deterministic delay"
+      ],
+      "protocol_scope": "Classic Ethernet (textbook)",
+      "source": {
+        "block_ids": [
+          "b01471"
+        ],
+        "pdf_pages": [
+          244,
+          245
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.5 Truy nhập bus"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_244.png",
+          "evidence_pages/pdf_245.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_padding",
+      "intent": "ethernet_padding",
+      "positive_aliases": {
+        "vi": [
+          "số byte PAD Ethernet"
+        ],
+        "en": [
+          "Ethernet padding length"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "chiều dài MAC frame Ethernet",
+          "độ dài HDLC trước nhồi bit",
+          "độ dài khung FDL PROFIBUS SD1 SD2 SD3 SD4"
+        ],
+        "en": [
+          "untagged Ethernet MAC frame length",
+          "unstuffed HDLC frame length",
+          "PROFIBUS FDL frame size by SD type"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "payload_bytes"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "ethernet_frame",
+        "hdlc_frame_unstuffed",
+        "profibus_fdl_bytes"
+      ],
+      "disambiguation_conditions": [
+        "classic untagged 802.3 payload field; exclude preamble/SFD"
+      ],
+      "protocol_scope": "Classic Ethernet (textbook)",
+      "source": {
+        "block_ids": [
+          "b01465"
+        ],
+        "pdf_pages": [
+          244
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.4 Cấu trúc bức điện"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_244.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_frame",
+      "intent": "ethernet_frame",
+      "positive_aliases": {
+        "vi": [
+          "chiều dài MAC frame Ethernet"
+        ],
+        "en": [
+          "untagged Ethernet MAC frame length"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số byte PAD Ethernet",
+          "độ dài HDLC trước nhồi bit",
+          "độ dài khung FDL PROFIBUS SD1 SD2 SD3 SD4"
+        ],
+        "en": [
+          "Ethernet padding length",
+          "unstuffed HDLC frame length",
+          "PROFIBUS FDL frame size by SD type"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "payload_bytes"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "ethernet_padding",
+        "hdlc_frame_unstuffed",
+        "profibus_fdl_bytes"
+      ],
+      "disambiguation_conditions": [
+        "classic untagged 6-byte addresses, excludes preamble/SFD; payload <=1500"
+      ],
+      "protocol_scope": "Classic Ethernet (textbook)",
+      "source": {
+        "block_ids": [
+          "b01457",
+          "b01465"
+        ],
+        "pdf_pages": [
+          243,
+          244
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.4 Cấu trúc bức điện"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_243.png",
+          "evidence_pages/pdf_244.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "address_space",
+      "intent": "address_space",
+      "positive_aliases": {
+        "vi": [
+          "số tổ hợp địa chỉ",
+          "không gian địa chỉ"
+        ],
+        "en": [
+          "binary address space size"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "đổi lượng thông tin theo quy ước sách",
+          "chiều dài sau mã hóa 4B5B",
+          "số bit tối thiểu biểu diễn N trạng thái",
+          "số địa chỉ router theo số mạng nối"
+        ],
+        "en": [
+          "textbook binary information quantity conversion",
+          "4B5B encoded length",
+          "minimum fixed-width bits for states",
+          "router address count per connected network"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "bits"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "book_information_bits",
+        "encoding_4b5b",
+        "minimum_bits_for_symbols",
+        "router_addresses"
+      ],
+      "disambiguation_conditions": [
+        "n free bits; does not equal permitted node count; reserve addresses separately"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b01462"
+        ],
+        "pdf_pages": [
+          243,
+          244
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.4 Cấu trúc bức điện"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_243.png",
+          "evidence_pages/pdf_244.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "encoding_4b5b",
+      "intent": "encoding_4b5b",
+      "positive_aliases": {
+        "vi": [
+          "chiều dài sau mã hóa 4B5B"
+        ],
+        "en": [
+          "4B5B encoded length"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số tổ hợp địa chỉ",
+          "đổi lượng thông tin theo quy ước sách",
+          "số bit tối thiểu biểu diễn N trạng thái",
+          "số địa chỉ router theo số mạng nối"
+        ],
+        "en": [
+          "binary address space size",
+          "textbook binary information quantity conversion",
+          "minimum fixed-width bits for states",
+          "router address count per connected network"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data_bits"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "address_space",
+        "book_information_bits",
+        "minimum_bits_for_symbols",
+        "router_addresses"
+      ],
+      "disambiguation_conditions": [
+        "complete 4-bit groups only; no extra control groups"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b01494"
+        ],
+        "pdf_pages": [
+          248
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.8 Fast Ethernet"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_248.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "can_frame_unstuffed",
+      "intent": "can_frame_unstuffed",
+      "positive_aliases": {
+        "vi": [
+          "số bit khung dữ liệu CAN trước nhồi"
+        ],
+        "en": [
+          "classical CAN unstuffed data frame length"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "giải nhồi bit CAN",
+          "giải nhồi bit sau dãy 1",
+          "nhồi bit CAN",
+          "nhồi bit sau chuỗi bit 1"
+        ],
+        "en": [
+          "classical CAN bit destuffing",
+          "remove zeros after consecutive ones",
+          "classical CAN bit stuffing",
+          "insert zero after consecutive ones"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "payload_bytes",
+        "arbitration_bits"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "destuff_can",
+        "destuff_ones",
+        "stuff_can",
+        "stuff_ones"
+      ],
+      "disambiguation_conditions": [
+        "classical data frame; A=12 or 32; excludes stuffing, interframe space, errors; not CAN FD"
+      ],
+      "protocol_scope": "Classical CAN",
+      "source": {
+        "block_ids": [
+          "b01058",
+          "b01062"
+        ],
+        "pdf_pages": [
+          180,
+          181
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.2 CAN",
+            "4.2.4 Cấu trúc bức điện",
+            "Khung dữ liệu / yêu cầu dữ liệu"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_180.png",
+          "evidence_pages/pdf_181.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "interbus_l2_bytes",
+      "intent": "interbus_l2_bytes",
+      "positive_aliases": {
+        "vi": [
+          "chiều dài khung INTERBUS lớp 2"
+        ],
+        "en": [
+          "INTERBUS layer 2 byte count"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số bit truyền INTERBUS lớp 1"
+        ],
+        "en": [
+          "INTERBUS layer 1 wire bits"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "payload_bytes"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "interbus_l1_bits"
+      ],
+      "disambiguation_conditions": [
+        "layer 2 frame; includes loopback, CRC and CNTR; payload<=512"
+      ],
+      "protocol_scope": "INTERBUS",
+      "source": {
+        "block_ids": [
+          "b01277"
+        ],
+        "pdf_pages": [
+          214
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.5 INTERBUS",
+            "4.5.4 Cấu trúc bức điện"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_214.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "interbus_l1_bits",
+      "intent": "interbus_l1_bits",
+      "positive_aliases": {
+        "vi": [
+          "số bit truyền INTERBUS lớp 1"
+        ],
+        "en": [
+          "INTERBUS layer 1 wire bits"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "chiều dài khung INTERBUS lớp 2"
+        ],
+        "en": [
+          "INTERBUS layer 2 byte count"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "l2_bytes"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "interbus_l2_bytes"
+      ],
+      "disambiguation_conditions": [
+        "8-bit character plus 5 overhead bits; only specified transmitted characters; no unstated gaps"
+      ],
+      "protocol_scope": "INTERBUS",
+      "source": {
+        "block_ids": [
+          "b01282"
+        ],
+        "pdf_pages": [
+          214
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.5 INTERBUS",
+            "4.5.4 Cấu trúc bức điện"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_214.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ff_dll_bytes",
+      "intent": "ff_dll_bytes",
+      "positive_aliases": {
+        "vi": [
+          "chiều dài khung DLL Foundation Fieldbus"
+        ],
+        "en": [
+          "Foundation Fieldbus DLL frame length"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "độ dài khung vật lý FF từ DLL"
+        ],
+        "en": [
+          "Foundation Fieldbus physical frame length"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "user_bytes"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "ff_physical_bytes"
+      ],
+      "disambiguation_conditions": [
+        "Foundation Fieldbus DLL frame, exclude physical preamble and delimiters; user<=251; do not use inconsistent physical figure as total"
+      ],
+      "protocol_scope": "Foundation Fieldbus",
+      "source": {
+        "block_ids": [
+          "b01388",
+          "b01390"
+        ],
+        "pdf_pages": [
+          232,
+          233
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.4 Cấu trúc bức điện"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_232.png",
+          "evidence_pages/pdf_233.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "asi_exchange",
+      "intent": "asi_exchange",
+      "positive_aliases": {
+        "vi": [
+          "thời gian lời gọi và trả lời AS-i"
+        ],
+        "en": [
+          "AS-i call reply exchange duration"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "chu kỳ AS-i theo lượt trao đổi",
+          "chu kỳ hỏi tuần tự"
+        ],
+        "en": [
+          "AS-i cycle with explicit exchange lengths",
+          "polling cycle duration"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "gap_bits",
+        "bit_time"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "asi_cycle_example",
+        "poll_cycle"
+      ],
+      "disambiguation_conditions": [
+        "call + call-to-reply gap + reply only; excludes other gaps/retries; gap 3..8"
+      ],
+      "protocol_scope": "AS-i (textbook)",
+      "source": {
+        "block_ids": [
+          "b01329",
+          "b01333"
+        ],
+        "pdf_pages": [
+          222,
+          223
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.6 AS-i",
+            "4.6.4 Cấu trúc bức điện"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_222.png",
+          "evidence_pages/pdf_223.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "bus_utilization",
+      "intent": "bus_utilization",
+      "positive_aliases": {
+        "vi": [
+          "hiệu suất sử dụng bus",
+          "phần thời gian hữu ích"
+        ],
+        "en": [
+          "bus time utilization"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tỷ lệ bit lỗi",
+          "hiệu suất truyền dữ liệu có lỗi bit",
+          "hiệu suất tối ưu Ethernet",
+          "thời gian trung bình giữa hai lần lỗi",
+          "tỷ lệ lỗi còn lại"
+        ],
+        "en": [
+          "bit error rate",
+          "payload transmission efficiency with bit errors",
+          "shared Ethernet efficiency",
+          "mean time between undetected failures",
+          "undetected frame error probability"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "useful_time",
+        "total_time"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "ber",
+        "efficiency",
+        "ethernet_efficiency",
+        "mtbf",
+        "residual_error"
+      ],
+      "disambiguation_conditions": [
+        "measured or specified times; distinct from BER-dependent frame efficiency"
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00341"
+        ],
+        "pdf_pages": [
+          70,
+          71
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.5 Truy nhập bus",
+            "2.5.1 Đặt vấn đề"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_70.png",
+          "evidence_pages/pdf_71.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "optical_critical_printed",
+      "intent": "optical_critical_printed",
+      "positive_aliases": {
+        "vi": [
+          "góc phản xạ toàn phần theo bản in"
+        ],
+        "en": [
+          "printed optical critical angle"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "góc tiếp nhận quang môi trường bất kỳ",
+          "góc tiếp nhận cáp quang trong không khí",
+          "góc tới hạn theo Snell"
+        ],
+        "en": [
+          "general optical acceptance angle",
+          "printed optical acceptance angle in air",
+          "Snell critical angle"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "n1",
+        "n2",
+        "acknowledge_printed_conflict"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "optical_acceptance_general",
+        "optical_acceptance_printed",
+        "optical_critical_snell"
+      ],
+      "disambiguation_conditions": [
+        "PDF 123 printed threshold, not a valid Snell-law critical angle; acknowledgement required; compare according to book only when explicitly asked"
+      ],
+      "protocol_scope": "Optical fiber",
+      "source": {
+        "block_ids": [
+          "b00694",
+          "b00695"
+        ],
+        "pdf_pages": [
+          123
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.3 Cáp quang"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_123.png"
+        ]
+      },
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "optical_acceptance_printed",
+      "intent": "optical_acceptance_printed",
+      "positive_aliases": {
+        "vi": [
+          "góc tiếp nhận cáp quang trong không khí"
+        ],
+        "en": [
+          "printed optical acceptance angle in air"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "góc tiếp nhận quang môi trường bất kỳ",
+          "góc phản xạ toàn phần theo bản in",
+          "góc tới hạn theo Snell"
+        ],
+        "en": [
+          "general optical acceptance angle",
+          "printed optical critical angle",
+          "Snell critical angle"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "n1",
+        "n2",
+        "external_index"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "optical_acceptance_general",
+        "optical_critical_printed",
+        "optical_critical_snell"
+      ],
+      "disambiguation_conditions": [
+        "Printed equation assumes external index=1; n1>n2>0, radicand<=1; air only; not incidence angle."
+      ],
+      "protocol_scope": "Optical fiber",
+      "source": {
+        "block_ids": [
+          "b00699"
+        ],
+        "pdf_pages": [
+          123
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.3 Cáp quang"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_123.png"
+        ]
+      },
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "can_crc_polynomial",
+      "intent": "can_crc_polynomial",
+      "positive_aliases": {
+        "vi": [
+          "đa thức sinh CRC CAN"
+        ],
+        "en": [
+          "CAN CRC generator polynomial lookup"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "phần dư CRC15 CAN",
+          "kiểm tra CRC nhận được",
+          "kích thước mã FT2 DIN 19244",
+          "byte kiểm lỗi FT2",
+          "phần dư CRC",
+          "CRC phản chiếu byte",
+          "đa thức sinh CRC Ethernet",
+          "tính LRC Modbus ASCII",
+          "mặt nạ CRC Modbus in trong sách"
+        ],
+        "en": [
+          "CAN CRC15 remainder",
+          "check received CRC codeword",
+          "DIN FT2 code length tuple",
+          "DIN FT2 check byte",
+          "GF(2) CRC remainder",
+          "parameterized reflected byte CRC",
+          "Ethernet CRC generator polynomial lookup",
+          "Modbus ASCII LRC",
+          "Modbus reflected CRC mask lookup"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "can_crc15_remainder",
+        "crc_check",
+        "crc_code_8i",
+        "crc_ft2_check_byte",
+        "crc_gf2",
+        "crc_reflected_bytes",
+        "ethernet_crc_polynomial",
+        "lrc_modbus",
+        "modbus_crc_polynomial"
+      ],
+      "disambiguation_conditions": [
+        "Return full generator, MSB-first; covered bits SOF/arbitration/control/data, before stuffing; not a protocol CRC calculation."
+      ],
+      "protocol_scope": "Classical CAN",
+      "source": {
+        "block_ids": [
+          "b01063"
+        ],
+        "pdf_pages": [
+          181
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.2 CAN",
+            "4.2.4 Cấu trúc bức điện",
+            "Khung dữ liệu / yêu cầu dữ liệu"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_181.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "modbus_crc_polynomial",
+      "intent": "modbus_crc_polynomial",
+      "positive_aliases": {
+        "vi": [
+          "mặt nạ CRC Modbus in trong sách"
+        ],
+        "en": [
+          "Modbus reflected CRC mask lookup"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "phần dư CRC15 CAN",
+          "đa thức sinh CRC CAN",
+          "kiểm tra CRC nhận được",
+          "kích thước mã FT2 DIN 19244",
+          "byte kiểm lỗi FT2",
+          "phần dư CRC",
+          "CRC phản chiếu byte",
+          "đa thức sinh CRC Ethernet",
+          "tính LRC Modbus ASCII"
+        ],
+        "en": [
+          "CAN CRC15 remainder",
+          "CAN CRC generator polynomial lookup",
+          "check received CRC codeword",
+          "DIN FT2 code length tuple",
+          "DIN FT2 check byte",
+          "GF(2) CRC remainder",
+          "parameterized reflected byte CRC",
+          "Ethernet CRC generator polynomial lookup",
+          "Modbus ASCII LRC"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "can_crc15_remainder",
+        "can_crc_polynomial",
+        "crc_check",
+        "crc_code_8i",
+        "crc_ft2_check_byte",
+        "crc_gf2",
+        "crc_reflected_bytes",
+        "ethernet_crc_polynomial",
+        "lrc_modbus"
+      ],
+      "disambiguation_conditions": [
+        "Returns printed 16-bit mask A001, not degree-16 full generator. Low byte sent first. CRC execution requires explicit init and final XOR."
+      ],
+      "protocol_scope": "Modbus (textbook framing)",
+      "source": {
+        "block_ids": [
+          "b01221"
+        ],
+        "pdf_pages": [
+          205
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.4 Bảo toàn dữ liệu",
+            "Kiểm soát CRC"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_205.png"
+        ]
+      },
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_crc_polynomial",
+      "intent": "ethernet_crc_polynomial",
+      "positive_aliases": {
+        "vi": [
+          "đa thức sinh CRC Ethernet"
+        ],
+        "en": [
+          "Ethernet CRC generator polynomial lookup"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "phần dư CRC15 CAN",
+          "đa thức sinh CRC CAN",
+          "kiểm tra CRC nhận được",
+          "kích thước mã FT2 DIN 19244",
+          "byte kiểm lỗi FT2",
+          "phần dư CRC",
+          "CRC phản chiếu byte",
+          "tính LRC Modbus ASCII",
+          "mặt nạ CRC Modbus in trong sách"
+        ],
+        "en": [
+          "CAN CRC15 remainder",
+          "CAN CRC generator polynomial lookup",
+          "check received CRC codeword",
+          "DIN FT2 code length tuple",
+          "DIN FT2 check byte",
+          "GF(2) CRC remainder",
+          "parameterized reflected byte CRC",
+          "Modbus ASCII LRC",
+          "Modbus reflected CRC mask lookup"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "can_crc15_remainder",
+        "can_crc_polynomial",
+        "crc_check",
+        "crc_code_8i",
+        "crc_ft2_check_byte",
+        "crc_gf2",
+        "crc_reflected_bytes",
+        "lrc_modbus",
+        "modbus_crc_polynomial"
+      ],
+      "disambiguation_conditions": [
+        "Return full generator MSB-first; not CRC32 wire computation; coverage address, length/type and data incl PAD per frame definition."
+      ],
+      "protocol_scope": "Classic Ethernet (textbook)",
+      "source": {
+        "block_ids": [
+          "b01467"
+        ],
+        "pdf_pages": [
+          244
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.4 Cấu trúc bức điện"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_244.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "crc_code_8i",
+      "intent": "crc_code_8i",
+      "positive_aliases": {
+        "vi": [
+          "kích thước mã FT2 DIN 19244"
+        ],
+        "en": [
+          "DIN FT2 code length tuple"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "phần dư CRC15 CAN",
+          "đa thức sinh CRC CAN",
+          "kiểm tra CRC nhận được",
+          "byte kiểm lỗi FT2",
+          "phần dư CRC",
+          "CRC phản chiếu byte",
+          "đa thức sinh CRC Ethernet",
+          "tính LRC Modbus ASCII",
+          "mặt nạ CRC Modbus in trong sách"
+        ],
+        "en": [
+          "CAN CRC15 remainder",
+          "CAN CRC generator polynomial lookup",
+          "check received CRC codeword",
+          "DIN FT2 check byte",
+          "GF(2) CRC remainder",
+          "parameterized reflected byte CRC",
+          "Ethernet CRC generator polynomial lookup",
+          "Modbus ASCII LRC",
+          "Modbus reflected CRC mask lookup"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data_bytes"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "can_crc15_remainder",
+        "can_crc_polynomial",
+        "crc_check",
+        "crc_ft2_check_byte",
+        "crc_gf2",
+        "crc_reflected_bytes",
+        "ethernet_crc_polynomial",
+        "lrc_modbus",
+        "modbus_crc_polynomial"
+      ],
+      "disambiguation_conditions": [
+        "DIN 19244 FT2 example; seven CRC remainder bits plus even parity, invert all eight; not generic CRC-8."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00467",
+          "b00468"
+        ],
+        "pdf_pages": [
+          90
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.4 CRC",
+            "Ví dụ minh họa"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_90.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_collision_probability",
+      "intent": "ethernet_collision_probability",
+      "positive_aliases": {
+        "vi": [
+          "xác suất xung đột tiếp theo Ethernet theo sách"
+        ],
+        "en": [
+          "textbook Ethernet repeated collision probability"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "khe chờ lớn nhất sau va chạm Ethernet",
+          "xác suất hai trạm va chạm theo BEB giới hạn"
+        ],
+        "en": [
+          "maximum Ethernet backoff slot index",
+          "capped Ethernet BEB collision probability"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "collision_number"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "ethernet_backoff_max",
+        "ethernet_collision_beb_capped"
+      ],
+      "disambiguation_conditions": [
+        "Exactly two stations, conditional on first collision, independent uniform slot choice; book recurrence valid up to i=11; separate capped BEB function for later rounds."
+      ],
+      "protocol_scope": "Classic Ethernet (textbook)",
+      "source": {
+        "block_ids": [
+          "b01476"
+        ],
+        "pdf_pages": [
+          245,
+          246
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.6 Hiệu suất đường truyền và tính năng thời gian thực"
+          ]
+        ],
+        "page_mapping": "inherited from KB; check original for disputed spans",
+        "evidence_files": [
+          "evidence_pages/pdf_245.png",
+          "evidence_pages/pdf_246.png"
+        ]
+      },
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "optical_critical_snell",
+      "intent": "optical_critical_snell",
+      "positive_aliases": {
+        "vi": [
+          "góc tới hạn theo Snell"
+        ],
+        "en": [
+          "Snell critical angle"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "góc tiếp nhận quang môi trường bất kỳ",
+          "góc tiếp nhận cáp quang trong không khí",
+          "góc phản xạ toàn phần theo bản in"
+        ],
+        "en": [
+          "general optical acceptance angle",
+          "printed optical acceptance angle in air",
+          "printed optical critical angle"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "n1",
+        "n2"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "optical_acceptance_general",
+        "optical_acceptance_printed",
+        "optical_critical_printed"
+      ],
+      "disambiguation_conditions": [
+        "General physical-law alternative (not printed equation); incidence from normal, n1>n2>0; explicitly distinguish from book."
+      ],
+      "protocol_scope": "Optical fiber",
+      "source": {
+        "block_ids": [
+          "b00694",
+          "b00695"
+        ],
+        "pdf_pages": [
+          123
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.3 Cáp quang"
+          ],
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.3 Cáp quang"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_123.png"
+        ]
+      },
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "optical_acceptance_general",
+      "intent": "optical_acceptance_general",
+      "positive_aliases": {
+        "vi": [
+          "góc tiếp nhận quang môi trường bất kỳ"
+        ],
+        "en": [
+          "general optical acceptance angle"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "góc tiếp nhận cáp quang trong không khí",
+          "góc phản xạ toàn phần theo bản in",
+          "góc tới hạn theo Snell"
+        ],
+        "en": [
+          "printed optical acceptance angle in air",
+          "printed optical critical angle",
+          "Snell critical angle"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "n1",
+        "n2",
+        "external_index"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "optical_acceptance_printed",
+        "optical_critical_printed",
+        "optical_critical_snell"
+      ],
+      "disambiguation_conditions": [
+        "General physical-law alternative to book air assumption, step-index; n1>n2>0, n0>0, ratio<=1."
+      ],
+      "protocol_scope": "Optical fiber",
+      "source": {
+        "block_ids": [
+          "b00699"
+        ],
+        "pdf_pages": [
+          123
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.1 Phương tiện truyền dẫn",
+            "3.1.3 Cáp quang"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_123.png"
+        ]
+      },
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "can_crc15_remainder",
+      "intent": "can_crc15_remainder",
+      "positive_aliases": {
+        "vi": [
+          "phần dư CRC15 CAN"
+        ],
+        "en": [
+          "CAN CRC15 remainder"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "đa thức sinh CRC CAN",
+          "kiểm tra CRC nhận được",
+          "kích thước mã FT2 DIN 19244",
+          "byte kiểm lỗi FT2",
+          "phần dư CRC",
+          "CRC phản chiếu byte",
+          "đa thức sinh CRC Ethernet",
+          "tính LRC Modbus ASCII",
+          "mặt nạ CRC Modbus in trong sách"
+        ],
+        "en": [
+          "CAN CRC generator polynomial lookup",
+          "check received CRC codeword",
+          "DIN FT2 code length tuple",
+          "DIN FT2 check byte",
+          "GF(2) CRC remainder",
+          "parameterized reflected byte CRC",
+          "Ethernet CRC generator polynomial lookup",
+          "Modbus ASCII LRC",
+          "Modbus reflected CRC mask lookup"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "can_crc_polynomial",
+        "crc_check",
+        "crc_code_8i",
+        "crc_ft2_check_byte",
+        "crc_gf2",
+        "crc_reflected_bytes",
+        "ethernet_crc_polynomial",
+        "lrc_modbus",
+        "modbus_crc_polynomial"
+      ],
+      "disambiguation_conditions": [
+        "Textbook GF(2) division with initial zero, covered SOF through data explicitly supplied. Does not infer field contents or wire stuffing."
+      ],
+      "protocol_scope": "Classical CAN",
+      "source": {
+        "block_ids": [
+          "b01063",
+          "b00461"
+        ],
+        "pdf_pages": [
+          88,
+          181
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.2 CAN",
+            "4.2.4 Cấu trúc bức điện",
+            "Khung dữ liệu / yêu cầu dữ liệu"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.4 CRC",
+            "Nguyên tắc cơ bản của phương pháp CRC"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_88.png",
+          "evidence_pages/pdf_181.png"
+        ]
+      },
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "crc_reflected_bytes",
+      "intent": "crc_reflected_bytes",
+      "positive_aliases": {
+        "vi": [
+          "CRC phản chiếu byte",
+          "CRC register"
+        ],
+        "en": [
+          "parameterized reflected byte CRC"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "phần dư CRC15 CAN",
+          "đa thức sinh CRC CAN",
+          "kiểm tra CRC nhận được",
+          "kích thước mã FT2 DIN 19244",
+          "byte kiểm lỗi FT2",
+          "phần dư CRC",
+          "đa thức sinh CRC Ethernet",
+          "tính LRC Modbus ASCII",
+          "mặt nạ CRC Modbus in trong sách"
+        ],
+        "en": [
+          "CAN CRC15 remainder",
+          "CAN CRC generator polynomial lookup",
+          "check received CRC codeword",
+          "DIN FT2 code length tuple",
+          "DIN FT2 check byte",
+          "GF(2) CRC remainder",
+          "Ethernet CRC generator polynomial lookup",
+          "Modbus ASCII LRC",
+          "Modbus reflected CRC mask lookup"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data",
+        "width",
+        "mask",
+        "initial",
+        "xorout"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "can_crc15_remainder",
+        "can_crc_polynomial",
+        "crc_check",
+        "crc_code_8i",
+        "crc_ft2_check_byte",
+        "crc_gf2",
+        "ethernet_crc_polynomial",
+        "lrc_modbus",
+        "modbus_crc_polynomial"
+      ],
+      "disambiguation_conditions": [
+        "Parameters provided by caller, not inferred from polynomial alone; reflected input/update convention. Return register in hex, not wire ordering."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b01221",
+          "b01467"
+        ],
+        "pdf_pages": [
+          205,
+          244
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.4 Bảo toàn dữ liệu",
+            "Kiểm soát CRC"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.4 Cấu trúc bức điện"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_205.png",
+          "evidence_pages/pdf_244.png"
+        ]
+      },
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "crc_ft2_check_byte",
+      "intent": "crc_ft2_check_byte",
+      "positive_aliases": {
+        "vi": [
+          "byte kiểm lỗi FT2"
+        ],
+        "en": [
+          "DIN FT2 check byte"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "phần dư CRC15 CAN",
+          "đa thức sinh CRC CAN",
+          "kiểm tra CRC nhận được",
+          "kích thước mã FT2 DIN 19244",
+          "phần dư CRC",
+          "CRC phản chiếu byte",
+          "đa thức sinh CRC Ethernet",
+          "tính LRC Modbus ASCII",
+          "mặt nạ CRC Modbus in trong sách"
+        ],
+        "en": [
+          "CAN CRC15 remainder",
+          "CAN CRC generator polynomial lookup",
+          "check received CRC codeword",
+          "DIN FT2 code length tuple",
+          "GF(2) CRC remainder",
+          "parameterized reflected byte CRC",
+          "Ethernet CRC generator polynomial lookup",
+          "Modbus ASCII LRC",
+          "Modbus reflected CRC mask lookup"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data",
+        "parity_last"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "can_crc15_remainder",
+        "can_crc_polynomial",
+        "crc_check",
+        "crc_code_8i",
+        "crc_gf2",
+        "crc_reflected_bytes",
+        "ethernet_crc_polynomial",
+        "lrc_modbus",
+        "modbus_crc_polynomial"
+      ],
+      "disambiguation_conditions": [
+        "1..15 whole bytes, CRC generator 11100101, parity placed by explicit caller selection; book does not specify parity position."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00467",
+          "b00468"
+        ],
+        "pdf_pages": [
+          90
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.4 CRC",
+            "Ví dụ minh họa"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.4 CRC",
+            "Ví dụ minh họa"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_90.png"
+        ]
+      },
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_collision_beb_capped",
+      "intent": "ethernet_collision_beb_capped",
+      "positive_aliases": {
+        "vi": [
+          "xác suất hai trạm va chạm theo BEB giới hạn"
+        ],
+        "en": [
+          "capped Ethernet BEB collision probability"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "khe chờ lớn nhất sau va chạm Ethernet",
+          "xác suất xung đột tiếp theo Ethernet theo sách"
+        ],
+        "en": [
+          "maximum Ethernet backoff slot index",
+          "textbook Ethernet repeated collision probability"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "collision_number"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "ethernet_backoff_max",
+        "ethernet_collision_probability"
+      ],
+      "disambiguation_conditions": [
+        "Two stations with independent uniform backoff; conditional on first collision, 2..16, abort after 16."
+      ],
+      "protocol_scope": "Classic Ethernet (textbook)",
+      "source": {
+        "block_ids": [
+          "b01471",
+          "b01476"
+        ],
+        "pdf_pages": [
+          244,
+          245,
+          246
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.5 Truy nhập bus"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.8 Ethernet",
+            "4.8.6 Hiệu suất đường truyền và tính năng thời gian thực"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_244.png",
+          "evidence_pages/pdf_245.png",
+          "evidence_pages/pdf_246.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "profibus_fdl_bytes",
+      "intent": "profibus_fdl_bytes",
+      "positive_aliases": {
+        "vi": [
+          "độ dài khung FDL PROFIBUS SD1 SD2 SD3 SD4"
+        ],
+        "en": [
+          "PROFIBUS FDL frame size by SD type"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "chiều dài MAC frame Ethernet",
+          "số byte PAD Ethernet",
+          "độ dài HDLC trước nhồi bit"
+        ],
+        "en": [
+          "untagged Ethernet MAC frame length",
+          "Ethernet padding length",
+          "unstuffed HDLC frame length"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "sd",
+        "payload_bytes"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "ethernet_frame",
+        "ethernet_padding",
+        "hdlc_frame_unstuffed"
+      ],
+      "disambiguation_conditions": [
+        "SD type explicit; SD2 payload 1..246, SD3 exactly 8, SD1/SD4 zero."
+      ],
+      "protocol_scope": "PROFIBUS FDL",
+      "source": {
+        "block_ids": [
+          "b00908",
+          "b00910",
+          "b00912",
+          "b00914",
+          "b00917"
+        ],
+        "pdf_pages": [
+          157
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.5 Cấu trúc bức điện"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.5 Cấu trúc bức điện"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.5 Cấu trúc bức điện"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.5 Cấu trúc bức điện"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.1 PROFIBUS",
+            "4.1.5 Cấu trúc bức điện"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_157.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ff_physical_bytes",
+      "intent": "ff_physical_bytes",
+      "positive_aliases": {
+        "vi": [
+          "độ dài khung vật lý FF từ DLL"
+        ],
+        "en": [
+          "Foundation Fieldbus physical frame length"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "chiều dài khung DLL Foundation Fieldbus"
+        ],
+        "en": [
+          "Foundation Fieldbus DLL frame length"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "dll_bytes",
+        "preamble_bytes"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "ff_dll_bytes"
+      ],
+      "disambiguation_conditions": [
+        "Explicit confirmed DLL length, preamble >=1, one byte each delimiter; not inference from contradictory physical figure range."
+      ],
+      "protocol_scope": "Foundation Fieldbus",
+      "source": {
+        "block_ids": [
+          "b01388",
+          "b01390"
+        ],
+        "pdf_pages": [
+          232,
+          233
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.4 Cấu trúc bức điện"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.7 Foundation Fieldbus",
+            "4.7.4 Cấu trúc bức điện"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_232.png",
+          "evidence_pages/pdf_233.png"
+        ]
+      },
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "csma_cd_min_bits",
+      "intent": "csma_cd_min_bits",
+      "positive_aliases": {
+        "vi": [
+          "số bit khung tối thiểu CSMA/CD"
+        ],
+        "en": [
+          "strict minimum CSMA/CD frame bits"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "kiểm tra tránh xung đột từng bit",
+          "cận chiều dài CSMA/CA từng bit",
+          "kiểm tra phát hiện xung đột",
+          "cận chiều dài CSMA/CD"
+        ],
+        "en": [
+          "textbook bitwise CSMA/CA timing condition",
+          "exclusive bitwise CSMA/CA distance bound",
+          "CSMA/CD collision detection condition",
+          "exclusive CSMA/CD distance bound"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "rate",
+        "length",
+        "speed"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "csma_ca",
+        "csma_ca_max_length_bound",
+        "csma_cd",
+        "csma_cd_max_length_bound"
+      ],
+      "disambiguation_conditions": [
+        "Strict inequality as printed; no additional repeater delay; minimum integral frame length, not Ethernet standard minimum."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00388",
+          "b00390"
+        ],
+        "pdf_pages": [
+          79
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.5 Truy nhập bus",
+            "2.5.5 CSMA/CD",
+            "Điều kiện ràng buộc"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.5 Truy nhập bus",
+            "2.5.5 CSMA/CD",
+            "Điều kiện ràng buộc"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_79.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "csma_cd_max_length_bound",
+      "intent": "csma_cd_max_length_bound",
+      "positive_aliases": {
+        "vi": [
+          "cận chiều dài CSMA/CD"
+        ],
+        "en": [
+          "exclusive CSMA/CD distance bound"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "kiểm tra tránh xung đột từng bit",
+          "cận chiều dài CSMA/CA từng bit",
+          "kiểm tra phát hiện xung đột",
+          "số bit khung tối thiểu CSMA/CD"
+        ],
+        "en": [
+          "textbook bitwise CSMA/CA timing condition",
+          "exclusive bitwise CSMA/CA distance bound",
+          "CSMA/CD collision detection condition",
+          "strict minimum CSMA/CD frame bits"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "frame",
+        "rate",
+        "speed"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "csma_ca",
+        "csma_ca_max_length_bound",
+        "csma_cd",
+        "csma_cd_min_bits"
+      ],
+      "disambiguation_conditions": [
+        "Returns exclusive upper bound, not inclusive maximum; no repeater delay."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00388",
+          "b00390"
+        ],
+        "pdf_pages": [
+          79
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.5 Truy nhập bus",
+            "2.5.5 CSMA/CD",
+            "Điều kiện ràng buộc"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.5 Truy nhập bus",
+            "2.5.5 CSMA/CD",
+            "Điều kiện ràng buộc"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_79.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "csma_ca_max_length_bound",
+      "intent": "csma_ca_max_length_bound",
+      "positive_aliases": {
+        "vi": [
+          "cận chiều dài CSMA/CA từng bit"
+        ],
+        "en": [
+          "exclusive bitwise CSMA/CA distance bound"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "kiểm tra tránh xung đột từng bit",
+          "kiểm tra phát hiện xung đột",
+          "cận chiều dài CSMA/CD",
+          "số bit khung tối thiểu CSMA/CD"
+        ],
+        "en": [
+          "textbook bitwise CSMA/CA timing condition",
+          "CSMA/CD collision detection condition",
+          "exclusive CSMA/CD distance bound",
+          "strict minimum CSMA/CD frame bits"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "rate",
+        "speed"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "csma_ca",
+        "csma_cd",
+        "csma_cd_max_length_bound",
+        "csma_cd_min_bits"
+      ],
+      "disambiguation_conditions": [
+        "Exclusive bound, book bitwise arbitration model, no repeater delay."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00400",
+          "b00401",
+          "b00402"
+        ],
+        "pdf_pages": [
+          81
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.5 Truy nhập bus",
+            "2.5.6 CSMA/CA",
+            "Điều kiện ràng buộc"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.5 Truy nhập bus",
+            "2.5.6 CSMA/CA",
+            "Điều kiện ràng buộc"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.5 Truy nhập bus",
+            "2.5.6 CSMA/CA",
+            "Điều kiện ràng buộc"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_81.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "modbus_ascii_wire_bits",
+      "intent": "modbus_ascii_wire_bits",
+      "positive_aliases": {
+        "vi": [
+          "số bit trên dây khung ASCII"
+        ],
+        "en": [
+          "Modbus ASCII wire bits"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số ký tự khung ASCII",
+          "số byte khung RTU",
+          "số bit trên dây khung RTU",
+          "khoảng yên lặng Modbus RTU",
+          "số bit ký tự UART"
+        ],
+        "en": [
+          "Modbus ASCII message character count",
+          "Modbus RTU message byte count",
+          "Modbus RTU wire bits",
+          "Modbus RTU minimum silent interval",
+          "UART character length in bits"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data_bytes"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "modbus_ascii_chars",
+        "modbus_rtu_bytes",
+        "modbus_rtu_wire_bits",
+        "modbus_silence",
+        "uart_length"
+      ],
+      "disambiguation_conditions": [
+        "7 data bits, start and either parity+1 stop or 2 stops; excludes idle gaps."
+      ],
+      "protocol_scope": "Modbus (textbook framing)",
+      "source": {
+        "block_ids": [
+          "b01176",
+          "b01177",
+          "b01191"
+        ],
+        "pdf_pages": [
+          200,
+          201
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.2 Chế độ truyền",
+            "Chế độ ASCII"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.2 Chế độ truyền",
+            "Chế độ ASCII"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.3 Cấu trúc bức điện",
+            "Khung ASCII"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_200.png",
+          "evidence_pages/pdf_201.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "modbus_rtu_wire_bits",
+      "intent": "modbus_rtu_wire_bits",
+      "positive_aliases": {
+        "vi": [
+          "số bit trên dây khung RTU"
+        ],
+        "en": [
+          "Modbus RTU wire bits"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số ký tự khung ASCII",
+          "số bit trên dây khung ASCII",
+          "số byte khung RTU",
+          "khoảng yên lặng Modbus RTU",
+          "số bit ký tự UART"
+        ],
+        "en": [
+          "Modbus ASCII message character count",
+          "Modbus ASCII wire bits",
+          "Modbus RTU message byte count",
+          "Modbus RTU minimum silent interval",
+          "UART character length in bits"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data_bytes"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "modbus_ascii_chars",
+        "modbus_ascii_wire_bits",
+        "modbus_rtu_bytes",
+        "modbus_silence",
+        "uart_length"
+      ],
+      "disambiguation_conditions": [
+        "8 data bits, start and either parity+1 stop or 2 stops; excludes idle gaps."
+      ],
+      "protocol_scope": "Modbus (textbook framing)",
+      "source": {
+        "block_ids": [
+          "b01182",
+          "b01198"
+        ],
+        "pdf_pages": [
+          200,
+          202
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.2 Chế độ truyền",
+            "Chế độ RTU"
+          ],
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.4 Modbus",
+            "4.4.3 Cấu trúc bức điện",
+            "Khung RTU"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_200.png",
+          "evidence_pages/pdf_202.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "parity_2d_syndrome",
+      "intent": "parity_2d_syndrome",
+      "positive_aliases": {
+        "vi": [
+          "hàng cột parity sai",
+          "syndrome hai chiều"
+        ],
+        "en": [
+          "two-dimensional parity syndrome"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số lỗi chắc chắn phát hiện",
+          "khoảng cách Hamming hai từ mã",
+          "lập ma trận parity hai chiều",
+          "số bit khối parity hai chiều",
+          "bit chẵn lẻ chẵn",
+          "bit chẵn lẻ lẻ"
+        ],
+        "en": [
+          "guaranteed detectable errors",
+          "Hamming distance of equal length words",
+          "two-dimensional even parity encoding",
+          "two-dimensional parity block size",
+          "even parity bit",
+          "odd parity bit"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "rows"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "detectable_errors",
+        "hamming_distance",
+        "parity_2d",
+        "parity_2d_size",
+        "parity_even",
+        "parity_odd"
+      ],
+      "disambiguation_conditions": [
+        "Received rectangular matrix including parity row/col; even parity; syndrome does not prove number of errors."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00445",
+          "b00446"
+        ],
+        "pdf_pages": [
+          86
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.3 Bit chẵn lẻ 2 chiều"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.3 Bit chẵn lẻ 2 chiều"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_86.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "rs485_max_devices",
+      "intent": "rs485_max_devices",
+      "positive_aliases": {
+        "vi": [
+          "số thiết bị tối đa theo tải đơn vị"
+        ],
+        "en": [
+          "RS-485 load-only maximum device count"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tổng dòng tiêu hao đoạn MBP",
+          "số trạm tối đa theo dòng MBP",
+          "tổng tải đơn vị RS-485"
+        ],
+        "en": [
+          "MBP segment current budget",
+          "MBP current-only station count bound",
+          "total RS-485 unit loads"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "limit",
+        "per_device"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "mbp_current",
+        "mbp_station_current_bound",
+        "rs485_load"
+      ],
+      "disambiguation_conditions": [
+        "Load-only bound; does not guarantee speed/distance or other constraints."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00598",
+          "b00602"
+        ],
+        "pdf_pages": [
+          108,
+          109
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Số trạm tham gia"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Tốc độ truyền tải và chiều dài dây dẫn"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_108.png",
+          "evidence_pages/pdf_109.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "mbp_station_current_bound",
+      "intent": "mbp_station_current_bound",
+      "positive_aliases": {
+        "vi": [
+          "số trạm tối đa theo dòng MBP"
+        ],
+        "en": [
+          "MBP current-only station count bound"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "tổng dòng tiêu hao đoạn MBP",
+          "tổng tải đơn vị RS-485",
+          "số thiết bị tối đa theo tải đơn vị"
+        ],
+        "en": [
+          "MBP segment current budget",
+          "total RS-485 unit loads",
+          "RS-485 load-only maximum device count"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "limit",
+        "reserve",
+        "per_station"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "mbp_current",
+        "rs485_load",
+        "rs485_max_devices"
+      ],
+      "disambiguation_conditions": [
+        "Electrical current-only bound; enforce separate segment and source safety limits."
+      ],
+      "protocol_scope": "MBP",
+      "source": {
+        "block_ids": [
+          "b00637",
+          "b00638"
+        ],
+        "pdf_pages": [
+          114
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.5 MBP (IEC 1158-2)"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_114.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "common_mode_average",
+      "intent": "common_mode_average",
+      "positive_aliases": {
+        "vi": [
+          "điện áp chung trung bình hai dây"
+        ],
+        "en": [
+          "mean of two conductor voltages"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "điện áp chế độ chung từ điện áp lệch",
+          "điện áp vi sai A trừ B",
+          "trở tương đương chặn đầu cuối",
+          "dòng qua điện trở đầu cuối"
+        ],
+        "en": [
+          "receiver common-mode voltage from offsets",
+          "signed differential voltage A minus B",
+          "equivalent parallel termination resistance",
+          "current through termination resistance"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "va",
+        "vb"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "common_mode",
+        "differential_voltage",
+        "parallel_termination",
+        "termination_current"
+      ],
+      "disambiguation_conditions": [
+        "Both line potentials referenced to the same ground, include effects exactly once."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00541"
+        ],
+        "pdf_pages": [
+          99
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.1 Phương thức truyền dẫn tín hiệu",
+            "Truyền dẫn chênh lệch đối xứng"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_99.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "differential_voltage",
+      "intent": "differential_voltage",
+      "positive_aliases": {
+        "vi": [
+          "điện áp vi sai A trừ B"
+        ],
+        "en": [
+          "signed differential voltage A minus B"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "điện áp chế độ chung từ điện áp lệch",
+          "điện áp chung trung bình hai dây",
+          "trở tương đương chặn đầu cuối",
+          "dòng qua điện trở đầu cuối"
+        ],
+        "en": [
+          "receiver common-mode voltage from offsets",
+          "mean of two conductor voltages",
+          "equivalent parallel termination resistance",
+          "current through termination resistance"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "va",
+        "vb"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "common_mode",
+        "common_mode_average",
+        "parallel_termination",
+        "termination_current"
+      ],
+      "disambiguation_conditions": [
+        "Use A minus B convention; do not infer bit state without protocol polarity."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00536",
+          "b00541"
+        ],
+        "pdf_pages": [
+          99
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.1 Phương thức truyền dẫn tín hiệu",
+            "Truyền dẫn chênh lệch đối xứng"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.1 Phương thức truyền dẫn tín hiệu",
+            "Truyền dẫn chênh lệch đối xứng"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_99.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "termination_current",
+      "intent": "termination_current",
+      "positive_aliases": {
+        "vi": [
+          "dòng qua điện trở đầu cuối"
+        ],
+        "en": [
+          "current through termination resistance"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "điện áp chế độ chung từ điện áp lệch",
+          "điện áp chung trung bình hai dây",
+          "điện áp vi sai A trừ B",
+          "trở tương đương chặn đầu cuối"
+        ],
+        "en": [
+          "receiver common-mode voltage from offsets",
+          "mean of two conductor voltages",
+          "signed differential voltage A minus B",
+          "equivalent parallel termination resistance"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "voltage",
+        "resistance"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "common_mode",
+        "common_mode_average",
+        "differential_voltage",
+        "parallel_termination"
+      ],
+      "disambiguation_conditions": [
+        "Resistive termination, explicit equivalent resistance."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00598"
+        ],
+        "pdf_pages": [
+          108
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.8 Kỹ thuật truyền dẫn",
+            "2.8.4 RS-485",
+            "Số trạm tham gia"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_108.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "router_addresses",
+      "intent": "router_addresses",
+      "positive_aliases": {
+        "vi": [
+          "số địa chỉ router theo số mạng nối"
+        ],
+        "en": [
+          "router address count per connected network"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số tổ hợp địa chỉ",
+          "đổi lượng thông tin theo quy ước sách",
+          "chiều dài sau mã hóa 4B5B",
+          "số bit tối thiểu biểu diễn N trạng thái"
+        ],
+        "en": [
+          "binary address space size",
+          "textbook binary information quantity conversion",
+          "4B5B encoded length",
+          "minimum fixed-width bits for states"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "networks"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "address_space",
+        "book_information_bits",
+        "encoding_4b5b",
+        "minimum_bits_for_symbols"
+      ],
+      "disambiguation_conditions": [
+        "Book simple model, one address per connected network; not modern subinterface enumeration."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00823"
+        ],
+        "pdf_pages": [
+          144
+        ],
+        "heading_paths": [
+          [
+            "Chương 3: Các thành phần hệ thống mạng",
+            "3.4 Thiết bị liên kết mạng",
+            "3.4.3 Router"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_144.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "hdlc_frame_unstuffed",
+      "intent": "hdlc_frame_unstuffed",
+      "positive_aliases": {
+        "vi": [
+          "độ dài HDLC trước nhồi bit"
+        ],
+        "en": [
+          "unstuffed HDLC frame length"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "chiều dài MAC frame Ethernet",
+          "số byte PAD Ethernet",
+          "độ dài khung FDL PROFIBUS SD1 SD2 SD3 SD4"
+        ],
+        "en": [
+          "untagged Ethernet MAC frame length",
+          "Ethernet padding length",
+          "PROFIBUS FDL frame size by SD type"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "address_bits",
+        "data_bits",
+        "fcs_bits"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "ethernet_frame",
+        "ethernet_padding",
+        "profibus_fdl_bytes"
+      ],
+      "disambiguation_conditions": [
+        "Includes both flags; before stuffing; no shared-flag assumption; address width 8/16, FCS 16/32."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00226",
+          "b00227"
+        ],
+        "pdf_pages": [
+          51
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.4 Kiến trúc giao thức",
+            "2.4.2 Giao thức",
+            "Giao thức HDLC"
+          ],
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.4 Kiến trúc giao thức",
+            "2.4.2 Giao thức",
+            "Giao thức HDLC"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_51.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "destuff_ones",
+      "intent": "destuff_ones",
+      "positive_aliases": {
+        "vi": [
+          "giải nhồi bit sau dãy 1"
+        ],
+        "en": [
+          "remove zeros after consecutive ones"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số bit khung dữ liệu CAN trước nhồi",
+          "giải nhồi bit CAN",
+          "nhồi bit CAN",
+          "nhồi bit sau chuỗi bit 1"
+        ],
+        "en": [
+          "classical CAN unstuffed data frame length",
+          "classical CAN bit destuffing",
+          "classical CAN bit stuffing",
+          "insert zero after consecutive ones"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data",
+        "threshold"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "can_frame_unstuffed",
+        "destuff_can",
+        "stuff_can",
+        "stuff_ones"
+      ],
+      "disambiguation_conditions": [
+        "Payload region only, not flags; missing or invalid stuffed bit rejected."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00472"
+        ],
+        "pdf_pages": [
+          90
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.6 Bảo toàn dữ liệu",
+            "2.6.5 Nhồi bit (Bit Stuffing)"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_90.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "destuff_can",
+      "intent": "destuff_can",
+      "positive_aliases": {
+        "vi": [
+          "giải nhồi bit CAN"
+        ],
+        "en": [
+          "classical CAN bit destuffing"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số bit khung dữ liệu CAN trước nhồi",
+          "giải nhồi bit sau dãy 1",
+          "nhồi bit CAN",
+          "nhồi bit sau chuỗi bit 1"
+        ],
+        "en": [
+          "classical CAN unstuffed data frame length",
+          "remove zeros after consecutive ones",
+          "classical CAN bit stuffing",
+          "insert zero after consecutive ones"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "data"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "can_frame_unstuffed",
+        "destuff_ones",
+        "stuff_can",
+        "stuff_ones"
+      ],
+      "disambiguation_conditions": [
+        "Only stuffed region explicitly supplied; missing or invalid complementary bit rejected."
+      ],
+      "protocol_scope": "Classical CAN",
+      "source": {
+        "block_ids": [
+          "b01086"
+        ],
+        "pdf_pages": [
+          184
+        ],
+        "heading_paths": [
+          [
+            "Chương 4: Các hệ thống bus tiêu biểu",
+            "4.2 CAN",
+            "4.2.6 Bảo toàn dữ liệu"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_184.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "minimum_bits_for_symbols",
+      "intent": "minimum_bits_for_symbols",
+      "positive_aliases": {
+        "vi": [
+          "số bit tối thiểu biểu diễn N trạng thái"
+        ],
+        "en": [
+          "minimum fixed-width bits for states"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số tổ hợp địa chỉ",
+          "đổi lượng thông tin theo quy ước sách",
+          "chiều dài sau mã hóa 4B5B",
+          "số địa chỉ router theo số mạng nối"
+        ],
+        "en": [
+          "binary address space size",
+          "textbook binary information quantity conversion",
+          "4B5B encoded length",
+          "router address count per connected network"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "symbols"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "address_space",
+        "book_information_bits",
+        "encoding_4b5b",
+        "router_addresses"
+      ],
+      "disambiguation_conditions": [
+        "Fixed-width binary code, N>=2; not Shannon entropy."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00069"
+        ],
+        "pdf_pages": [
+          27,
+          28
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.1 Các khái niệm cơ bản",
+            "2.1.1 Thông tin, dữ liệu và tín hiệu",
+            "Lượng thông tin"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_27.png",
+          "evidence_pages/pdf_28.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "book_information_bits",
+      "intent": "book_information_bits",
+      "positive_aliases": {
+        "vi": [
+          "đổi lượng thông tin theo quy ước sách"
+        ],
+        "en": [
+          "textbook binary information quantity conversion"
+        ]
+      },
+      "negative_aliases": {
+        "vi": [
+          "số tổ hợp địa chỉ",
+          "chiều dài sau mã hóa 4B5B",
+          "số bit tối thiểu biểu diễn N trạng thái",
+          "số địa chỉ router theo số mạng nối"
+        ],
+        "en": [
+          "binary address space size",
+          "4B5B encoded length",
+          "minimum fixed-width bits for states",
+          "router address count per connected network"
+        ]
+      },
+      "negative_alias_policy": "contrastive target hints, NOT hard veto on token presence; distractors may coexist",
+      "required_slots": [
+        "quantity",
+        "power"
+      ],
+      "optional_slots": [],
+      "confusable_formula_ids": [
+        "address_space",
+        "encoding_4b5b",
+        "minimum_bits_for_symbols",
+        "router_addresses"
+      ],
+      "disambiguation_conditions": [
+        "Only book convention for information amount kbit/Mbit/Gbit, NOT line rate; power=0..3."
+      ],
+      "protocol_scope": "generic / see applicability",
+      "source": {
+        "block_ids": [
+          "b00069"
+        ],
+        "pdf_pages": [
+          27,
+          28
+        ],
+        "heading_paths": [
+          [
+            "Chương 2: Cơ sở kỹ thuật",
+            "2.1 Các khái niệm cơ bản",
+            "2.1.1 Thông tin, dữ liệu và tín hiệu",
+            "Lượng thông tin"
+          ]
+        ],
+        "evidence_files": [
+          "evidence_pages/pdf_27.png",
+          "evidence_pages/pdf_28.png"
+        ]
+      },
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    }
+  ]
+}

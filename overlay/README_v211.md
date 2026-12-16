@@ -1,0 +1,15 @@
+# AI4Industry v2.10.1 — Advanced Knowledge & CALC
+
+Independent experiment on top of unchanged v2.10/v2.9. Do NOT overwrite the active v2.10 benchmark. No new training or dependencies.
+
+## Contents and design
+- `advanced_formula_kb.json`: 34 typed quantities, 11 scopes, 21 source-anchored relations; 14 invertible. Some are reformulations of existing v2.9 knowledge, not new textbook equations. All source pages are 1-indexed PDF pages. `build_kb211.py` is the offline source-authoring script (requires supplied PDF at /mnt/data); runtime does not read the PDF.
+- `calc_v211.py`: exact Fraction arithmetic, dimensional checks (count dimensions are semantically differentiated on input), bounded closure of registered relations and structural algebraic inversion when unknown occurs once. No eval, no guessing roots, no nearest option. Explicit scope and seven natural-language patterns; ambiguous/unsupported -> baseline. Supports one explicitly defined zero-after-N-ones stuffing algorithm (not generic CAN stuffing). The 21 relations include CD/CA strict upper bounds (not inclusive maxima), BER, residual errors, MTBF, AS-i, padding, Hamming, propagation and bit rate. Rounding/irrational results and broader language patterns not fully supported. Existing v2.10 Nyquist/Shannon, etc., and FTReady CRC/parity/LRC stay intact.
+- `v211_overlay.py`: v211_knowledge (no new inference optimization), v211_balanced (same flags as v210_balanced), v211_shadow (log new solver but don't use its answer). Older variants supported. New graph runs only if v2.9/v2.10 knowledge returns unsupported. If old path found ambiguity/conflict/answer, don't override it. The original v210 files are copied byte-for-byte. Protocol includes new source hashes.
+- `formula_inventory.json`: 79 OCR candidates from previous scan, not an exhaustive equation catalog; do not execute unverified entries. Optical critical-angle expression printed in PDF p123 needs manual reconciliation with optics/angle definition; excluded. Full textbook coverage not achieved.
+- `test_v211.py`: 51 new CPU tests. `test_v29.py` 26, `test_v210.py` 21, `test_integration.py` 4 all passed on handoff CompetitionReady. `v211_cpu_audit.json`: post-freeze regression audit on ExamSim170: 14/14 old fast-path hits correct, 0 added hits, 0 regressions. This is NOT a GPU measurement or independent holdout; the new parser remains conservative. No benchmark question/gold was used for source formulation; audit run after code frozen.
+
+## Run
+Use accompanying Colab notebook. Same Drive files as v2.10. Default variant v211_knowledge; change to v211_balanced only after baseline v2.10 speed results analyzed. CPU mode (no GPU) runs the parser, tests and deterministic audit without model load. No need to run a second GPU benchmark immediately if audit shows 0 added hits. Actual FTReady Drive integration must pass notebook hook check; local testing used handoff runtime.
+
+The new benchmark output has a separate RUN_NAME and directory. Never overwrite or resume a v2.10 run using changed source hashes. Retain v2.9 frozen backup.

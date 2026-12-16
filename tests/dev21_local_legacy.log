@@ -1,0 +1,16 @@
+test_assist_one_prompt (__main__.TextReasoning.test_assist_one_prompt) ... ok
+test_diagram_asset_required (__main__.TextReasoning.test_diagram_asset_required) ... ok
+test_graph_scope_and_conditions (__main__.TextReasoning.test_graph_scope_and_conditions) ... ok
+test_index (__main__.TextReasoning.test_index) ... ok
+test_no_source_no_inference (__main__.TextReasoning.test_no_source_no_inference) ... ok
+test_retrieval_and_permutation (__main__.TextReasoning.test_retrieval_and_permutation) ... ok
+test_service_isolation (__main__.TextReasoning.test_service_isolation) ... ok
+test_source_retrieval_sweep (__main__.TextReasoning.test_source_retrieval_sweep) ... ok
+test_table_flags_and_blank (__main__.TextReasoning.test_table_flags_and_blank) ... ok
+test_typed_option_three_states (__main__.TextReasoning.test_typed_option_three_states) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.593s
+
+OK
+DEV2_SOURCE_SWEEP {"records": 57, "retrieved_target_top4": 57, "any_evidence": 57, "p50_ms": 3.355, "p95_ms": 7.986, "scope": "source-led retrieval fixture, not independent QA accuracy"}

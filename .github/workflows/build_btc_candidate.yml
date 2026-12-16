@@ -1,0 +1,64 @@
+name: Build BTC6 robust clipboard candidate
+on:
+  workflow_dispatch:
+    inputs:
+      publish_candidate:
+        description: Push new candidate tag for GPU validation (not competition promotion)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      IMAGE: garnacho29s6/ai4industry:v226-final-btc6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc
+          docker system prune -af
+          df -h
+      - name: Verify candidate sources
+        run: |
+          python3 deploy_final/verify_frozen_source.py
+          python3 deploy_final/verify_final.py
+          python3 tests/test_btc6_formats.py
+          node --check image_app/web/app.js
+          node tests/check_ui_btc.js
+      - name: Build candidate on released digest, including native CPU gate
+        run: docker buildx build --platform linux/amd64 --load -f deploy_final/Dockerfile.btc -t "$IMAGE" .
+      - name: Verify offline assets
+        run: docker run --rm --network none --entrypoint python "$IMAGE" /app/runtime/verify_assets.py
+      - name: Publish candidate tag only
+        if: inputs.publish_candidate
+        env:
+          USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+          TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          printf '%s' "$TOKEN" | docker login -u "$USERNAME" --password-stdin
+          set -o pipefail
+          docker push "$IMAGE" 2>&1 | tee /tmp/btc6-push.log
+          DIGEST=$(sed -nE 's/.*digest: (sha256:[0-9a-f]{64}).*/\1/p' /tmp/btc6-push.log | tail -1)
+          [[ "$DIGEST" =~ ^sha256:[0-9a-f]{64}$ ]]
+          REF="${IMAGE%:*}@$DIGEST"
+          docker logout
+          EMPTY_CONFIG=$(mktemp -d)
+          DOCKER_CONFIG="$EMPTY_CONFIG" docker manifest inspect "$REF" > btc6-registry-manifest.json
+          rm -rf "$EMPTY_CONFIG"
+          python3 deploy_final/render_btc_compose.py --image "$REF"
+          docker compose -f docker-compose.btc6.pull.yml config --quiet
+          printf '%s\n' "$REF" > btc6-image-digest.txt
+          printf 'Candidate image: `%s`\n' "$REF" >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload pull-only candidate deployment
+        if: inputs.publish_candidate
+        uses: actions/upload-artifact@v4
+        with:
+          name: btc6-pull-only-compose
+          path: |
+            docker-compose.btc6.pull.yml
+            btc6-image-digest.txt
+            btc6-registry-manifest.json
+          if-no-files-found: error

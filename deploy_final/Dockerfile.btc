@@ -1,0 +1,9 @@
+# syntax=docker/dockerfile:1
+# Thin input-only candidate; original FINAL remains immutable.
+FROM garnacho29s6/ai4industry@sha256:5439432961cc91a853ea9ead034eed9496b5d523d1ce1fac2f64af07753b8ef8
+COPY overlay/sample_parser.py overlay/production_manifest.json /app/overlay/
+COPY image_app/service.py /app/image_app/service.py
+COPY image_app/web/index.html image_app/web/app.js image_app/web/style.css /app/image_app/web/
+# Same model, dependencies, offline assets, startup command, healthcheck and env.
+RUN --network=none python -c 'from release_v215 import check_overlay; print("OVERLAY PASS",len(check_overlay()))' && python -m py_compile /app/overlay/sample_parser.py /app/image_app/service.py
+RUN --network=none --mount=type=bind,source=tests/btc_native_gate.py,target=/tmp/btc_native_gate.py python /tmp/btc_native_gate.py

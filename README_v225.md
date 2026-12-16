@@ -1,0 +1,7 @@
+# v225 — scoped source taxonomy + production smoke
+Base: v224, same pinned FTReady + FT3 epoch 2, NF4-FP16, profile v215_balanced, port 9010. No runtime/checkpoint edits.
+
+- `fieldbus_v225.py`: scoped affirmative classification of named systems in the union of fieldbus and sensor/actuator bus, based on textbook section 1.3, PDF pages 21 and 23 (printed 6 and 8). Known names only; unknown names, other standards, negation, duplicated options or all-correct lists fall back to the existing core. The previous solver takes precedence. `official-sample-02` motivated this rule; this is development-set-driven, not independent evaluation. No question ID, option-label answer key or evaluation file in production code.
+- `deploy/smoke.py`: test HTTP readiness, assets, invalid request isolation, SC/MA/TF and optional external JSONL. Score canonical_answer, validate display consistency. Full report saved on host. `solver_rule` field added to API trace for observing deterministic path.
+- Offline scan: 1/262 targeted inputs matches the new rule (official sample 02 -> A,B,C); 0/600 original Bank600 inputs match. This is rule coverage, not GPU inference or measured accuracy. Verify real image before submission. No guarantee of improvement on unseen exam, no change to the two remaining Wrong92 invalids.
+- Build and publish per deploy/README.md. Always build a new tag/context; never overwrite an old image or mix old result identities. Official10 JSONL and smoke client may be kept outside Docker; do not copy them into the image.

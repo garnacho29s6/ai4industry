@@ -1,0 +1,117 @@
+{
+  "version": "v2.26-final-rc52-hotfix1",
+  "freeze_date": "2026-12-15",
+  "tested_source_sha256": "84839eed7149e3dad0069f31873491b23c341cdf9c74778f4c685ac99b72937f",
+  "targeted_gpu_report_sha256": "d6143ccb4d7cd4b8f99053ad4fcf4c225a2955b35ed7c669b176881b176299ec",
+  "base": "garnacho29s6/ai4industry@sha256:0a0903284d0c22f2d44bade0545d45b1d45ce528637166ac699e273d61a82af0",
+  "gpu": "Tesla T4, 580.82.07, 15360 MiB",
+  "targeted_gate_pass": true,
+  "exit_status_report": {
+    "exit_status": 0,
+    "summary_exists": true
+  },
+  "release_promotion": false,
+  "live_http_count": 8,
+  "fast_path_correct": 6,
+  "fast_path_n": 6,
+  "rescues": 3,
+  "correct_controls": 2,
+  "fallback_wrong": 2,
+  "regressions_in_targeted_cases": 0,
+  "calc_fast_p50_ms": 14.212700000371115,
+  "parameter_budget": {
+    "checkpoint_budget_pass": true,
+    "limit": 7000000000,
+    "components": {
+      "generator_including_vision": {
+        "directory": "generator",
+        "tensor_count": 738,
+        "stored_elements": 4659865088,
+        "floating_elements": 4659865088,
+        "shards": [
+          "model.safetensors-00001-of-00002.safetensors",
+          "model.safetensors-00002-of-00002.safetensors"
+        ]
+      },
+      "embedding": {
+        "directory": "encoder",
+        "tensor_count": 200,
+        "stored_elements": 117654272,
+        "floating_elements": 117653760,
+        "shards": [
+          "model.safetensors"
+        ]
+      },
+      "lora": {
+        "directory": "epoch_2",
+        "tensor_count": 496,
+        "stored_elements": 32464896,
+        "floating_elements": 32464896,
+        "shards": [
+          "adapter_model.safetensors"
+        ]
+      }
+    },
+    "errors": [],
+    "server_ocr_included": false,
+    "scope": "Server only; account separately for client OCR if contest rules include it",
+    "tii": {
+      "path": "tii/weights_v2.json.gz",
+      "sha256": "4c7d103e4b50f15e485bbe450baacf47c698a965296a3d563cbd9c0d63054989",
+      "numeric_elements": 20500,
+      "reserved_elements": 2866496,
+      "method": "gzip JSON conservative file-bit reserve"
+    },
+    "budgeted_elements": 4812850752,
+    "remaining": 2187149248
+  },
+  "gpu_process_peak": {
+    "cuda": true,
+    "allocated_bytes": 3912395776,
+    "reserved_bytes": 4976541696,
+    "peak_allocated_bytes": 4326016512,
+    "peak_reserved_bytes": 4976541696,
+    "scope": "PyTorch process since startup, excludes external allocations"
+  },
+  "historical_dev5_full_live": {
+    "ExamSim170": [
+      169,
+      170
+    ],
+    "HardBench100": [
+      81,
+      100
+    ],
+    "SampleLike30": [
+      29,
+      30
+    ]
+  },
+  "conditional_aggregate_not_full_live": {
+    "ExamSim170": [
+      169,
+      170
+    ],
+    "HardBench100": [
+      83,
+      100
+    ],
+    "SampleLike30": [
+      30,
+      30
+    ],
+    "total": [
+      282,
+      300
+    ]
+  },
+  "production_default": "shadow",
+  "opt_in_profile": "trial",
+  "qa_endpoints": false,
+  "qa_gc_freeze": false,
+  "full_live_hotfix_benchmark": false,
+  "independent_holdout": false,
+  "a30_certified": false,
+  "docker_built_in_packaging_environment": false,
+  "source_scope": "full application/overlay/deployment source; FTReady runtime and weights inherited from pinned base"
+}

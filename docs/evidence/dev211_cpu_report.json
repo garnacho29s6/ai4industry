@@ -1,0 +1,307 @@
+{
+  "scope": "CPU evidence with simulated matched blocks, no model prediction",
+  "text_tests": {
+    "pass": 25,
+    "new": 9
+  },
+  "guard_test_methods": 4,
+  "guard_mutations": 450,
+  "guard_wrong": 0,
+  "eligible_relation_hits": 44,
+  "table_coordinates": 705,
+  "cases": [
+    {
+      "id": "dev2-text-01",
+      "old_chars": 887,
+      "new_chars": 887,
+      "packet_equal": true,
+      "new_evidence_ids": {
+        "A": [
+          "edge_rule_015",
+          "edge_rule_016",
+          "b00586_r7_c2",
+          "b00586_r7_c3"
+        ],
+        "B": [
+          "edge_rule_015",
+          "edge_rule_016",
+          "b00586_r7_c2",
+          "b00586_r7_c3"
+        ],
+        "C": [
+          "edge_rule_015",
+          "edge_rule_016",
+          "b00586_r7_c2",
+          "b00586_r7_c3"
+        ],
+        "D": [
+          "edge_rule_015",
+          "edge_rule_016",
+          "b00586_r7_c2",
+          "b00586_r7_c3"
+        ]
+      }
+    },
+    {
+      "id": "dev2-text-02",
+      "old_chars": 663,
+      "new_chars": 663,
+      "packet_equal": true,
+      "new_evidence_ids": {
+        "A": [
+          "edge_rule_033",
+          "edge_rule_032",
+          "edge_rule_035",
+          "edge_rule_034"
+        ],
+        "B": [
+          "edge_rule_034",
+          "edge_rule_032",
+          "edge_rule_033",
+          "edge_rule_035"
+        ],
+        "C": [
+          "edge_rule_032",
+          "edge_rule_035",
+          "edge_rule_033",
+          "edge_rule_034"
+        ],
+        "D": [
+          "edge_rule_032",
+          "edge_rule_035",
+          "edge_rule_033",
+          "edge_rule_034"
+        ]
+      }
+    },
+    {
+      "id": "dev2-text-03",
+      "old_chars": 664,
+      "new_chars": 664,
+      "packet_equal": true,
+      "new_evidence_ids": {
+        "A": [
+          "edge_rule_025",
+          "edge_rule_022",
+          "edge_rule_027",
+          "constraint_fact_can_id_extended"
+        ],
+        "B": [
+          "edge_rule_025",
+          "edge_rule_022",
+          "edge_rule_027",
+          "constraint_fact_can_id_extended"
+        ]
+      }
+    },
+    {
+      "id": "dev2-text-04",
+      "old_chars": 348,
+      "new_chars": 348,
+      "packet_equal": true,
+      "new_evidence_ids": {
+        "A": [
+          "edge_rule_054"
+        ],
+        "B": [
+          "edge_rule_054"
+        ],
+        "C": [
+          "edge_rule_054"
+        ],
+        "D": [
+          "edge_rule_054"
+        ]
+      }
+    },
+    {
+      "id": "dev2-text-05",
+      "old_chars": 385,
+      "new_chars": 385,
+      "packet_equal": true,
+      "new_evidence_ids": {
+        "A": [
+          "edge_rule_013"
+        ],
+        "B": [
+          "edge_rule_013"
+        ]
+      }
+    },
+    {
+      "id": "dev2-text-06",
+      "old_chars": 896,
+      "new_chars": 896,
+      "packet_equal": true,
+      "new_evidence_ids": {
+        "A": [
+          "edge_rule_004",
+          "edge_rule_005"
+        ],
+        "B": [
+          "edge_rule_005",
+          "edge_rule_004"
+        ],
+        "C": [
+          "edge_rule_006",
+          "edge_rule_004",
+          "edge_rule_005"
+        ],
+        "D": [
+          "edge_rule_006",
+          "edge_rule_004",
+          "edge_rule_005"
+        ]
+      }
+    },
+    {
+      "id": "dev2-text-07",
+      "old_chars": 659,
+      "new_chars": 659,
+      "packet_equal": true,
+      "new_evidence_ids": {
+        "A": [
+          "edge_rule_034",
+          "edge_rule_035",
+          "constraint_fact_modbus_rtu_silence",
+          "constraint_fact_modbus_rtu_intraframe"
+        ],
+        "B": [
+          "edge_rule_035",
+          "edge_rule_034",
+          "constraint_fact_modbus_rtu_silence",
+          "constraint_fact_modbus_rtu_intraframe"
+        ],
+        "C": [
+          "edge_rule_034",
+          "edge_rule_035",
+          "constraint_fact_modbus_rtu_silence",
+          "constraint_fact_modbus_rtu_intraframe"
+        ],
+        "D": [
+          "edge_rule_034",
+          "edge_rule_035",
+          "constraint_fact_modbus_rtu_silence",
+          "constraint_fact_modbus_rtu_intraframe"
+        ]
+      }
+    },
+    {
+      "id": "dev2-text-08",
+      "old_chars": 0,
+      "new_chars": 0,
+      "packet_equal": true,
+      "new_evidence_ids": {
+        "A": [],
+        "B": []
+      }
+    },
+    {
+      "id": "dev2-text-09",
+      "old_chars": 879,
+      "new_chars": 879,
+      "packet_equal": true,
+      "new_evidence_ids": {
+        "A": [
+          "edge_rule_017",
+          "constraint_fact_rs485_ul",
+          "constraint_fact_profibus_segment_stations",
+          "b00586_r2_c3"
+        ],
+        "B": [
+          "edge_rule_017",
+          "b00586_r2_c3",
+          "b00586_r2_c2",
+          "constraint_fact_rs485_ul"
+        ],
+        "C": [
+          "edge_rule_017",
+          "constraint_fact_rs485_ul",
+          "b00586_r2_c3",
+          "edge_rule_016"
+        ],
+        "D": [
+          "edge_rule_017",
+          "edge_rule_016",
+          "table_b00876:1:0",
+          "table_b00622:1:1"
+        ]
+      }
+    },
+    {
+      "id": "dev2-text-10",
+      "old_chars": 667,
+      "new_chars": 667,
+      "packet_equal": true,
+      "new_evidence_ids": {
+        "A": [
+          "edge_rule_044",
+          "edge_rule_042",
+          "constraint_fact_ff_length_A",
+          "constraint_fact_ff_length_B"
+        ],
+        "B": [
+          "edge_rule_044",
+          "edge_rule_042",
+          "constraint_fact_ff_length_A",
+          "constraint_fact_ff_length_B"
+        ]
+      }
+    },
+    {
+      "id": "dev2-text-11",
+      "old_chars": 517,
+      "new_chars": 517,
+      "packet_equal": true,
+      "new_evidence_ids": {
+        "A": [
+          "table_b00876:1:2",
+          "table_b00876:1:0",
+          "table_b00876:1:3",
+          "table_b00876:1:4"
+        ],
+        "B": [
+          "table_b00876:1:2",
+          "table_b00876:1:0",
+          "table_b00876:1:3",
+          "table_b00876:1:4"
+        ],
+        "C": [
+          "table_b00876:1:2",
+          "table_b00876:1:0",
+          "table_b00876:1:3",
+          "table_b00876:1:4"
+        ],
+        "D": [
+          "table_b00876:1:2",
+          "table_b00876:1:0",
+          "table_b00876:1:3",
+          "table_b00876:1:4"
+        ]
+      }
+    },
+    {
+      "id": "dev2-text-12",
+      "old_chars": 0,
+      "new_chars": 865,
+      "packet_equal": false,
+      "new_evidence_ids": {
+        "A": [
+          "edge_rule_009"
+        ],
+        "B": [
+          "edge_rule_009"
+        ],
+        "C": [
+          "edge_rule_009"
+        ],
+        "D": [
+          "edge_rule_009"
+        ]
+      }
+    }
+  ],
+  "target_packet": "\n\nBằng chứng bổ sung từ giáo trình (chỉ tham khảo; kiểm tra điều kiện, phạm vi; thiếu bằng chứng không đồng nghĩa sai):\n{\"source_pdf_pages\":[85],\"record\":\"edge_rule_009\",\"data\":{\"subject\":\"Parity một chiều\",\"predicate\":\"detects\",\"object\":\"số bit lỗi lẻ\",\"polarity\":\"positive_relation\",\"scope\":\"đảo bit, parity đơn\",\"conditions\":[\"Không phát hiện số bit lỗi chẵn; HD=2.\"]},\"source_block\":\"b00441\",\"source_excerpt\":\"Giả sử chỉ một hoặc ba bit trong bức điện gửi đi bị đảo, bên nhận sẽ so sánh và phát hiện được. Nhưng chỉ cần hai bit trong một bức điện bị lỗi, thì bên nhận sẽ không phát hiện được nhờ bit chẵn lẻ. Nói một cách khác, số bit lỗi chắc chắn phát hiện được ở đây là chỉ 1. Vì vậy, khoảng cách Hamming của phương pháp bit chẵn lẻ một chiều luôn là 2.\",\"reading_note\":\"Phân biệt đúng k bit bị đảo (k lẻ phát hiện) với bảo đảm mọi lỗi tới k bit (HD−1=1).\"}\n",
+  "gpu_run": false,
+  "native_gate_run": false
+}

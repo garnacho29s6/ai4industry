@@ -1,0 +1,59 @@
+{
+  "schema_version": "3.1.0",
+  "records": [
+    {
+      "id": "byte_count_to_bits",
+      "from_kind": "byte_count",
+      "to_kind": "bits",
+      "rule": "multiply count by 8",
+      "factor": "8",
+      "requires": [
+        "same frame scope",
+        "raw byte count, not encoded characters"
+      ]
+    },
+    {
+      "id": "bit_count_to_bits",
+      "from_kind": "bit_count",
+      "to_kind": "bits",
+      "rule": "identity with explicit bit unit",
+      "factor": "1",
+      "requires": [
+        "same frame scope"
+      ]
+    },
+    {
+      "id": "baud_from_clock",
+      "from_kind": "frequency",
+      "to_kind": "symbol_rate",
+      "rule": "identity only if one symbol per clock period explicitly verified",
+      "factor": "1",
+      "requires": [
+        "one_symbol_per_clock",
+        "same encoding scope"
+      ]
+    },
+    {
+      "id": "identity_exact_kind",
+      "from_kind": "same",
+      "to_kind": "same",
+      "rule": "identity after verified scope binding and unit normalization",
+      "factor": "1",
+      "requires": [
+        "same target or verified relation"
+      ]
+    },
+    {
+      "id": "bytes_and_uart_bits",
+      "from_kind": "byte_count + bits_per_character",
+      "to_kind": "bits",
+      "rule": "multiply byte count by bits per character",
+      "factor": null,
+      "requires": [
+        "one byte per UART character",
+        "same frame and UART format",
+        "exclude extra inter-character gaps"
+      ]
+    }
+  ]
+}

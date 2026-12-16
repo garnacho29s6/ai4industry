@@ -1,0 +1,5025 @@
+{
+  "schema_version": "3.1.0",
+  "records": [
+    {
+      "id": "bit_rate",
+      "formula_id": "bit_rate",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "baud",
+          "quantity_kind": "symbol_rate",
+          "physical_dimension": "time^-1",
+          "unit": "baud",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "bits_per_symbol",
+          "quantity_kind": "bits_per_symbol",
+          "physical_dimension": "dimensionless",
+          "unit": "bit/symbol",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit/s",
+          "quantity_kind": "rate",
+          "datatype": "numeric",
+          "physical_dimension": "time^-1",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "bit_rate:constant_encoding"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "baud"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "bits_per_symbol"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [
+        "baud",
+        "bits_per_symbol"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "bit_time",
+      "formula_id": "bit_time",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "rate",
+          "quantity_kind": "rate",
+          "physical_dimension": "time^-1",
+          "unit": "bit/s",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "s",
+          "quantity_kind": "time",
+          "datatype": "numeric",
+          "physical_dimension": "time",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "bit_time:line_rate"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "rate"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [
+        "rate"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "frame_time",
+      "formula_id": "frame_time",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "payload",
+          "quantity_kind": "bits",
+          "physical_dimension": "dimensionless_information",
+          "unit": "bit",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "overhead",
+          "quantity_kind": "bits",
+          "physical_dimension": "dimensionless_information",
+          "unit": "bit",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "rate",
+          "quantity_kind": "rate",
+          "physical_dimension": "time^-1",
+          "unit": "bit/s",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "s",
+          "quantity_kind": "time",
+          "datatype": "numeric",
+          "physical_dimension": "time",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "frame_time:complete_frame",
+        "frame_time:line_rate",
+        "frame_time:gaps_excluded"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "rate"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "payload"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "overhead"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [
+        "payload",
+        "overhead",
+        "rate"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "prop_delay",
+      "formula_id": "prop_delay",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "length",
+          "quantity_kind": "length",
+          "physical_dimension": "length",
+          "unit": "m",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "speed",
+          "quantity_kind": "speed",
+          "physical_dimension": "length*time^-1",
+          "unit": "m/s",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "s",
+          "quantity_kind": "time",
+          "datatype": "numeric",
+          "physical_dimension": "time",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "prop_delay:one_way",
+        "prop_delay:signal_speed"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "speed"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "length"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [
+        "length",
+        "speed"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "velocity_factor",
+      "formula_id": "velocity_factor",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "epsilon",
+          "quantity_kind": "relative_permittivity",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "1",
+          "quantity_kind": "velocity_factor",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "velocity_factor:dielectric_model"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "epsilon"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "epsilon"
+            },
+            {
+              "const": "1"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "prop_dielectric",
+      "formula_id": "prop_dielectric",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "length",
+          "quantity_kind": "length",
+          "physical_dimension": "length",
+          "unit": "m",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "epsilon",
+          "quantity_kind": "relative_permittivity",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "s",
+          "quantity_kind": "time",
+          "datatype": "numeric",
+          "physical_dimension": "time",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "prop_dielectric:one_way",
+        "prop_dielectric:dielectric_model"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "epsilon"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "length"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "epsilon"
+            },
+            {
+              "const": "1"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "prop_approx",
+      "formula_id": "prop_approx",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "length",
+          "quantity_kind": "length",
+          "physical_dimension": "length",
+          "unit": "m",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "s",
+          "quantity_kind": "time",
+          "datatype": "numeric",
+          "physical_dimension": "time",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "prop_approx:one_way",
+        "prop_approx:approx_speed_explicit"
+      ],
+      "domain_predicates": [
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "length"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [
+        "length"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "total_delay",
+      "formula_id": "total_delay",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "frame_time",
+          "quantity_kind": "time",
+          "physical_dimension": "time",
+          "unit": "s",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "propagation",
+          "quantity_kind": "time",
+          "physical_dimension": "time",
+          "unit": "s",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "other_delay",
+          "quantity_kind": "time",
+          "physical_dimension": "time",
+          "unit": "s",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "s",
+          "quantity_kind": "time",
+          "datatype": "numeric",
+          "physical_dimension": "time",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "total_delay:serial_delays",
+        "total_delay:other_delay_explicit"
+      ],
+      "domain_predicates": [
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "frame_time"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "propagation"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "other_delay"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [
+        "frame_time",
+        "propagation",
+        "other_delay"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "nyquist",
+      "formula_id": "nyquist",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "bandwidth",
+          "quantity_kind": "frequency",
+          "physical_dimension": "time^-1",
+          "unit": "Hz",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "levels",
+          "quantity_kind": "signal_level_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit/s",
+          "quantity_kind": "rate",
+          "datatype": "numeric",
+          "physical_dimension": "time^-1",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "nyquist:ideal_noiseless_channel"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "bandwidth"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "levels"
+            },
+            {
+              "const": "2"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "shannon",
+      "formula_id": "shannon",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "bandwidth",
+          "quantity_kind": "frequency",
+          "physical_dimension": "time^-1",
+          "unit": "Hz",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "snr_linear",
+          "quantity_kind": "snr_linear",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit/s",
+          "quantity_kind": "rate",
+          "datatype": "numeric",
+          "physical_dimension": "time^-1",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "shannon:noisy_channel",
+        "shannon:snr_linear_ratio"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "bandwidth"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "snr_linear"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "snr_db_to_linear",
+      "formula_id": "snr_db_to_linear",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "snr_db",
+          "quantity_kind": "snr_db",
+          "physical_dimension": "logarithmic_ratio",
+          "unit": "dB",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "1",
+          "quantity_kind": "snr_linear",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "snr_db_to_linear:snr_power_ratio"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "csma_cd",
+      "formula_id": "csma_cd",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "frame",
+          "quantity_kind": "bits",
+          "physical_dimension": "dimensionless_information",
+          "unit": "bit",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "rate",
+          "quantity_kind": "rate",
+          "physical_dimension": "time^-1",
+          "unit": "bit/s",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "length",
+          "quantity_kind": "length",
+          "physical_dimension": "length",
+          "unit": "m",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "speed",
+          "quantity_kind": "speed",
+          "physical_dimension": "length*time^-1",
+          "unit": "m/s",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bool",
+          "quantity_kind": "boolean",
+          "datatype": "boolean",
+          "physical_dimension": "boolean",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "csma_cd:shared_collision_domain",
+        "csma_cd:repeaters_accounted",
+        "csma_cd:line_rate"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "frame"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "rate"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "speed"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "length"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "csma_ca",
+      "formula_id": "csma_ca",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "rate",
+          "quantity_kind": "rate",
+          "physical_dimension": "time^-1",
+          "unit": "bit/s",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "length",
+          "quantity_kind": "length",
+          "physical_dimension": "length",
+          "unit": "m",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "speed",
+          "quantity_kind": "speed",
+          "physical_dimension": "length*time^-1",
+          "unit": "m/s",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bool",
+          "quantity_kind": "boolean",
+          "datatype": "boolean",
+          "physical_dimension": "boolean",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "csma_ca:book_bitwise_arbitration",
+        "csma_ca:repeaters_accounted",
+        "csma_ca:line_rate"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "rate"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "speed"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "length"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ber",
+      "formula_id": "ber",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "errors",
+          "quantity_kind": "bit_error_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        },
+        {
+          "slot": "total_bits",
+          "quantity_kind": "bit_count",
+          "physical_dimension": "dimensionless",
+          "unit": "bit",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "1",
+          "quantity_kind": "ber",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "ber:bit_error_population"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "total_bits"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "errors"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "errors"
+            },
+            {
+              "var": "total_bits"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [
+        "errors"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "residual_error",
+      "formula_id": "residual_error",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "undetected_frames",
+          "quantity_kind": "frame_error_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        },
+        {
+          "slot": "total_frames",
+          "quantity_kind": "frame_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "1",
+          "quantity_kind": "residual_frame_probability",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "residual_error:residual_frame_population"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "total_frames"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "undetected_frames"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "undetected_frames"
+            },
+            {
+              "var": "total_frames"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [
+        "undetected_frames"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "mtbf",
+      "formula_id": "mtbf",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "frame",
+          "quantity_kind": "bits",
+          "physical_dimension": "dimensionless_information",
+          "unit": "bit",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "rate",
+          "quantity_kind": "rate",
+          "physical_dimension": "time^-1",
+          "unit": "bit/s",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "residual",
+          "quantity_kind": "residual_frame_probability",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "s",
+          "quantity_kind": "time",
+          "datatype": "numeric",
+          "physical_dimension": "time",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "mtbf:continuous_fixed_frames",
+        "mtbf:residual_frame_probability",
+        "mtbf:line_rate"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "frame"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "rate"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "residual"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "residual"
+            },
+            {
+              "const": "1"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [
+        "residual",
+        "rate",
+        "frame"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "efficiency",
+      "formula_id": "efficiency",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "payload_bits",
+          "quantity_kind": "bit_count",
+          "physical_dimension": "dimensionless",
+          "unit": "bit",
+          "datatype": "integer"
+        },
+        {
+          "slot": "frame_bits",
+          "quantity_kind": "bit_count",
+          "physical_dimension": "dimensionless",
+          "unit": "bit",
+          "datatype": "integer"
+        },
+        {
+          "slot": "ber",
+          "quantity_kind": "ber",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "1",
+          "quantity_kind": "efficiency",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "efficiency:independent_bit_errors"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "frame_bits"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "payload_bits"
+            },
+            {
+              "var": "frame_bits"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "ber"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "ber"
+            },
+            {
+              "const": "1"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "hamming_distance",
+      "formula_id": "hamming_distance",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "a",
+          "quantity_kind": "bit_string",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_string"
+        },
+        {
+          "slot": "b",
+          "quantity_kind": "bit_string",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_string"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "hamming_distance",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "hamming_distance:equal_length_words"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "detectable_errors",
+      "formula_id": "detectable_errors",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "distance",
+          "quantity_kind": "hamming_distance",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "bit_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "detectable_errors:code_minimum_distance"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "distance"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "parity_even",
+      "formula_id": "parity_even",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "data",
+          "quantity_kind": "bit_string",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_string"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "parity_bit",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "parity_even:even_parity"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "parity_odd",
+      "formula_id": "parity_odd",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "data",
+          "quantity_kind": "bit_string",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_string"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "parity_bit",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "parity_odd:odd_parity"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "parity_2d",
+      "formula_id": "parity_2d",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "rows",
+          "quantity_kind": "rows",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_matrix"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit_matrix",
+          "quantity_kind": "bit_matrix",
+          "datatype": "structured",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "parity_2d:even_parity",
+        "parity_2d:payload_matrix"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "parity_2d_size",
+      "formula_id": "parity_2d_size",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "rows",
+          "quantity_kind": "row_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        },
+        {
+          "slot": "cols",
+          "quantity_kind": "column_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "bit_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "parity_2d_size:parity_row_column_corner"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "rows"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "cols"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "crc_gf2",
+      "formula_id": "crc_gf2",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "data",
+          "quantity_kind": "bit_string",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_string"
+        },
+        {
+          "slot": "generator",
+          "quantity_kind": "bit_string",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_string"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit_string",
+          "quantity_kind": "bit_string",
+          "datatype": "string",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "crc_gf2:generic_crc_division"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "crc_check",
+      "formula_id": "crc_check",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "data",
+          "quantity_kind": "bit_string",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_string"
+        },
+        {
+          "slot": "generator",
+          "quantity_kind": "bit_string",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_string"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bool",
+          "quantity_kind": "boolean",
+          "datatype": "boolean",
+          "physical_dimension": "boolean",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "crc_check:generic_crc_division",
+        "crc_check:received_codeword"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "stuff_ones",
+      "formula_id": "stuff_ones",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "data",
+          "quantity_kind": "bit_string",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_string"
+        },
+        {
+          "slot": "threshold",
+          "quantity_kind": "run_length",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit_string",
+          "quantity_kind": "bit_string",
+          "datatype": "string",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "stuff_ones:generic_ones_stuffing",
+        "stuff_ones:payload_region"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "stuff_can",
+      "formula_id": "stuff_can",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "data",
+          "quantity_kind": "bit_string",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_string"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit_string",
+          "quantity_kind": "bit_string",
+          "datatype": "string",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "stuff_can:classical_can",
+        "stuff_can:stuffed_field_region"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "lrc_modbus",
+      "formula_id": "lrc_modbus",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "data",
+          "quantity_kind": "bytes",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "byte_array"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "hex_byte",
+          "quantity_kind": "hex_byte",
+          "datatype": "string",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "lrc_modbus:ascii_lrc_scope"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "common_mode",
+      "formula_id": "common_mode",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "offset",
+          "quantity_kind": "voltage",
+          "physical_dimension": "mass*length^2*time^-3*current^-1",
+          "unit": "V",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "noise",
+          "quantity_kind": "voltage",
+          "physical_dimension": "mass*length^2*time^-3*current^-1",
+          "unit": "V",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "ground_diff",
+          "quantity_kind": "voltage",
+          "physical_dimension": "mass*length^2*time^-3*current^-1",
+          "unit": "V",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "V",
+          "quantity_kind": "voltage",
+          "datatype": "numeric",
+          "physical_dimension": "mass*length^2*time^-3*current^-1",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "common_mode:signed_common_reference"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [
+        "offset",
+        "noise",
+        "ground_diff"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "rs485_load",
+      "formula_id": "rs485_load",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "devices",
+          "quantity_kind": "device_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        },
+        {
+          "slot": "per_device",
+          "quantity_kind": "load",
+          "physical_dimension": "dimensionless",
+          "unit": "UL",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "UL",
+          "quantity_kind": "load",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "rs485_load:equal_unit_loads",
+        "rs485_load:load_only"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [
+        "devices",
+        "per_device"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "parallel_termination",
+      "formula_id": "parallel_termination",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "resistance",
+          "quantity_kind": "resistance",
+          "physical_dimension": "mass*length^2*time^-3*current^-2",
+          "unit": "Ω",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "count",
+          "quantity_kind": "count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "Ω",
+          "quantity_kind": "resistance",
+          "datatype": "numeric",
+          "physical_dimension": "mass*length^2*time^-3*current^-2",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "parallel_termination:equal_parallel_resistors"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "resistance"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "count"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [
+        "resistance",
+        "count"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "mbp_current",
+      "formula_id": "mbp_current",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "stations",
+          "quantity_kind": "station_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        },
+        {
+          "slot": "per_station",
+          "quantity_kind": "current",
+          "physical_dimension": "current",
+          "unit": "A",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "reserve",
+          "quantity_kind": "current",
+          "physical_dimension": "current",
+          "unit": "A",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "A",
+          "quantity_kind": "current",
+          "datatype": "numeric",
+          "physical_dimension": "current",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "mbp_current:same_segment",
+        "mbp_current:reserve_explicit"
+      ],
+      "domain_predicates": [
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "per_station"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "reserve"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "uart_length",
+      "formula_id": "uart_length",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "start",
+          "quantity_kind": "uart_field_bit_count",
+          "physical_dimension": "dimensionless",
+          "unit": "bit",
+          "datatype": "integer"
+        },
+        {
+          "slot": "data",
+          "quantity_kind": "uart_field_bit_count",
+          "physical_dimension": "dimensionless",
+          "unit": "bit",
+          "datatype": "integer"
+        },
+        {
+          "slot": "parity",
+          "quantity_kind": "uart_field_bit_count",
+          "physical_dimension": "dimensionless",
+          "unit": "bit",
+          "datatype": "integer"
+        },
+        {
+          "slot": "stop",
+          "quantity_kind": "uart_field_bit_count",
+          "physical_dimension": "dimensionless",
+          "unit": "bit",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "bits_per_character",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "uart_length:uart_settings_explicit"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "start"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "data"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "stop"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "modbus_ascii_chars",
+      "formula_id": "modbus_ascii_chars",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "data_bytes",
+          "quantity_kind": "byte_count",
+          "physical_dimension": "dimensionless",
+          "unit": "byte",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "character",
+          "quantity_kind": "character_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "modbus_ascii_chars:ascii_message_scope"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "modbus_rtu_bytes",
+      "formula_id": "modbus_rtu_bytes",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "data_bytes",
+          "quantity_kind": "byte_count",
+          "physical_dimension": "dimensionless",
+          "unit": "byte",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "byte",
+          "quantity_kind": "byte_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "modbus_rtu_bytes:rtu_message_scope"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "modbus_silence",
+      "formula_id": "modbus_silence",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "bits_per_char",
+          "quantity_kind": "bits_per_character",
+          "physical_dimension": "dimensionless",
+          "unit": "bit/character",
+          "datatype": "integer"
+        },
+        {
+          "slot": "rate",
+          "quantity_kind": "rate",
+          "physical_dimension": "time^-1",
+          "unit": "bit/s",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "s",
+          "quantity_kind": "time",
+          "datatype": "numeric",
+          "physical_dimension": "time",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "modbus_silence:book_rtu_timing",
+        "modbus_silence:uart_settings_explicit",
+        "modbus_silence:line_rate"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "bits_per_char"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "rate"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "asi_cycle_example",
+      "formula_id": "asi_cycle_example",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "exchanges",
+          "quantity_kind": "count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        },
+        {
+          "slot": "bits_per_exchange",
+          "quantity_kind": "bits_per_exchange",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        },
+        {
+          "slot": "bit_time",
+          "quantity_kind": "time",
+          "physical_dimension": "time",
+          "unit": "s",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "s",
+          "quantity_kind": "time",
+          "datatype": "numeric",
+          "physical_dimension": "time",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "asi_cycle_example:all_exchanges_counted",
+        "asi_cycle_example:exchange_size_explicit"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "exchanges"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "bits_per_exchange"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "bit_time"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "poll_cycle",
+      "formula_id": "poll_cycle",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "stations",
+          "quantity_kind": "station_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        },
+        {
+          "slot": "request_time",
+          "quantity_kind": "time",
+          "physical_dimension": "time",
+          "unit": "s",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "response_time",
+          "quantity_kind": "time",
+          "physical_dimension": "time",
+          "unit": "s",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "other_per_station",
+          "quantity_kind": "time",
+          "physical_dimension": "time",
+          "unit": "s",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "fixed_time",
+          "quantity_kind": "time",
+          "physical_dimension": "time",
+          "unit": "s",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "s",
+          "quantity_kind": "time",
+          "datatype": "numeric",
+          "physical_dimension": "time",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "poll_cycle:equal_station_timing",
+        "poll_cycle:all_delays_explicit"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "stations"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "request_time"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "response_time"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "other_per_station"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "fixed_time"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_efficiency",
+      "formula_id": "ethernet_efficiency",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "contention",
+          "quantity_kind": "contention_parameter",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "rate",
+          "quantity_kind": "rate",
+          "physical_dimension": "time^-1",
+          "unit": "bit/s",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "length",
+          "quantity_kind": "length",
+          "physical_dimension": "length",
+          "unit": "m",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "speed",
+          "quantity_kind": "speed",
+          "physical_dimension": "length*time^-1",
+          "unit": "m/s",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "frame",
+          "quantity_kind": "bits",
+          "physical_dimension": "dimensionless_information",
+          "unit": "bit",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "1",
+          "quantity_kind": "efficiency",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "ethernet_efficiency:shared_collision_domain",
+        "ethernet_efficiency:stationary_load",
+        "ethernet_efficiency:contention_explicit"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "rate"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "speed"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "frame"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "contention"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "length"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_backoff_max",
+      "formula_id": "ethernet_backoff_max",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "collisions",
+          "quantity_kind": "collision_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "slot",
+          "quantity_kind": "backoff_slot_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "ethernet_backoff_max:classic_beb"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "collisions"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "collisions"
+            },
+            {
+              "const": "15"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_padding",
+      "formula_id": "ethernet_padding",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "payload_bytes",
+          "quantity_kind": "byte_count",
+          "physical_dimension": "dimensionless",
+          "unit": "byte",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "byte",
+          "quantity_kind": "padding_byte_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "ethernet_padding:classic_untagged_mac"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_frame",
+      "formula_id": "ethernet_frame",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "payload_bytes",
+          "quantity_kind": "byte_count",
+          "physical_dimension": "dimensionless",
+          "unit": "byte",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "byte",
+          "quantity_kind": "byte_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "ethernet_frame:classic_untagged_mac",
+        "ethernet_frame:mac_scope"
+      ],
+      "domain_predicates": [
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "payload_bytes"
+            },
+            {
+              "const": "1500"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "address_space",
+      "formula_id": "address_space",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "bits",
+          "quantity_kind": "address_bit_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "count",
+          "quantity_kind": "address_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "address_space:free_bits_not_nodes"
+      ],
+      "domain_predicates": [
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "bits"
+            },
+            {
+              "const": "64"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "encoding_4b5b",
+      "formula_id": "encoding_4b5b",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "data_bits",
+          "quantity_kind": "bit_count",
+          "physical_dimension": "dimensionless",
+          "unit": "bit",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "bit_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "encoding_4b5b:complete_4b_groups"
+      ],
+      "domain_predicates": [
+        {
+          "op": "eq",
+          "args": [
+            {
+              "op": "mod",
+              "args": [
+                {
+                  "var": "data_bits"
+                },
+                {
+                  "const": "4"
+                }
+              ]
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "can_frame_unstuffed",
+      "formula_id": "can_frame_unstuffed",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "payload_bytes",
+          "quantity_kind": "byte_count",
+          "physical_dimension": "dimensionless",
+          "unit": "byte",
+          "datatype": "integer"
+        },
+        {
+          "slot": "arbitration_bits",
+          "quantity_kind": "bit_count",
+          "physical_dimension": "dimensionless",
+          "unit": "bit",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "bit_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "can_frame_unstuffed:classical_can",
+        "can_frame_unstuffed:unstuffed_scope"
+      ],
+      "domain_predicates": [
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "payload_bytes"
+            },
+            {
+              "const": "8"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "interbus_l2_bytes",
+      "formula_id": "interbus_l2_bytes",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "payload_bytes",
+          "quantity_kind": "byte_count",
+          "physical_dimension": "dimensionless",
+          "unit": "byte",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "byte",
+          "quantity_kind": "byte_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "interbus_l2_bytes:interbus_l2_scope"
+      ],
+      "domain_predicates": [
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "payload_bytes"
+            },
+            {
+              "const": "512"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "interbus_l1_bits",
+      "formula_id": "interbus_l1_bits",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "l2_bytes",
+          "quantity_kind": "byte_count",
+          "physical_dimension": "dimensionless",
+          "unit": "byte",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "bit_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "interbus_l1_bits:interbus_l1_scope"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ff_dll_bytes",
+      "formula_id": "ff_dll_bytes",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "user_bytes",
+          "quantity_kind": "byte_count",
+          "physical_dimension": "dimensionless",
+          "unit": "byte",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "byte",
+          "quantity_kind": "byte_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "ff_dll_bytes:ff_dll_scope"
+      ],
+      "domain_predicates": [
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "user_bytes"
+            },
+            {
+              "const": "251"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "asi_exchange",
+      "formula_id": "asi_exchange",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "gap_bits",
+          "quantity_kind": "bit_time_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        },
+        {
+          "slot": "bit_time",
+          "quantity_kind": "time",
+          "physical_dimension": "time",
+          "unit": "s",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "s",
+          "quantity_kind": "time",
+          "datatype": "numeric",
+          "physical_dimension": "time",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "asi_exchange:asi_call_reply_only"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "bit_time"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "gap_bits"
+            },
+            {
+              "const": "3"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "gap_bits"
+            },
+            {
+              "const": "8"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "bus_utilization",
+      "formula_id": "bus_utilization",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "useful_time",
+          "quantity_kind": "time",
+          "physical_dimension": "time",
+          "unit": "s",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "total_time",
+          "quantity_kind": "time",
+          "physical_dimension": "time",
+          "unit": "s",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "1",
+          "quantity_kind": "utilization",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "bus_utilization:same_observation_window"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "total_time"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "useful_time"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "useful_time"
+            },
+            {
+              "var": "total_time"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [
+        "useful_time",
+        "total_time"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "optical_critical_printed",
+      "formula_id": "optical_critical_printed",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "n1",
+          "quantity_kind": "refractive_index",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "n2",
+          "quantity_kind": "refractive_index",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "acknowledge_printed_conflict",
+          "quantity_kind": "bool",
+          "physical_dimension": "boolean",
+          "unit": null,
+          "datatype": "boolean"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "rad",
+          "quantity_kind": "angle",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "optical_critical_printed:printed_conflict_acknowledged"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n1"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n2"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n1"
+            },
+            {
+              "var": "n2"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n2"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "optical_acceptance_printed",
+      "formula_id": "optical_acceptance_printed",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "n1",
+          "quantity_kind": "refractive_index",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "n2",
+          "quantity_kind": "refractive_index",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "external_index",
+          "quantity_kind": "refractive_index",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "rad",
+          "quantity_kind": "angle",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "optical_acceptance_printed:step_index",
+        "optical_acceptance_printed:air_external_medium"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n1"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n2"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "external_index"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "eq",
+          "args": [
+            {
+              "var": "external_index"
+            },
+            {
+              "const": "1"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "op": "sub",
+              "args": [
+                {
+                  "op": "pow",
+                  "args": [
+                    {
+                      "var": "n1"
+                    },
+                    {
+                      "const": "2"
+                    }
+                  ]
+                },
+                {
+                  "op": "pow",
+                  "args": [
+                    {
+                      "var": "n2"
+                    },
+                    {
+                      "const": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "const": "1"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n1"
+            },
+            {
+              "var": "n2"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n2"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "can_crc_polynomial",
+      "formula_id": "can_crc_polynomial",
+      "kind": "lookup_constant",
+      "input_slots": [],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit_string",
+          "quantity_kind": "bit_string",
+          "datatype": "string",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "can_crc_polynomial:generator_lookup_only"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "modbus_crc_polynomial",
+      "formula_id": "modbus_crc_polynomial",
+      "kind": "lookup_constant",
+      "input_slots": [],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit_string",
+          "quantity_kind": "bit_string",
+          "datatype": "string",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "modbus_crc_polynomial:reflected_mask_lookup_only"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_crc_polynomial",
+      "formula_id": "ethernet_crc_polynomial",
+      "kind": "lookup_constant",
+      "input_slots": [],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit_string",
+          "quantity_kind": "bit_string",
+          "datatype": "string",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "ethernet_crc_polynomial:generator_lookup_only"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "crc_code_8i",
+      "formula_id": "crc_code_8i",
+      "kind": "discrete_algorithm",
+      "input_slots": [
+        {
+          "slot": "data_bytes",
+          "quantity_kind": "byte_count",
+          "physical_dimension": "dimensionless",
+          "unit": "byte",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "code_tuple",
+          "quantity_kind": "code_tuple",
+          "datatype": "structured",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "crc_code_8i:din_ft2"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "data_bytes"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "data_bytes"
+            },
+            {
+              "const": "15"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_collision_probability",
+      "formula_id": "ethernet_collision_probability",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "collision_number",
+          "quantity_kind": "collision_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "1",
+          "quantity_kind": "collision_probability",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "ethernet_collision_probability:two_independent_stations",
+        "ethernet_collision_probability:book_beb_recurrence"
+      ],
+      "domain_predicates": [
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "collision_number"
+            },
+            {
+              "const": "2"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "collision_number"
+            },
+            {
+              "const": "11"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "optical_critical_snell",
+      "formula_id": "optical_critical_snell",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "n1",
+          "quantity_kind": "refractive_index",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "n2",
+          "quantity_kind": "refractive_index",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "rad",
+          "quantity_kind": "angle",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "optical_critical_snell:normal_incidence_angle",
+        "optical_critical_snell:physical_model_explicit"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n1"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n2"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n1"
+            },
+            {
+              "var": "n2"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n2"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "optical_acceptance_general",
+      "formula_id": "optical_acceptance_general",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "n1",
+          "quantity_kind": "refractive_index",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "n2",
+          "quantity_kind": "refractive_index",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "external_index",
+          "quantity_kind": "refractive_index",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "rad",
+          "quantity_kind": "angle",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "optical_acceptance_general:step_index",
+        "optical_acceptance_general:physical_model_explicit"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n1"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n2"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "external_index"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "op": "sub",
+              "args": [
+                {
+                  "op": "pow",
+                  "args": [
+                    {
+                      "var": "n1"
+                    },
+                    {
+                      "const": "2"
+                    }
+                  ]
+                },
+                {
+                  "op": "pow",
+                  "args": [
+                    {
+                      "var": "n2"
+                    },
+                    {
+                      "const": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "pow",
+              "args": [
+                {
+                  "var": "external_index"
+                },
+                {
+                  "const": "2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n1"
+            },
+            {
+              "var": "n2"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "n2"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "can_crc15_remainder",
+      "formula_id": "can_crc15_remainder",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "data",
+          "quantity_kind": "bit_string",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_string"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit_string",
+          "quantity_kind": "bit_string",
+          "datatype": "string",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "can_crc15_remainder:classical_can",
+        "can_crc15_remainder:can_crc_scope",
+        "can_crc15_remainder:zero_init_gf2"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "crc_reflected_bytes",
+      "formula_id": "crc_reflected_bytes",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "data",
+          "quantity_kind": "bytes",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "byte_array"
+        },
+        {
+          "slot": "width",
+          "quantity_kind": "crc_width",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        },
+        {
+          "slot": "mask",
+          "quantity_kind": "crc_mask",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        },
+        {
+          "slot": "initial",
+          "quantity_kind": "crc_register",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        },
+        {
+          "slot": "xorout",
+          "quantity_kind": "crc_register",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "hex_string",
+          "quantity_kind": "hex_string",
+          "datatype": "string",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "crc_reflected_bytes:crc_parameters_explicit",
+        "crc_reflected_bytes:crc_scope_explicit"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "crc_ft2_check_byte",
+      "formula_id": "crc_ft2_check_byte",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "data",
+          "quantity_kind": "bit_string",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_string"
+        },
+        {
+          "slot": "parity_last",
+          "quantity_kind": "bool",
+          "physical_dimension": "boolean",
+          "unit": null,
+          "datatype": "boolean"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit_string",
+          "quantity_kind": "bit_string",
+          "datatype": "string",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "crc_ft2_check_byte:din_ft2",
+        "crc_ft2_check_byte:parity_position_explicit"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ethernet_collision_beb_capped",
+      "formula_id": "ethernet_collision_beb_capped",
+      "kind": "discrete_algorithm",
+      "input_slots": [
+        {
+          "slot": "collision_number",
+          "quantity_kind": "collision_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "1",
+          "quantity_kind": "collision_probability",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "ethernet_collision_beb_capped:two_independent_stations",
+        "ethernet_collision_beb_capped:classic_beb"
+      ],
+      "domain_predicates": [
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "collision_number"
+            },
+            {
+              "const": "2"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "collision_number"
+            },
+            {
+              "const": "16"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "profibus_fdl_bytes",
+      "formula_id": "profibus_fdl_bytes",
+      "kind": "discrete_algorithm",
+      "input_slots": [
+        {
+          "slot": "sd",
+          "quantity_kind": "fdl_frame_type",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        },
+        {
+          "slot": "payload_bytes",
+          "quantity_kind": "byte_count",
+          "physical_dimension": "dimensionless",
+          "unit": "byte",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "byte",
+          "quantity_kind": "byte_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "profibus_fdl_bytes:fdl_type_explicit",
+        "profibus_fdl_bytes:fdl_du_scope"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "ff_physical_bytes",
+      "formula_id": "ff_physical_bytes",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "dll_bytes",
+          "quantity_kind": "byte_count",
+          "physical_dimension": "dimensionless",
+          "unit": "byte",
+          "datatype": "integer"
+        },
+        {
+          "slot": "preamble_bytes",
+          "quantity_kind": "byte_count",
+          "physical_dimension": "dimensionless",
+          "unit": "byte",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "byte",
+          "quantity_kind": "byte_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "ff_physical_bytes:ff_dll_confirmed",
+        "ff_physical_bytes:preamble_explicit"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "dll_bytes"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "preamble_bytes"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "evidence_only_review_gate",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "csma_cd_min_bits",
+      "formula_id": "csma_cd_min_bits",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "rate",
+          "quantity_kind": "rate",
+          "physical_dimension": "time^-1",
+          "unit": "bit/s",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "length",
+          "quantity_kind": "length",
+          "physical_dimension": "length",
+          "unit": "m",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "speed",
+          "quantity_kind": "speed",
+          "physical_dimension": "length*time^-1",
+          "unit": "m/s",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "bit_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "csma_cd_min_bits:shared_collision_domain",
+        "csma_cd_min_bits:repeaters_accounted",
+        "csma_cd_min_bits:line_rate"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "rate"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "speed"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "length"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "csma_cd_max_length_bound",
+      "formula_id": "csma_cd_max_length_bound",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "frame",
+          "quantity_kind": "bits",
+          "physical_dimension": "dimensionless_information",
+          "unit": "bit",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "rate",
+          "quantity_kind": "rate",
+          "physical_dimension": "time^-1",
+          "unit": "bit/s",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "speed",
+          "quantity_kind": "speed",
+          "physical_dimension": "length*time^-1",
+          "unit": "m/s",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "m",
+          "quantity_kind": "exclusive_upper_bound",
+          "datatype": "numeric",
+          "physical_dimension": "length",
+          "bound_semantics": "strict_exclusive",
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "csma_cd_max_length_bound:shared_collision_domain",
+        "csma_cd_max_length_bound:repeaters_accounted",
+        "csma_cd_max_length_bound:exclusive_bound"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "frame"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "rate"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "speed"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "csma_ca_max_length_bound",
+      "formula_id": "csma_ca_max_length_bound",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "rate",
+          "quantity_kind": "rate",
+          "physical_dimension": "time^-1",
+          "unit": "bit/s",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "speed",
+          "quantity_kind": "speed",
+          "physical_dimension": "length*time^-1",
+          "unit": "m/s",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "m",
+          "quantity_kind": "exclusive_upper_bound",
+          "datatype": "numeric",
+          "physical_dimension": "length",
+          "bound_semantics": "strict_exclusive",
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "csma_ca_max_length_bound:book_bitwise_arbitration",
+        "csma_ca_max_length_bound:repeaters_accounted",
+        "csma_ca_max_length_bound:exclusive_bound"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "rate"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "speed"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "modbus_ascii_wire_bits",
+      "formula_id": "modbus_ascii_wire_bits",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "data_bytes",
+          "quantity_kind": "byte_count",
+          "physical_dimension": "dimensionless",
+          "unit": "byte",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "bit_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "modbus_ascii_wire_bits:ascii_message_scope",
+        "modbus_ascii_wire_bits:uart_10bits",
+        "modbus_ascii_wire_bits:gaps_excluded"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "modbus_rtu_wire_bits",
+      "formula_id": "modbus_rtu_wire_bits",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "data_bytes",
+          "quantity_kind": "byte_count",
+          "physical_dimension": "dimensionless",
+          "unit": "byte",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "bit_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "modbus_rtu_wire_bits:rtu_message_scope",
+        "modbus_rtu_wire_bits:uart_11bits",
+        "modbus_rtu_wire_bits:gaps_excluded"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "parity_2d_syndrome",
+      "formula_id": "parity_2d_syndrome",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "rows",
+          "quantity_kind": "rows",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_matrix"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "syndrome",
+          "quantity_kind": "syndrome",
+          "datatype": "structured",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "parity_2d_syndrome:even_parity",
+        "parity_2d_syndrome:received_parity_matrix"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "rs485_max_devices",
+      "formula_id": "rs485_max_devices",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "limit",
+          "quantity_kind": "load",
+          "physical_dimension": "dimensionless",
+          "unit": "UL",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "per_device",
+          "quantity_kind": "load",
+          "physical_dimension": "dimensionless",
+          "unit": "UL",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "count",
+          "quantity_kind": "device_count_bound",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "rs485_max_devices:equal_unit_loads",
+        "rs485_max_devices:load_only"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "per_device"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "limit"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "mbp_station_current_bound",
+      "formula_id": "mbp_station_current_bound",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "limit",
+          "quantity_kind": "current",
+          "physical_dimension": "current",
+          "unit": "A",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "reserve",
+          "quantity_kind": "current",
+          "physical_dimension": "current",
+          "unit": "A",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "per_station",
+          "quantity_kind": "current",
+          "physical_dimension": "current",
+          "unit": "A",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "count",
+          "quantity_kind": "station_count_bound",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "mbp_station_current_bound:same_segment",
+        "mbp_station_current_bound:reserve_explicit",
+        "mbp_station_current_bound:current_only"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "per_station"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "limit"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "reserve"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "reserve"
+            },
+            {
+              "var": "limit"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "common_mode_average",
+      "formula_id": "common_mode_average",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "va",
+          "quantity_kind": "voltage",
+          "physical_dimension": "mass*length^2*time^-3*current^-1",
+          "unit": "V",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "vb",
+          "quantity_kind": "voltage",
+          "physical_dimension": "mass*length^2*time^-3*current^-1",
+          "unit": "V",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "V",
+          "quantity_kind": "voltage",
+          "datatype": "numeric",
+          "physical_dimension": "mass*length^2*time^-3*current^-1",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "common_mode_average:signed_common_reference"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "differential_voltage",
+      "formula_id": "differential_voltage",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "va",
+          "quantity_kind": "voltage",
+          "physical_dimension": "mass*length^2*time^-3*current^-1",
+          "unit": "V",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "vb",
+          "quantity_kind": "voltage",
+          "physical_dimension": "mass*length^2*time^-3*current^-1",
+          "unit": "V",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "V",
+          "quantity_kind": "voltage",
+          "datatype": "numeric",
+          "physical_dimension": "mass*length^2*time^-3*current^-1",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "differential_voltage:signed_common_reference",
+        "differential_voltage:a_minus_b"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [
+        "va",
+        "vb"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "termination_current",
+      "formula_id": "termination_current",
+      "kind": "algebraic",
+      "input_slots": [
+        {
+          "slot": "voltage",
+          "quantity_kind": "voltage",
+          "physical_dimension": "mass*length^2*time^-3*current^-1",
+          "unit": "V",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "resistance",
+          "quantity_kind": "resistance",
+          "physical_dimension": "mass*length^2*time^-3*current^-2",
+          "unit": "Ω",
+          "datatype": "quantity"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "A",
+          "quantity_kind": "current",
+          "datatype": "numeric",
+          "physical_dimension": "current",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "termination_current:resistive_model"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "resistance"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [
+        "voltage",
+        "resistance"
+      ],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "router_addresses",
+      "formula_id": "router_addresses",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "networks",
+          "quantity_kind": "network_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "count",
+          "quantity_kind": "address_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "router_addresses:book_router_model"
+      ],
+      "domain_predicates": [
+        {
+          "op": "gt",
+          "args": [
+            {
+              "var": "networks"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "hdlc_frame_unstuffed",
+      "formula_id": "hdlc_frame_unstuffed",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "address_bits",
+          "quantity_kind": "bit_count",
+          "physical_dimension": "dimensionless",
+          "unit": "bit",
+          "datatype": "integer"
+        },
+        {
+          "slot": "data_bits",
+          "quantity_kind": "bit_count",
+          "physical_dimension": "dimensionless",
+          "unit": "bit",
+          "datatype": "integer"
+        },
+        {
+          "slot": "fcs_bits",
+          "quantity_kind": "bit_count",
+          "physical_dimension": "dimensionless",
+          "unit": "bit",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "bit_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "hdlc_frame_unstuffed:hdlc_two_flags",
+        "hdlc_frame_unstuffed:unstuffed_scope"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "destuff_ones",
+      "formula_id": "destuff_ones",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "data",
+          "quantity_kind": "bit_string",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_string"
+        },
+        {
+          "slot": "threshold",
+          "quantity_kind": "run_length",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit_string",
+          "quantity_kind": "bit_string",
+          "datatype": "string",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "destuff_ones:generic_ones_stuffing",
+        "destuff_ones:payload_region"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "destuff_can",
+      "formula_id": "destuff_can",
+      "kind": "bit_level_algorithm",
+      "input_slots": [
+        {
+          "slot": "data",
+          "quantity_kind": "bit_string",
+          "physical_dimension": "not_numeric",
+          "unit": null,
+          "datatype": "bit_string"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit_string",
+          "quantity_kind": "bit_string",
+          "datatype": "string",
+          "physical_dimension": "not_numeric",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "destuff_can:classical_can",
+        "destuff_can:stuffed_field_region"
+      ],
+      "domain_predicates": [],
+      "inverse_targets": [],
+      "relative_cost": "medium",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "minimum_bits_for_symbols",
+      "formula_id": "minimum_bits_for_symbols",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "symbols",
+          "quantity_kind": "state_count",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "bit_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "minimum_bits_for_symbols:fixed_width_code"
+      ],
+      "domain_predicates": [
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "symbols"
+            },
+            {
+              "const": "2"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    },
+    {
+      "id": "book_information_bits",
+      "formula_id": "book_information_bits",
+      "kind": "discrete_expression",
+      "input_slots": [
+        {
+          "slot": "quantity",
+          "quantity_kind": "book_information_coefficient",
+          "physical_dimension": "dimensionless",
+          "unit": "1",
+          "datatype": "quantity"
+        },
+        {
+          "slot": "power",
+          "quantity_kind": "binary_prefix_exponent",
+          "physical_dimension": "dimensionless",
+          "unit": "count",
+          "datatype": "integer"
+        }
+      ],
+      "output_slots": [
+        {
+          "slot": "result",
+          "unit": "bit",
+          "quantity_kind": "bit_count",
+          "datatype": "numeric",
+          "physical_dimension": "dimensionless_information",
+          "bound_semantics": null,
+          "numeric_coordinate": "value in declared output unit (not always SI); byte output is count in bytes, not bits"
+        }
+      ],
+      "required_constraints": [
+        "book_information_bits:book_binary_information_not_rate"
+      ],
+      "domain_predicates": [
+        {
+          "op": "ge",
+          "args": [
+            {
+              "var": "quantity"
+            },
+            {
+              "const": "0"
+            }
+          ]
+        },
+        {
+          "op": "le",
+          "args": [
+            {
+              "var": "power"
+            },
+            {
+              "const": "3"
+            }
+          ]
+        }
+      ],
+      "inverse_targets": [],
+      "relative_cost": "low",
+      "cost_note": "ordinal estimate; not measured",
+      "scope_policy": "same_target_or_verified_relation",
+      "activation": "shadow_until_core_e2e",
+      "automatic_answer_allowed": false
+    }
+  ]
+}

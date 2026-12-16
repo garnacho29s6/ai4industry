@@ -1,0 +1,19 @@
+services:
+  ai4industry:
+    image: "garnacho29s6/ai4industry:latest"
+    platform: linux/amd64
+    restart: unless-stopped
+    ports:
+      - "9010:8000"
+    environment:
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      HF_DATASETS_OFFLINE: "1"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    shm_size: "2gb"

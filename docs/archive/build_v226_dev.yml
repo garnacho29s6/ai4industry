@@ -1,0 +1,93 @@
+name: AI4Industry v226 DEV2.1.1 Release Candidate
+on:
+  workflow_dispatch:
+    inputs:
+      publish_candidate:
+        description: Push immutable version tag after CPU gates (GPU smoke required before latest)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    env:
+      BASE_IMAGE: garnacho29s6/ai4industry@sha256:0a0903284d0c22f2d44bade0545d45b1d45ce528637166ac699e273d61a82af0
+      IMAGE: garnacho29s6/ai4industry:v226-dev2.1.1
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc
+          docker system prune -af
+          df -h
+      - name: Source and UI checks
+        run: |
+          node --check image_app/web/app.js
+          node tests/check_ui_v2253.js
+          python tests/materialize_reviewed_evidence.py
+      - name: Prepare cumulative patch
+        run: |
+          mkdir -p patch/overlay patch/web
+          cp overlay/{sample_parser,canonical_v2253,timing_v2253,v215_overlay,release_v215}.py overlay/production_manifest.json patch/overlay/
+          cp -r overlay/fullbook patch/overlay/
+          cp image_app/web/{app.js,index.html} patch/web/
+          cp image_app/service.py patch/
+          cp deploy_v226/{requirements-release.txt,requirements-qa-release.txt,check_dependencies.py,snapshot_constraints.py} patch/
+          find patch -type d -name __pycache__ -prune -exec rm -rf {} +
+          cat > patch/Dockerfile <<DOCKER
+          FROM ${BASE_IMAGE} AS runtime
+          COPY requirements-release.txt check_dependencies.py snapshot_constraints.py /tmp/v226/
+          RUN python /tmp/v226/check_dependencies.py snapshot /tmp/v226/baseline.json && python /tmp/v226/snapshot_constraints.py /tmp/v226/baseline.json /tmp/v226/baseline-constraints.txt && python -m pip install --no-cache-dir -c /tmp/v226/baseline-constraints.txt -r /tmp/v226/requirements-release.txt && python /tmp/v226/check_dependencies.py verify /tmp/v226/baseline.json && python -m pip check
+          COPY overlay/ /app/overlay/
+          COPY web/ /app/image_app/web/
+          COPY service.py /app/image_app/service.py
+          ENV AI4I_FULLBOOK_MODE=shadow AI4I_V226_MODE=guard AI4I_V226_PLANNER=off AI4I_V226_TEXT_MODE=off AI4I_V226_TEXT_RANK=contrastive
+          RUN gcc --version && python -c "from release_v215 import check_overlay; print('MANIFEST PASS',len(check_overlay()))"
+          RUN python -m compileall -q /app/overlay/fullbook && python -m py_compile /app/image_app/service.py
+          RUN python -c "import pint,z3,sympy,networkx,pydantic,rapidfuzz; from fullbook.compiler.runtime import warmup; print(warmup())"
+          FROM runtime AS qa
+          COPY requirements-qa-release.txt /tmp/v226/
+          RUN python /tmp/v226/check_dependencies.py snapshot /tmp/v226/qa_baseline.json && python /tmp/v226/snapshot_constraints.py /tmp/v226/qa_baseline.json /tmp/v226/qa-constraints.txt && python -m pip install --no-cache-dir -c /tmp/v226/qa-constraints.txt -r /tmp/v226/requirements-qa-release.txt && python /tmp/v226/check_dependencies.py verify /tmp/v226/qa_baseline.json && python -m pip check
+          DOCKER
+      - name: Build runtime and QA (no GPU, no push)
+        run: |
+          docker buildx build --platform linux/amd64 --target qa --load -t ai4i-v226-qa patch
+          docker buildx build --platform linux/amd64 --target runtime --load -t "$IMAGE" patch
+      - name: Offline assets and baseline native CPU gate
+        run: |
+          docker run --rm --network none --entrypoint python "$IMAGE" /app/runtime/verify_assets.py
+          for file in test_final_v2253.py legacy_test_v210.py legacy_test_v211.py legacy_test_fieldbus_v225.py run_handoff_tests.py audit_fullbook_sources.py test_fullbook_integration.py test_fullbook_service.py test_reviewed_routes.py; do
+            docker run --rm --network none -e CUDA_VISIBLE_DEVICES= -e AI4I_V226_MODE=off -v "$PWD/tests:/qa:ro" --entrypoint python "$IMAGE" "/qa/$file"
+          done
+      - name: Compiler CPU gate (no optional dependency skips)
+        run: |
+          set -euo pipefail
+          mkdir -p validation
+          docker run --rm --network none --entrypoint python ai4i-v226-qa -c 'import pint,z3,hypothesis,sympy,networkx,pydantic,rapidfuzz'
+          for file in test_v226_compiler.py test_v226_service.py test_v226_properties.py test_v226_contract.py test_v226_semantic.py test_v226_planner.py test_v226_typed_graphs.py test_v226_guarded.py test_v226_text.py test_v226_text_semantic.py test_v226_text_hotfix.py; do
+            docker run --rm --network none -e CUDA_VISIBLE_DEVICES= -e AI4I_V226_MODE=off -v "$PWD/tests:/qa:ro" --entrypoint python ai4i-v226-qa "/qa/$file" 2>&1 | tee "validation/$file.log"
+            if grep -qi 'skipped' "validation/$file.log"; then echo 'Unexpected skip'; exit 1; fi
+          done
+          docker run --rm --network none --entrypoint python "$IMAGE" -m pip freeze > validation/requirements-resolved.txt
+      - name: Verify native CALC route and image defaults
+        run: |
+          set -euo pipefail
+          docker run --rm --network none -e CUDA_VISIBLE_DEVICES= -v "$PWD/tests:/qa:ro" --entrypoint python "$IMAGE" /qa/release_native_guard.py | tee validation/guard_native.log
+          python tests/check_release_native.py validation/guard_native.log
+          docker run --rm --network none --entrypoint python "$IMAGE" -c 'import os; assert os.environ["AI4I_V226_MODE"]=="guard" and os.environ["AI4I_V226_TEXT_MODE"]=="off" and os.environ["AI4I_V226_PLANNER"]=="off"; print("RELEASE DEFAULTS PASS")'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v226-dev2-1-1-release-validation
+          path: validation/
+      - name: Publish version tag only; do not change latest
+        if: inputs.publish_candidate
+        env:
+          USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+          TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          printf '%s' "$TOKEN" | docker login -u "$USERNAME" --password-stdin
+          docker push "$IMAGE" | tee validation/push.log
+          docker buildx imagetools inspect "$IMAGE"
+          docker logout

@@ -1,0 +1,675 @@
+[
+  {
+    "id": "bus_deterministic",
+    "subject": "Truy nhập bus",
+    "condition": "Master/Slave, TDMA hoặc Token Passing; thời lượng hoặc độ dài mỗi giao tiếp bị giới hạn",
+    "conclusion": "Có thể tính chu kỳ bus và thời gian đáp ứng tối đa",
+    "exceptions": "Tính tiền định không tự bảo đảm deadline của ứng dụng.",
+    "source": {
+      "block_ids": [
+        "b00342"
+      ],
+      "pdf_pages": [
+        71
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "master_slave",
+    "subject": "Master/Slave",
+    "condition": "Trạm tớ trong cơ chế chủ/tớ",
+    "conclusion": "Chỉ được phát khi được yêu cầu",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00347"
+      ],
+      "pdf_pages": [
+        72
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "polling",
+    "subject": "Master/Slave",
+    "condition": "Một master, danh sách polling xác định",
+    "conclusion": "Một lượt polling cho thời gian tối thiểu của chu kỳ bus",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00351"
+      ],
+      "pdf_pages": [
+        72,
+        73
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "tdma",
+    "subject": "TDMA",
+    "condition": "Các khe thời gian được ấn định trước",
+    "conclusion": "Trạm phát trong khe được cấp; không bắt buộc có master",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00359"
+      ],
+      "pdf_pages": [
+        74
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "token",
+    "subject": "Token Passing",
+    "condition": "Trạm giữ token",
+    "conclusion": "Có quyền truyền; token cũng có thể phục vụ giám sát",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00369",
+        "b00370",
+        "b00371"
+      ],
+      "pdf_pages": [
+        76
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "nrz",
+    "subject": "NRZ",
+    "condition": "Chuỗi bit giống nhau liên tục",
+    "conclusion": "Không đổi mức tín hiệu; khó đồng bộ nhịp",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00496"
+      ],
+      "pdf_pages": [
+        93
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "rz",
+    "subject": "RZ",
+    "condition": "Mức tín hiệu cao",
+    "conclusion": "Trở về 0 sau nửa chu kỳ bit",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00499"
+      ],
+      "pdf_pages": [
+        94
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "manchester",
+    "subject": "Manchester",
+    "condition": "Tín hiệu lưỡng cực và xung ở giữa chu kỳ",
+    "conclusion": "Có thông tin đồng bộ và triệt thành phần một chiều",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00502"
+      ],
+      "pdf_pages": [
+        94
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "rs485_distance",
+    "subject": "RS-485",
+    "condition": "Xét tốc độ và chiều dài cùng nhau",
+    "conclusion": "Không được lấy đồng thời hai giá trị cực đại độc lập; phụ thuộc chất lượng cáp",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00602",
+        "b00603"
+      ],
+      "pdf_pages": [
+        109
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "rs485_two_wire",
+    "subject": "RS-485",
+    "condition": "Cấu hình 2 dây dùng truyền tín hiệu",
+    "conclusion": "Half-duplex",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00608"
+      ],
+      "pdf_pages": [
+        109,
+        110
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "rs485_termination",
+    "subject": "RS-485",
+    "condition": "Bus cần trở đầu cuối",
+    "conclusion": "Mắc tại hai đầu đường dẫn, không phải mỗi trạm",
+    "exceptions": "Cáp ngắn/tốc độ thấp có thể không cần trở đầu cuối (b00618).",
+    "source": {
+      "block_ids": [
+        "b00615",
+        "b00598"
+      ],
+      "pdf_pages": [
+        108,
+        110,
+        111
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "mbp_supply",
+    "subject": "MBP/FISCO",
+    "condition": "Một đoạn mạng theo điều kiện FISCO trong sách",
+    "conclusion": "Một nguồn, tải trường thụ động, trở đầu cuối thụ động",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00631"
+      ],
+      "pdf_pages": [
+        113
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "mbp_fde",
+    "subject": "MBP",
+    "condition": "Tính tổng tiêu hao dòng đoạn mạng",
+    "conclusion": "Cộng dự trữ 9 mA cho FDE",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00638"
+      ],
+      "pdf_pages": [
+        114
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "driver",
+    "subject": "Giao diện mạng",
+    "condition": "Phần mềm hệ thống",
+    "conclusion": "Driver liên kết phần cứng giao diện mạng và hệ điều hành",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00787"
+      ],
+      "pdf_pages": [
+        138
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "bridge",
+    "subject": "Bridge",
+    "condition": "Hai mạng có LLC cùng giao thức",
+    "conclusion": "Liên kết ở phần trên lớp 2; các lớp dưới có thể khác nhau",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00818",
+        "b00819"
+      ],
+      "pdf_pages": [
+        143
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "router",
+    "subject": "Router",
+    "condition": "Hai mạng có cùng giao thức lớp 3",
+    "conclusion": "Liên kết và định tuyến ở lớp 3; lớp 1/2 có thể khác nhau",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00823"
+      ],
+      "pdf_pages": [
+        144
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "hub",
+    "subject": "Hub",
+    "condition": "Cấu trúc sao vật lý",
+    "conclusion": "Chuyển tín hiệu đến các cổng còn lại, không chọn riêng đích",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00845"
+      ],
+      "pdf_pages": [
+        147
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "switch",
+    "subject": "Switch",
+    "condition": "Chuyển mạch mạng",
+    "conclusion": "Chuyển tới cổng tương ứng đích; phân vùng xung đột tùy cấu hình",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00850",
+        "b01486"
+      ],
+      "pdf_pages": [
+        147,
+        247
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "profibus_topology",
+    "subject": "PROFIBUS RS-485",
+    "condition": "Tốc độ từ 1,5 Mbit/s trở lên",
+    "conclusion": "Daisy-chain; dùng đúng quan hệ tốc độ/chiều dài ở Bảng 4.1",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00874",
+        "b00876"
+      ],
+      "pdf_pages": [
+        151,
+        152
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "profibus_access",
+    "subject": "PROFIBUS",
+    "condition": "Trạm tích cực và trạm tớ",
+    "conclusion": "Token Passing giữa master; Master/Slave giữa master có quyền và slave",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b00890",
+        "b00891",
+        "b00894"
+      ],
+      "pdf_pages": [
+        154,
+        155
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "can_identifier",
+    "subject": "CAN",
+    "condition": "Giao tiếp hướng đối tượng",
+    "conclusion": "Identifier biểu diễn ý nghĩa thông báo, không phải địa chỉ đích; tham gia ưu tiên",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01046",
+        "b01047",
+        "b01081"
+      ],
+      "pdf_pages": [
+        178,
+        183
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "can_arbitration",
+    "subject": "CAN",
+    "condition": "Các ID so sánh cùng dạng; bit 0 trội, 1 lặn",
+    "conclusion": "ID nhỏ ưu tiên cao; cùng ID thì DATA FRAME ưu tiên REMOTE FRAME",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01082",
+        "b01083"
+      ],
+      "pdf_pages": [
+        183,
+        184
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "can_stuffing",
+    "subject": "CAN",
+    "condition": "Vùng khung được nhồi bit",
+    "conclusion": "Sau 5 bit giống nhau chèn một bit đảo",
+    "exceptions": "Không áp dụng máy móc cho mọi trường của khung.",
+    "source": {
+      "block_ids": [
+        "b01086"
+      ],
+      "pdf_pages": [
+        184
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "can_error",
+    "subject": "CAN",
+    "condition": "Phát hiện lỗi truyền",
+    "conclusion": "Gửi khung lỗi, dừng và tự động phát lại; lỗi kéo dài có thể tách trạm logic",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01089",
+        "b01090"
+      ],
+      "pdf_pages": [
+        184
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "devicenet",
+    "subject": "DeviceNet",
+    "condition": "Mạng dựa trên CAN theo sách",
+    "conclusion": "Có MAC-ID 0–63, giao tiếp peer-to-peer hoặc master/slave",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01117",
+        "b01118"
+      ],
+      "pdf_pages": [
+        189
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "modbus_ascii",
+    "subject": "Modbus ASCII",
+    "condition": "Mỗi byte thông báo",
+    "conclusion": "Hai ký tự ASCII hex, LRC 8 bit; dấu đầu và cuối không tham gia LRC",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01176",
+        "b01219"
+      ],
+      "pdf_pages": [
+        200,
+        205
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "modbus_rtu",
+    "subject": "Modbus RTU",
+    "condition": "Khung liên tục",
+    "conclusion": "CRC16 byte thấp trước; khoảng yên lặng ít nhất 3,5 thời gian ký tự giữa hai thông báo",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01197",
+        "b01221"
+      ],
+      "pdf_pages": [
+        202,
+        205
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "modbus_plus",
+    "subject": "Modbus Plus",
+    "condition": "Mạng riêng trong sách",
+    "conclusion": "Token Passing, RS-485; không dùng nguyên xi cơ chế kiểm lỗi của Modbus serial",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01217",
+        "b01224"
+      ],
+      "pdf_pages": [
+        205,
+        206
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "interbus",
+    "subject": "INTERBUS",
+    "condition": "Cấu trúc mạch vòng điểm-điểm",
+    "conclusion": "Các thiết bị làm nhiệm vụ lặp tín hiệu; trình tự truy nhập xác định trước",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01256",
+        "b01273"
+      ],
+      "pdf_pages": [
+        210,
+        211,
+        213
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "asi",
+    "subject": "AS-i",
+    "condition": "Giao tiếp polling master/slave",
+    "conclusion": "Lời gọi 14 bit, trả lời 7 bit, khoảng nghỉ trước trả lời 3–8 thời gian bit",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01325",
+        "b01329",
+        "b01333"
+      ],
+      "pdf_pages": [
+        222,
+        223
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "asi_layer",
+    "subject": "AS-i",
+    "condition": "Kiến trúc giao thức được mô tả",
+    "conclusion": "Điều khiển truy nhập và bảo toàn dữ liệu ở lớp 1",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01312",
+        "b01313",
+        "b01345"
+      ],
+      "pdf_pages": [
+        219,
+        225
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "ff_access",
+    "subject": "Foundation Fieldbus",
+    "condition": "Giao tiếp trên bus",
+    "conclusion": "LAS lập lịch tuần hoàn; trao cơ hội truyền không lập lịch xen kẽ",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01381",
+        "b01383",
+        "b01384"
+      ],
+      "pdf_pages": [
+        231
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "ff_resource",
+    "subject": "Foundation Fieldbus",
+    "condition": "Thiết bị bus trường",
+    "conclusion": "Một resource block duy nhất, không liên kết với function block",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01410"
+      ],
+      "pdf_pages": [
+        236
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "eth_type",
+    "subject": "Ethernet vs IEEE 802.3",
+    "condition": "Ô sau địa chỉ nguồn",
+    "conclusion": "Ethernet: mã giao thức; IEEE 802.3: độ dài dữ liệu",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01463"
+      ],
+      "pdf_pages": [
+        244
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "eth_minframe",
+    "subject": "IEEE 802.3",
+    "condition": "MAC frame cổ điển 10 Mbit/s",
+    "conclusion": "Tối thiểu 64 byte không tính preamble/SFD; PAD nếu payload dưới 46 byte",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01465"
+      ],
+      "pdf_pages": [
+        244
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "eth_beb",
+    "subject": "Ethernet CSMA/CD",
+    "condition": "Sau i va chạm liên tiếp",
+    "conclusion": "Chọn ngẫu nhiên trong 0..2^min(i,10)-1; sau 16 lần báo lỗi",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01471"
+      ],
+      "pdf_pages": [
+        244,
+        245
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  },
+  {
+    "id": "opc_interfaces",
+    "subject": "OPC",
+    "condition": "Theo phiên bản OPC trong sách",
+    "conclusion": "Custom Interfaces dựa COM; Automation Interface dựa OLE-Automation",
+    "exceptions": "Không suy diễn ngoài phạm vi nêu trong nguồn.",
+    "source": {
+      "block_ids": [
+        "b01614",
+        "b01620",
+        "b01624"
+      ],
+      "pdf_pages": [
+        267,
+        268
+      ]
+    },
+    "status": "structured_evidence_review_required",
+    "automatic_answer_allowed": false
+  }
+]

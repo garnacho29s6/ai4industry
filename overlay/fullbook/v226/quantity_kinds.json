@@ -1,0 +1,63 @@
+{
+  "schema_version": "3.1.0",
+  "physical_dimension_policy": "Pint dimensionality is necessary but not sufficient; semantic kind and scope must match. Information counts are dimensionless physically, with distinct semantic units.",
+  "conventions": [
+    {
+      "id": "line_rate_si",
+      "factor": 1000,
+      "scope": "transmission rate",
+      "source_pages": [
+        33
+      ]
+    },
+    {
+      "id": "book_binary_information",
+      "factor": 1024,
+      "scope": "book information amount only, explicitly requested",
+      "source_pages": [
+        28
+      ]
+    }
+  ],
+  "forbidden_implicit_equivalences": [
+    [
+      "symbol_rate",
+      "rate"
+    ],
+    [
+      "frequency",
+      "symbol_rate"
+    ],
+    [
+      "snr_db",
+      "snr_linear"
+    ],
+    [
+      "byte_count",
+      "character_count"
+    ],
+    [
+      "bit_string",
+      "integer"
+    ],
+    [
+      "load",
+      "scalar"
+    ],
+    [
+      "ber",
+      "residual_frame_probability"
+    ],
+    [
+      "exclusive_upper_bound",
+      "attainable_maximum"
+    ]
+  ],
+  "numeric_policy": {
+    "locale": "resolved explicitly before typing; ambiguous punctuation -> UNKNOWN",
+    "case_sensitive": true,
+    "leading_zero_bits": "preserve",
+    "angle": "rad; degree conversion explicit using pi/180",
+    "logarithmic": "no linear factor conversion; snr_db_to_linear only"
+  }
+}

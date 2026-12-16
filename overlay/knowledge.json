@@ -1,0 +1,1146 @@
+[
+  {
+    "id": "bit_period",
+    "kind": "formula",
+    "target": "bit_period",
+    "dimension": "time",
+    "inputs": {
+      "bit_rate": "rate",
+      "one_bit": "bits"
+    },
+    "ast": [
+      "div",
+      "one_bit",
+      "bit_rate"
+    ],
+    "conditions": [],
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 33,
+      "block_id": "b00109",
+      "locator": "T_B=1/v",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "rate_from_period",
+    "kind": "formula",
+    "target": "bit_rate",
+    "dimension": "rate",
+    "inputs": {
+      "one_bit": "bits",
+      "bit_period": "time"
+    },
+    "ast": [
+      "div",
+      "one_bit",
+      "bit_period"
+    ],
+    "conditions": [],
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 33,
+      "block_id": "b00109",
+      "locator": "algebraic inverse T_B=1/v",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "rate_clock",
+    "kind": "formula",
+    "target": "bit_rate",
+    "dimension": "rate",
+    "inputs": {
+      "clock_frequency": "frequency",
+      "bits_per_tick": "bits_per_tick"
+    },
+    "ast": [
+      "mul",
+      "clock_frequency",
+      "bits_per_tick"
+    ],
+    "conditions": [],
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 33,
+      "block_id": "b00105",
+      "locator": "v=f*n",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "velocity_factor",
+    "kind": "formula",
+    "target": "velocity_factor",
+    "dimension": "ratio",
+    "inputs": {
+      "epsilon": "ratio"
+    },
+    "ast": [
+      "div",
+      [
+        "one"
+      ],
+      [
+        "sqrt",
+        "epsilon"
+      ]
+    ],
+    "conditions": [
+      "dielectric"
+    ],
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 34,
+      "block_id": "b00115",
+      "locator": "k=1/sqrt(epsilon)",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "speed",
+    "kind": "formula",
+    "target": "signal_speed",
+    "dimension": "speed",
+    "inputs": {
+      "velocity_factor": "ratio",
+      "light_speed": "speed"
+    },
+    "ast": [
+      "mul",
+      "velocity_factor",
+      "light_speed"
+    ],
+    "conditions": [
+      "dielectric"
+    ],
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 34,
+      "block_id": "b00113",
+      "locator": "k*c",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "propagation",
+    "kind": "formula",
+    "target": "propagation_time",
+    "dimension": "time",
+    "inputs": {
+      "distance": "length",
+      "signal_speed": "speed"
+    },
+    "ast": [
+      "div",
+      "distance",
+      "signal_speed"
+    ],
+    "conditions": [
+      "one_way"
+    ],
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 34,
+      "block_id": "b00113",
+      "locator": "T_S=l/(k*c)",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "ratio",
+    "kind": "formula",
+    "target": "propagation_ratio",
+    "dimension": "ratio",
+    "inputs": {
+      "propagation_time": "time",
+      "bit_period": "time"
+    },
+    "ast": [
+      "div",
+      "propagation_time",
+      "bit_period"
+    ],
+    "conditions": [
+      "one_way"
+    ],
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 34,
+      "block_id": "b00119",
+      "locator": "derived ratio of T_S to T_B (PDF 33–34)",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "serialization",
+    "kind": "formula",
+    "target": "transmission_time",
+    "dimension": "time",
+    "inputs": {
+      "bit_count": "bits",
+      "bit_rate": "rate"
+    },
+    "ast": [
+      "div",
+      "bit_count",
+      "bit_rate"
+    ],
+    "conditions": [
+      "serialization_only"
+    ],
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 33,
+      "block_id": "b00105",
+      "locator": "derived from definition v=bits/s",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "wire_resistance",
+    "kind": "formula",
+    "target": "wire_resistance",
+    "dimension": "resistance",
+    "inputs": {
+      "distance": "length",
+      "resistance_per_m": "resistance_per_m"
+    },
+    "ast": [
+      "mul",
+      "distance",
+      "resistance_per_m"
+    ],
+    "conditions": [
+      "single_wire"
+    ],
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "derived from resistance per metre in Table 3.1",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "one_bit",
+    "kind": "fact",
+    "subject": "definition",
+    "target": "one_bit",
+    "dimension": "bits",
+    "value": "1",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 33,
+      "block_id": "b00108",
+      "locator": "definition of bit period",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "light_speed",
+    "kind": "fact",
+    "subject": "vacuum",
+    "target": "light_speed",
+    "dimension": "speed",
+    "value": "300000000",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 34,
+      "block_id": "b00114",
+      "locator": "c=300000000 m/s",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "epsilon_pe",
+    "kind": "fact",
+    "subject": "polyethylene",
+    "target": "epsilon",
+    "dimension": "ratio",
+    "value": "2.3",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 34,
+      "block_id": "b00117",
+      "locator": "polyethylene epsilon=2.3",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg28_wire_area",
+    "kind": "table",
+    "subject": "awg_28",
+    "target": "wire_area",
+    "dimension": "area",
+    "value": "8E-8",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 28, wire_area",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg28_wire_diameter",
+    "kind": "table",
+    "subject": "awg_28",
+    "target": "wire_diameter",
+    "dimension": "length",
+    "value": "0.00032",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 28, wire_diameter",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg28_resistance_per_m",
+    "kind": "table",
+    "subject": "awg_28",
+    "target": "resistance_per_m",
+    "dimension": "resistance_per_m",
+    "value": "0.436",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 28, resistance_per_m",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg26_wire_area",
+    "kind": "table",
+    "subject": "awg_26",
+    "target": "wire_area",
+    "dimension": "area",
+    "value": "1.3E-7",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 26, wire_area",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg26_wire_diameter",
+    "kind": "table",
+    "subject": "awg_26",
+    "target": "wire_diameter",
+    "dimension": "length",
+    "value": "0.00040",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 26, wire_diameter",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg26_resistance_per_m",
+    "kind": "table",
+    "subject": "awg_26",
+    "target": "resistance_per_m",
+    "dimension": "resistance_per_m",
+    "value": "0.280",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 26, resistance_per_m",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg24_wire_area",
+    "kind": "table",
+    "subject": "awg_24",
+    "target": "wire_area",
+    "dimension": "area",
+    "value": "2.0E-7",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 24, wire_area",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg24_wire_diameter",
+    "kind": "table",
+    "subject": "awg_24",
+    "target": "wire_diameter",
+    "dimension": "length",
+    "value": "0.00051",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 24, wire_diameter",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg24_resistance_per_m",
+    "kind": "table",
+    "subject": "awg_24",
+    "target": "resistance_per_m",
+    "dimension": "resistance_per_m",
+    "value": "0.178",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 24, resistance_per_m",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg22_wire_area",
+    "kind": "table",
+    "subject": "awg_22",
+    "target": "wire_area",
+    "dimension": "area",
+    "value": "3.2E-7",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 22, wire_area",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg22_wire_diameter",
+    "kind": "table",
+    "subject": "awg_22",
+    "target": "wire_diameter",
+    "dimension": "length",
+    "value": "0.00064",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 22, wire_diameter",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg22_resistance_per_m",
+    "kind": "table",
+    "subject": "awg_22",
+    "target": "resistance_per_m",
+    "dimension": "resistance_per_m",
+    "value": "0.106",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 22, resistance_per_m",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg20_wire_area",
+    "kind": "table",
+    "subject": "awg_20",
+    "target": "wire_area",
+    "dimension": "area",
+    "value": "5.0E-7",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 20, wire_area",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg20_wire_diameter",
+    "kind": "table",
+    "subject": "awg_20",
+    "target": "wire_diameter",
+    "dimension": "length",
+    "value": "0.00080",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 20, wire_diameter",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "awg20_resistance_per_m",
+    "kind": "table",
+    "subject": "awg_20",
+    "target": "resistance_per_m",
+    "dimension": "resistance_per_m",
+    "value": "0.070",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 120,
+      "block_id": "b00674",
+      "locator": "Table 3.1 AWG 20, resistance_per_m",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "smf_inner_diameter",
+    "kind": "table",
+    "subject": "smf",
+    "target": "inner_diameter",
+    "dimension": "length",
+    "value": "0.000009",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 125,
+      "block_id": "b00709",
+      "locator": "Table 3.2 smf, inner_diameter",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "smf_outer_diameter",
+    "kind": "table",
+    "subject": "smf",
+    "target": "outer_diameter",
+    "dimension": "length",
+    "value": "0.000125",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 125,
+      "block_id": "b00709",
+      "locator": "Table 3.2 smf, outer_diameter",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "mmf_step_inner_diameter",
+    "kind": "table",
+    "subject": "mmf_step",
+    "target": "inner_diameter",
+    "dimension": "length",
+    "value": "0.000050",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 125,
+      "block_id": "b00709",
+      "locator": "Table 3.2 mmf_step, inner_diameter",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "mmf_step_outer_diameter",
+    "kind": "table",
+    "subject": "mmf_step",
+    "target": "outer_diameter",
+    "dimension": "length",
+    "value": "0.000250",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 125,
+      "block_id": "b00709",
+      "locator": "Table 3.2 mmf_step, outer_diameter",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "mmf_gradient_outer_diameter",
+    "kind": "table",
+    "subject": "mmf_gradient",
+    "target": "outer_diameter",
+    "dimension": "length",
+    "value": "0.000125",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 125,
+      "block_id": "b00709",
+      "locator": "Table 3.2 mmf_gradient, outer_diameter",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "pe_approx_speed",
+    "kind": "fact",
+    "subject": "polyethylene",
+    "target": "approx_signal_speed",
+    "value": "200000000",
+    "dimension": "speed",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 34,
+      "block_id": "b00118",
+      "locator": "T_S approximately l/200000000",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "qualifier": "approximate"
+  },
+  {
+    "id": "twisted_pair_impedance",
+    "kind": "fact",
+    "subject": "stp_utp",
+    "target": "characteristic_resistance",
+    "value": "120",
+    "dimension": "resistance",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 119,
+      "block_id": "b00668",
+      "locator": "typical characteristic resistance of STP and UTP",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "qualifier": "typical"
+  },
+  {
+    "id": "profibus_a_9600",
+    "kind": "table",
+    "subject": "profibus_a_9600",
+    "target": "segment_length",
+    "value": "1200",
+    "dimension": "length",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 152,
+      "block_id": "b00876",
+      "locator": "Table 4.1 STP A; bit rate 9600 bit/s; max segment length",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "qualifier": "maximum"
+  },
+  {
+    "id": "profibus_a_19200",
+    "kind": "table",
+    "subject": "profibus_a_19200",
+    "target": "segment_length",
+    "value": "1200",
+    "dimension": "length",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 152,
+      "block_id": "b00876",
+      "locator": "Table 4.1 STP A; bit rate 19200 bit/s; max segment length",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "qualifier": "maximum"
+  },
+  {
+    "id": "profibus_a_45450",
+    "kind": "table",
+    "subject": "profibus_a_45450",
+    "target": "segment_length",
+    "value": "1200",
+    "dimension": "length",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 152,
+      "block_id": "b00876",
+      "locator": "Table 4.1 STP A; bit rate 45450 bit/s; max segment length",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "qualifier": "maximum"
+  },
+  {
+    "id": "profibus_a_93750",
+    "kind": "table",
+    "subject": "profibus_a_93750",
+    "target": "segment_length",
+    "value": "1200",
+    "dimension": "length",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 152,
+      "block_id": "b00876",
+      "locator": "Table 4.1 STP A; bit rate 93750 bit/s; max segment length",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "qualifier": "maximum"
+  },
+  {
+    "id": "profibus_a_187500",
+    "kind": "table",
+    "subject": "profibus_a_187500",
+    "target": "segment_length",
+    "value": "1000",
+    "dimension": "length",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 152,
+      "block_id": "b00876",
+      "locator": "Table 4.1 STP A; bit rate 187500 bit/s; max segment length",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "qualifier": "maximum"
+  },
+  {
+    "id": "profibus_a_500000",
+    "kind": "table",
+    "subject": "profibus_a_500000",
+    "target": "segment_length",
+    "value": "400",
+    "dimension": "length",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 152,
+      "block_id": "b00876",
+      "locator": "Table 4.1 STP A; bit rate 500000 bit/s; max segment length",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "qualifier": "maximum"
+  },
+  {
+    "id": "profibus_a_1500000",
+    "kind": "table",
+    "subject": "profibus_a_1500000",
+    "target": "segment_length",
+    "value": "200",
+    "dimension": "length",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 152,
+      "block_id": "b00876",
+      "locator": "Table 4.1 STP A; bit rate 1500000 bit/s; max segment length",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "qualifier": "maximum"
+  },
+  {
+    "id": "profibus_a_3000000",
+    "kind": "table",
+    "subject": "profibus_a_3000000",
+    "target": "segment_length",
+    "value": "100",
+    "dimension": "length",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 152,
+      "block_id": "b00876",
+      "locator": "Table 4.1 STP A; bit rate 3000000 bit/s; max segment length",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "qualifier": "maximum"
+  },
+  {
+    "id": "profibus_a_6000000",
+    "kind": "table",
+    "subject": "profibus_a_6000000",
+    "target": "segment_length",
+    "value": "100",
+    "dimension": "length",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 152,
+      "block_id": "b00876",
+      "locator": "Table 4.1 STP A; bit rate 6000000 bit/s; max segment length",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "qualifier": "maximum"
+  },
+  {
+    "id": "profibus_a_12000000",
+    "kind": "table",
+    "subject": "profibus_a_12000000",
+    "target": "segment_length",
+    "value": "100",
+    "dimension": "length",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 152,
+      "block_id": "b00876",
+      "locator": "Table 4.1 STP A; bit rate 12000000 bit/s; max segment length",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "qualifier": "maximum"
+  },
+  {
+    "id": "profibus_repeater_limit",
+    "kind": "fact",
+    "subject": "profibus_a",
+    "target": "max_repeaters",
+    "value": "9",
+    "dimension": "ratio",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 152,
+      "block_id": "b00874",
+      "locator": "maximum nine repeaters / ten segments",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    }
+  },
+  {
+    "id": "rs422_max_length",
+    "kind": "fact",
+    "subject": "rs422",
+    "target": "max_length",
+    "value": "1200",
+    "dimension": "length",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 105,
+      "block_id": "b00575",
+      "locator": "without repeater",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "qualifier": "maximum"
+  },
+  {
+    "id": "rs422_output_100ohm",
+    "kind": "table",
+    "subject": "rs422_load_100ohm",
+    "target": "min_output_abs_voltage",
+    "value": "2",
+    "dimension": "voltage",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 105,
+      "block_id": "b00577",
+      "locator": "Table 2.3; minimum ±2 V at RT=100 Ω",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "qualifier": "minimum_magnitude"
+  },
+  {
+    "id": "rs422_cm_low",
+    "kind": "table",
+    "subject": "rs422",
+    "target": "cm_min",
+    "value": "-7",
+    "dimension": "voltage",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 105,
+      "block_id": "b00577",
+      "locator": "Table 2.3 V_CM minimum",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    }
+  },
+  {
+    "id": "rs422_cm_high",
+    "kind": "table",
+    "subject": "rs422",
+    "target": "cm_max",
+    "value": "7",
+    "dimension": "voltage",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 105,
+      "block_id": "b00577",
+      "locator": "Table 2.3 V_CM maximum",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    }
+  },
+  {
+    "id": "rz_frequency",
+    "kind": "rule",
+    "subject": "rz",
+    "target": "max_frequency_relation",
+    "value": "equal_clock",
+    "dimension": "relation",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 94,
+      "block_id": "b00499",
+      "locator": "highest RZ signal frequency equals bus clock",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    }
+  },
+  {
+    "id": "can_priority",
+    "kind": "rule",
+    "subject": "can_standard",
+    "target": "winner",
+    "value": "lowest_identifier",
+    "dimension": "relation",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 183,
+      "block_id": "b01083",
+      "locator": "dominant 0, simultaneous same format: lowest ID wins",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    }
+  },
+  {
+    "id": "can_data_priority",
+    "kind": "rule",
+    "subject": "can",
+    "target": "same_id_winner",
+    "value": "data_frame",
+    "dimension": "relation",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 183,
+      "block_id": "b01083",
+      "locator": "DATA FRAME before REMOTE FRAME with same identifier",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    }
+  },
+  {
+    "id": "manchester2_bit1",
+    "kind": "diagram",
+    "subject": "manchester2",
+    "target": "bit1_edge",
+    "value": "sườn xuống",
+    "dimension": "relation",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 94,
+      "block_id": "b00503",
+      "locator": "Figure 2.28 Manchester-II: bit 1 falling edge",
+      "verification": "PDF page visually checked",
+      "asset_id": "fig_2_28",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    }
+  },
+  {
+    "id": "manchester2_bit0",
+    "kind": "diagram",
+    "subject": "manchester2",
+    "target": "bit0_edge",
+    "value": "sườn lên",
+    "dimension": "relation",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 94,
+      "block_id": "b00503",
+      "locator": "Figure 2.28 Manchester-II: bit 0 rising edge",
+      "verification": "PDF page visually checked",
+      "asset_id": "fig_2_28",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    }
+  },
+  {
+    "id": "rs422_positive",
+    "kind": "rule",
+    "subject": "rs422",
+    "target": "positive_differential_logic",
+    "value": "0",
+    "dimension": "relation",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 105,
+      "block_id": "b00575",
+      "locator": "positive differential corresponds to logic 0 in textbook",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    }
+  },
+  {
+    "id": "rs422_negative",
+    "kind": "rule",
+    "subject": "rs422",
+    "target": "negative_differential_logic",
+    "value": "1",
+    "dimension": "relation",
+    "status": "verified",
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 105,
+      "block_id": "b00575",
+      "locator": "negative differential corresponds to logic 1 in textbook",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    }
+  },
+  {
+    "id": "total_segment_length",
+    "kind": "formula",
+    "target": "network_length",
+    "dimension": "length",
+    "inputs": {
+      "segment_length": "length",
+      "segment_count": "ratio"
+    },
+    "ast": [
+      "mul",
+      "segment_length",
+      "segment_count"
+    ],
+    "conditions": [
+      "profibus_stp_a",
+      "all_segments_at_max"
+    ],
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 152,
+      "block_id": "b00874",
+      "locator": "sum of equal maximum segment lengths for stated serial segments",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "mtbf",
+    "kind": "formula",
+    "target": "mtbf",
+    "dimension": "time",
+    "inputs": {
+      "bit_count": "bits",
+      "bit_rate": "rate",
+      "residual_error_rate": "ratio"
+    },
+    "ast": [
+      "div",
+      "bit_count",
+      [
+        "mul",
+        "bit_rate",
+        "residual_error_rate"
+      ]
+    ],
+    "conditions": [
+      "continuous_frames"
+    ],
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 83,
+      "block_id": "b00423",
+      "locator": "T_MTBF=n/(v*R)",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  },
+  {
+    "id": "propagation_approx",
+    "kind": "formula",
+    "target": "propagation_time",
+    "dimension": "time",
+    "inputs": {
+      "distance": "length",
+      "approx_signal_speed": "speed"
+    },
+    "ast": [
+      "div",
+      "distance",
+      "approx_signal_speed"
+    ],
+    "conditions": [
+      "one_way",
+      "textbook_pe_approx"
+    ],
+    "source": {
+      "document": "Data-AI4I-Hackathon.pdf",
+      "pdf_page": 34,
+      "block_id": "b00118",
+      "locator": "stated approximation T_S=l/200000000",
+      "verification": "PDF page visually checked",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627"
+    },
+    "status": "verified"
+  }
+]

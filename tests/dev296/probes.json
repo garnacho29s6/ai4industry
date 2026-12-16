@@ -1,0 +1,436 @@
+[
+  {
+    "id": "f01",
+    "query": "CAN cổ điển khung chuẩn độ rộng định danh",
+    "gold": [
+      "facts:constraint_fact_can_id_standard"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "f02",
+    "query": "DeviceNet địa chỉ nút MAC ID phạm vi",
+    "gold": [
+      "facts:constraint_fact_devicenet_mac"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "f03",
+    "query": "Modbus RTU khoảng lặng giữa hai khung interframe gap",
+    "gold": [
+      "facts:constraint_fact_modbus_rtu_silence"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "f04",
+    "query": "RS-485 tổng tải đơn vị trên mạng",
+    "gold": [
+      "facts:constraint_fact_rs485_ul",
+      "facts:rs485_ul"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "f05",
+    "query": "Foundation Fieldbus chiều dài cáp loại C",
+    "gold": [
+      "facts:constraint_fact_ff_length_C",
+      "facts:b01371_r3_c3"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "f06",
+    "query": "PROFIBUS RS-485 số bộ lặp repeaters",
+    "gold": [
+      "facts:constraint_fact_profibus_repeaters"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "r01",
+    "query": "trạm tớ chỉ được phát khi master yêu cầu chủ tớ",
+    "gold": [
+      "relationships:edge_rule_001"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "r02",
+    "query": "Parity một chiều phát hiện số bit lỗi lẻ",
+    "gold": [
+      "relationships:edge_rule_009"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "r03",
+    "query": "NRZ tự đồng bộ dãy bit không thay đổi",
+    "gold": [
+      "relationships:edge_rule_011"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "r04",
+    "query": "CAN nhồi bit từ SOF đến CRC sequence",
+    "gold": [
+      "relationships:edge_rule_027"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "r05",
+    "query": "Modbus RTU thứ tự byte CRC thấp cao",
+    "gold": [
+      "relationships:edge_rule_037"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "r06",
+    "query": "Foundation Fieldbus LAS Link Master",
+    "gold": [
+      "relationships:edge_rule_042"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "t01",
+    "query": "RS-422 bảng thông số trở kháng đầu ra tối đa",
+    "gold": [
+      "table_cells:table_b00577:3:3"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "t02",
+    "query": "RS-422 bảng thông số điện áp chế độ chung VCM tối thiểu",
+    "gold": [
+      "table_cells:table_b00577:8:2"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "t03",
+    "query": "RS-485 bảng điện áp chế độ chung đầu ra VOC tối thiểu",
+    "gold": [
+      "table_cells:table_b00586:5:2"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "t04",
+    "query": "RS-485 bảng độ nhạy cảm đầu vào tối đa",
+    "gold": [
+      "table_cells:table_b00586:6:3"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "t05",
+    "query": "Foundation Fieldbus bảng loại cáp C kích cỡ AWG",
+    "gold": [
+      "table_cells:table_b01371:3:2"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "t06",
+    "query": "Foundation Fieldbus bảng loại cáp C chiều dài tối đa",
+    "gold": [
+      "table_cells:table_b01371:3:3"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "m01",
+    "query": "công thức thời gian truyền một bit bit time",
+    "gold": [
+      "formulas:bit_time"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "m02",
+    "query": "công thức thời gian lan truyền tín hiệu chiều dài vận tốc propagation delay",
+    "gold": [
+      "formulas:prop_delay"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "m03",
+    "query": "công thức dung lượng kênh có nhiễu Shannon",
+    "gold": [
+      "formulas:shannon"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "m04",
+    "query": "mã Hamming khoảng cách số vị trí khác nhau",
+    "gold": [
+      "formulas:hamming_distance"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "m05",
+    "query": "tính CRC phép chia đa thức GF2 số dư",
+    "gold": [
+      "formulas:crc_gf2"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "m06",
+    "query": "tính trở kháng tương đương điện trở kết thúc song song parallel termination",
+    "gold": [
+      "formulas:parallel_termination"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "c01",
+    "query": "Nyquist điều kiện kênh lý tưởng không nhiễu ideal noiseless channel",
+    "gold": [
+      "constraints:nyquist:ideal_noiseless_channel"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "c02",
+    "query": "Shannon điều kiện SNR tỷ số tuyến tính snr linear ratio",
+    "gold": [
+      "constraints:shannon:snr_linear_ratio"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "c03",
+    "query": "CRC generic division mã nhận received codeword điều kiện",
+    "gold": [
+      "constraints:crc_check:received_codeword"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "c04",
+    "query": "Modbus RTU thời gian im lặng cài đặt UART explicit",
+    "gold": [
+      "constraints:modbus_silence:uart_settings_explicit"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "c05",
+    "query": "Modbus ASCII LRC điều kiện phạm vi thông điệp ASCII",
+    "gold": [
+      "constraints:lrc_modbus:ascii_lrc_scope"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "c06",
+    "query": "CAN CRC15 khung cổ điển classical CAN điều kiện",
+    "gold": [
+      "constraints:can_crc15_remainder:classical_can"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "s01",
+    "query": "RS-422 điện áp chênh lệch đối xứng dương logic 0 âm logic 1",
+    "gold": [
+      "source_blocks:b00575"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "s02",
+    "query": "RS-485 khoảng điện áp chế độ chung nới rộng và trở kháng đầu vào",
+    "gold": [
+      "source_blocks:b00584"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "s03",
+    "query": "trạm chủ phân chia quyền truy nhập bus hỏi tuần tự polling",
+    "gold": [
+      "source_blocks:b00347"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "s04",
+    "query": "INTERBUS ghép nối điểm điểm mạch vòng cáp đôi dây xoắn",
+    "gold": [
+      "source_blocks:b01256"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "s05",
+    "query": "DeviceNet mạng đường trục đường nhánh chiều dài đường nhánh",
+    "gold": [
+      "source_blocks:b01117"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "s06",
+    "query": "tốc độ bit tần số nhịp số bit truyền trong một nhịp",
+    "gold": [
+      "source_blocks:b00105"
+    ],
+    "suite": "direct"
+  },
+  {
+    "id": "fp01",
+    "query": "Trong bản tin CAN cơ sở, trường dùng nhận diện thông điệp chiếm bao nhiêu vị trí nhị phân?",
+    "gold": [
+      "facts:constraint_fact_can_id_standard"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "fp02",
+    "query": "Giới hạn mã trạm trên bus DeviceNet, không hỏi mã của bức điện CAN",
+    "gold": [
+      "facts:constraint_fact_devicenet_mac"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "fp03",
+    "query": "Giữa các điện tín RTU liên tiếp cần một quãng im tiếng dài thế nào?",
+    "gold": [
+      "facts:constraint_fact_modbus_rtu_silence"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "rp04",
+    "query": "Cơ chế chủ tớ: thiết bị bị động có được tự giành quyền gửi không?",
+    "gold": [
+      "relationships:edge_rule_001"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "rp05",
+    "query": "Nếu liên tục phát cùng một mức trong mã NRZ, bên thu có khôi phục được nhịp không?",
+    "gold": [
+      "relationships:edge_rule_011"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "rp06",
+    "query": "Trong bản tin RTU, octet nào của mã kiểm tra vòng được đưa lên đường dây trước?",
+    "gold": [
+      "relationships:edge_rule_037"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "tp07",
+    "query": "Thông số điện trở tương đương nhìn từ cổng phát RS-422, cột giới hạn trên",
+    "gold": [
+      "table_cells:table_b00577:3:3"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "tp08",
+    "query": "Giới hạn dưới của thế chung tại phía phát trên chuẩn RS-485 trong bảng điện học",
+    "gold": [
+      "table_cells:table_b00586:5:2"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "tp09",
+    "query": "Loại dây nhiều lõi không có lớp che chắn trong Fieldbus, tiết diện và cỡ dây",
+    "gold": [
+      "table_cells:table_b01371:3:2"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "mp10",
+    "query": "Cho số lượng bit trong một giây, tính khoảng thời gian dành cho mỗi bit",
+    "gold": [
+      "formulas:bit_time"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "mp11",
+    "query": "Tín hiệu cần bao lâu để đi hết đường dây nếu biết vận tốc của nó?",
+    "gold": [
+      "formulas:prop_delay"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "mp12",
+    "query": "Giới hạn truyền tin theo băng thông và tỷ lệ công suất tín hiệu trên tạp âm",
+    "gold": [
+      "formulas:shannon"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "cp13",
+    "query": "Điều kiện áp dụng giới hạn Nyquist khi bỏ qua tạp âm",
+    "gold": [
+      "constraints:nyquist:ideal_noiseless_channel"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "cp14",
+    "query": "Trong biểu thức Shannon, tỷ số tín hiệu trên tạp âm phải ở dạng nào, không phải dB?",
+    "gold": [
+      "constraints:shannon:snr_linear_ratio"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "cp15",
+    "query": "Muốn tính độ dài khoảng nghỉ Modbus RTU, phải xác định cấu hình truyền ký tự nối tiếp",
+    "gold": [
+      "constraints:modbus_silence:uart_settings_explicit"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "sp16",
+    "query": "Với đường truyền RS-422 cân bằng, quy ước mức nhị phân khi hiệu điện thế hai dây đổi dấu",
+    "gold": [
+      "source_blocks:b00575"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "sp17",
+    "query": "Ở INTERBUS, dữ liệu đi qua từng thiết bị nối tiếp trên vòng, dùng những phương tiện truyền nào?",
+    "gold": [
+      "source_blocks:b01256"
+    ],
+    "suite": "paraphrase"
+  },
+  {
+    "id": "sp18",
+    "query": "Mạng DeviceNet có tuyến chính và các đoạn rẽ, giới hạn độ dài đoạn rẽ",
+    "gold": [
+      "source_blocks:b01117"
+    ],
+    "suite": "paraphrase"
+  }
+]

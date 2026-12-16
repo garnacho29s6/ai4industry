@@ -1,0 +1,58 @@
+[
+  {
+    "id": "beb_abort",
+    "status": "verified",
+    "source": {
+      "pdf_page": 245,
+      "block_id": "b01471",
+      "document": "Data-AI4I-Hackathon.pdf",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check"
+    },
+    "question": "theo beb, sau bao nhiêu lần xung đột liên tiếp các trạm coi là lỗi hệ thống?",
+    "dimension": "ratio",
+    "value": "16"
+  },
+  {
+    "id": "beb_cap",
+    "status": "verified",
+    "source": {
+      "pdf_page": 245,
+      "block_id": "b01471",
+      "document": "Data-AI4I-Hackathon.pdf",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check"
+    },
+    "question": "theo beb, số khe thời gian chờ tối đa được giữ cố định ở giá trị nào?",
+    "dimension": "ratio",
+    "value": "1023"
+  },
+  {
+    "id": "vod_min",
+    "status": "verified",
+    "source": {
+      "pdf_page": 99,
+      "block_id": "b00541",
+      "document": "Data-AI4I-Hackathon.pdf",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check"
+    },
+    "question": "theo sách, điện áp chênh lệch đầu ra tối thiểu của bộ kích thích trong truyền dẫn chênh lệch đối xứng là bao nhiêu?",
+    "dimension": "voltage",
+    "value": "1.5"
+  },
+  {
+    "id": "receiver_threshold",
+    "status": "verified",
+    "source": {
+      "pdf_page": 99,
+      "block_id": "b00541",
+      "document": "Data-AI4I-Hackathon.pdf",
+      "document_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+      "verification": "visual PDF check"
+    },
+    "question": "theo sách, bộ thu trong truyền dẫn chênh lệch đối xứng chỉ cần mức điện áp chênh lệch bao nhiêu để xác định trạng thái logic?",
+    "dimension": "voltage",
+    "value": "0.2"
+  }
+]

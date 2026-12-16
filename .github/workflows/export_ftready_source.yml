@@ -1,0 +1,27 @@
+name: Export pinned FTReady source
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      BASE_IMAGE: garnacho29s6/ai4industry@sha256:0a0903284d0c22f2d44bade0545d45b1d45ce528637166ac699e273d61a82af0
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk and pull pinned base
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc
+          docker system prune -af
+          docker pull "$BASE_IMAGE"
+      - name: Export verified source only
+        run: |
+          docker run --rm -i --network none --entrypoint python "$BASE_IMAGE" - < tools/export_ftready_source.py > ftready_source.zip
+          python3 -m zipfile -t ftready_source.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ftready-source
+          path: ftready_source.zip
+          retention-days: 7

@@ -1,0 +1,36 @@
+{
+  "schema_version": "3.1.0",
+  "pdf_pages": 271,
+  "pdf_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+  "ledger_records_checked": 1660,
+  "prior_numeric_reference_count": 650,
+  "prior_second_review_count": 1010,
+  "status_counts": {
+    "v2_independent_normalized_match": 650,
+    "exact_normalized_match": 825,
+    "derived_header": 28,
+    "merged_or_derived_relation": 39,
+    "unreadable_glyph": 1,
+    "format_equivalent_reviewed": 104,
+    "diagram_description": 7,
+    "unspecified_in_diagram": 4,
+    "printed_typo_preserved": 1,
+    "printed_conflict": 1
+  },
+  "new_direct_visual_review": [
+    {
+      "pdf_page": 87,
+      "artifact": "p87_glyph_recheck.png",
+      "result": "table_b00453:2:6 remains uncertain; original scan visibly damaged; do not infer parity bit"
+    },
+    {
+      "pdf_page": 129,
+      "artifact": "p129_figure_recheck.png",
+      "result": "fig_3_11 directly verified figure boundary and relation region; no generalization beyond drawing"
+    }
+  ],
+  "limitations": [
+    "Programmatic ledger reconciliation is not a new independent 1660-cell transcription.",
+    "No change to original table values or source blocks."
+  ]
+}

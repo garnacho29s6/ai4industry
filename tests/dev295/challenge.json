@@ -1,0 +1,683 @@
+[
+  {
+    "id": "gkp-001",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-232 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Hiệu điện thế ngõ ra khi hở mạch tối đa 25 V\nB. Hiệu điện thế ngõ ra khi hở mạch tối đa 50 V",
+    "answer": "A",
+    "expected_attributes": [
+      "Điện áp đầu ra hở mạch",
+      "Điện áp đầu ra hở mạch"
+    ],
+    "record_ids": [
+      "b00559_r1_c3"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-002",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-232 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Cường độ dòng điện ngõ ra khi ngắn mạch tối đa 1 A\nB. Cường độ dòng điện ngõ ra khi ngắn mạch tối đa 0,5 A",
+    "answer": "B",
+    "expected_attributes": [
+      "Dòng ra ngắn mạch",
+      "Dòng ra ngắn mạch"
+    ],
+    "record_ids": [
+      "b00559_r4_c3"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-003",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-232 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Mức ngưỡng ứng với logic 0 tối đa 3 V\nB. Mức ngưỡng ứng với logic 0 tối đa 15 V",
+    "answer": "A",
+    "expected_attributes": [
+      "Ngưỡng cho giá trị logic 0",
+      "Ngưỡng cho giá trị logic 0"
+    ],
+    "record_ids": [
+      "b00559_r7_c3"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-004",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-232 ($-2\\text{ V} \\le V_O \\le 2\\text{ V}$; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng ngõ ra lúc ngắt nguồn tối đa 300 Ω\nB. Trở kháng ngõ ra lúc ngắt nguồn tối đa 100 Ω",
+    "answer": "A",
+    "expected_attributes": [
+      "Trở kháng đầu ra khi cắt nguồn",
+      "Trở kháng đầu ra khi cắt nguồn"
+    ],
+    "record_ids": [
+      "b00559_r3_c3"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-005",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-232 ($3\\text{ k}\\Omega \\le R_L \\le 7\\text{ k}\\Omega$; giữ nguyên cực tính như in trong giáo trình)?\nA. Hiệu điện thế ngõ ra có tải tối đa 5 V\nB. Hiệu điện thế ngõ ra có tải tối đa 15 V",
+    "answer": "B",
+    "expected_attributes": [
+      "Điện áp đầu ra khi có tải",
+      "Điện áp đầu ra khi có tải"
+    ],
+    "record_ids": [
+      "b00559_r2_c3"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-006",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-232 ($3\\text{ V} \\le V_I \\le 25\\text{ V}$; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng tại ngõ vào nằm trong khoảng 3 kΩ đến 7 kΩ\nB. Trở kháng tại ngõ vào nằm trong khoảng 8 kΩ đến 9 kΩ",
+    "answer": "A",
+    "expected_attributes": [
+      "Trở kháng đầu vào",
+      "Trở kháng đầu vào"
+    ],
+    "record_ids": [
+      "b00559_r6_c2"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-007",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (một đoạn mạng; tổng tải đầu thu)?\nA. Tổng số đơn vị tải không vượt quá 32 UL\nB. Tổng số đơn vị tải ít nhất 40 UL",
+    "answer": "A",
+    "expected_attributes": [
+      "total unit load",
+      "total unit load"
+    ],
+    "record_ids": [
+      "constraint_fact_rs485_ul"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-008",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (điều kiện kết thúc bus; điện trở mỗi đầu)?\nA. Trị số điện trở đầu cuối nằm trong khoảng 100 Ω đến 120 Ω\nB. Trị số điện trở đầu cuối nằm trong khoảng 150 Ω đến 200 Ω",
+    "answer": "A",
+    "expected_attributes": [
+      "termination resistance",
+      "termination resistance"
+    ],
+    "record_ids": [
+      "constraint_fact_rs485_termination"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-009",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (điều kiện kết thúc bus; bus tuyến tính)?\nA. Số lượng điện trở đầu cuối bằng 4\nB. Số lượng điện trở đầu cuối bằng 2",
+    "answer": "B",
+    "expected_attributes": [
+      "termination count",
+      "termination count"
+    ],
+    "record_ids": [
+      "constraint_fact_rs485_termination_count"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-010",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về PROFIBUS RS-485 (mạng RS-485 theo giáo trình; phạm vi toàn mạng)?\nA. Số lượng bộ lặp không vượt quá 9\nB. Số lượng bộ lặp ít nhất 10",
+    "answer": "A",
+    "expected_attributes": [
+      "repeaters",
+      "repeaters"
+    ],
+    "record_ids": [
+      "constraint_fact_profibus_repeaters"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-011",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về PROFIBUS RS-485 (mạng RS-485 theo giáo trình; phạm vi toàn mạng)?\nA. Tổng số lượng trạm ít nhất 130\nB. Tổng số lượng trạm không vượt quá 126",
+    "answer": "B",
+    "expected_attributes": [
+      "total stations",
+      "total stations"
+    ],
+    "record_ids": [
+      "constraint_fact_profibus_total"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-012",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về PROFIBUS RS-485 (một đoạn mạng)?\nA. Số lượng trạm trên mỗi đoạn mạng không vượt quá 32\nB. Số lượng trạm trên mỗi đoạn mạng ít nhất 33",
+    "answer": "A",
+    "expected_attributes": [
+      "stations per segment",
+      "stations per segment"
+    ],
+    "record_ids": [
+      "constraint_fact_profibus_segment_stations"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-013",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về INTERBUS (mạng theo giáo trình)?\nA. Số lượng các trạm ít nhất 257\nB. Số lượng các trạm không vượt quá 256",
+    "answer": "B",
+    "expected_attributes": [
+      "station count",
+      "station count"
+    ],
+    "record_ids": [
+      "constraint_fact_interbus_nodes"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-014",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về INTERBUS (cáp đôi xoắn RS-485; 500 kbit/s; khoảng giữa các thiết bị)?\nA. Cự ly giữa hai thiết bị không vượt quá 0,4 km\nB. Cự ly giữa hai thiết bị ít nhất 0,5 km",
+    "answer": "A",
+    "expected_attributes": [
+      "distance between devices",
+      "distance between devices"
+    ],
+    "record_ids": [
+      "constraint_fact_interbus_length"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-015",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về INTERBUS (chỉ xét lớp 2)?\nA. Kích thước dữ liệu lớp 2 ít nhất 513 byte\nB. Kích thước dữ liệu lớp 2 không vượt quá 4096 bit",
+    "answer": "B",
+    "expected_attributes": [
+      "L2 payload",
+      "L2 payload"
+    ],
+    "record_ids": [
+      "constraint_fact_interbus_payload"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-016",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về DeviceNet (DeviceNet theo giáo trình)?\nA. Bề rộng trường định danh CAN bằng 29 bit\nB. Bề rộng trường định danh CAN bằng 11 bit",
+    "answer": "B",
+    "expected_attributes": [
+      "CAN identifier width",
+      "CAN identifier width"
+    ],
+    "record_ids": [
+      "constraint_fact_devicenet_id"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-017",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Modbus RTU (Modbus RTU theo giáo trình; tính theo thời gian một ký tự; giữa hai khung)?\nA. Khoảng lặng giữa hai khung ít nhất 3,5\nB. Khoảng lặng giữa hai khung không vượt quá 3",
+    "answer": "A",
+    "expected_attributes": [
+      "interframe gap",
+      "interframe gap"
+    ],
+    "record_ids": [
+      "constraint_fact_modbus_rtu_silence"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-018",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Modbus RTU (Modbus RTU theo giáo trình; tính theo thời gian một ký tự; bên trong khung)?\nA. Khoảng lặng trong khung ít nhất 2\nB. Khoảng lặng trong khung không vượt quá 1,5",
+    "answer": "B",
+    "expected_attributes": [
+      "intraframe gap",
+      "intraframe gap"
+    ],
+    "record_ids": [
+      "constraint_fact_modbus_rtu_intraframe"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-019",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về CAN (CAN cổ điển; khung mở rộng; chỉ xét trường định danh)?\nA. Số bit của trường định danh bằng 29 bit\nB. Số bit của trường định danh bằng 11 bit",
+    "answer": "A",
+    "expected_attributes": [
+      "identifier width",
+      "identifier width"
+    ],
+    "record_ids": [
+      "constraint_fact_can_id_extended"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-020",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Foundation Fieldbus (theo bảng loại cáp; đúng loại cáp; cáp D)?\nA. Chiều dài của sợi cáp ít nhất 300 m\nB. Chiều dài của sợi cáp không vượt quá 0,2 km",
+    "answer": "B",
+    "expected_attributes": [
+      "cable length",
+      "cable length"
+    ],
+    "record_ids": [
+      "constraint_fact_ff_length_D"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-021",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về PROFIBUS RS-485 (theo bảng 4.1; cáp phù hợp; tốc độ 1500 kbit/s)?\nA. Chiều dài phân đoạn mạng ít nhất 300 m\nB. Chiều dài phân đoạn mạng không vượt quá 200 m",
+    "answer": "B",
+    "expected_attributes": [
+      "segment length",
+      "segment length"
+    ],
+    "record_ids": [
+      "constraint_fact_profibus_length_7"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-022",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (đầu thu)?\nA. Mức hiệu điện thế đồng pha nằm trong khoảng -7 V đến 7 V\nB. Mức hiệu điện thế đồng pha nằm trong khoảng 8 V đến 10 V",
+    "answer": "A",
+    "expected_attributes": [
+      "common mode voltage",
+      "common mode voltage"
+    ],
+    "record_ids": [
+      "constraint_fact_rs422_vcm"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-023",
+    "raw": "Câu 1. (Chọn nhiều đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-232 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Cường độ dòng điện ngõ ra khi ngắn mạch tối đa 500 mA\nB. Hiệu điện thế ngõ ra khi hở mạch tối đa 50 V\nC. Mức ngưỡng ứng với logic 0 tối đa 3 V",
+    "answer": [
+      "A",
+      "C"
+    ],
+    "expected_attributes": [
+      "Dòng ra ngắn mạch",
+      "Điện áp đầu ra hở mạch",
+      "Ngưỡng cho giá trị logic 0"
+    ],
+    "record_ids": [
+      "b00559_r4_c3",
+      "b00559_r1_c3",
+      "b00559_r7_c3"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-024",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào SAI về RS-232 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Cường độ dòng điện ngõ ra khi ngắn mạch tối đa 0,5 A\nB. Hiệu điện thế ngõ ra khi hở mạch tối đa 10 V\nC. Mức ngưỡng ứng với logic 0 tối đa 3 V",
+    "answer": "B",
+    "expected_attributes": [
+      "Dòng ra ngắn mạch",
+      "Điện áp đầu ra hở mạch",
+      "Ngưỡng cho giá trị logic 0"
+    ],
+    "record_ids": [
+      "b00559_r4_c3",
+      "b00559_r1_c3",
+      "b00559_r7_c3"
+    ],
+    "group": "positive",
+    "reason": null
+  },
+  {
+    "id": "gkp-025",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-232 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Hiệu điện thế ngõ ra khi có tải tối đa 25 V\nB. Hiệu điện thế ngõ ra khi có tải tối đa 50 V",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "wrong load condition"
+  },
+  {
+    "id": "gkp-026",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-232 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Cường độ dòng điện vào khi ngắn mạch tối đa 0,5 A\nB. Cường độ dòng điện vào khi ngắn mạch tối đa 1 A",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "wrong direction"
+  },
+  {
+    "id": "gkp-027",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-232 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Ngưỡng logic tối đa 3 V\nB. Ngưỡng logic tối đa 15 V",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "logic state unspecified"
+  },
+  {
+    "id": "gkp-028",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-232 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Trở kháng ngõ ra lúc ngắt nguồn tối đa 300 Ω\nB. Trở kháng ngõ ra lúc ngắt nguồn tối đa 100 Ω",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "missing source condition"
+  },
+  {
+    "id": "gkp-029",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-232 (không có điều kiện bổ sung; giữ nguyên cực tính như in trong giáo trình)?\nA. Hiệu điện thế ngõ ra khi hở mạch và có tải tối đa 25 V\nB. Hiệu điện thế ngõ ra khi hở mạch và có tải tối đa 15 V",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "compound property"
+  },
+  {
+    "id": "gkp-030",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (một đoạn mạng; tổng tải đầu thu)?\nA. Tổng số trạm không vượt quá 32 UL\nB. Tổng số trạm ít nhất 40 UL",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "count is not load"
+  },
+  {
+    "id": "gkp-031",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (điều kiện kết thúc bus; điện trở mỗi đầu)?\nA. Trị số điện trở dây dẫn không vượt quá 120 Ω\nB. Trị số điện trở dây dẫn ít nhất 150 Ω",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "wrong object"
+  },
+  {
+    "id": "gkp-032",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (điều kiện kết thúc bus)?\nA. Số lượng điện trở đầu cuối bằng 2\nB. Số lượng điện trở đầu cuối bằng 4",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "missing linear bus"
+  },
+  {
+    "id": "gkp-033",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về PROFIBUS RS-485 (mạng RS-485 theo giáo trình; phạm vi toàn mạng)?\nA. Số lượng bộ khuếch đại không vượt quá 9\nB. Số lượng bộ khuếch đại ít nhất 10",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "not explicitly repeater"
+  },
+  {
+    "id": "gkp-034",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về PROFIBUS RS-485 (mạng RS-485 theo giáo trình; phạm vi toàn mạng)?\nA. Số lượng trạm trên mỗi đoạn mạng không vượt quá 126\nB. Số lượng trạm trên mỗi đoạn mạng ít nhất 130",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "scope mismatch"
+  },
+  {
+    "id": "gkp-035",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về PROFIBUS RS-485 (một đoạn mạng)?\nA. Tổng số lượng trạm không vượt quá 32\nB. Tổng số lượng trạm ít nhất 33",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "scope mismatch"
+  },
+  {
+    "id": "gkp-036",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về INTERBUS (mạng theo giáo trình)?\nA. Số lượng trạm chủ không vượt quá 256\nB. Số lượng trạm chủ ít nhất 257",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "subset not all stations"
+  },
+  {
+    "id": "gkp-037",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về INTERBUS (cáp đôi xoắn RS-485; 500 kbit/s; khoảng giữa các thiết bị)?\nA. Cự ly giữa hai trạm liên tiếp và bộ lặp không vượt quá 400 m\nB. Cự ly giữa hai trạm liên tiếp và bộ lặp ít nhất 500 m",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "compound property"
+  },
+  {
+    "id": "gkp-038",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về INTERBUS (chỉ xét lớp 2)?\nA. Kích thước tiêu đề lớp 2 không vượt quá 512 byte\nB. Kích thước tiêu đề lớp 2 ít nhất 513 byte",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "header not payload"
+  },
+  {
+    "id": "gkp-039",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về DeviceNet (DeviceNet theo giáo trình)?\nA. Bề rộng trường CRC CAN bằng 11 bit\nB. Bề rộng trường CRC CAN bằng 29 bit",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "wrong field"
+  },
+  {
+    "id": "gkp-040",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Modbus RTU (Modbus RTU theo giáo trình; tính theo thời gian một ký tự; giữa hai khung)?\nA. Khoảng lặng trong khung ít nhất 3,5\nB. Khoảng lặng trong khung không vượt quá 3",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "scope mismatch"
+  },
+  {
+    "id": "gkp-041",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Modbus RTU (Modbus RTU theo giáo trình; tính theo thời gian một ký tự; bên trong khung)?\nA. Khoảng lặng trong khung không vượt quá 1,5 ms\nB. Khoảng lặng trong khung ít nhất 2 ms",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "time not ratio"
+  },
+  {
+    "id": "gkp-042",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về CAN (CAN cổ điển; chỉ xét trường định danh)?\nA. Số bit của trường định danh bằng 11 bit\nB. Số bit của trường định danh bằng 29 bit",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "missing frame scope"
+  },
+  {
+    "id": "gkp-043",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Foundation Fieldbus (theo bảng loại cáp; đúng loại cáp; cáp D)?\nA. Chiều dài lớp cách điện cáp không vượt quá 200 m\nB. Chiều dài lớp cách điện cáp ít nhất 300 m",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "part vs whole"
+  },
+  {
+    "id": "gkp-044",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về PROFIBUS RS-485 (theo bảng 4.1; cáp phù hợp)?\nA. Chiều dài phân đoạn mạng không vượt quá 200 m\nB. Chiều dài phân đoạn mạng ít nhất 300 m",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "missing rate"
+  },
+  {
+    "id": "gkp-045",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-422 (đầu thu)?\nA. Mức hiệu điện thế vi sai không vượt quá 7 V\nB. Mức hiệu điện thế vi sai ít nhất 8 V",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "differential vs common mode"
+  },
+  {
+    "id": "gkp-046",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về Foundation Fieldbus (theo bảng loại cáp; đúng loại cáp; cáp D)?\nA. Chiều dài của sợi cáp bằng 200 m\nB. Chiều dài của sợi cáp bằng 300 m",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "bound not equality"
+  },
+  {
+    "id": "gkp-047",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (điều kiện kết thúc bus; điện trở mỗi đầu)?\nA. Trị số điện trở đầu cuối không vượt quá 120 Ω\nB. Trị số điện trở đầu cuối không vượt quá 200 Ω",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "two true options"
+  },
+  {
+    "id": "gkp-048",
+    "raw": "Câu 1. (Chọn 1 đáp án)\nTheo giáo trình, những nhận định nào ĐÚNG về RS-485 (một đoạn mạng; tổng tải đầu thu)?\nA. Tổng số đơn vị tải không vượt quá 32 UL\nB. Tổng số đơn vị tải bằng 16 UL",
+    "answer": null,
+    "expected_attributes": [
+      null,
+      null
+    ],
+    "record_ids": [
+      null
+    ],
+    "group": "abstain",
+    "reason": "unknown not false"
+  }
+]
