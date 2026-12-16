@@ -1,6 +1,6 @@
 services:
   ai4industry:
-    image: "garnacho29s6/ai4industry@sha256:4fa19d22205372c265f5ed8db6abd6293ff7a7ec25049306c6b7f0979d78eb66"
+    image: "garnacho29s6/ai4industry@sha256:21478fada9f3086f884c7221d439371e1402e73d819a882a94b7d58354e8bbbb"
     platform: linux/amd64
     restart: unless-stopped
 
@@ -17,10 +17,12 @@ services:
       HF_HUB_OFFLINE: "1"
       TRANSFORMERS_OFFLINE: "1"
       HF_DATASETS_OFFLINE: "1"
+
       AI4I_DEV34_MODE: "trial"
       AI4I_DEV40_MODE: "trial"
       AI4I_DEV51_COMPAT: "trial"
       AI4I_DEV52_MODE: "trial"
+
       AI4I_DEV30_QA: "off"
       AI4I_DEV34_QA: "off"
       AI4I_DEV40_QA: "off"
@@ -33,7 +35,7 @@ services:
         reservations:
           devices:
             - driver: nvidia
-              count: 1
+              device_ids: ["${GPU_ID:-0}"]
               capabilities: [gpu]
 
     shm_size: "2gb"
