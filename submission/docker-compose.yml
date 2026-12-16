@@ -1,6 +1,6 @@
 services:
   ai4industry:
-    image: "garnacho29s6/ai4industry@sha256:21478fada9f3086f884c7221d439371e1402e73d819a882a94b7d58354e8bbbb"
+    image: "garnacho29s6/ai4industry:v226-final-btc6"
     platform: linux/amd64
     restart: unless-stopped
 
